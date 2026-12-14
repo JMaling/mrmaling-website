@@ -1,180 +1,128 @@
-/* Site-specific layout for mrmaling.com. Design tokens, fonts, and shared
-   primitives (buttons, badges, tables, forms) live in shared.css, copied
-   from the same design system as Primary Source Navigator. This file holds
-   page structure specific to this site, plus the pinned board-card system
-   below - it needs to load on every page (including the homepage, for
-   #app-title's own pin), unlike resources.css which only the resource
-   library pages load. */
+/* Site-wide layout for mrmaling.com: the blue header band, page scaffold,
+   and the card system the homepage and resource pages share. Tokens,
+   fonts and small primitives live in shared.css; resources.css adds the
+   resource-library page parts. Visual language follows the Fifty States
+   Challenge: flat bright colour fields, chunky Lilita One headings,
+   large Atkinson Hyperlegible text, and cards that sit on a solid
+   "shelf" shadow like the game's buttons. */
 
-/* ---- Pinned board-card primitives ----
-   Borrowed from Primary Source Navigator: a torn deckle edge (the
-   .deckle-N clip-paths in shared.css), a slight per-card tilt, and a
-   drop-shadow that follows the torn silhouette rather than the box - plus
-   a pushpin badge, the same SVG radial-gradient technique PSN uses to pin
-   its floating panels (#app-title/#legend/#progress-panel), in PSN's
-   actual vivid five-colour relation-type palette (#D6483A red, #E0A422
-   amber, #34966B green, #2E7BC6 blue, #8C55C4 purple) rather than the
-   muted --type-* document-type palette, which is a deliberately quieter,
-   separate system in PSN.
-
-   Structure: .board-card (the <a> or <div> - carries rotation, shadow,
-   and, only when it's a real link, hover/active transitions) > .board-pin
-   (sibling, so a deckle clip-path on a .board-panel below can't cut it
-   off) + .board-panel (the paper surface, usually deckle-N clipped).
-   Rotation lives only on .board-card; children inherit that rotated
-   coordinate space for free, the same way a real pin holds a whole
-   tilted card as one rigid piece.
-
-   Card faces are non-selectable (user-select: none) by default on
-   .board-panel - they read as board objects, not article text; pages
-   that need real selectable text inside a card (resource links, etc.)
-   opt back in locally. */
-.board-card {
-  position: relative;
-  display: block;
-  text-decoration: none;
-  color: inherit;
-  transform: rotate(var(--card-rot, 0deg));
-  transform-origin: top center;
-  filter: drop-shadow(0 2px 4px var(--shadow-card));
-}
-
-a.board-card {
-  cursor: pointer;
-  transition: transform 0.18s ease, filter 0.18s ease;
-}
-a.board-card:hover {
-  z-index: 2;
-  transform: rotate(calc(var(--card-rot, 0deg) * 0.35)) scale(1.025);
-  filter: drop-shadow(0 5px 9px var(--shadow-card));
-}
-a.board-card:active {
-  transform: rotate(var(--card-rot, 0deg)) scale(0.965);
-  filter: drop-shadow(0 1px 2px var(--shadow-card));
-}
-
-/* A few px lower than a literal edge-pin (-9px) would sit, so more of
-   the head rests on the paper instead of hovering above it. Same fixed
-   spot on every card. */
-.board-pin {
-  position: absolute;
-  top: -5px;
-  left: 50%;
-  transform: translateX(-50%);
-  z-index: 2;
-  pointer-events: none;
-  line-height: 0;
-}
-
-.board-panel {
-  display: block;
-  background-color: var(--paper);
-  background-image: radial-gradient(ellipse 140px 100px at var(--wear-x, 70%) var(--wear-y, 20%),
-    rgba(180, 140, 90, 0.08) 0%, transparent 70%);
-  border-radius: 3px;
-  user-select: none;
-}
-
-/* Floating pinned title, same treatment as Primary Source Navigator's
-   #app-title (student.css), pin included - PSN pins this same panel with
-   its vivid red (#D6483A). Unlike PSN's (a label over an interactive
-   canvas, so it deliberately ignored clicks), this is a real link back
-   to the homepage - this is a multi-page site, not a single-page app.
-   Now also a full board-card (deckle-clipped .board-panel + a drop-shadow
-   on the unclipped outer <a>), matching every other card on the site,
-   rather than PSN's plainer, unclipped panel-chrome treatment. */
+/* ---- Header band ----
+   #app-title is the first thing on every page and links home. It is a
+   full-width band of the site blue, with two coloured circles bleeding off
+   its right edge (the same motif as the game's header). */
 #app-title {
-  position: fixed;
-  top: 2rem;
-  left: 2rem;
-  text-decoration: none;
-  color: inherit;
-  cursor: pointer;
-  z-index: 45;
-  transform: rotate(-1.4deg);
-  filter: drop-shadow(0 2px 5px var(--shadow-panel));
-  transition: transform 0.18s ease, filter 0.18s ease;
-}
-/* Ease partway toward flat and lift the shadow on hover, press flat-
-   rotation-and-shrunk-shadow on click - same easing as a.board-card. */
-#app-title:hover {
-  transform: rotate(-0.5deg) scale(1.03);
-  filter: drop-shadow(0 4px 8px var(--shadow-panel));
-}
-#app-title:active {
-  transform: rotate(-1.4deg) scale(0.965);
-  filter: drop-shadow(0 1px 2px var(--shadow-panel));
-}
-
-#app-title .board-panel {
   display: block;
-  padding: 0.5rem 0.9rem;
+  position: relative;
+  overflow: hidden;
+  background-color: var(--band);
+  background-image:
+    radial-gradient(circle at calc(100% - 70px) -40px, var(--coral) 0 120px, transparent 121px),
+    radial-gradient(circle at calc(100% - 230px) 150%, var(--sun) 0 70px, transparent 71px);
+  color: #fff;
+  text-decoration: none;
+  padding: 1.4rem max(1.25rem, calc((100% - 1200px) / 2)) 1.5rem;
+}
+#app-title .board-panel {
+  display: inline-block;
+  height: auto;
+  background: none;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
   font-family: var(--font-display);
-  font-weight: 700;
-  font-size: 22px;
+  font-weight: 400;
+  font-size: clamp(32px, 5vw, 50px);
+  line-height: 1.05;
   letter-spacing: 0.01em;
-  color: var(--ink);
 }
+#app-title:hover .board-panel { text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: 6px; }
+#app-title:focus-visible { outline-offset: -6px; outline-color: var(--sun); }
 
-@media (max-width: 720px) {
-  #app-title { top: 1rem; left: 1rem; }
-  #app-title .board-panel { font-size: 18px; }
-}
+/* Pushpins from the old corkboard design: hidden if any page still has
+   them. */
+.board-pin { display: none; }
 
 #main-content {
-  position: relative;
-  z-index: 1;
-  padding: 2.5rem 1.5rem;
+  padding: 2.5rem 1.25rem 4rem;
 }
 
-/* Page scaffold shared by the homepage and every resource page: centers
-   the stack of pinned cards and clears the fixed #app-title. */
 .board-page {
-  position: relative;
-  z-index: 1;
-  max-width: 960px;
-  margin: 7rem auto 3rem;
-  padding: 0 1.5rem;
+  max-width: 1200px;
+  margin: 0 auto;
 }
 
-/* A grid of clickable link-cards - the homepage's resource list and the
-   index page's region list both use this. */
+.page-title {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: clamp(34px, 4.5vw, 46px);
+  line-height: 1.08;
+  color: var(--band);
+  margin: 0 0 0.3rem;
+}
+.page-intro {
+  font-size: 21px;
+  color: var(--ink-soft);
+  max-width: 60ch;
+  margin: 0 0 2rem;
+}
+
+/* ---- Cards ----
+   .board-card is the outer element (a link or a div); .board-panel is the
+   card face. Faces are white with a solid shelf shadow; link cards rise a
+   little on hover and press down on click. */
+.board-card {
+  display: block;
+  position: relative;
+  color: inherit;
+  text-decoration: none;
+}
+.board-panel {
+  display: block;
+  height: 100%;
+  background: var(--paper);
+  border: 3px solid var(--line);
+  border-radius: 22px;
+  box-shadow: 0 7px 0 var(--line);
+}
+a.board-card { transition: transform 0.15s ease; }
+a.board-card:hover { transform: translateY(-4px); }
+a.board-card:active { transform: translateY(4px); }
+
+/* Homepage resource tiles: big flat colour fields, one colour per tile,
+   cycling through the palette in order. */
 .card-grid {
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 1.9rem 1.6rem;
-  margin: 0 auto;
-  padding: 0.5rem 0 1rem;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr));
+  gap: 1.75rem;
 }
-
+.link-card { --c: var(--band); --c-dark: var(--band-dark); --c-ink: #fff; }
+.link-card:nth-child(5n+2) { --c: var(--sun); --c-dark: #D9A21C; --c-ink: var(--ink); }
+.link-card:nth-child(5n+3) { --c: var(--coral); --c-dark: var(--coral-dark); --c-ink: var(--ink); }
+.link-card:nth-child(5n+4) { --c: var(--sky); --c-dark: #5FA9E6; --c-ink: var(--ink); }
+.link-card:nth-child(5n+5) { --c: var(--mint); --c-dark: #4FAE63; --c-ink: var(--ink); }
 .link-card .board-panel {
-  padding: 1.15rem 1.25rem 1.3rem;
+  background: var(--c);
+  color: var(--c-ink);
+  border: 0;
+  box-shadow: 0 8px 0 var(--c-dark);
+  padding: 1.6rem 1.7rem 1.8rem;
+  min-height: 190px;
 }
 .link-card .board-panel strong {
   display: block;
   font-family: var(--font-display);
-  font-size: 17px;
-  margin-bottom: 0.3rem;
-  color: var(--ink);
+  font-weight: 400;
+  font-size: 30px;
+  line-height: 1.08;
+  margin-bottom: 0.6rem;
 }
 .link-card .board-panel span {
-  font-family: var(--font-body);
-  font-size: 12.5px;
-  color: var(--ink-soft);
+  display: block;
+  font-size: 19px;
+  line-height: 1.5;
 }
+a.link-card:active .board-panel { box-shadow: 0 2px 0 var(--c-dark); }
 
-/* A grid with exactly one card (the homepage today, with one resource)
-   spans and centers it instead of leaving it stranded in the first
-   column with an empty cell beside it. Self-adjusting: add a second
-   card later and this stops matching, no page edit needed. */
-.card-grid > .board-card:only-child,
-.region-grid > .board-card:only-child,
-.grapes-grid > .board-card:only-child {
-  grid-column: 1 / -1;
-  justify-self: center;
-}
-
-@media (max-width: 720px) {
-  .board-page { margin: 6rem auto 2rem; }
-  .card-grid { grid-template-columns: 1fr; }
+@media (prefers-reduced-motion: reduce) {
+  a.board-card, a.board-card:hover, a.board-card:active { transition: none; transform: none; }
 }
