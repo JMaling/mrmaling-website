@@ -126,3 +126,40 @@ a.link-card:active .board-panel { box-shadow: 0 2px 0 var(--c-dark); }
 @media (prefers-reduced-motion: reduce) {
   a.board-card, a.board-card:hover, a.board-card:active { transition: none; transform: none; }
 }
+
+/* ---- Homepage: split in half under the banner ----
+   Left half is Resources (blue family), right half is Games (warm family).
+   The halves stack on narrow screens. */
+#main-content.home-split {
+  padding: 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  flex: 1;
+}
+body:has(.home-split) { display: flex; flex-direction: column; min-height: 100vh; }
+.half { padding: 2.75rem 1.5rem 4rem; }
+.half-resources { background: var(--sky-pale); }
+.half-games { background: var(--sun-pale); border-left: 6px solid var(--line); }
+.half-inner { max-width: 560px; margin: 0 auto; }
+.half-title {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: clamp(38px, 5vw, 54px);
+  line-height: 1.05;
+  margin: 0 0 1.5rem;
+}
+.half-resources .half-title { color: var(--band); }
+.half-games .half-title { color: var(--coral-dark); }
+.half-cards { display: grid; gap: 1.75rem; }
+/* Card colours cycle within each half */
+.half-resources .link-card:nth-child(3n+1) { --c: var(--band); --c-dark: var(--band-dark); --c-ink: #fff; }
+.half-resources .link-card:nth-child(3n+2) { --c: var(--sky); --c-dark: #5FA9E6; --c-ink: var(--ink); }
+.half-resources .link-card:nth-child(3n+3) { --c: var(--mint); --c-dark: #4FAE63; --c-ink: var(--ink); }
+.half-games .link-card:nth-child(3n+1) { --c: var(--coral); --c-dark: var(--coral-dark); --c-ink: var(--ink); }
+.half-games .link-card:nth-child(3n+2) { --c: var(--sun); --c-dark: #D9A21C; --c-ink: var(--ink); }
+.half-games .link-card:nth-child(3n+3) { --c: var(--peach); --c-dark: #D9744F; --c-ink: var(--ink); }
+@media (max-width: 800px) {
+  #main-content.home-split { grid-template-columns: 1fr; }
+  .half-games { border-left: 0; border-top: 6px solid var(--line); }
+  .half { padding: 2rem 1.25rem 2.75rem; }
+}

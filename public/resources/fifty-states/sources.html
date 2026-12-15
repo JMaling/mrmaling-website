@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sources: Fifty States Challenge &mdash; Mr. Maling's Website</title>
-<link rel="stylesheet" href="/assets/css/fonts.css?v=20261214-1">
+<link rel="stylesheet" href="/assets/css/fonts.css?v=20261215-1">
 <style>
 :root{color-scheme:light dark;
 --bg:light-dark(#fff8ec,#10213a);
@@ -113,21 +113,84 @@ sup{line-height:0}sup a{font-size:12px;font-weight:700;text-decoration:none;back
 .misslist{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0;padding:0;list-style:none}
 .misslist button{border:2px solid var(--bad);background:transparent;color:var(--ink);border-radius:999px;padding:4px 12px;cursor:pointer;min-height:40px;font-size:18px}
 
-#sources{padding:34px 0 50px}
+#sources{padding-top:34px;padding-bottom:50px}
 #sources h2{font-size:clamp(30px,4vw,42px);color:var(--band2)}
 #sources p{max-width:75ch;color:var(--soft);font-size:18px}
-#sources ol{columns:2 420px;column-gap:40px;font-size:17px;padding-left:2.2em}
+#sources ol{columns:2 420px;column-gap:56px;font-size:17px;padding-left:3.2em}
 #sources li{break-inside:avoid;margin:0 0 8px;padding-left:4px}
 #sources li:target{background:light-dark(#fff3cf,#3a3216);border-radius:8px}
 #sources li a{overflow-wrap:anywhere}
 
-.confetti{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:9}
+.libbar{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;margin-left:auto}
+.meter{display:flex;align-items:center;gap:10px;background:var(--card);border:2px solid var(--line);border-radius:999px;padding:6px 16px 6px 8px;font-size:18px}
+.meter .ring{--p:0;width:38px;height:38px;border-radius:50%;background:conic-gradient(var(--band2) calc(var(--p)*1%),var(--line) 0);display:grid;place-items:center;flex:none}
+.meter .ring::after{content:"";width:24px;height:24px;border-radius:50%;background:var(--card)}
+.meter.bump .ring{animation:bump .5s}
+@keyframes bump{40%{transform:scale(1.25)}}
+a.libbtn{display:inline-flex;align-items:center;gap:8px;text-decoration:none;background:var(--sun);color:#14213d;font-weight:700;border-radius:14px;padding:10px 18px;min-height:50px;box-shadow:0 4px 0 #b88a12}
+a.libbtn b{background:#14213d;color:var(--sun);border-radius:99px;padding:0 9px;font-size:17px}
+.locked-note{font-size:17px;color:var(--soft);margin:2px 0 10px;display:flex;gap:8px;align-items:center}
+.lockico{display:inline-block;width:14px;height:12px;border-radius:3px;background:currentColor;position:relative;margin-top:6px;flex:none}
+.lockico::before{content:"";position:absolute;left:2px;top:-7px;width:6px;height:7px;border:2px solid currentColor;border-bottom:0;border-radius:6px 6px 0 0}
+.unlock{position:fixed;inset:0;z-index:20;display:grid;place-items:center;padding:18px;background:#0b1830cc;animation:fadein .25s}
+.ucard{position:relative;width:min(560px,100%);background:var(--card);color:var(--ink);border-radius:28px;border:4px solid var(--sun);padding:30px 26px 24px;text-align:center;box-shadow:0 10px 0 #b88a12;animation:flipin .7s cubic-bezier(.2,1.4,.4,1) both;overflow:hidden}
+.ucard .rays{position:absolute;left:50%;top:-160px;width:420px;height:420px;margin-left:-210px;border-radius:50%;background:repeating-conic-gradient(#ffc93c55 0 10deg,transparent 10deg 20deg);animation:spin 9s linear infinite;pointer-events:none}
+.ucard>*{position:relative}
+.ukick{font-family:"Lilita One",sans-serif;font-size:24px;color:var(--band2);margin:0;letter-spacing:.02em}
+.ucard h2{font-size:clamp(36px,6vw,50px);color:var(--band);margin:2px 0 6px}
+.ureg{display:inline-block;border-radius:99px;padding:2px 12px;font-size:16px;font-weight:700;color:#14213d}
+.utext{font-size:23px;margin:14px 0 8px;text-align:left;background:light-dark(#fff3cf,#3a3216);border-radius:14px;padding:14px 16px;border-left:8px solid var(--sun)}
+.uwhy{font-size:18px;color:var(--soft);margin:6px 0 14px}
+.ucard .row{justify-content:center}
+@keyframes fadein{from{opacity:0}}
+@keyframes flipin{from{transform:perspective(900px) rotateY(80deg) scale(.6);opacity:0}}
+@keyframes spin{to{transform:rotate(360deg)}}
+.confetti{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:30}
 .confetti i{position:absolute;top:-20px;width:12px;height:18px;border-radius:3px;animation:fall 2.4s linear forwards}
 @keyframes fall{to{transform:translateY(110vh) rotate(720deg)}}
+.nextrow{margin:0 0 14px}
+/* Short, wide screens (school Chromebooks are 1366x768, about 650px tall
+   inside the browser): tighten the header and controls so the whole map
+   and the question fit on screen without scrolling. */
+@media (min-width:901px) and (max-height:900px){
+ header{padding-top:12px}
+ header .wrap{align-items:center}
+ h1{font-size:40px}
+ .tag{display:none}
+ .stat{padding:2px 12px;min-width:84px;border-radius:12px;background:#0b55a6;border-color:#ffffff55}
+ .stat b{font-size:26px}
+ .stat small{font-size:15px}
+ nav.modes{margin-top:10px}
+ nav.modes button{min-height:46px;padding:8px 20px;font-size:21px}
+ .opts{padding-block:10px 2px;gap:10px 16px}
+ .opts select{min-height:44px}
+ .opts .btn{min-height:46px;padding:8px 18px}
+ .libbar{margin-left:auto}
+ .meter{padding:4px 14px 4px 6px;font-size:17px}
+ .meter .ring{width:32px;height:32px}.meter .ring::after{width:20px;height:20px}
+ a.libbtn{min-height:46px;padding:8px 16px}
+ main.wrap{padding-top:8px;gap:18px;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr)}
+ .mapbox{padding:6px;border-radius:20px}
+ svg#map{max-height:calc(100vh - 236px)}
+ .legend{font-size:15px}
+ .panel{padding:16px 18px;position:sticky;top:10px;max-height:calc(100vh - 20px);overflow:auto}
+ .panel h2{font-size:28px}
+ .prog{margin:4px 0 8px}
+ .prompt{margin:4px 0}
+ .clue{margin:8px 0;padding:10px 14px}
+ .fb{margin:6px 0}
+ .chips{gap:6px;margin:8px 0}
+ .chip{padding:6px 10px}
+ .fact h3{font-size:30px}
+}
+@media (min-width:901px) and (max-height:900px) and (max-width:1200px){
+ .opts > label:first-child{margin-right:0}
+ .meter #meterT{font-size:16px}
+}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.confetti{display:none}}
 header{padding:26px 0 30px}
 .back{display:inline-block;margin-top:14px;color:#fff;font-weight:700;font-size:20px}
-.home{display:inline-block;color:#fff;font-weight:700;font-size:19px;margin-bottom:8px;text-decoration:underline;text-underline-offset:3px}
+.home{display:inline-block;color:#fff;font-weight:700;font-size:19px;margin-bottom:8px;text-decoration:underline;text-underline-offset:3px}@media (min-width:901px) and (max-height:900px){.home{font-size:17px;margin-bottom:2px}}
 </style>
 </head>
 <body>
