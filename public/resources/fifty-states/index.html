@@ -41,9 +41,9 @@ nav.modes button:hover{background:#ffffff45}
 nav.modes button[aria-pressed=true]:hover{background:var(--bg)}
 :focus-visible{outline:4px solid var(--band2);outline-offset:2px}
 
-.opts{display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center;padding-block:16px 4px;font-size:19px}
+.opts{display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center;padding-block:24px 12px;font-size:19px}
 .opts label{display:flex;gap:8px;align-items:center}
-select{min-height:46px;border-radius:12px;border:2px solid var(--line);background:var(--card);color:var(--ink);padding:4px 10px}
+select{min-height:50px;border-radius:12px;border:2px solid var(--line);background:var(--card);color:var(--ink);padding:4px 10px}
 .btn{border:0;border-radius:14px;padding:10px 22px;min-height:50px;cursor:pointer;background:var(--band2);color:#fff;font-weight:700;font-size:20px;box-shadow:0 4px 0 #b8322a}
 .btn:active{transform:translateY(3px);box-shadow:0 1px 0 #b8322a}
 .btn.alt{background:var(--band);box-shadow:0 4px 0 #083f7c}
@@ -150,6 +150,7 @@ a.libbtn b{background:#14213d;color:var(--sun);border-radius:99px;padding:0 9px;
 .confetti i{position:absolute;top:-20px;width:12px;height:18px;border-radius:3px;animation:fall 2.4s linear forwards}
 @keyframes fall{to{transform:translateY(110vh) rotate(720deg)}}
 .nextrow{margin:0 0 14px}
+.factbar{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:16px}
 /* Short, wide screens (school Chromebooks are 1366x768, about 650px tall
    inside the browser): tighten the header and controls so the whole map
    and the question fit on screen without scrolling. */
@@ -163,8 +164,8 @@ a.libbtn b{background:#14213d;color:var(--sun);border-radius:99px;padding:0 9px;
  .stat small{font-size:15px}
  nav.modes{margin-top:10px}
  nav.modes button{min-height:46px;padding:8px 20px;font-size:21px}
- .opts{padding-block:10px 2px;gap:10px 16px}
- .opts select{min-height:44px}
+ .opts{padding-block:16px 10px;gap:10px 16px}
+ .opts select{min-height:46px}
  .opts .btn{min-height:46px;padding:8px 18px}
  .libbar{margin-left:auto}
  .meter{padding:4px 14px 4px 6px;font-size:17px}
@@ -184,10 +185,49 @@ a.libbtn b{background:#14213d;color:var(--sun);border-radius:99px;padding:0 9px;
  .chip{padding:6px 10px}
  .fact h3{font-size:30px}
 }
+/* Chromebook-size screens (wide enough for one header row): title, mode tabs
+   and score share a single row so the map, legend, and fact panel all fit
+   in one screen with no scrolling. */
+@media (min-width:1180px) and (max-height:900px){
+ header{display:grid;grid-template-columns:auto 1fr auto;align-items:end;column-gap:24px;padding:6px max(18px,calc((100% - 1300px)/2 + 18px)) 0}
+ header .wrap{display:contents}
+ header .wrap>div:first-child{grid-column:1}
+ header nav.modes{grid-column:2;margin:0;justify-self:start}
+ header .board{grid-column:3;margin-bottom:6px;gap:8px}
+ header .home{font-size:15px;margin:0}
+ h1{font-size:36px}
+ .opts{padding-block:14px 8px}
+ .opts select{min-height:40px}
+ .opts .btn{min-height:40px;padding:5px 16px}
+ a.libbtn{min-height:40px;padding:5px 14px}
+ main.wrap{padding-top:6px;padding-bottom:8px;gap:16px;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr)}
+ svg#map{max-height:calc(100vh - 238px)}
+ .legend{font-size:13px;padding:4px 6px 0;gap:2px 12px;line-height:1.3}
+ .panel{top:6px;max-height:calc(100vh - 192px)}
+ .fact h3{font-size:28px;margin-top:2px}
+ .chips{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:8px 0}
+ .chip{padding:5px 9px}.chip small{font-size:13px}.chip b{font-size:16px;line-height:1.25}
+ .fact li{margin:4px 0;font-size:17px;line-height:1.35}
+ .locked-note{font-size:14px;margin:0 0 4px;line-height:1.3}
+ .fact strong{font-size:17px}
+ .panel{padding:12px 16px}
+ .fact ul{margin:4px 0}
+ .factbar .btn{min-height:44px;padding:6px 18px}
+ .factbar{margin-bottom:12px}
+}
 @media (min-width:901px) and (max-height:900px) and (max-width:1200px){
  .opts > label:first-child{margin-right:0}
  .meter #meterT{font-size:16px}
 }
+/* Every control in the options row shares one height (--ctl). The raised buttons
+   have a 4px lower edge, so the dropdown and meter get a matching one. */
+.opts{--ctl:50px}
+@media (min-width:901px) and (max-height:900px){.opts{--ctl:46px}}
+@media (min-width:1180px) and (max-height:900px){.opts{--ctl:40px}}
+.opts select,.opts .btn,.opts .meter,.opts a.libbtn{box-sizing:border-box;height:var(--ctl);min-height:0;padding-block:0;display:flex;align-items:center}
+.opts a.libbtn{display:inline-flex}
+.opts .btn{justify-content:center}
+.opts select,.opts .meter{box-shadow:0 4px 0 var(--line)}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.confetti{display:none}}
 .home{display:inline-block;color:#fff;font-weight:700;font-size:19px;margin-bottom:8px;text-decoration:underline;text-underline-offset:3px}@media (min-width:901px) and (max-height:900px){.home{font-size:17px;margin-bottom:2px}}
 </style>
@@ -203,14 +243,14 @@ a.libbtn b{background:#14213d;color:var(--sun);border-radius:99px;padding:0 9px;
     <div class="board" aria-live="polite">
       <div class="stat"><b id="sScore">0</b><small>Score</small></div>
       <div class="stat"><b id="sStreak">0</b><small>Streak</small></div>
-      <div class="stat"><b id="sBest">0</b><small>Best streak</small></div>
+      <div class="stat"><b id="sBest">0</b><small>Best Streak</small></div>
     </div>
   </div>
   <div class="wrap">
     <nav class="modes" aria-label="Game modes">
-      <button data-mode="find" aria-pressed="true">Find it</button>
-      <button data-mode="spell" aria-pressed="false">Spell it</button>
-      <button data-mode="clue" aria-pressed="false">Clue hunt</button>
+      <button data-mode="find" aria-pressed="true">Find It</button>
+      <button data-mode="spell" aria-pressed="false">Spell It</button>
+      <button data-mode="clue" aria-pressed="false">Clue Hunt</button>
       <button data-mode="explore" aria-pressed="false">Explore</button>
     </nav>
   </div>
@@ -219,14 +259,11 @@ a.libbtn b{background:#14213d;color:var(--sun);border-radius:99px;padding:0 9px;
 <div class="wrap opts" id="opts">
   <label>Region
     <select id="region">
-      <option value="all">All 50 states</option>
+      <option value="all">All 50 States</option>
       <option>Northeast</option><option>Midwest</option><option>South</option><option>West</option>
     </select>
   </label>
-  <label>Questions
-    <select id="len"><option value="10">10</option><option value="20">20</option><option value="50">All in region</option></select>
-  </label>
-  <button class="btn alt" id="newRound">New round</button>
+  <button class="btn alt" id="newRound">New Round</button>
   <div class="libbar">
     <div class="meter" id="meter" aria-live="polite"><span class="ring" id="ring"></span><span id="meterT"></span></div>
     <a class="libbtn" href="library.html">My Fact Library <b id="libN">0</b></a>
@@ -244,7 +281,7 @@ a.libbtn b{background:#14213d;color:var(--sun);border-radius:99px;padding:0 9px;
       <span><i style="background:var(--mw)"></i>Midwest</span>
       <span><i style="background:var(--so)"></i>South</span>
       <span><i style="background:var(--we)"></i>West</span>
-      <span>Regions as defined by the U.S. Census Bureau.<sup><a href="sources.html#src-3">3</a></sup> Small states also have a box at the right. Map boundaries.<sup><a href="sources.html#src-5">5</a></sup><sup><a href="sources.html#src-6">6</a></sup></span>
+      
     </div>
   </div>
   <aside class="panel" id="panel" aria-live="polite"></aside>
@@ -277,6 +314,7 @@ S.forEach(s=>{const p=document.createElementNS(NS,"path");p.setAttribute("d",PAT
 const labG=document.createElementNS(NS,"g");svg.appendChild(labG);
 const callG=document.createElementNS(NS,"g");svg.appendChild(callG);
 const ctr={};
+S.forEach(s=>EL[s.name].addEventListener("mouseenter",()=>raise(s.name)));
 S.forEach(s=>{const b=EL[s.name].getBBox();ctr[s.name]=[b.x+b.width/2,b.y+b.height/2]});
 // nudge a few label centers that bbox puts off-land
 Object.assign(ctr,{"Florida":[ctr.Florida[0]+22,ctr.Florida[1]+10],"Michigan":[ctr.Michigan[0]+20,ctr.Michigan[1]+28],"Louisiana":[ctr.Louisiana[0]-12,ctr.Louisiana[1]-6],"Hawaii":[ctr.Hawaii[0]+12,ctr.Hawaii[1]+14],"Alaska":[ctr.Alaska[0]+14,ctr.Alaska[1]-6],"Idaho":[ctr.Idaho[0]-6,ctr.Idaho[1]+18],"Kentucky":[ctr.Kentucky[0]+8,ctr.Kentucky[1]+3],"Virginia":[ctr.Virginia[0]+12,ctr.Virginia[1]+6],"New York":[ctr["New York"][0]+10,ctr["New York"][1]+6],"West Virginia":[ctr["West Virginia"][0]-4,ctr["West Virginia"][1]+6]});
@@ -286,7 +324,9 @@ SMALL.forEach((n,i)=>{
  g.innerHTML=`<line x1="${cx}" y1="${cy}" x2="${x}" y2="${y}"/><rect x="${x}" y="${y-21}" width="84" height="42"/><text x="${x+42}" y="${y}">${byName[n].ab}</text>`;
  callG.appendChild(g);CALL[n]=g;
 });
-function cls(n,c,on){EL[n].classList.toggle(c,on);if(CALL[n])CALL[n].classList.toggle(c,on)}
+// Draw a highlighted state on top of its neighbors (but under the labels) so its whole outline shows.
+function raise(n){const e=EL[n];if(e.nextElementSibling!==labG)svg.insertBefore(e,labG)}
+function cls(n,c,on){EL[n].classList.toggle(c,on);if(CALL[n])CALL[n].classList.toggle(c,on);if(on&&(c==="target"||c==="sel"||c==="wrong"))raise(n)}
 function resetMap(){S.forEach(s=>["got","miss","wrong","target","sel","dim"].forEach(c=>cls(s.name,c,false)));labG.innerHTML=""}
 function label(n){if(SMALL.includes(n))return;const t=document.createElementNS(NS,"text");t.setAttribute("class","lab");t.setAttribute("x",ctr[n][0]);t.setAttribute("y",ctr[n][1]);t.textContent=byName[n].ab;labG.appendChild(t)}
 const tip=document.getElementById("tip");let tipT;
@@ -303,8 +343,7 @@ function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random
 function pool(){const r=$("region").value;return S.filter(s=>r==="all"||s.reg===r)}
 function newRound(){
  resetMap();done=false;missed=[];idx=0;score=0;board();
- const p=pool();const n=Math.min(+$("len").value,p.length);
- queue=shuffle(p.slice()).slice(0,n);
+ const p=pool();queue=shuffle(p.slice());
  S.forEach(s=>{if(!p.includes(s))cls(s.name,"dim",true)});
  if(mode==="explore"){explore(null);return}
  ask();
@@ -349,7 +388,7 @@ function showUnlock(){
  d.innerHTML=`<div class="ucard"><div class="rays"></div><p class="ukick">New fact unlocked!</p><h2 id="ulT">${esc(s.name)}</h2>
  <span class="ureg" style="background:var(--${{Northeast:"ne",Midwest:"mw",South:"so",West:"we"}[s.reg]})">${s.reg}</span>
  <p class="utext">${esc(f.text)}${fn(f.src,s)}</p><p class="uwhy">${esc(why)} It's now in your Fact Library (${LIB.got.length} found).</p>
- <div class="row"><button class="btn" type="button" data-close>Keep playing</button><a class="btn alt" href="library.html#${f.id}">See my library</a></div></div>`;
+ <div class="row"><button class="btn" type="button" data-close>Keep Playing</button><a class="btn alt" href="library.html#${f.id}">See My Library</a></div></div>`;
  document.body.appendChild(d);confetti();
  const close=()=>{d.remove();document.removeEventListener("keydown",key);if(lastFocus&&lastFocus.isConnected)lastFocus.focus({preventScroll:true});setTimeout(showUnlock,250)};
  const key=e=>{if(e.key==="Escape")close();if(e.key==="Tab"){const b=[...d.querySelectorAll("button,a")];const i=b.indexOf(document.activeElement);if(e.shiftKey&&i<=0){e.preventDefault();b[b.length-1].focus()}else if(!e.shiftKey&&i===b.length-1){e.preventDefault();b[0].focus()}}};
@@ -364,19 +403,22 @@ function openFacts(s){return FACTS.filter(f=>f.st===s.name&&isOpen(f,LIB))}
 function factList(s,n){const f=shuffle(openFacts(s)).slice(0,n);return `<ul class="facts">${f.map(x=>`<li>${esc(x.text)}${fn(x.src,s)}</li>`).join("")}</ul>`}
 function lockedNote(s){const k=FACTS.filter(f=>f.st===s.name&&!isOpen(f,LIB)).length;
  return k?`<p class="locked-note"><span class="lockico" aria-hidden="true"></span>${k} more ${k===1?"fact":"facts"} about ${esc(s.name)} still locked. Keep playing to unlock them.</p>`:`<p class="locked-note">You have unlocked every ${esc(s.name)} fact!</p>`}
-function card(s,full){
- return `<div class="fact"><h3>${esc(s.name)}<small>${s.ab}</small></h3>
+function cardTop(s,full){
+ return `<h3>${esc(s.name)}<small>${s.ab}</small></h3>
  <div class="chips">
   <div class="chip"><small>Capital</small><b>${esc(s.cap)}</b>${fn("b",s)}</div>
   <div class="chip"><small>Statehood</small><b>${s.year} (#${s.ord})</b>${fn("b",s)}</div>
   <div class="chip"><small>Nickname</small><b>${esc(s.nick)}</b>${fn("b",s)}</div>
   <div class="chip"><small>People (2020)</small><b>${fmt(s.pop)}</b>${fn("pop",s)}</div>
-  ${full?`<div class="chip"><small>Highest point</small><b>${esc(s.peak)}, ${fmt(s.ft)} ft</b>${fn("elev",s)}</div>
+  ${full?`<div class="chip"><small>Highest Point</small><b>${esc(s.peak)}, ${fmt(s.ft)} ft</b>${fn("elev",s)}</div>
   <div class="chip"><small>Region</small><b>${s.reg}</b>${fn("reg",s)}</div>`:""}
- </div>
- <strong>Fun facts</strong>${factList(s,full?3:2)}${lockedNote(s)}${full&&openFacts(s).length>3?`<button class="btn ghost more-facts" type="button" data-s="${esc(s.name)}">Show different facts</button>`:""}
- <div class="more">Read more: <a href="https://www.britannica.com/place/${s.name.replace(/ /g,"-")}-state" target="_blank" rel="noopener">Britannica on ${esc(s.name)}</a></div></div>`
+ </div>`
 }
+function cardFacts(s,full){
+ return `<strong>Fun Facts</strong>${factList(s,full?3:2)}${lockedNote(s)}${full&&openFacts(s).length>3?`<button class="btn ghost more-facts" type="button" data-s="${esc(s.name)}">Show Different Facts</button>`:""}
+ <div class="more">Read more: <a href="https://www.britannica.com/place/${s.name.replace(/ /g,"-")}-state" target="_blank" rel="noopener">Britannica on ${esc(s.name)}</a></div>`
+}
+function card(s,full){return `<div class="fact">${cardTop(s,full)}${cardFacts(s,full)}</div>`}
 function head(title){return `<h2>${title}</h2><div class="prog"><i style="width:${idx/queue.length*100}%"></i></div><div class="tries">Question ${Math.min(idx+1,queue.length)} of ${queue.length}</div>`}
 function makeClue(s){
  const opts=[`It is nicknamed the <b>${esc(s.nick)}</b>.`,`Its capital is <b>${esc(s.cap)}</b>.`,`Its highest point is <b>${esc(s.peak)}</b>.`];
@@ -388,21 +430,19 @@ function ask(){
  if(idx>=queue.length){finish();return}
  cur=queue[idx];tries=0;answered=false;
  if(mode==="find"){
-  panel.innerHTML=head("Find it")+`<p class="prompt">Click this state on the map:</p><span class="big">${esc(cur.name)}</span><div class="fb" id="fb"></div><div id="after"></div>`;
+  panel.innerHTML=head("Find It")+`<p class="prompt">Click this state on the map:</p><span class="big">${esc(cur.name)}</span><div class="fb" id="fb"></div><div id="after"></div>`;
  }else if(mode==="clue"){
   clue=makeClue(cur);
-  panel.innerHTML=head("Clue hunt")+`<p class="prompt">Which state is it? Click it on the map.</p><div class="clue">${clue}</div><div class="fb" id="fb"></div><div id="after"></div>`;
+  panel.innerHTML=head("Clue Hunt")+`<p class="prompt">Which state is it? Click it on the map.</p><div class="clue">${clue}</div><div class="fb" id="fb"></div><div id="after"></div>`;
  }else if(mode==="spell"){
   cls(cur.name,"target",true);
-  panel.innerHTML=head("Spell it")+`<p class="prompt">Type the name of the <b style="color:#8b2cf5">purple</b> state.</p><div class="clue">Hint: its capital is <b>${esc(cur.cap)}</b>.</div>
-  <form class="spell" id="spellF" autocomplete="off"><label for="ans" class="tries" style="flex-basis:100%">State name</label><input id="ans" spellcheck="false" autocapitalize="words" autocorrect="off"><button class="btn">Check</button></form>
-  <div class="tiles" id="tiles"></div><div class="row"><button class="btn ghost" id="hint" type="button">Show a letter</button></div><div class="fb" id="fb"></div><div id="after"></div>`;
-  $("spellF").addEventListener("submit",checkSpell);$("hint").addEventListener("click",hint);
+  panel.innerHTML=head("Spell It")+`<p class="prompt">Type the name of the <b style="color:#8b2cf5">purple</b> state.</p>  <form class="spell" id="spellF" autocomplete="off"><label for="ans" class="tries" style="flex-basis:100%">State name</label><input id="ans" spellcheck="false" autocapitalize="words" autocorrect="off"><button class="btn">Check</button></form>
+  <div class="tiles" id="tiles"></div><div class="fb" id="fb"></div><div id="after"></div>`;
+  $("spellF").addEventListener("submit",checkSpell);
   setTimeout(()=>$("ans")&&$("ans").focus({preventScroll:true}),30);
  }
 }
-let hints=0;
-function hint(){hints=Math.min(hints+1,cur.name.length);$("ans").value=cur.name.slice(0,hints);$("ans").focus()}
+
 const norm=t=>t.toLowerCase().replace(/[^a-z ]/g,"").replace(/\s+/g," ").trim();
 function tiles(guess){
  const g=norm(guess),a=cur.name.toLowerCase();
@@ -416,7 +456,7 @@ function checkSpell(e){
  e.preventDefault();if(answered)return;
  const v=$("ans").value;if(!v.trim())return;
  if(norm(v)===cur.name.toLowerCase()){
-  const pts=Math.max(10-tries*3-hints*2,2);score+=pts;win();
+  const pts=Math.max(10-tries*3,2);score+=pts;win();
   correct(`Yes! ${cur.name} is spelled right. +${pts}`);
  }else{
   tries++;tiles(v);
@@ -434,10 +474,17 @@ function reveal(msg){
  $("fb").className="fb no";$("fb").textContent=msg;after();
 }
 function after(){
- hints=0;
- $("after").innerHTML=`<div class="row nextrow"><button class="btn" id="next">${idx+1>=queue.length?"See results":"Next state"} &rarr;</button></div>`+card(cur,false);
- $("next").addEventListener("click",()=>{idx++;ask()});$("next").focus({preventScroll:true});
+ const fb=$("fb");
+ const last=idx+1>=queue.length;
+ panel.innerHTML=`<div class="factbar"><span class="tries">Question ${idx+1} of ${queue.length}</span><button class="btn" id="seeFacts" type="button">Fun Facts &rarr;</button></div>`+fb.outerHTML+`<div class="fact">${cardTop(cur,true)}</div>`;
+ $("seeFacts").addEventListener("click",showFacts);$("seeFacts").focus({preventScroll:true});
  if(pending.length)setTimeout(showUnlock,700);
+}
+// Step 2: a second card with the state's fun facts, then on to the next question.
+function showFacts(){
+ const last=idx+1>=queue.length;
+ panel.innerHTML=`<div class="factbar"><span class="tries">Question ${idx+1} of ${queue.length}</span><button class="btn" id="next" type="button">${last?"See Results":"Next State"} &rarr;</button></div><div class="fact"><h3>${esc(cur.name)}<small>${cur.ab}</small></h3>${cardFacts(cur,false)}</div>`;
+ $("next").addEventListener("click",()=>{idx++;ask()});$("next").focus({preventScroll:true});
 }
 function clickState(n){
  if(mode==="explore"){explore(n);return}
@@ -454,10 +501,10 @@ function finish(){
  done=true;cur=null;
  const total=queue.length,right=total-missed.length;
  if(!missed.length&&total>=10){grant(`Bonus! A perfect round of ${total}.`);libSave(LIB);meter()}
- panel.innerHTML=`<h2>Round complete!</h2><div class="prog"><i style="width:100%"></i></div>
+ panel.innerHTML=`<h2>Round Complete!</h2><div class="prog"><i style="width:100%"></i></div>
  <span class="big">${right} of ${total}</span><p class="prompt">You scored <b>${score}</b> points.</p>
  ${missed.length?`<p><b>Study these:</b> click one to see its fact card.</p><ul class="misslist">${missed.map(s=>`<li><button data-s="${esc(s.name)}">${esc(s.name)}</button></li>`).join("")}</ul><div id="mc"></div>`:`<p class="prompt">A perfect round. Amazing work!</p>`}
- <div class="row"><button class="btn" id="again">Play again</button></div>`;
+ <div class="row"><button class="btn" id="again">Play Again</button></div>`;
  panel.querySelectorAll("[data-s]").forEach(b=>b.addEventListener("click",()=>{$("mc").innerHTML=card(byName[b.dataset.s],true)}));
  $("again").addEventListener("click",newRound);
  if(pending.length)setTimeout(showUnlock,900);else if(right/total>=.7)confetti();
@@ -476,13 +523,11 @@ function confetti(){
 }
 document.querySelectorAll("nav.modes button").forEach(b=>b.addEventListener("click",()=>{
  mode=b.dataset.mode;document.querySelectorAll("nav.modes button").forEach(x=>x.setAttribute("aria-pressed",x===b));
- $("len").parentElement.style.display=mode==="explore"?"none":"";
- $("newRound").textContent=mode==="explore"?"Reset map":"New round";
+ $("newRound").textContent=mode==="explore"?"Reset Map":"New Round";
  newRound();
 }));
 $("newRound").addEventListener("click",newRound);
 $("region").addEventListener("change",newRound);
-$("len").addEventListener("change",newRound);
 board();meter();newRound();
 }
 </script>
