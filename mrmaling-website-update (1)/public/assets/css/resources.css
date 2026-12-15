@@ -1,0 +1,159 @@
+/* Resource-library pages (currently Live Tree or Die): a title block, a
+   grid of resource cards, and a column of "did you know" fact notes.
+   Builds on the tokens in shared.css and the cards in site.css. */
+
+/* ---- Title block: sits straight on the page, no card ---- */
+.title-card { margin: 0 0 2rem; }
+.title-card .board-panel {
+  background: none;
+  border: 0;
+  box-shadow: none;
+  border-radius: 0;
+  padding: 0;
+}
+.back-link {
+  display: inline-block;
+  font-weight: 700;
+  font-size: 19px;
+  color: var(--ink-link);
+  text-underline-offset: 3px;
+  margin-bottom: 0.9rem;
+}
+.eyebrow {
+  font-weight: 700;
+  font-size: 19px;
+  color: var(--coral-dark);
+  margin-bottom: 0.2rem;
+}
+.title-card h1 {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: clamp(36px, 5vw, 52px);
+  line-height: 1.05;
+  color: var(--band);
+  margin: 0 0 0.6rem;
+}
+.page-subtitle {
+  font-size: 21px;
+  color: var(--ink-soft);
+  max-width: 62ch;
+  margin: 0;
+}
+
+/* ---- Resource cards ----
+   Each card's colour (--type-c, set inline) shows as a thick stripe down
+   the left edge and colours the source line, so related resources group
+   visually. */
+.resource-list-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 360px), 1fr));
+  gap: 1.75rem;
+}
+.resource-list-card .board-panel { overflow: hidden; }
+.resource-list-body {
+  height: 100%;
+  border-left: 12px solid var(--type-c, var(--type-fallback));
+  padding: 1.3rem 1.4rem 1.5rem;
+}
+.resource-list-title {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: 26px;
+  line-height: 1.12;
+  margin: 0 0 0.35rem;
+}
+.resource-list-title a {
+  color: var(--ink-link);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 4px;
+}
+.resource-list-title a:hover { color: var(--band-dark); }
+.resource-list-source {
+  font-weight: 700;
+  font-size: 17px;
+  color: var(--type-ink-c, var(--ink-soft));
+  margin: 0 0 0.6rem;
+}
+.resource-list-desc {
+  font-size: 19px;
+  line-height: 1.55;
+  margin: 0;
+}
+.resource-list-note {
+  font-size: 18px;
+  line-height: 1.5;
+  background: var(--sun-pale);
+  border-radius: 12px;
+  margin: 0.9rem 0 0;
+  padding: 0.7rem 0.9rem;
+}
+
+/* ---- Layout: resources beside a column of fact notes ----
+   DOM order is main content first, then the two fact groups, so keyboard
+   and screen-reader users reach the resources before the trivia. On wide
+   screens both fact groups stack in one right-hand column; on narrower
+   screens they follow the resources in a wrapping grid. */
+.board-spread {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 330px;
+  grid-template-areas: "main facts-left" "main facts-right";
+  grid-template-rows: auto 1fr;
+  gap: 0 2.25rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+.board-spread-main { grid-area: main; }
+.board-spread-facts-left { grid-area: facts-left; }
+.board-spread-facts-right { grid-area: facts-right; align-content: start; }
+.board-spread-facts-left, .board-spread-facts-right {
+  display: grid;
+  gap: 1.25rem;
+  padding-bottom: 1.25rem;
+}
+.facts-heading {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: 32px;
+  line-height: 1.1;
+  color: var(--coral-dark);
+  margin: 0;
+}
+
+.fact-card .board-panel {
+  background: var(--sun-pale);
+  border-color: var(--sun);
+  box-shadow: 0 6px 0 var(--sun);
+  padding: 1rem 1.15rem 1.15rem;
+}
+.fact-card h2 {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: 23px;
+  line-height: 1.12;
+  margin: 0 0 0.4rem;
+}
+.fact-card p {
+  font-size: 18px;
+  line-height: 1.5;
+  margin: 0;
+}
+.fact-card .fact-source {
+  display: block;
+  font-size: 16px;
+  font-style: italic;
+  color: var(--ink-soft);
+  margin-top: 0.5rem;
+}
+
+@media (max-width: 1050px) {
+  .board-spread {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: "main" "facts-left" "facts-right";
+    grid-template-rows: auto;
+  }
+  .board-spread-main { margin-bottom: 2.5rem; }
+  .board-spread-facts-left, .board-spread-facts-right {
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr));
+  }
+  .facts-heading { grid-column: 1 / -1; }
+}

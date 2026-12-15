@@ -1,0 +1,165 @@
+/* Site-wide layout for mrmaling.com: the blue header band, page scaffold,
+   and the card system the homepage and resource pages share. Tokens,
+   fonts and small primitives live in shared.css; resources.css adds the
+   resource-library page parts. Visual language follows the Fifty States
+   Challenge: flat bright colour fields, chunky Lilita One headings,
+   large Atkinson Hyperlegible text, and cards that sit on a solid
+   "shelf" shadow like the game's buttons. */
+
+/* ---- Header band ----
+   #app-title is the first thing on every page and links home. It is a
+   full-width band of the site blue, with two coloured circles bleeding off
+   its right edge (the same motif as the game's header). */
+#app-title {
+  display: block;
+  position: relative;
+  overflow: hidden;
+  background-color: var(--band);
+  background-image:
+    radial-gradient(circle at calc(100% - 70px) -40px, var(--coral) 0 120px, transparent 121px),
+    radial-gradient(circle at calc(100% - 230px) 150%, var(--sun) 0 70px, transparent 71px);
+  color: #fff;
+  text-decoration: none;
+  padding: 1.4rem max(1.25rem, calc((100% - 1200px) / 2)) 1.5rem;
+}
+#app-title .board-panel {
+  display: inline-block;
+  height: auto;
+  background: none;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: clamp(32px, 5vw, 50px);
+  line-height: 1.05;
+  letter-spacing: 0.01em;
+}
+#app-title:hover .board-panel { text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: 6px; }
+#app-title:focus-visible { outline-offset: -6px; outline-color: var(--sun); }
+
+/* Pushpins from the old corkboard design: hidden if any page still has
+   them. */
+.board-pin { display: none; }
+
+#main-content {
+  padding: 2.5rem 1.25rem 4rem;
+}
+
+.board-page {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.page-title {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: clamp(34px, 4.5vw, 46px);
+  line-height: 1.08;
+  color: var(--band);
+  margin: 0 0 0.3rem;
+}
+.page-intro {
+  font-size: 21px;
+  color: var(--ink-soft);
+  max-width: 60ch;
+  margin: 0 0 2rem;
+}
+
+/* ---- Cards ----
+   .board-card is the outer element (a link or a div); .board-panel is the
+   card face. Faces are white with a solid shelf shadow; link cards rise a
+   little on hover and press down on click. */
+.board-card {
+  display: block;
+  position: relative;
+  color: inherit;
+  text-decoration: none;
+}
+.board-panel {
+  display: block;
+  height: 100%;
+  background: var(--paper);
+  border: 3px solid var(--line);
+  border-radius: 22px;
+  box-shadow: 0 7px 0 var(--line);
+}
+a.board-card { transition: transform 0.15s ease; }
+a.board-card:hover { transform: translateY(-4px); }
+a.board-card:active { transform: translateY(4px); }
+
+/* Homepage resource tiles: big flat colour fields, one colour per tile,
+   cycling through the palette in order. */
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr));
+  gap: 1.75rem;
+}
+.link-card { --c: var(--band); --c-dark: var(--band-dark); --c-ink: #fff; }
+.link-card:nth-child(5n+2) { --c: var(--sun); --c-dark: #D9A21C; --c-ink: var(--ink); }
+.link-card:nth-child(5n+3) { --c: var(--coral); --c-dark: var(--coral-dark); --c-ink: var(--ink); }
+.link-card:nth-child(5n+4) { --c: var(--sky); --c-dark: #5FA9E6; --c-ink: var(--ink); }
+.link-card:nth-child(5n+5) { --c: var(--mint); --c-dark: #4FAE63; --c-ink: var(--ink); }
+.link-card .board-panel {
+  background: var(--c);
+  color: var(--c-ink);
+  border: 0;
+  box-shadow: 0 8px 0 var(--c-dark);
+  padding: 1.6rem 1.7rem 1.8rem;
+  min-height: 190px;
+}
+.link-card .board-panel strong {
+  display: block;
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: 30px;
+  line-height: 1.08;
+  margin-bottom: 0.6rem;
+}
+.link-card .board-panel span {
+  display: block;
+  font-size: 19px;
+  line-height: 1.5;
+}
+a.link-card:active .board-panel { box-shadow: 0 2px 0 var(--c-dark); }
+
+@media (prefers-reduced-motion: reduce) {
+  a.board-card, a.board-card:hover, a.board-card:active { transition: none; transform: none; }
+}
+
+/* ---- Homepage: split in half under the banner ----
+   Left half is Resources (blue family), right half is Games (warm family).
+   The halves stack on narrow screens. */
+#main-content.home-split {
+  padding: 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  flex: 1;
+}
+body:has(.home-split) { display: flex; flex-direction: column; min-height: 100vh; }
+.half { padding: 2.75rem 1.5rem 4rem; }
+.half-resources { background: var(--sky-pale); }
+.half-games { background: var(--sun-pale); border-left: 6px solid var(--line); }
+.half-inner { max-width: 560px; margin: 0 auto; }
+.half-title {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: clamp(38px, 5vw, 54px);
+  line-height: 1.05;
+  margin: 0 0 1.5rem;
+}
+.half-resources .half-title { color: var(--band); }
+.half-games .half-title { color: var(--coral-dark); }
+.half-cards { display: grid; gap: 1.75rem; }
+/* Card colours cycle within each half */
+.half-resources .link-card:nth-child(3n+1) { --c: var(--band); --c-dark: var(--band-dark); --c-ink: #fff; }
+.half-resources .link-card:nth-child(3n+2) { --c: var(--sky); --c-dark: #5FA9E6; --c-ink: var(--ink); }
+.half-resources .link-card:nth-child(3n+3) { --c: var(--mint); --c-dark: #4FAE63; --c-ink: var(--ink); }
+.half-games .link-card:nth-child(3n+1) { --c: var(--coral); --c-dark: var(--coral-dark); --c-ink: var(--ink); }
+.half-games .link-card:nth-child(3n+2) { --c: var(--sun); --c-dark: #D9A21C; --c-ink: var(--ink); }
+.half-games .link-card:nth-child(3n+3) { --c: var(--peach); --c-dark: #D9744F; --c-ink: var(--ink); }
+@media (max-width: 800px) {
+  #main-content.home-split { grid-template-columns: 1fr; }
+  .half-games { border-left: 0; border-top: 6px solid var(--line); }
+  .half { padding: 2rem 1.25rem 2.75rem; }
+}
