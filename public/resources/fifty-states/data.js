@@ -1,6 +1,6 @@
 // Shared state data and source list for the game and the sources page
 const RAW = [
-["Alabama", "AL", "Montgomery", 1819, 22, "Yellowhammer State", 5024279, "Cheaha Mountain", 2407, "South",[
+["Alabama", "AL", "Montgomery", 1819, 22, "Yellowhammer State", 5193088, "Cheaha Mountain", 2407, "South",[
  ["Rosa Parks refused to give up her bus seat in Montgomery, and her arrest on December 1, 1955, launched the Montgomery Bus Boycott.", "https://www.nps.gov/people/rosa-parks.htm", "history"],
  ["NASA's Marshall Space Flight Center in Huntsville provided the Saturn rockets that carried Americans to the Moon and the Lunar Roving Vehicle astronauts drove there.", "https://www.nasa.gov/marshall/marshall-space-flight-center-history/", "science"],
  ["The 1965 Selma to Montgomery marches for voting rights helped lead to the passage of the Voting Rights Act of 1965.", "https://www.nps.gov/semo/index.htm", "government"],
@@ -12,7 +12,7 @@ const RAW = [
  ["In 2024, the state's largest city was Huntsville, with about 230,400 residents.", "https://usafacts.org/answers/how-many-people-live-in-the-us/state/alabama/", "geography"],
  ["In 2025, manufacturing added more to the state's economy than any other industry, about $43.5 billion.", "https://usafacts.org/answers/what-is-the-gross-domestic-product-gdp/state/alabama/", "economy"]
 ]],
-["Alaska", "AK", "Juneau", 1959, 49, "The Last Frontier", 733391, "Denali", 20310, "West",[
+["Alaska", "AK", "Juneau", 1959, 49, "The Last Frontier", 737270, "Denali", 20310, "West",[
  ["Alaska is the largest state, covering 665,384 square miles, more than twice the area of Texas.", "https://www.census.gov/geographies/reference-files/2010/geo/state-area.html", "geography"],
  ["The United States bought Alaska from Russia for $7.2 million. The treaty was signed in 1867.", "https://www.archives.gov/milestone-documents/check-for-the-purchase-of-alaska", "history"],
  ["North America's tallest mountain, 20,310 feet high, rises in Denali National Park.", "https://www.nps.gov/dena/index.htm", "geography"],
@@ -24,7 +24,7 @@ const RAW = [
  ["In 2025, about 737,300 people lived in Alaska, the 48th most of any state.", "https://usafacts.org/data/topics/people-society/population-and-demographics/our-changing-population/state/alaska/", "people"],
  ["In 2025, government was the biggest part of Alaska's economy, followed by mining and oil and gas.", "https://usafacts.org/answers/what-is-the-gross-domestic-product-gdp/state/alaska/", "economy"]
 ]],
-["Arizona", "AZ", "Phoenix", 1912, 48, "Grand Canyon State", 7151502, "Humphreys Peak", 12633, "West",[
+["Arizona", "AZ", "Phoenix", 1912, 48, "Grand Canyon State", 7623818, "Humphreys Peak", 12633, "West",[
  ["The Grand Canyon, carved by the Colorado River, is about a mile deep.", "https://www.nps.gov/grca/index.htm", "geography"],
  ["The saguaro is the largest cactus in the U.S. and commonly grows to 40 feet tall.", "https://www.nps.gov/articles/saguaro-cactus-facts.htm", "nature"],
  ["The Navajo Nation covers much of the Four Corners area of northeastern Arizona.", "https://www.weather.gov/fgz/OurOffice", "geography"],
@@ -36,7 +36,7 @@ const RAW = [
  ["The walls of the Grand Canyon reveal nearly two billion years of Earth's history.", "https://pubs.usgs.gov/publication/fs20213039", "science"],
  ["Arizona became the 48th state on February 14, 1912, which was Valentine's Day.", "https://www.census.gov/geographies/reference-files/2010/geo/state-local-geo-guides-2010/arizona.html", "government"]
 ]],
-["Arkansas", "AR", "Little Rock", 1836, 25, "The Natural State", 3011524, "Mount Magazine", 2753, "South",[
+["Arkansas", "AR", "Little Rock", 1836, 25, "The Natural State", 3114791, "Mount Magazine", 2753, "South",[
  ["Crater of Diamonds State Park is a place where visitors dig for real diamonds. In one count, about 80,000 visitors found a total of 315 carats of diamonds there.", "https://pubs.usgs.gov/gip/gemstones/production.html", "science"],
  ["In 1957, nine Black teenagers, known as the Little Rock Nine, became the first African American students to attend Little Rock Central High School.", "https://www.nps.gov/people/the-little-rock-nine.htm", "history"],
  ["Hot Springs was set aside by the federal government in 1832. That makes it the oldest park in today's National Park System, 40 years older than Yellowstone.", "https://www.nps.gov/hosp/learn/historyculture/index.htm", "government"],
@@ -48,7 +48,7 @@ const RAW = [
  ["In 2025, about 258,400 people age 5 and older in the state spoke a language other than English at home. That's about one in 11 people.", "https://usafacts.org/answers/how-many-people-speak-a-language-other-than-english-at-home/state/arkansas/", "culture"],
  ["The 2020 Census counted 3,011,524 people in the state, 3.3% more than in 2010.", "https://www.census.gov/library/stories/state-by-state/arkansas.html", "people"]
 ]],
-["California", "CA", "Sacramento", 1850, 31, "Golden State", 39538223, "Mount Whitney", 14494, "West",[
+["California", "CA", "Sacramento", 1850, 31, "Golden State", 39355309, "Mount Whitney", 14494, "West",[
  ["In 2025, about 39.4 million people lived in California, more than in any other state.", "https://usafacts.org/data/topics/people-society/population-and-demographics/our-changing-population/state/california/", "people"],
  ["Badwater Basin in Death Valley, 282 feet below sea level, is the lowest point in North America.", "https://www.nps.gov/places/badwater-basin.htm", "geography"],
  ["Gold was discovered at a sawmill in 1848, and by 1849 the largest migration in American history was heading to California.", "https://www.nps.gov/cali/learn/historyculture/california-gold-rush.htm", "history"],
@@ -60,7 +60,7 @@ const RAW = [
  ["NASA's Jet Propulsion Laboratory in Southern California has sent rovers to Mars and space probes to the farthest parts of our solar system.", "https://www.nasa.gov/jpl/", "science"],
  ["In 2024, Los Angeles was California's largest city, with about 3.88 million residents.", "https://usafacts.org/data/topics/people-society/population-and-demographics/our-changing-population/state/california/", "people"]
 ]],
-["Colorado", "CO", "Denver", 1876, 38, "Centennial State", 5773714, "Mount Elbert", 14433, "West",[
+["Colorado", "CO", "Denver", 1876, 38, "Centennial State", 6012561, "Mount Elbert", 14433, "West",[
  ["More than 50 of Colorado's mountain peaks rise at least 14,000 feet above sea level. Hikers call these peaks \"fourteeners\" for short.", "https://pubs.usgs.gov/publication/fs20223004", "geography"],
  ["For over 700 years, Ancestral Pueblo people built communities on the mesas and in the cliffs of Mesa Verde.", "https://www.nps.gov/meve/index.htm", "history"],
  ["Great Sand Dunes National Park and Preserve has the tallest sand dunes in North America.", "https://www.nps.gov/grsa/index.htm", "nature"],
@@ -72,7 +72,7 @@ const RAW = [
  ["At Florissant Fossil Beds, petrified redwood stumps are up to 14 feet wide, and thousands of fossil insects and plants are preserved.", "https://www.nps.gov/flfo/index.htm", "science"],
  ["Three of the seven longest rivers in the United States start in Colorado's mountains: the Rio Grande, the Colorado, and the Arkansas.", "https://pubs.usgs.gov/publication/fs20223004", "nature"]
 ]],
-["Connecticut", "CT", "Hartford", 1788, 5, "Constitution State", 3605944, "Mount Frissell (south slope)", 2380, "Northeast",[
+["Connecticut", "CT", "Hartford", 1788, 5, "Constitution State", 3688496, "Mount Frissell (south slope)", 2380, "Northeast",[
  ["The Connecticut River, the longest river in New England at 407 miles, flows through the middle of the state into Long Island Sound.", "https://pubs.usgs.gov/publication/fs20223045", "geography"],
  ["USS Nautilus, the world's first nuclear-powered submarine, is now kept in Groton.", "https://www.nps.gov/articles/000/cold-war-theme-study.htm", "science"],
  ["Connecticut approved the U.S. Constitution on January 9, 1788, making it the fifth of the original 13 states to join the Union.", "https://www.census.gov/geographies/reference-files/2010/geo/state-local-geo-guides-2010/connecticut.html", "government"],
@@ -84,7 +84,7 @@ const RAW = [
  ["The New England National Scenic Trail runs 235 miles, from Long Island Sound up to mountain summits in Connecticut and Massachusetts.", "https://www.nps.gov/neen/index.htm", "nature"],
  ["On September 21, 1938, a powerful hurricane hit Long Island and southern Connecticut while racing forward at 47 miles per hour.", "https://www.weather.gov/okx/1938hurricanehome", "science"]
 ]],
-["Delaware", "DE", "Dover", 1787, 1, "The First State", 989948, "Ebright Azimuth", 448, "South",[
+["Delaware", "DE", "Dover", 1787, 1, "The First State", 1059952, "Ebright Azimuth", 448, "South",[
  ["Delaware was the first state to ratify the U.S. Constitution, on December 7, 1787, by a unanimous vote of 30 to 0.", "https://www.archives.gov/education/lessons/constitution-day/ratification.html", "government"],
  ["In 2024, New Castle County was home to 56% of the state's people. It is one of only three counties in the state.", "https://usafacts.org/answers/how-many-people-live-in-the-us/state/delaware/", "geography"],
  ["First State National Historical Park tells how the state was born out of a conflict among three world powers over the Delaware Valley.", "https://www.nps.gov/frst/index.htm", "history"],
@@ -96,7 +96,7 @@ const RAW = [
  ["The state's highest point is not a mountain peak. It is a spot on Ebright Road, at the Pennsylvania state line, just 448 feet above sea level.", "https://pubs.usgs.gov/gip/Elevations-Distances/elvadist.html", "geography"],
  ["The geographic center of the state is in Kent County, 11 miles south of Dover.", "https://pubs.usgs.gov/gip/Elevations-Distances/elvadist.html", "geography"]
 ]],
-["Florida", "FL", "Tallahassee", 1845, 27, "Sunshine State", 21538187, "Britton Hill", 345, "South",[
+["Florida", "FL", "Tallahassee", 1845, 27, "Sunshine State", 23462518, "Britton Hill", 345, "South",[
  ["Everglades National Park in south Florida protects the largest subtropical wilderness in North America.", "https://www.nps.gov/articles/000/everglades-national-park-south-florida.htm", "nature"],
  ["St. Augustine, founded by Spain in 1565, is the oldest continuously occupied European settlement in the continental United States.", "https://www.nps.gov/places/st-augustine-town-plan-historic-district-st-augustine-florida.htm", "history"],
  ["The state's highest point, Britton Hill, is only 345 feet above sea level, the lowest high point of any state.", "https://pubs.usgs.gov/gip/Elevations-Distances/elvadist.html", "geography"],
@@ -108,7 +108,7 @@ const RAW = [
  ["Educator Mary McLeod Bethune started a school for African American girls in Daytona Beach that is known today as Bethune-Cookman University.", "https://www.nps.gov/mamc/learn/historyculture/mary-mcleod-bethune.htm", "people"],
  ["In 2025, the state's economy produced about $1.39 trillion worth of goods and services, adjusted for inflation.", "https://usafacts.org/answers/what-is-the-gross-domestic-product-gdp/state/florida/", "economy"]
 ]],
-["Georgia", "GA", "Atlanta", 1788, 4, "Peach State", 10711908, "Brasstown Bald", 4784, "South",[
+["Georgia", "GA", "Atlanta", 1788, 4, "Peach State", 11302748, "Brasstown Bald", 4784, "South",[
  ["Dr. Martin Luther King Jr. was born on January 15, 1929, in a house on Auburn Avenue in Atlanta. He was first named Michael and was later renamed Martin.", "https://www.nps.gov/malu/planyourvisit/birth-home.htm", "people"],
  ["Georgia was the last of England's American colonies, and Savannah, founded in 1733, was its first town.", "https://www.nps.gov/articles/savannah-georgia-the-lasting-legacy-of-colonial-city-planning-teaching-with-historic-places.htm", "history"],
  ["Jimmy Carter, the 39th president, grew up in the small farm town of Plains, where farming, church, and school helped shape his character.", "https://www.nps.gov/jica/index.htm", "government"],
@@ -120,7 +120,7 @@ const RAW = [
  ["Cumberland Island is the state's largest and southernmost barrier island, with wild forests, undeveloped beaches, and wide marshes.", "https://www.nps.gov/cuis/index.htm", "nature"],
  ["During the Civil War, the U.S. Army used new rifled cannons to force Fort Pulaski to surrender, proving that old brick forts could not stop new weapons.", "https://www.nps.gov/fopu/index.htm", "science"]
 ]],
-["Hawaii", "HI", "Honolulu", 1959, 50, "Aloha State", 1455271, "Mauna Kea", 13796, "West",[
+["Hawaii", "HI", "Honolulu", 1959, 50, "Aloha State", 1432820, "Mauna Kea", 13796, "West",[
  ["Hawaii is a chain of islands made by undersea volcanoes. The closest of its eight main islands is 2,000 miles from the U.S. mainland.", "https://pubs.usgs.gov/publication/fs20223024/full", "geography"],
  ["Kīlauea and Mauna Loa, on the island of Hawaiʻi, are two of the most active volcanoes in the world.", "https://www.nps.gov/havo/index.htm", "science"],
  ["In 1893, a group backed by U.S. Marines overthrew Hawaii's Queen Liliʻuokalani, and the United States annexed the islands in 1898.", "https://www.archives.gov/milestone-documents/joint-resolution-for-annexing-the-hawaiian-islands", "history"],
@@ -132,7 +132,7 @@ const RAW = [
  ["In 2025, about 1.43 million people lived in Hawaii, about 1.9 times as many as in 1970.", "https://usafacts.org/data/topics/people-society/population-and-demographics/our-changing-population/state/hawaii/", "people"],
  ["In 2024, about 20.4% of Hawaii residents identified with two or more races, a much bigger share than in the U.S. overall.", "https://usafacts.org/data/topics/people-society/population-and-demographics/our-changing-population/state/hawaii/", "people"]
 ]],
-["Idaho", "ID", "Boise", 1890, 43, "Gem State", 1839106, "Borah Peak", 12662, "West",[
+["Idaho", "ID", "Boise", 1890, 43, "Gem State", 2029733, "Borah Peak", 12662, "West",[
  ["In 2021, Idaho grew more potatoes than any other state, about 32% of the nation's crop.", "https://www.nass.usda.gov/sites/default/files/Statistics_by_State/Idaho/Publications/left_nav/Idaho-Facts-and-Figures-2021.pdf", "economy"],
  ["In 1969, Apollo 14 astronauts trained at Craters of the Moon, exploring its lava fields to learn about volcanic rock before going to the Moon.", "https://www.nps.gov/crmo/learn/historyculture/space-exploration-research-and-astronaut-training.htm", "science"],
  ["Hells Canyon is North America's deepest river gorge, about 2,400 meters (nearly 8,000 feet) deep.", "https://pubs.usgs.gov/publication/70267475", "geography"],
@@ -144,7 +144,7 @@ const RAW = [
  ["In 2025, about 2.03 million people lived in Idaho, about 12.5 times as many as in 1900.", "https://usafacts.org/data/topics/people-society/population-and-demographics/our-changing-population/state/idaho/", "people"],
  ["In 2024, Boise was Idaho's largest city, with about 238,000 residents.", "https://usafacts.org/data/topics/people-society/population-and-demographics/our-changing-population/state/idaho/", "people"]
 ]],
-["Illinois", "IL", "Springfield", 1818, 21, "Prairie State", 12812508, "Charles Mound", 1235, "Midwest",[
+["Illinois", "IL", "Springfield", 1818, 21, "Prairie State", 12719141, "Charles Mound", 1235, "Midwest",[
  ["Abraham Lincoln's house in Springfield was the first and only home he ever owned.", "https://www.nps.gov/liho/learn/historyculture/index.htm", "people"],
  ["In 2024, Chicago was the state's largest city by far, with about 2.72 million residents.", "https://usafacts.org/answers/how-many-people-live-in-the-us/state/illinois/", "geography"],
  ["The 2020 Census found that the state's population had dropped slightly since 2010. Only two other states, West Virginia and Mississippi, lost people.", "https://www.census.gov/library/stories/state-by-state/illinois.html", "people"],
@@ -156,7 +156,7 @@ const RAW = [
  ["Cahokia Mounds State Historic Site is on the World Heritage List, along with places like the Statue of Liberty and Everglades National Park.", "https://www.nps.gov/subjects/internationalcooperation/worldheritage.htm", "culture"],
  ["The Northwest Ordinance of 1787 planned a western state bordered by the Mississippi, Ohio and Wabash rivers. Those three rivers still form much of this state's border.", "https://www.archives.gov/milestone-documents/northwest-ordinance", "government"]
 ]],
-["Indiana", "IN", "Indianapolis", 1816, 19, "Hoosier State", 6785528, "Hoosier Hill", 1257, "Midwest",[
+["Indiana", "IN", "Indianapolis", 1816, 19, "Hoosier State", 6973333, "Hoosier Hill", 1257, "Midwest",[
  ["Abraham Lincoln and his family lived in southern Indiana from 1816 to 1830, while he grew from a boy into a young man.", "https://www.nps.gov/libo/learn/historyculture/index.htm", "history"],
  ["Indiana Dunes National Park stretches along 15 miles of the southern shore of Lake Michigan.", "https://www.nps.gov/indu/planyourvisit/basicinfo.htm", "geography"],
  ["Indiana Dunes National Park has 28 kinds of wild orchids. That's more native orchid species than the whole state of Hawaii!", "https://www.nps.gov/indu/faqs.htm", "nature"],
@@ -168,7 +168,7 @@ const RAW = [
  ["In 2025, after Spanish, the most common languages spoken at home were a group that includes Pennsylvania Dutch and Yiddish, followed by Haitian.", "https://usafacts.org/answers/how-many-people-speak-a-language-other-than-english-at-home/state/indiana/", "culture"],
  ["The 2020 Census counted 6,785,528 people in the state, 4.7% more than in 2010.", "https://www.census.gov/library/stories/state-by-state/indiana.html", "people"]
 ]],
-["Iowa", "IA", "Des Moines", 1846, 29, "Hawkeye State", 3190369, "Hawkeye Point", 1670, "Midwest",[
+["Iowa", "IA", "Des Moines", 1846, 29, "Hawkeye State", 3238387, "Hawkeye Point", 1670, "Midwest",[
  ["Iowa leads the United States in growing corn and raising hogs, and the hogs eat much of the corn grown there.", "https://pubs.usgs.gov/publication/fs20223061/full", "economy"],
  ["Iowa is bordered by the Mississippi River on the east and by the Missouri and Big Sioux Rivers on the west.", "https://pubs.usgs.gov/unnumbered/70174078/DAIowaStreams1957.pdf", "geography"],
  ["Herbert Hoover was born in West Branch, Iowa. He was orphaned at age nine and later spent a long career in public service, including as president.", "https://www.nps.gov/heho/index.htm", "people"],
@@ -180,7 +180,7 @@ const RAW = [
  ["In 2024, Des Moines was Iowa's largest city, with about 213,100 residents.", "https://usafacts.org/data/topics/people-society/population-and-demographics/our-changing-population/state/iowa/", "people"],
  ["In 2025, manufacturing was Iowa's biggest industry, producing goods and services worth about $35 billion.", "https://usafacts.org/topics/economy/state/iowa/", "economy"]
 ]],
-["Kansas", "KS", "Topeka", 1861, 34, "Sunflower State", 2937880, "Mount Sunflower", 4039, "Midwest",[
+["Kansas", "KS", "Topeka", 1861, 34, "Sunflower State", 2977220, "Mount Sunflower", 4039, "Midwest",[
  ["Kansas sits at the geographic center of the 48 connected U.S. states.", "https://pubs.usgs.gov/publication/fs20223057/full", "geography"],
  ["Kansas is one of the country's top producers of wheat, grain sorghum and cattle, and 87 percent of its land is used for farming.", "https://pubs.usgs.gov/publication/fs20223057/full", "economy"],
  ["In 1954, in Brown v. Board of Education of Topeka, the U.S. Supreme Court ruled that segregating public schools by race was unconstitutional.", "https://www.archives.gov/milestone-documents/brown-v-board-of-education", "government"],
@@ -192,7 +192,7 @@ const RAW = [
  ["In 2025, about 2.98 million people lived in Kansas.", "https://usafacts.org/data/topics/people-society/population-and-demographics/our-changing-population/state/kansas/", "people"],
  ["In 2025, manufacturing was Kansas's biggest industry, producing goods and services worth about $30 billion.", "https://usafacts.org/topics/economy/state/kansas/", "economy"]
 ]],
-["Kentucky", "KY", "Frankfort", 1792, 15, "Bluegrass State", 4505836, "Black Mountain", 4139, "South",[
+["Kentucky", "KY", "Frankfort", 1792, 15, "Bluegrass State", 4606864, "Black Mountain", 4139, "South",[
  ["Mammoth Cave is the world's longest known cave system, with more than 400 miles of passages.", "https://www.nps.gov/maca/index.htm", "nature"],
  ["Abraham Lincoln was born in a one-room log cabin on his father's Sinking Spring Farm on February 12, 1809.", "https://www.nps.gov/abli/learn/historyculture/index.htm", "people"],
  ["Cumberland Gap was the first great gateway to the west, where about 300,000 people crossed the Appalachian Mountains to settle new lands.", "https://www.nps.gov/cuga/index.htm", "history"],
@@ -204,7 +204,7 @@ const RAW = [
  ["In 2024, the state's largest city was Louisville, with about 640,800 residents.", "https://usafacts.org/answers/how-many-people-live-in-the-us/state/kentucky/", "geography"],
  ["In 2025, manufacturing added more to the state's economy than any other industry, about $41.3 billion.", "https://usafacts.org/answers/what-is-the-gross-domestic-product-gdp/state/kentucky/", "economy"]
 ]],
-["Louisiana", "LA", "Baton Rouge", 1812, 18, "Pelican State", 4657757, "Driskill Mountain", 535, "South",[
+["Louisiana", "LA", "Baton Rouge", 1812, 18, "Pelican State", 4618189, "Driskill Mountain", 535, "South",[
  ["New Orleans is known as the birthplace of jazz, and many of the places where early jazz was played still stand.", "https://www.nps.gov/jazz/planyourvisit/basicinfo.htm", "culture"],
  ["In 1803, the United States bought the Louisiana Territory from France for $15 million. For about 4 cents an acre, the country doubled in size.", "https://www.archives.gov/milestone-documents/louisiana-purchase-treaty", "history"],
  ["Instead of counties, the state is divided into parishes.", "https://www.census.gov/programs-surveys/geography/about/glossary.html", "government"],
@@ -216,7 +216,7 @@ const RAW = [
  ["In 2025, Spanish was the most common language other than English spoken in homes, followed by French, including Cajun French.", "https://usafacts.org/answers/how-many-people-speak-a-language-other-than-english-at-home/state/louisiana/", "culture"],
  ["In 2024, New Orleans was the state's largest city, with about 362,700 residents.", "https://usafacts.org/answers/how-many-people-live-in-the-us/state/louisiana/", "geography"]
 ]],
-["Maine", "ME", "Augusta", 1820, 23, "Pine Tree State", 1362359, "Mount Katahdin", 5267, "Northeast",[
+["Maine", "ME", "Augusta", 1820, 23, "Pine Tree State", 1414874, "Mount Katahdin", 5267, "Northeast",[
  ["From October 7 to March 6, Cadillac Mountain in Acadia National Park is the first place in the country where you can see the sunrise.", "https://www.nps.gov/acad/planyourvisit/cadillac-mountain.htm", "geography"],
  ["Maine is the only state that borders just one other state: New Hampshire.", "https://www.census.gov/geographies/reference-files/2010/geo/state-local-geo-guides-2010/maine.html", "geography"],
  ["Acadia National Park protects the highest rocky headlands along the Atlantic coast of the United States.", "https://www.nps.gov/acad/index.htm", "nature"],
@@ -228,7 +228,7 @@ const RAW = [
  ["In 2025, French was the most common language other than English spoken in Maine homes.", "https://usafacts.org/answers/how-many-people-speak-a-language-other-than-english-at-home/state/maine/", "culture"],
  ["Census Bureau geographers call Maine the most sparsely populated state east of the Mississippi River.", "https://www.census.gov/geographies/reference-files/2010/geo/state-local-geo-guides-2010/maine.html", "geography"]
 ]],
-["Maryland", "MD", "Annapolis", 1788, 7, "Old Line State", 6177224, "Backbone Mountain", 3360, "South",[
+["Maryland", "MD", "Annapolis", 1788, 7, "Old Line State", 6265347, "Backbone Mountain", 3360, "South",[
  ["The defense of Fort McHenry during the Battle of Baltimore in 1814 inspired Francis Scott Key to write the words of the national anthem.", "https://www.nps.gov/fomc/index.htm", "history"],
  ["Harriet Tubman was born into slavery in 1822 in Dorchester County, on the Eastern Shore.", "https://www.nps.gov/hatu/learn/historyculture/htubman.htm", "people"],
  ["The Chesapeake Bay is the largest estuary in the U.S. It has over 11,684 miles of shoreline, more than the entire U.S. West Coast.", "https://www.nps.gov/locations/chesapeakebaywatershed/on-the-water.htm", "nature"],
@@ -240,7 +240,7 @@ const RAW = [
  ["The state's highest point is Hoye Crest, in Garrett County, at 3,360 feet.", "https://pubs.usgs.gov/gip/Elevations-Distances/elvadist.html", "geography"],
  ["Clara Barton dedicated her life to helping others in times of need. Her home in Glen Echo is now a national historic site.", "https://www.nps.gov/clba/index.htm", "people"]
 ]],
-["Massachusetts", "MA", "Boston", 1788, 6, "Bay State", 7029917, "Mount Greylock", 3487, "Northeast",[
+["Massachusetts", "MA", "Boston", 1788, 6, "Bay State", 7154084, "Mount Greylock", 3487, "Northeast",[
  ["The first battles of the American Revolution were fought on April 19, 1775, at Lexington and Concord.", "https://www.nps.gov/mima/learn/historyculture/april-19-1775.htm", "history"],
  ["The Mayflower's Pilgrims first sighted Cape Cod on November 11, 1620. After a month of searching, they decided to settle at Plymouth.", "https://www.nps.gov/caco/learn/historyculture/pilgrims.htm", "history"],
  ["Boston Latin School is the oldest public school in America. Puritan settlers built its first schoolhouse in 1635, and Benjamin Franklin and John Hancock were students there.", "https://www.nps.gov/places/first-public-school-site.htm", "history"],
@@ -252,7 +252,7 @@ const RAW = [
  ["In 2025, about 7.15 million people lived in Massachusetts.", "https://usafacts.org/data/topics/people-society/population-and-demographics/our-changing-population/state/massachusetts/", "economy"],
  ["In 2025, about 1 in 4 Massachusetts residents age 5 and older spoke a language other than English at home, most often Spanish.", "https://usafacts.org/answers/how-many-people-speak-a-language-other-than-english-at-home/state/massachusetts/", "culture"]
 ]],
-["Michigan", "MI", "Lansing", 1837, 26, "Great Lakes State", 10077331, "Mount Arvon", 1979, "Midwest",[
+["Michigan", "MI", "Lansing", 1837, 26, "Great Lakes State", 10127884, "Mount Arvon", 1979, "Midwest",[
  ["Michigan is made of two peninsulas, joined by the 5-mile-long Mackinac Bridge.", "https://www.nps.gov/articles/north-country-trail-to-great-adventures.htm", "geography"],
  ["Michigan touches four of the five Great Lakes and has 3,288 miles of freshwater shoreline, the longest of any state.", "https://pubs.usgs.gov/publication/sir20235064D/full", "geography"],
  ["The name \"Michigan\" comes from an Ojibwe word meaning large, or great, water or lake.", "https://pubs.usgs.gov/publication/fs20213047", "culture"],
@@ -264,7 +264,7 @@ const RAW = [
  ["In 2025, about 10.1 million people lived in Michigan, the 10th-most of any state.", "https://usafacts.org/data/topics/people-society/population-and-demographics/our-changing-population/state/michigan/", "people"],
  ["In 2025, manufacturing was Michigan's biggest industry, producing goods and services worth about $100 billion.", "https://usafacts.org/topics/economy/state/michigan/", "economy"]
 ]],
-["Minnesota", "MN", "Saint Paul", 1858, 32, "North Star State", 5706494, "Eagle Mountain", 2301, "Midwest",[
+["Minnesota", "MN", "Saint Paul", 1858, 32, "North Star State", 5830405, "Eagle Mountain", 2301, "Midwest",[
  ["The Mississippi River begins at Lake Itasca in Minnesota and flows about 2,350 miles across the country.", "https://www.nps.gov/miss/riverfacts.htm", "geography"],
  ["Minnesota is called the \"Land of 10,000 Lakes,\" and scientists have used satellite images to measure the water clarity of more than 10,000 of them.", "https://pubs.usgs.gov/publication/fs20203059/full", "science"],
  ["Voyageurs National Park is named for the voyageurs, travelers who paddled these waterways more than 250 years ago. \"Voyageur\" is French for traveler.", "https://www.nps.gov/voya/learn/historyculture/index.htm", "history"],
@@ -276,7 +276,7 @@ const RAW = [
  ["In 2024, Minneapolis was Minnesota's largest city, with about 428,600 residents.", "https://usafacts.org/data/topics/people-society/population-and-demographics/our-changing-population/state/minnesota/", "people"],
  ["In 2025, professional and business services were the biggest part of Minnesota's economy, worth about $61 billion.", "https://usafacts.org/topics/economy/state/minnesota/", "economy"]
 ]],
-["Mississippi", "MS", "Jackson", 1817, 20, "Magnolia State", 2961279, "Woodall Mountain", 806, "South",[
+["Mississippi", "MS", "Jackson", 1817, 20, "Magnolia State", 2954160, "Woodall Mountain", 806, "South",[
  ["The Mississippi Delta is known as the land where the blues began and where rock 'n' roll was created.", "https://www.nps.gov/places/mississippi-delta-national-heritage-area.htm", "culture"],
  ["When Vicksburg surrendered on July 4, 1863, and Port Hudson fell days later, the Union gained full control of the Mississippi River.", "https://www.nps.gov/vick/learn/historyculture/copy-of-troops-in-the-campaign-siege-and-defense-of-vicksburg.htm", "history"],
  ["The Old Natchez Trace was the main road through the Old Southwest, connecting Natchez to Nashville through Chickasaw and Choctaw lands.", "https://www.nps.gov/natr/index.htm", "history"],
@@ -288,7 +288,7 @@ const RAW = [
  ["In 2025, about 2.95 million people lived in the state.", "https://usafacts.org/answers/how-many-people-live-in-the-us/state/mississippi/", "people"],
  ["In 2025, manufacturing added more to the state's economy than any other industry, about $20.2 billion.", "https://usafacts.org/answers/what-is-the-gross-domestic-product-gdp/state/mississippi/", "economy"]
 ]],
-["Missouri", "MO", "Jefferson City", 1821, 24, "Show-Me State", 6154913, "Taum Sauk Mountain", 1772, "Midwest",[
+["Missouri", "MO", "Jefferson City", 1821, 24, "Show-Me State", 6270541, "Taum Sauk Mountain", 1772, "Midwest",[
  ["The Gateway Arch in St. Louis is 630 feet tall, and it is also 630 feet wide from leg to leg at the ground.", "https://www.nps.gov/jeff/faqs.htm", "culture"],
  ["In 1843, a wagon train of nearly 1,000 people gathered at Independence, Missouri, to travel west to Oregon.", "https://www.nps.gov/oreg/learn/historyculture/index.htm", "history"],
  ["After nearly eight years as president, Harry S Truman went home in 1953 to his house in Independence, Missouri.", "https://www.nps.gov/hstr/learn/historyculture/index.htm", "people"],
@@ -300,7 +300,7 @@ const RAW = [
  ["In 2025, about 6.27 million people lived in Missouri.", "https://usafacts.org/data/topics/people-society/population-and-demographics/our-changing-population/state/missouri/", "people"],
  ["In 2025, professional and business services were the biggest part of Missouri's economy, worth about $52 billion.", "https://usafacts.org/topics/economy/state/missouri/", "economy"]
 ]],
-["Montana", "MT", "Helena", 1889, 41, "Treasure State", 1084225, "Granite Peak", 12799, "West",[
+["Montana", "MT", "Helena", 1889, 41, "Treasure State", 1144694, "Granite Peak", 12799, "West",[
  ["Glacier National Park has more than 700 miles of trails, plus glaciers, alpine meadows, and the famous Going-to-the-Sun Road.", "https://www.nps.gov/glac/index.htm", "nature"],
  ["In June 1876, Lakota, Cheyenne, and Arapaho warriors defeated the U.S. Army's 7th Cavalry, led by George Custer, at the Battle of the Little Bighorn.", "https://www.nps.gov/libi/index.htm", "history"],
  ["Part of Yellowstone, which became the first national park on March 1, 1872, lies in Montana.", "https://www.nps.gov/yell/index.htm", "geography"],
@@ -312,7 +312,7 @@ const RAW = [
  ["A 2024 USDA report counted about 57.6 million acres of farms and ranches in Montana, second only to Texas.", "https://www.nass.usda.gov/sites/default/files/Statistics_by_State/Montana/Publications/Annual_Statistical_Bulletin/2024/Montana-Annual-Bulletin-2024.pdf", "economy"],
  ["Montana became a state on November 8, 1889. It was the 41st state.", "https://www.census.gov/geographies/reference-files/2010/geo/state-local-geo-guides-2010/montana.html", "government"]
 ]],
-["Nebraska", "NE", "Lincoln", 1867, 37, "Cornhusker State", 1961504, "Panorama Point", 5424, "Midwest",[
+["Nebraska", "NE", "Lincoln", 1867, 37, "Cornhusker State", 2018006, "Panorama Point", 5424, "Midwest",[
  ["Scotts Bluff towers about 800 feet above the North Platte River and was a landmark for travelers on the Oregon, California and Mormon Trails.", "https://www.nps.gov/scbl/index.htm", "history"],
  ["Homestead National Historical Park tells the story of the Homestead Act of 1862, which led settlers to claim over 10 percent of the United States.", "https://www.nps.gov/home/learn/historyculture/index.htm", "history"],
  ["Chimney Rock was a major landmark for pioneers traveling west on the Great Platte River Road.", "https://www.nps.gov/scbl/learn/historyculture/places.htm", "history"],
@@ -324,7 +324,7 @@ const RAW = [
  ["In 2025, about 2.02 million people lived in Nebraska.", "https://usafacts.org/data/topics/people-society/population-and-demographics/our-changing-population/state/nebraska/", "people"],
  ["In 2025, finance and insurance was the biggest part of Nebraska's economy, worth about $20 billion.", "https://usafacts.org/topics/economy/state/nebraska/", "economy"]
 ]],
-["Nevada", "NV", "Carson City", 1864, 36, "Silver State", 3104614, "Boundary Peak", 13140, "West",[
+["Nevada", "NV", "Carson City", 1864, 36, "Silver State", 3282188, "Boundary Peak", 13140, "West",[
  ["Nevada is the driest state in the country, and much of it is covered by desert.", "https://pubs.usgs.gov/publication/fs20223026/full", "geography"],
  ["Hoover Dam, started in 1931 on the Colorado River, created Lake Mead, a huge reservoir.", "https://www.nps.gov/lake/learn/historyculture/index.htm", "history"],
  ["Bristlecone pines in Great Basin National Park can live for thousands of years. One tree there, called Prometheus, was estimated to be 4,700 to 5,200 years old.", "https://www.nps.gov/grba/planyourvisit/identifying-bristlecone-pines.htm", "nature"],
@@ -336,7 +336,7 @@ const RAW = [
  ["Lehman Caves in Great Basin National Park is the longest cave system in the state, and tours have explored it since 1885.", "https://www.nps.gov/grba/planyourvisit/lehman-caves-tours.htm", "science"],
  ["Mining and farming once powered Nevada's economy, but tourism, much of it in Las Vegas and Reno, later took the lead.", "https://pubs.usgs.gov/publication/fs20223026/full", "economy"]
 ]],
-["New Hampshire", "NH", "Concord", 1788, 9, "Granite State", 1377529, "Mount Washington", 6288, "Northeast",[
+["New Hampshire", "NH", "Concord", 1788, 9, "Granite State", 1415342, "Mount Washington", 6288, "Northeast",[
  ["Mount Washington, at 6,288 feet, is the highest point in New Hampshire.", "https://pubs.usgs.gov/gip/Elevations-Distances/elvadist.html", "geography"],
  ["In 1788, New Hampshire became the ninth state to approve the U.S. Constitution. Nine states were needed, so Congress then began putting the new government into operation.", "https://www.archives.gov/founding-docs/more-perfect-union", "government"],
  ["Alan Shepard, who was born and raised in East Derry, became the first American in space on May 5, 1961.", "https://www.nasa.gov/learning-resources/for-kids-and-students/who-was-alan-shepard/", "science"],
@@ -348,7 +348,7 @@ const RAW = [
  ["During the 2024–25 school year, New Hampshire public schools had about 11 students for every teacher, compared with about 15 nationwide.", "https://usafacts.org/answers/what-is-the-student-teacher-ratio-of-public-schools/state/new-hampshire/", "economy"],
  ["The geographic center of New Hampshire is in Belknap County, 3 miles east of the town of Ashland.", "https://pubs.usgs.gov/gip/Elevations-Distances/elvadist.html", "geography"]
 ]],
-["New Jersey", "NJ", "Trenton", 1787, 3, "Garden State", 9288994, "High Point", 1803, "Northeast",[
+["New Jersey", "NJ", "Trenton", 1787, 3, "Garden State", 9548215, "High Point", 1803, "Northeast",[
  ["In 2010, New Jersey had more people per square mile than any other state.", "https://www.census.gov/geographies/reference-files/2010/geo/state-local-geo-guides-2010/new-jersey.html", "geography"],
  ["At his Menlo Park lab, Thomas Edison invented the phonograph, the first machine that could record and play back sound.", "https://www.nps.gov/edis/learn/historyculture/edison-biography.htm", "science"],
  ["George Washington's Continental Army camped at Morristown from December 1779 to June 1780, surviving the coldest winter on record.", "https://www.nps.gov/morr/index.htm", "history"],
@@ -360,7 +360,7 @@ const RAW = [
  ["In 2025, about 9.55 million people lived in New Jersey.", "https://usafacts.org/data/topics/people-society/population-and-demographics/our-changing-population/state/new-jersey/", "economy"],
  ["In 2025, about 1 in 3 New Jersey residents age 5 and older spoke a language other than English at home, most often Spanish.", "https://usafacts.org/answers/how-many-people-speak-a-language-other-than-english-at-home/state/new-jersey/", "culture"]
 ]],
-["New Mexico", "NM", "Santa Fe", 1912, 47, "Land of Enchantment", 2117522, "Wheeler Peak", 13161, "West",[
+["New Mexico", "NM", "Santa Fe", 1912, 47, "Land of Enchantment", 2125498, "Wheeler Peak", 13161, "West",[
  ["At White Sands National Park, wave-like dunes of gypsum sand cover 275 square miles, the world's largest gypsum dunefield.", "https://www.nps.gov/whsa/index.htm", "nature"],
  ["Santa Fe, founded in 1610, is the oldest capital city in the United States. At 7,000 feet, it is also the highest.", "https://www.nps.gov/places/santa-fe-new-mexico.htm", "history"],
  ["The Big Room at Carlsbad Caverns is the largest single cave chamber by volume in North America.", "https://www.nps.gov/places/carlsbad-cavern.htm", "geography"],
@@ -372,7 +372,7 @@ const RAW = [
  ["About 400,000 Brazilian free-tailed bats live in Carlsbad Cavern.", "https://www.nps.gov/cave/learn/news/interesting-facts-about-carlsbad-caverns.htm", "nature"],
  ["New Mexico became the 47th state on January 6, 1912.", "https://www.census.gov/geographies/reference-files/2010/geo/state-local-geo-guides-2010/new-mexico.html", "government"]
 ]],
-["New York", "NY", "Albany", 1788, 11, "Empire State", 20201249, "Mount Marcy", 5344, "Northeast",[
+["New York", "NY", "Albany", 1788, 11, "Empire State", 20002427, "Mount Marcy", 5344, "Northeast",[
  ["The Statue of Liberty, a gift of friendship from the people of France, was dedicated on October 28, 1886.", "https://www.nps.gov/stli/index.htm", "history"],
  ["In 2025, New York City was the most populous city in the nation, home to about 8.58 million people. That is about 1 in 40 people in the U.S.", "https://usafacts.org/answers/how-many-people-live-in-the-us/country/united-states/", "people"],
  ["From 1892 to 1924, more than 12 million immigrants were processed at Ellis Island, the nation's largest and busiest immigration station.", "https://www.nps.gov/elis/learn/historyculture/index.htm", "history"],
@@ -384,7 +384,7 @@ const RAW = [
  ["Mount Marcy, in Essex County, is the state's highest point at 5,344 feet.", "https://pubs.usgs.gov/gip/Elevations-Distances/elvadist.html", "geography"],
  ["In 2022, New York produced more yogurt than any other state, with California second.", "https://www.nass.usda.gov/sites/default/files/Statistics_by_State/Regional_Office/Northeastern/includes/Publications/Rankings/2022%20Northeast%20States%20Ranking.pdf", "economy"]
 ]],
-["North Carolina", "NC", "Raleigh", 1789, 12, "Tar Heel State", 10439388, "Mount Mitchell", 6684, "South",[
+["North Carolina", "NC", "Raleigh", 1789, 12, "Tar Heel State", 11197968, "Mount Mitchell", 6684, "South",[
  ["Wilbur and Orville Wright made the first successful airplane flights near Kitty Hawk on December 17, 1903.", "https://www.nps.gov/wrbr/index.htm", "science"],
  ["Mount Mitchell is the highest mountain summit east of the Mississippi River.", "https://pubs.usgs.gov/gip/Elevations-Distances/elvadist.html", "geography"],
  ["England's \"Lost Colony\" of 116 men, women and children disappeared from Roanoke Island. What happened to them is still a mystery.", "https://www.nps.gov/fora/learn/historyculture/index.htm", "history"],
@@ -396,7 +396,7 @@ const RAW = [
  ["The Blue Ridge Parkway winds for 469 miles, protecting many kinds of plants and animals.", "https://www.nps.gov/blri/index.htm", "geography"],
  ["Carl Sandburg's family lived in the Carolina mountains with 12,000 books and a herd of dairy goats.", "https://www.nps.gov/carl/index.htm", "culture"]
 ]],
-["North Dakota", "ND", "Bismarck", 1889, 39, "Peace Garden State", 779094, "White Butte", 3506, "Midwest",[
+["North Dakota", "ND", "Bismarck", 1889, 39, "Peace Garden State", 799358, "White Butte", 3506, "Midwest",[
  ["Theodore Roosevelt first came to the Dakota Badlands in 1883 to hunt bison and soon started raising cattle there. Theodore Roosevelt National Park is named for him.", "https://www.nps.gov/thro/learn/historyculture/theodore-roosevelt-the-rancher.htm", "people"],
  ["The Lewis and Clark Expedition spent the winter of 1804–1805 at Fort Mandan, where Sacagawea and her husband joined the expedition.", "https://www.nps.gov/places/hiring-of-charbonneau-and-sacagawea.htm", "history"],
  ["The U.S. Census Bureau names the town of Rugby as the geographic center of North America.", "https://www.census.gov/geographies/reference-files/2010/geo/state-local-geo-guides-2010/north-dakota.html", "geography"],
@@ -408,7 +408,7 @@ const RAW = [
  ["For hundreds of years, the earthlodge villages along the Knife River were a major Native American trade center, long before fur traders arrived.", "https://www.nps.gov/knri/index.htm", "history"],
  ["The Prairie Pothole wetlands in the eastern part of the state are home to more than half of North America's migratory birds.", "https://pubs.usgs.gov/publication/fs20223053", "nature"]
 ]],
-["Ohio", "OH", "Columbus", 1803, 17, "Buckeye State", 11799448, "Campbell Hill", 1549, "Midwest",[
+["Ohio", "OH", "Columbus", 1803, 17, "Buckeye State", 11900510, "Campbell Hill", 1549, "Midwest",[
  ["In Dayton, Wilbur and Orville Wright ran a printing business and a bicycle business before they solved the mystery of flight.", "https://www.nps.gov/daav/learn/historyculture/places.htm", "history"],
  ["Neil Armstrong, the first person to walk on the Moon, was born in Wapakoneta in 1930.", "https://www.nasa.gov/people/neil-a-armstrong/", "people"],
  ["Cuyahoga Valley National Park lies just a short drive from the big cities of Cleveland and Akron.", "https://www.nps.gov/cuva/planyourvisit/directions.htm", "geography"],
@@ -420,7 +420,7 @@ const RAW = [
  ["In 2024, Columbus was the state's largest city, with about 933,300 residents.", "https://usafacts.org/answers/how-many-people-live-in-the-us/state/ohio/", "geography"],
  ["The 2020 Census counted 11,799,448 people in the state, 2.3% more than in 2010.", "https://www.census.gov/library/stories/state-by-state/ohio.html", "people"]
 ]],
-["Oklahoma", "OK", "Oklahoma City", 1907, 46, "Sooner State", 3959353, "Black Mesa", 4973, "South",[
+["Oklahoma", "OK", "Oklahoma City", 1907, 46, "Sooner State", 4123288, "Black Mesa", 4973, "South",[
  ["In the 1830s, the U.S. government forced about 100,000 American Indians, including Cherokee, Choctaw, Chickasaw, Muscogee (Creek) and Seminole people, to move west to Indian Territory, now this state.", "https://www.nps.gov/articles/the-trail-of-tears-and-the-forced-relocation-of-the-cherokee-nation-teaching-with-historic-places.htm", "history"],
  ["The nickname \"Sooner\" comes from people who sneaked in before the official start of the 1889 Land Rush to grab land early. At first, being called a Sooner was an insult.", "https://www.census.gov/about/history/stories/monthly/2024/april-2024.html", "history"],
  ["In the 2020 Census, this state had a larger American Indian population than any other state.", "https://www.census.gov/library/stories/2023/10/2020-census-dhc-a-aian-population.html", "people"],
@@ -432,7 +432,7 @@ const RAW = [
  ["In 2025, the most common languages spoken at home other than English were Spanish, Vietnamese and Native languages of North America.", "https://usafacts.org/answers/how-many-people-speak-a-language-other-than-english-at-home/state/oklahoma/", "culture"],
  ["In 2025, about 4.12 million people lived in the state, about 5.2 times as many as in 1900.", "https://usafacts.org/answers/how-many-people-live-in-the-us/state/oklahoma/", "people"]
 ]],
-["Oregon", "OR", "Salem", 1859, 33, "Beaver State", 4237256, "Mount Hood", 11239, "West",[
+["Oregon", "OR", "Salem", 1859, 33, "Beaver State", 4273586, "Mount Hood", 11239, "West",[
  ["In the 1800s, settlers walked the roughly 2,000-mile Oregon Trail to reach the fertile, rainy Willamette Valley.", "https://www.nps.gov/articles/000/first-year-in-oregon-1840-1869-a-narrative-history.htm", "history"],
  ["Crater Lake is the deepest lake in the United States, at 1,943 feet deep.", "https://pubs.usgs.gov/publication/fs20213021/full", "geography"],
  ["After reaching the Pacific Ocean in November 1805, Lewis and Clark's team spent the winter at Fort Clatsop, which housed 32 men, 1 woman, a baby and a dog.", "https://www.nps.gov/lecl/learn/historyculture/fort-clatsop.htm", "history"],
@@ -444,7 +444,7 @@ const RAW = [
  ["Over a very long time, acidic water seeping into marble rock carved the twisting passages of Oregon Caves National Monument.", "https://www.nps.gov/orca/index.htm", "nature"],
  ["In 2025, about 4.27 million people lived in Oregon, about 10 times as many as in 1900.", "https://usafacts.org/data/topics/people-society/population-and-demographics/our-changing-population/state/oregon/", "people"]
 ]],
-["Pennsylvania", "PA", "Harrisburg", 1787, 2, "Keystone State", 13002700, "Mount Davis", 3213, "Northeast",[
+["Pennsylvania", "PA", "Harrisburg", 1787, 2, "Keystone State", 13059432, "Mount Davis", 3213, "Northeast",[
  ["Both the Declaration of Independence and the U.S. Constitution were debated and signed inside Independence Hall in Philadelphia.", "https://www.nps.gov/inde/index.htm", "history"],
  ["The Liberty Bell, famous for its crack, is on display at Independence National Historical Park.", "https://www.nps.gov/inde/index.htm", "culture"],
  ["The Battle of Gettysburg was a turning point in the Civil War. The Union victory ended General Robert E. Lee's most ambitious invasion of the North.", "https://www.nps.gov/gett/index.htm", "history"],
@@ -456,7 +456,7 @@ const RAW = [
  ["Surveyors Charles Mason and Jeremiah Dixon set stones marked P on one side and M on the other to map the border with Maryland. It became the famous Mason-Dixon line.", "https://www.nps.gov/people/william-penn.htm", "geography"],
  ["The state's highest point is Mount Davis, in Somerset County, at 3,213 feet.", "https://pubs.usgs.gov/gip/Elevations-Distances/elvadist.html", "geography"]
 ]],
-["Rhode Island", "RI", "Providence", 1790, 13, "Ocean State", 1097379, "Jerimoth Hill", 812, "Northeast",[
+["Rhode Island", "RI", "Providence", 1790, 13, "Ocean State", 1114521, "Jerimoth Hill", 812, "Northeast",[
  ["Rhode Island is the smallest of the 50 states in land area.", "https://www.census.gov/geographies/reference-files/2010/geo/state-local-geo-guides-2010/rhode-island.html", "geography"],
  ["Roger Williams, who was banished by the English colonists and helped by Native peoples, founded Providence in 1636.", "https://www.nps.gov/rowi/index.htm", "history"],
  ["Rhode Island was the last of the original 13 states to approve the Constitution. It finally said yes on May 29, 1790, by just two votes.", "https://www.archives.gov/education/lessons/constitution-day/ratification.html", "government"],
@@ -468,7 +468,7 @@ const RAW = [
  ["In 2025, about 1.11 million people lived in Rhode Island.", "https://usafacts.org/data/topics/people-society/population-and-demographics/our-changing-population/state/rhode-island/", "economy"],
  ["In 2025, about 1 in 4 Rhode Island residents age 5 and older spoke a language other than English at home, most often Spanish.", "https://usafacts.org/answers/how-many-people-speak-a-language-other-than-english-at-home/state/rhode-island/", "culture"]
 ]],
-["South Carolina", "SC", "Columbia", 1788, 8, "Palmetto State", 5118425, "Sassafras Mountain", 3560, "South",[
+["South Carolina", "SC", "Columbia", 1788, 8, "Palmetto State", 5570274, "Sassafras Mountain", 3560, "South",[
  ["The Civil War began on April 12, 1861, when Confederate forces fired on the U.S. Army troops inside Fort Sumter in Charleston Harbor.", "https://www.nps.gov/fosu/index.htm", "history"],
  ["English settlers founded Charles Town in 1670 across the Ashley River from where the city of Charleston stands today.", "https://www.nps.gov/articles/charleston-community-history.htm", "history"],
  ["The Gullah Geechee people of the coast and Sea Islands kept many African traditions alive and created Gullah, a language spoken nowhere else in the world.", "https://www.nps.gov/guge/index.htm", "culture"],
@@ -480,7 +480,7 @@ const RAW = [
  ["In 2025, about 5.57 million people lived in the state, about 4.2 times as many as in 1900.", "https://usafacts.org/answers/how-many-people-live-in-the-us/state/south-carolina/", "people"],
  ["In 2024, Charleston was the state's largest city, with about 157,700 residents.", "https://usafacts.org/answers/how-many-people-live-in-the-us/state/south-carolina/", "geography"]
 ]],
-["South Dakota", "SD", "Pierre", 1889, 40, "Mount Rushmore State", 886667, "Black Elk Peak", 7242, "Midwest",[
+["South Dakota", "SD", "Pierre", 1889, 40, "Mount Rushmore State", 935094, "Black Elk Peak", 7242, "Midwest",[
  ["Mount Rushmore shows the faces of four presidents: George Washington, Thomas Jefferson, Theodore Roosevelt, and Abraham Lincoln.", "https://www.nps.gov/moru/index.htm", "culture"],
  ["Badlands National Park has one of the world's richest fossil beds. Ancient horses and rhinos once roamed there.", "https://www.nps.gov/badl/index.htm", "science"],
  ["The Black Hills, called Paha Sapa in the Lakota language, hold deep cultural and spiritual value for the Lakota and other Native nations.", "https://www.nps.gov/articles/000/mount-rushmore-national-memorial-501080.htm", "culture"],
@@ -492,7 +492,7 @@ const RAW = [
  ["Satellite images from the Landsat program are stored at a U.S. Geological Survey science center just outside Sioux Falls.", "https://pubs.usgs.gov/publication/fs20213035", "science"],
  ["South Dakota became the 40th state on November 2, 1889.", "https://www.census.gov/geographies/reference-files/2010/geo/state-local-geo-guides-2010/south-dakota.html", "government"]
 ]],
-["Tennessee", "TN", "Nashville", 1796, 16, "Volunteer State", 6910840, "Clingmans Dome", 6643, "South",[
+["Tennessee", "TN", "Nashville", 1796, 16, "Volunteer State", 7315076, "Clingmans Dome", 6643, "South",[
  ["Great Smoky Mountains National Park, shared with North Carolina, is called America's most visited national park by the National Park Service.", "https://www.nps.gov/grsm/index.htm", "geography"],
  ["In Memphis, Elvis Presley recorded at Sun Records and helped bring blues-based music to the whole country in the mid-1950s.", "https://www.nps.gov/locations/lowermsdeltaregion/history-and-culture-of-the-mississippi-delta-region.htm", "culture"],
  ["At the Civil War Battle of Shiloh, there were 23,746 casualties, more than in all of America's earlier wars combined.", "https://www.nps.gov/shil/index.htm", "history"],
@@ -504,7 +504,7 @@ const RAW = [
  ["In 2024, the state's largest city was Nashville, with about 705,000 residents.", "https://usafacts.org/answers/how-many-people-live-in-the-us/state/tennessee/", "geography"],
  ["In 2025, the state's economy produced about $449.4 billion worth of goods and services, adjusted for inflation.", "https://usafacts.org/answers/what-is-the-gross-domestic-product-gdp/state/tennessee/", "economy"]
 ]],
-["Texas", "TX", "Austin", 1845, 28, "Lone Star State", 29145505, "Guadalupe Peak", 8749, "South",[
+["Texas", "TX", "Austin", 1845, 28, "Lone Star State", 31709821, "Guadalupe Peak", 8749, "South",[
  ["In 1836, during the Texas Revolution, a Mexican army of about 5,000 soldiers under Santa Anna surrounded the Alamo in San Antonio for 13 days.", "https://www.nps.gov/subjects/travelspanishmissions/mission-san-antonio-de-valero-the-alamo.htm", "history"],
  ["Mission Control at NASA's Johnson Space Center in Houston is the hub of human spaceflight. Flight controllers there watch over astronauts on the International Space Station 24 hours a day.", "https://www.nasa.gov/johnson/jsc-mission-control-center/", "science"],
  ["After breaking away from Mexico in 1836, Texas was its own country, the Republic of Texas, until it joined the United States on December 29, 1845.", "https://www.nps.gov/paal/learn/historyculture/fight_tx_overview.htm", "government"],
@@ -516,7 +516,7 @@ const RAW = [
  ["In 2025, the state's economy produced about $2.28 trillion worth of goods and services.", "https://usafacts.org/answers/what-is-the-gross-domestic-product-gdp/state/texas/", "economy"],
  ["The 2020 Census counted 29,145,505 people, making it the second-most populous state after California. That was nearly 4 million more people than in 2010.", "https://www.census.gov/library/stories/state-by-state/texas.html", "people"]
 ]],
-["Utah", "UT", "Salt Lake City", 1896, 45, "Beehive State", 3271616, "Kings Peak", 13528, "West",[
+["Utah", "UT", "Salt Lake City", 1896, 45, "Beehive State", 3538904, "Kings Peak", 13528, "West",[
  ["The first railroad across the country was completed at Promontory Summit on May 10, 1869. The spot is now Golden Spike National Historical Park.", "https://www.nps.gov/gosp/learn/historyculture/the-last-spike-history-at-a-glance.htm", "history"],
  ["The Great Salt Lake is the largest saltwater lake in the Western Hemisphere.", "https://pubs.usgs.gov/publication/fs20223023/full", "geography"],
  ["Arches National Park has more than 2,000 natural stone arches, plus hundreds of tall rock pinnacles and giant balanced rocks.", "https://www.nps.gov/arch/index.htm", "geography"],
@@ -528,7 +528,7 @@ const RAW = [
  ["In 2025, about 3.54 million people lived in Utah, about 12.8 times as many as in 1900.", "https://usafacts.org/data/topics/people-society/population-and-demographics/our-changing-population/state/utah/", "people"],
  ["In 2024, 26.7% of Utah residents were under 18, a bigger share of kids than the 21.6% for the whole country.", "https://usafacts.org/data/topics/people-society/population-and-demographics/our-changing-population/state/utah/", "people"]
 ]],
-["Vermont", "VT", "Montpelier", 1791, 14, "Green Mountain State", 643077, "Mount Mansfield", 4393, "Northeast",[
+["Vermont", "VT", "Montpelier", 1791, 14, "Green Mountain State", 644663, "Mount Mansfield", 4393, "Northeast",[
  ["In 2023, Vermont was the top maple syrup producing state in the nation.", "https://www.nass.usda.gov/sites/default/files/Statistics_by_State/New_England_includes/Publications/Current_News_Release/2023/Vermont-2023-Maple-Production.pdf", "economy"],
  ["In 1777, people from 51 towns declared an independent state called “New Connecticut alias Vermont.” It joined the Union as the 14th state in 1791.", "https://www.census.gov/geographies/reference-files/2010/geo/state-local-geo-guides-2010/vermont.html", "history"],
  ["Marsh-Billings-Rockefeller National Historical Park in Woodstock tells the story of conservation. Its Mount Tom Forest is the oldest continuously managed scientific forest in the United States.", "https://www.nps.gov/mabi/index.htm", "nature"],
@@ -540,7 +540,7 @@ const RAW = [
  ["In 2024, Burlington was Vermont's largest city, with about 44,400 residents.", "https://usafacts.org/data/topics/people-society/population-and-demographics/our-changing-population/state/vermont/", "geography"],
  ["In the 2024–25 school year, Vermont had the lowest student-teacher ratio of any state, with about 10 public school students for every teacher.", "https://usafacts.org/answers/what-is-the-student-teacher-ratio-of-public-schools/state/vermont/", "economy"]
 ]],
-["Virginia", "VA", "Richmond", 1788, 10, "Old Dominion", 8631393, "Mount Rogers", 5729, "South",[
+["Virginia", "VA", "Richmond", 1788, 10, "Old Dominion", 8880107, "Mount Rogers", 5729, "South",[
  ["Jamestown, settled in 1607, is where successful English colonization of North America began.", "https://www.nps.gov/jame/index.htm", "history"],
  ["George Washington was born in 1732 in the Northern Neck, where seven generations of his family lived.", "https://www.nps.gov/gewa/index.htm", "people"],
  ["Thomas Jefferson turned his plantation home, Monticello, near Charlottesville, into a 21-room house in a style he saw in France.", "https://www.nps.gov/articles/000/monticello-and-the-university-of-virginia-world-heritage-site.htm", "culture"],
@@ -552,7 +552,7 @@ const RAW = [
  ["In 2025, professional and business services added more to the state's economy than any other industry, about $142.6 billion.", "https://usafacts.org/answers/what-is-the-gross-domestic-product-gdp/state/virginia/", "economy"],
  ["The state's highest point is Mount Rogers, at 5,729 feet.", "https://pubs.usgs.gov/gip/Elevations-Distances/elvadist.html", "geography"]
 ]],
-["Washington", "WA", "Olympia", 1889, 42, "Evergreen State", 7705281, "Mount Rainier", 14411, "West",[
+["Washington", "WA", "Olympia", 1889, 42, "Evergreen State", 8001020, "Mount Rainier", 14411, "West",[
  ["Mount St. Helens erupted on May 18, 1980. It was the most economically destructive volcanic event in U.S. history.", "https://pubs.usgs.gov/gip/103/", "science"],
  ["Washington's orchards grow more than half of the apples sold in the United States.", "https://pubs.usgs.gov/publication/fs20223021/full", "economy"],
  ["Olympic National Park has temperate rain forests that get 140 to 167 inches of rain every year, which is 12 to 14 feet.", "https://www.nps.gov/olym/learn/nature/temperate-rain-forests.htm", "nature"],
@@ -564,7 +564,7 @@ const RAW = [
  ["In 2025, about 8 million people lived in Washington, about 15 times as many as in 1900.", "https://usafacts.org/data/topics/people-society/population-and-demographics/our-changing-population/state/washington-state/", "people"],
  ["In 2025, the information industry was the biggest part of Washington's economy, worth $159.7 billion.", "https://usafacts.org/answers/what-is-the-gross-domestic-product-gdp/state/washington-state/", "economy"]
 ]],
-["West Virginia", "WV", "Charleston", 1863, 35, "Mountain State", 1793716, "Spruce Knob", 4863, "South",[
+["West Virginia", "WV", "Charleston", 1863, 35, "Mountain State", 1766147, "Spruce Knob", 4863, "South",[
  ["On June 20, 1863, during the Civil War, President Lincoln proclaimed that West Virginia was officially a state.", "https://www.archives.gov/legislative/features/west-virginia", "history"],
  ["All of the state lies within the Appalachian Basin, a region of about 207,000 square miles. The other 11 states in the basin are only partly inside it.", "https://pubs.usgs.gov/publication/ofr6228", "geography"],
  ["Congress changed New River Gorge National River into New River Gorge National Park and Preserve, making it a full national park.", "https://www.nps.gov/neri/learn/news/new-river-gorge-is-now-a-national-park-and-preserve.htm", "government"],
@@ -576,7 +576,7 @@ const RAW = [
  ["In 2025, mining, quarrying, and oil and gas extraction was one of the three biggest industries in the state's economy, worth about $10.1 billion.", "https://usafacts.org/answers/what-is-the-gross-domestic-product-gdp/state/west-virginia/", "economy"],
  ["The state's highest point is Spruce Knob, at 4,863 feet. Its lowest point is the Potomac River, at 240 feet.", "https://pubs.usgs.gov/gip/Elevations-Distances/elvadist.html", "geography"]
 ]],
-["Wisconsin", "WI", "Madison", 1848, 30, "Badger State", 5893718, "Timms Hill", 1951, "Midwest",[
+["Wisconsin", "WI", "Madison", 1848, 30, "Badger State", 5972787, "Timms Hill", 1951, "Midwest",[
  ["Wisconsin ranks first in the nation for cheese, and also first for cranberries and snap beans.", "https://pubs.usgs.gov/publication/fs20223055", "economy"],
  ["Wisconsin has about 15,000 lakes. Glaciers that melted about 10,000 years ago left one of the densest clusters of lakes in the world in the north.", "https://pubs.usgs.gov/fs/fs06303/", "geography"],
  ["Apostle Islands National Lakeshore has 21 islands in Lake Superior and is known for its sea caves.", "https://www.nps.gov/apis/index.htm", "nature"],
@@ -588,7 +588,7 @@ const RAW = [
  ["In 2025, about 5.97 million people lived in Wisconsin.", "https://usafacts.org/data/topics/people-society/population-and-demographics/our-changing-population/state/wisconsin/", "people"],
  ["In 2025, manufacturing was Wisconsin's biggest industry, producing goods and services worth about $56 billion.", "https://usafacts.org/topics/economy/state/wisconsin/", "economy"]
 ]],
-["Wyoming", "WY", "Cheyenne", 1890, 44, "Equality State", 576851, "Gannett Peak", 13804, "West",[
+["Wyoming", "WY", "Cheyenne", 1890, 44, "Equality State", 588753, "Gannett Peak", 13804, "West",[
  ["About 96 percent of Yellowstone National Park lies in Wyoming. Only 3 percent is in Montana and 1 percent in Idaho.", "https://www.nps.gov/yell/planyourvisit/parkfacts.htm", "geography"],
  ["In 1869, Wyoming Territory passed a law giving women the right to vote, the first territory or state in the nation to do so.", "https://www.nps.gov/articles/wyoming-women-s-history.htm", "government"],
  ["In 1906, President Theodore Roosevelt made Devils Tower the first national monument in the United States.", "https://www.nps.gov/deto/planyourvisit/basicinfo.htm", "history"],
@@ -1016,7 +1016,9 @@ const NPSURL = {jame:"https://www.nps.gov/jame/"};
 
 // ---------- Sources ----------
 const SRC = [
- {k:"pop",t:"U.S. Census Bureau. \"2020 Census Apportionment Results\" (resident population by state), April 2021. City rankings from the Bureau's 2020 Census city and town counts.",u:"https://www.census.gov/data/tables/2020/dec/2020-apportionment-data.html"},
+ {k:"pop",t:"U.S. Census Bureau. \"2020 Census Apportionment Results\" (number of U.S. House seats by state), April 2021. City rankings from the Bureau's 2020 Census city and town counts.",u:"https://www.census.gov/data/tables/2020/dec/2020-apportionment-data.html"},
+ {k:"area",t:"U.S. Census Bureau. \"State Area Measurements and Internal Point Coordinates\" (total area in square miles, land and water, 2010 Census).",u:"https://www.census.gov/geographies/reference-files/2010/geo/state-area.html"},
+ {k:"popest",t:"U.S. Census Bureau. \"Annual Estimates of the Resident Population for the United States, Regions, States, District of Columbia, and Puerto Rico: April 1, 2020 to July 1, 2025\" (state population shown on each state card).",u:"https://www.census.gov/data/tables/time-series/demo/popest/2020s-state-total.html"},
  {k:"area",t:"U.S. Census Bureau. \"State Area Measurements and Internal Point Coordinates.\"",u:"https://www.census.gov/geographies/reference-files/2010/geo/state-area.html"},
  {k:"reg",t:"U.S. Census Bureau. \"Census Regions and Divisions of the United States\" (map).",u:"https://www2.census.gov/geo/pdfs/maps-data/maps/reference/us_regdiv.pdf"},
  {k:"elev",t:"U.S. Geological Survey. \"Elevations and Distances in the United States.\"",u:"https://pubs.usgs.gov/gip/Elevations-Distances/elvadist.html"},
@@ -1026,8 +1028,12 @@ const SRC = [
  {k:"usgs:msh",t:"U.S. Geological Survey. \"Mount St. Helens\" (Cascades Volcano Observatory).",u:"https://www.usgs.gov/volcanoes/mount-st.-helens"}
 ];
 const S = RAW.map(r=>({name:r[0],ab:r[1],cap:r[2],year:r[3],ord:r[4],nick:r[5],pop:r[6],peak:r[7],ft:r[8],reg:r[9],facts:r[10]}));
+// U.S. House seats per state, 2020 Census apportionment (in effect 2023-2033)
+const REPS = {"Alabama": 7, "Alaska": 1, "Arizona": 9, "Arkansas": 4, "California": 52, "Colorado": 8, "Connecticut": 5, "Delaware": 1, "Florida": 28, "Georgia": 14, "Hawaii": 2, "Idaho": 2, "Illinois": 17, "Indiana": 9, "Iowa": 4, "Kansas": 4, "Kentucky": 6, "Louisiana": 6, "Maine": 2, "Maryland": 8, "Massachusetts": 9, "Michigan": 13, "Minnesota": 8, "Mississippi": 4, "Missouri": 8, "Montana": 2, "Nebraska": 3, "Nevada": 4, "New Hampshire": 2, "New Jersey": 12, "New Mexico": 3, "New York": 26, "North Carolina": 14, "North Dakota": 1, "Ohio": 15, "Oklahoma": 5, "Oregon": 6, "Pennsylvania": 17, "Rhode Island": 2, "South Carolina": 7, "South Dakota": 1, "Tennessee": 9, "Texas": 38, "Utah": 4, "Vermont": 1, "Virginia": 11, "Washington": 10, "West Virginia": 2, "Wisconsin": 8, "Wyoming": 1};
+// Total area (land + water), square miles. U.S. Census Bureau, State Area Measurements (2010 Census).
+const AREA = {"Alabama": 52420, "Alaska": 665384, "Arizona": 113990, "Arkansas": 53179, "California": 163695, "Colorado": 104094, "Connecticut": 5543, "Delaware": 2489, "Florida": 65758, "Georgia": 59425, "Hawaii": 10932, "Idaho": 83569, "Illinois": 57914, "Indiana": 36420, "Iowa": 56273, "Kansas": 82278, "Kentucky": 40408, "Louisiana": 52378, "Maine": 35380, "Maryland": 12406, "Massachusetts": 10554, "Michigan": 96714, "Minnesota": 86936, "Mississippi": 48432, "Missouri": 69707, "Montana": 147040, "Nebraska": 77348, "Nevada": 110572, "New Hampshire": 9349, "New Jersey": 8723, "New Mexico": 121590, "New York": 54555, "North Carolina": 53819, "North Dakota": 70698, "Ohio": 44826, "Oklahoma": 69899, "Oregon": 98379, "Pennsylvania": 46054, "Rhode Island": 1545, "South Carolina": 32020, "South Dakota": 77116, "Tennessee": 42144, "Texas": 268596, "Utah": 84897, "Vermont": 9616, "Virginia": 42775, "Washington": 71298, "West Virginia": 24230, "Wisconsin": 65496, "Wyoming": 97813};
 const byName = Object.fromEntries(S.map(s=>[s.name,s]));
-S.forEach(s=>SRC.push({k:"b:"+s.name,t:`Encyclopaedia Britannica. "${s.name}."`,u:`https://www.britannica.com/place/${s.name.replace(/ /g,"-")}-state`}));
+S.forEach(s=>SRC.push({k:"b:"+s.name,t:`Encyclopaedia Britannica. "${s.name}."`,u:`https://www.britannica.com/place/${s.name.replace(/ /g,"-")}`}));
 const seenN=new Set();
 S.forEach(s=>s.facts.forEach(f=>{if(f[1].startsWith("n:")){const c=f[1].slice(2);if(!seenN.has(c)){seenN.add(c);SRC.push({k:f[1],t:`National Park Service. "${NPS[c]}."`,u:NPSURL[c]||`https://www.nps.gov/${c}/`})}}}));
 const NUM_SEEN=new Set();

@@ -1,43 +1,46 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mr. Maling's Website</title>
-<link rel="stylesheet" href="/assets/css/fonts.css?v=20261215-1">
-<link rel="stylesheet" href="/assets/css/shared.css?v=20261215-1">
-<link rel="stylesheet" href="/assets/css/site.css?v=20261215-1">
+<title>Mr. Maling&#x27;s Website</title>
+<meta name="description" content="Class games and grammar reference posters for Mr. Maling&#x27;s students.">
+<link rel="preload" href="/assets/fonts/atkinson-hyperlegible-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/atkinson-hyperlegible-700-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/fonts.css?v=20261216-2">
+<link rel="stylesheet" href="/assets/css/tokens.css?v=20261216-6">
+<link rel="stylesheet" href="/assets/css/site.css?v=20261216-6">
 </head>
-<body class="corkboard-frame">
-<a class="skip-link" href="#main-content">Skip to content</a>
-
-<a id="app-title" href="/"><span class="board-panel">Mr. Maling's Website</span></a>
-
-<main id="main-content" class="home-split">
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+ <div class="wrap">
+  <a class="brand disp" href="/"><span class="mk">Mr. Maling's Website</span></a>
+  <nav class="site-nav" aria-label="Main"><a href="/#games">Games</a><a href="/#reference">Reference</a></nav>
+  <form class="site-search" role="search" action="/search/" method="get"><label class="visually-hidden" for="q">Search posters and topics</label><input id="q" name="q" type="search" placeholder="Search posters and topics" autocomplete="off"><button type="submit">Search</button></form>
+ </div>
+</header>
+<main id="main">
+ <div class="wrap">
   <h1 class="visually-hidden">Mr. Maling's Website</h1>
-
-  <section class="half half-resources" aria-labelledby="resources-h">
-    <div class="half-inner">
-      <h2 class="half-title" id="resources-h">Resources</h2>
-      <div class="half-cards">
-        <a class="board-card link-card" href="/resources/live-tree-or-die/index.html">
-          <span class="board-panel"><strong>Live Tree or Die Debate Resources</strong><span>Tree guides, catalogs, and encyclopedias for researching your assigned tree.</span></span>
-        </a>
-      </div>
-    </div>
+  <div class="sec-h" id="games"><h2>Games</h2><p>Practice and play. Facts unlock as you go.</p></div>
+  <section class="games on-ink" aria-labelledby="games-h">
+   <div><h3 id="games-h" class="disp" style="font-size:clamp(28px,3vw,36px);margin-bottom:6px">Fifty States Challenge</h3>
+   <p>Find each state on the map, spell it right, and unlock new fun facts as you play.</p></div>
+   <a class="btn btn-light" href="/resources/fifty-states/index.html">Play the game <span class="arrow" aria-hidden="true">&rarr;</span></a>
   </section>
-
-  <section class="half half-games" aria-labelledby="games-h">
-    <div class="half-inner">
-      <h2 class="half-title" id="games-h">Games</h2>
-      <div class="half-cards">
-        <a class="board-card link-card" href="/resources/fifty-states/index.html">
-          <span class="board-panel"><strong>Fifty States Challenge</strong><span>A map game for learning where the states are, how to spell them, and fun facts about each one. Unlock new facts as you play.</span></span>
-        </a>
-      </div>
-    </div>
-  </section>
+  <div class="sec-h" id="reference"><h2>Reference resources</h2><p>Grammar posters and documents to use now and keep after you graduate. Posters are coming soon.</p></div>
+  <div class="cards">
+   <section class="card c-blue" style="--i:0" aria-labelledby="h-0"><h3 id="h-0"><a href="/reference/sentences/"><span class="badge " aria-hidden="true">S</span>Sentences</a></h3><ul class="topics"><li><a href="/reference/sentences/#complete-sentences"><span class="mk">Complete sentences</span></a></li><li><a href="/reference/sentences/#fragments"><span class="mk">Fragments</span></a></li><li><a href="/reference/sentences/#run-ons"><span class="mk">Run-ons</span></a></li><li><a href="/reference/sentences/#subjects-and-predicates"><span class="mk">Subjects and predicates</span></a></li><li><a href="/reference/sentences/#transitions"><span class="mk">Transitions</span></a></li></ul></section>
+   <section class="card c-red" style="--i:1" aria-labelledby="h-1"><h3 id="h-1"><a href="/reference/punctuation/"><span class="badge b-p" aria-hidden="true">P</span>Punctuation</a></h3><ul class="topics"><li><a href="/reference/punctuation/#commas"><span class="mk">Commas</span></a></li><li><a href="/reference/punctuation/#apostrophes"><span class="mk">Apostrophes</span></a></li><li><a href="/reference/punctuation/#quotation-marks"><span class="mk">Quotation marks</span></a></li><li><a href="/reference/punctuation/#end-marks"><span class="mk">End marks</span></a></li></ul></section>
+   <section class="card c-green" style="--i:2" aria-labelledby="h-2"><h3 id="h-2"><a href="/reference/parts-of-speech/"><span class="badge b-ps" aria-hidden="true">PS</span>Parts of Speech</a></h3><ul class="topics"><li><a href="/reference/parts-of-speech/#nouns"><span class="mk">Nouns</span></a></li><li><a href="/reference/parts-of-speech/#verbs"><span class="mk">Verbs</span></a></li><li><a href="/reference/parts-of-speech/#adjectives"><span class="mk">Adjectives</span></a></li><li><a href="/reference/parts-of-speech/#adverbs"><span class="mk">Adverbs</span></a></li><li><a href="/reference/parts-of-speech/#pronouns"><span class="mk">Pronouns</span></a></li><li><a href="/reference/parts-of-speech/#conjunctions"><span class="mk">Conjunctions</span></a></li><li><a href="/reference/parts-of-speech/#prepositions"><span class="mk">Prepositions</span></a></li><li><a href="/reference/parts-of-speech/#interjections"><span class="mk">Interjections</span></a></li></ul></section>
+   <section class="card c-purple" style="--i:3" aria-labelledby="h-3"><h3 id="h-3"><a href="/reference/usage-and-capitals/"><span class="badge b-u" aria-hidden="true">U</span>Usage &amp; Capitals</a></h3><ul class="topics"><li><a href="/reference/usage-and-capitals/#there-their-they-re"><span class="mk">There / their / they&#x27;re</span></a></li><li><a href="/reference/usage-and-capitals/#its-it-s"><span class="mk">Its / it&#x27;s</span></a></li><li><a href="/reference/usage-and-capitals/#capital-letters"><span class="mk">Capital letters</span></a></li><li><a href="/reference/usage-and-capitals/#subject-verb-agreement"><span class="mk">Subject-verb agreement</span></a></li><li><a href="/reference/usage-and-capitals/#verb-tense"><span class="mk">Verb tense</span></a></li></ul></section>
+   <section class="card c-orange" style="--i:4" aria-labelledby="h-4"><h3 id="h-4"><a href="/reference/writing/"><span class="badge b-w" aria-hidden="true">W</span>Writing</a></h3><ul class="topics"><li><a href="/reference/writing/#cer-claim"><span class="mk">CER: Claim</span></a></li><li><a href="/reference/writing/#cer-evidence"><span class="mk">CER: Evidence</span></a></li><li><a href="/reference/writing/#cer-reasoning"><span class="mk">CER: Reasoning</span></a></li></ul></section>
+  </div>
+  <section class="assign" aria-labelledby="assign-h"><h2 id="assign-h">Class assignments</h2><a href="/resources/live-tree-or-die/index.html">Live Tree or Die Debate Resources <span class="arrow" aria-hidden="true">&rarr;</span></a></section>
+ </div>
 </main>
-
+<footer class="site-footer"><div class="wrap">This site has no accounts and does not collect information about you.</div></footer>
 </body>
 </html>

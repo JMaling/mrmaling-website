@@ -4,34 +4,41 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Live Tree or Die Debate Resources &mdash; Mr. Maling's Website</title>
-<link rel="stylesheet" href="/assets/css/fonts.css?v=20261214-1">
-<link rel="stylesheet" href="/assets/css/shared.css?v=20261214-1">
-<link rel="stylesheet" href="/assets/css/resources.css?v=20261214-1">
-<link rel="stylesheet" href="/assets/css/site.css?v=20261215-1">
+<link rel="preload" href="/assets/fonts/atkinson-hyperlegible-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/atkinson-hyperlegible-700-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/fonts.css?v=20261216-2">
+<link rel="stylesheet" href="/assets/css/tokens.css?v=20261216-6">
+<link rel="stylesheet" href="/assets/css/site.css?v=20261216-2">
+<link rel="stylesheet" href="/assets/css/resources.css?v=20261216-2">
 </head>
-<body class="corkboard-frame">
-<a class="skip-link" href="#main-content">Skip to content</a>
-<a id="app-title" href="/"><span class="board-panel">Mr. Maling's Website</span></a>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+ <div class="wrap">
+  <a class="brand disp" href="/"><span class="mk">Mr. Maling's Website</span></a>
+  <nav class="site-nav" aria-label="Main"><a href="/#games">Games</a><a href="/#reference">Reference</a></nav>
+  <form class="site-search" role="search" action="/search/" method="get"><label class="visually-hidden" for="q">Search posters and topics</label><input id="q" name="q" type="search" placeholder="Search posters and topics" autocomplete="off"><button type="submit">Search</button></form>
+ </div>
+</header>
 
-<main id="main-content">
+<main id="main">
+<div class="wrap">
 <div class="board-spread">
 
   <div class="board-spread-main">
 
-    <div class="board-card title-card">
-      <div class="board-panel">
-        <a class="back-link" href="/">&larr; Mr. Maling's Website</a>
-        <div class="eyebrow">Class Resources</div>
-        <h1>Live Tree or Die Debate Resources</h1>
-        <p class="page-subtitle">Use these sources to research your assigned tree for the Live Tree or Die debate. Start with the general guides and encyclopedias, then use the catalogs and databases for species-specific detail.</p>
-      </div>
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">&rsaquo;</span><span aria-current="page">Class assignments</span></nav>
+    <div class="page-head" style="padding-top:8px">
+      <h1>Live Tree or Die Debate Resources</h1>
+      <p>Use these sources to research your assigned tree for the Live Tree or Die debate. Start with the general guides and encyclopedias, then use the catalogs and databases for species-specific detail.</p>
     </div>
 
     <div class="resource-list-grid">
 
       <div class="board-card resource-list-card">
         <div class="board-panel">
-          <div class="resource-list-body" style="--type-c: #16A34A; --type-ink-c: #12733A;">
+          <div class="resource-list-body">
             <h2 class="resource-list-title"><a href="https://www.nwf.org/Trees-for-Wildlife/Power-of-Trees/Guide-to-Trees" target="_blank" rel="noopener noreferrer">A Guide To Trees</a></h2>
             <div class="resource-list-source">National Wildlife Foundation</div>
             <p class="resource-list-desc">Covers the basics of what makes something a tree, deciduous vs. coniferous categories, the parts of a tree, and how trees support wildlife through every stage of their life &mdash; good place to start for background before researching a specific species.</p>
@@ -41,7 +48,7 @@
 
       <div class="board-card resource-list-card">
         <div class="board-panel">
-          <div class="resource-list-body" style="--type-c: #8B2CF5; --type-ink-c: #6A1FC9;">
+          <div class="resource-list-body">
             <h2 class="resource-list-title"><a href="https://en.wikipedia.org/wiki/List_of_U.S._state_and_territory_trees" target="_blank" rel="noopener noreferrer">All State and Territory Trees</a></h2>
             <div class="resource-list-source">Wikipedia</div>
             <p class="resource-list-desc">A table of every official U.S. state, federal district, and territory tree, with common name, scientific name, adoption year, and a photo of each &mdash; useful if your tree is a state symbol.</p>
@@ -51,7 +58,7 @@
 
       <div class="board-card resource-list-card">
         <div class="board-panel">
-          <div class="resource-list-body" style="--type-c: #FFC93C; --type-ink-c: #8A5A00;">
+          <div class="resource-list-body">
             <h2 class="resource-list-title"><a href="https://www.nhbigtrees.org/" target="_blank" rel="noopener noreferrer">NH Big Trees Catalog</a></h2>
             <div class="resource-list-source">University of New Hampshire (UNH)</div>
             <p class="resource-list-desc">UNH's NH Big Tree Program tracks the largest known example of each species in the state through an interactive map of over 1,000 champion trees, with measurements and locations for each one.</p>
@@ -61,7 +68,7 @@
 
       <div class="board-card resource-list-card">
         <div class="board-panel">
-          <div class="resource-list-body" style="--type-c: #FF5A4E; --type-ink-c: #C9302C;">
+          <div class="resource-list-body">
             <h2 class="resource-list-title"><a href="https://shop.arborday.org/treeguide" target="_blank" rel="noopener noreferrer">Arbor Day Tree Guide</a></h2>
             <div class="resource-list-source">Arbor Day Foundation &middot; Store</div>
             <p class="resource-list-desc">A field guide for identifying common North American trees by leaf shape and other features, sold through the Arbor Day Foundation's online store.</p>
@@ -71,7 +78,7 @@
 
       <div class="board-card resource-list-card">
         <div class="board-panel">
-          <div class="resource-list-body" style="--type-c: #0D5FB8; --type-ink-c: #0D5FB8;">
+          <div class="resource-list-body">
             <h2 class="resource-list-title"><a href="https://bowerandbranch.com/collections/tree-and-plant-encyclopedia" target="_blank" rel="noopener noreferrer">Bower and Branch Encyclopedia</a></h2>
             <div class="resource-list-source">Bower &amp; Branch &middot; Store</div>
             <p class="resource-list-desc">A nursery's "library of knowledge" on flowering trees, evergreens, fruit trees, and shade trees, with growing and care information alongside the plants it sells.</p>
@@ -81,7 +88,7 @@
 
       <div class="board-card resource-list-card">
         <div class="board-panel">
-          <div class="resource-list-body" style="--type-c: #16A34A; --type-ink-c: #12733A;">
+          <div class="resource-list-body">
             <h2 class="resource-list-title"><a href="https://mortonarb.org/plant-and-protect/trees-and-plants/" target="_blank" rel="noopener noreferrer">Morton Arboretum Center for Tree Research</a></h2>
             <div class="resource-list-source">Morton Arboretum</div>
             <p class="resource-list-desc">A searchable tree and plant database you can filter by type, size, hardiness zone, and growing conditions, plus curated collections and expert advice from the Arboretum's Plant Clinic.</p>
@@ -91,7 +98,7 @@
 
       <div class="board-card resource-list-card">
         <div class="board-panel">
-          <div class="resource-list-body" style="--type-c: #8B2CF5; --type-ink-c: #6A1FC9;">
+          <div class="resource-list-body">
             <h2 class="resource-list-title"><a href="https://research.fs.usda.gov/silvics/" target="_blank" rel="noopener noreferrer">Silvics of North America</a></h2>
             <div class="resource-list-source">NFS</div>
             <p class="resource-list-desc">Detailed scientific chapters on individual conifer and hardwood species native to North America, covering characteristics, habitat, and forest management &mdash; more technical than the general guides above.</p>
@@ -101,7 +108,7 @@
 
       <div class="board-card resource-list-card">
         <div class="board-panel">
-          <div class="resource-list-body" style="--type-c: #FFC93C; --type-ink-c: #8A5A00;">
+          <div class="resource-list-body">
             <h2 class="resource-list-title"><a href="https://www.treesandshrubsonline.org/" target="_blank" rel="noopener noreferrer">Trees and Shrubs Online</a></h2>
             <div class="resource-list-source">International Dendrology Society</div>
             <p class="resource-list-desc">A free encyclopedia with over 16,000 articles and 30,500 images on woody plants that grow in temperate climates, covering identification, history, and care.</p>
@@ -111,7 +118,7 @@
 
       <div class="board-card resource-list-card">
         <div class="board-panel">
-          <div class="resource-list-body" style="--type-c: #FF5A4E; --type-ink-c: #C9302C;">
+          <div class="resource-list-body">
             <h2 class="resource-list-title"><a href="https://archive.org/details/encyclopaedia-of-trees-and-shrubs/mode/2up" target="_blank" rel="noopener noreferrer">The Complete Encyclopedia of Trees and Shrubs</a></h2>
             <div class="resource-list-source">Rick Vermeulen &middot; Book, via Internet Archive</div>
             <p class="resource-list-desc">A digitized reference book with over 1,400 color photographs, organized both alphabetically by genus and by general botanical characteristics.</p>
@@ -121,7 +128,7 @@
 
       <div class="board-card resource-list-card">
         <div class="board-panel">
-          <div class="resource-list-body" style="--type-c: #0D5FB8; --type-ink-c: #0D5FB8;">
+          <div class="resource-list-body">
             <h2 class="resource-list-title"><a href="https://research.fs.usda.gov/treesearch" target="_blank" rel="noopener noreferrer">&ldquo;Treesearch&rdquo;</a></h2>
             <div class="resource-list-source">USDA / NFS</div>
             <p class="resource-list-desc">A searchable database of peer-reviewed forestry research papers and technical reports from the U.S. Forest Service.</p>
@@ -224,7 +231,8 @@
   </div>
 
 </div>
+</div>
 </main>
-
+<footer class="site-footer"><div class="wrap">This site has no accounts and does not collect information about you.</div></footer>
 </body>
 </html>

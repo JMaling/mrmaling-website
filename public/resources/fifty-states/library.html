@@ -4,59 +4,64 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>My Fact Library: Fifty States Challenge &mdash; Mr. Maling's Website</title>
-<link rel="stylesheet" href="/assets/css/fonts.css?v=20261215-1">
+<link rel="preload" href="/assets/fonts/atkinson-hyperlegible-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/atkinson-hyperlegible-700-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/fonts.css?v=20261216-2">
+<link rel="stylesheet" href="/assets/css/tokens.css?v=20261216-6">
+<link rel="stylesheet" href="/assets/css/site.css?v=20261216-2">
 <style>
-:root{color-scheme:light dark;
---bg:light-dark(#fff8ec,#10213a);
---ink:light-dark(#14213d,#f5f1e6);
---soft:light-dark(#4a5670,#c3cbdc);
---card:light-dark(#ffffff,#182c4b);
---line:light-dark(#e6dcc7,#2c4469);
---sea:light-dark(#d7efff,#0e3157);
+:root{color-scheme:light;
+--bg:#EAF3FF;
+--ink:#1B2440;
+--soft:#3B4566;
+--card:#ffffff;
+--line:#D9D2BF;
+--sea:#d7efff;
 --band:#0d5fb8;--band2:#ff5a4e;--sun:#ffc93c;
---ne:light-dark(#ff9f7a,#e9805a);--mw:light-dark(#ffd65c,#d9ad2f);--so:light-dark(#8fdc9b,#4fae63);--we:light-dark(#9fd3ff,#4f9be0);
---good:#16a34a;--bad:#e11d48}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+--ne:#ff9f7a;--mw:#ffd65c;--so:#8fdc9b;--we:#9fd3ff;
+--coral-text:#b8281d;--good:#0f7a3a;--good-text:#0f7a3a;--bad:#e11d48;--bad-text:#be123c}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:20px}
-body{margin:0;background:var(--bg);color:var(--ink);font:20px/1.55 "Atkinson Hyperlegible",Verdana,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3,.disp{font-family:"Lilita One","Atkinson Hyperlegible",system-ui,sans-serif;font-weight:400;letter-spacing:.01em;line-height:1.08;margin:0}
+body{display:flex;flex-direction:column;min-height:100vh;margin:0;background:var(--bg);color:var(--ink);font:20px/1.55 "Atkinson Hyperlegible",Verdana,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.disp{font-family:"Bricolage Grotesque","Atkinson Hyperlegible",system-ui,sans-serif;font-weight:800;letter-spacing:.01em;line-height:1.08;margin:0}
 a{color:inherit}
 button,select,input{font:inherit}
 .wrap{max-width:1300px;margin:0 auto;padding:0 18px}
 
-header{background:var(--band);color:#fff;padding:22px 0 0;background-image:radial-gradient(circle at 92% -20%,#ff5a4e 0 140px,transparent 141px),radial-gradient(circle at 80% 130%,#ffc93c 0 90px,transparent 91px)}
-header .wrap{display:flex;flex-wrap:wrap;gap:14px 28px;align-items:end;justify-content:space-between}
+.game-top{background:var(--ink);color:#fff;padding:22px 0 0}
+.game-top .wrap{display:flex;flex-wrap:wrap;gap:14px 28px;align-items:end;justify-content:space-between}
 h1{font-size:clamp(38px,6vw,64px)}
 h1 span{color:var(--sun)}
 .tag{margin:6px 0 0;font-size:21px;max-width:40ch;color:#e6f0ff}
 .board{display:flex;gap:10px;flex-wrap:wrap}
 .stat{background:#ffffff1f;border:2px solid #ffffff40;border-radius:16px;padding:6px 16px;text-align:center;min-width:96px}
-.stat b{display:block;font-family:"Lilita One",sans-serif;font-weight:400;font-size:34px;line-height:1.1;color:var(--sun)}
+.stat b{display:block;font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-weight:400;font-size:34px;line-height:1.1;color:var(--sun)}
 .stat small{font-size:16px;color:#e6f0ff}
 nav.modes{display:flex;gap:8px;flex-wrap:wrap;margin-top:20px}
-nav.modes button{border:0;border-radius:16px 16px 0 0;padding:12px 22px;min-height:52px;background:#ffffff2a;color:#fff;cursor:pointer;font-family:"Lilita One",sans-serif;font-size:23px}
+nav.modes button{border:0;border-radius:16px 16px 0 0;padding:12px 22px;min-height:52px;background:#ffffff2a;color:#fff;cursor:pointer;font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:23px}
 nav.modes button[aria-pressed=true]{background:var(--bg);color:var(--ink)}
 nav.modes button:hover{background:#ffffff45}
 nav.modes button[aria-pressed=true]:hover{background:var(--bg)}
-:focus-visible{outline:4px solid var(--band2);outline-offset:2px}
+:focus-visible{outline:4px solid #14213d;outline-offset:2px;box-shadow:0 0 0 7px #fff}
+.skip-link{position:absolute;left:12px;top:-80px;z-index:50;background:#fff;color:#14213d;padding:12px 18px;border-radius:12px;font-weight:700;border:3px solid #14213d}.skip-link:focus{top:12px}
 
 .opts{display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center;padding-block:24px 12px;font-size:19px}
 .opts label{display:flex;gap:8px;align-items:center}
-select{min-height:50px;border-radius:12px;border:2px solid var(--line);background:var(--card);color:var(--ink);padding:4px 10px}
-.btn{border:0;border-radius:14px;padding:10px 22px;min-height:50px;cursor:pointer;background:var(--band2);color:#fff;font-weight:700;font-size:20px;box-shadow:0 4px 0 #b8322a}
-.btn:active{transform:translateY(3px);box-shadow:0 1px 0 #b8322a}
-.btn.alt{background:var(--band);box-shadow:0 4px 0 #083f7c}
+select{min-height:50px;border-radius:12px;border:2px solid var(--ink);background:var(--card);color:var(--ink);padding:4px 10px}
+.btn{border:2px solid var(--ink);border-radius:12px;padding:10px 22px;min-height:50px;cursor:pointer;background:var(--band2);color:#14213d;font-weight:700;font-size:20px;box-shadow:3px 3px 0 var(--ink)}
+.btn:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--ink)}
+.btn.alt{background:var(--band);box-shadow:3px 3px 0 var(--ink)}
 .btn.ghost{background:transparent;color:var(--ink);border:2px solid var(--line);box-shadow:none}
 
 main.wrap{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(0,1fr);gap:22px;padding-top:10px;padding-bottom:30px;align-items:start}
 @media(max-width:900px){main.wrap{grid-template-columns:minmax(0,1fr)}}
-.mapbox{background:var(--sea);border-radius:24px;padding:10px;position:relative;border:3px solid var(--line)}
+.mapbox{background:var(--sea);border-radius:16px;padding:10px;position:relative;border:2px solid var(--ink)}
 svg#map{width:100%;height:auto;display:block}
 .st{stroke:var(--card);stroke-width:1.4;cursor:pointer;transition:fill .25s}
 .st.r-Northeast{fill:var(--ne)}.st.r-Midwest{fill:var(--mw)}.st.r-South{fill:var(--so)}.st.r-West{fill:var(--we)}
 .st:hover{filter:brightness(1.12) saturate(1.2);stroke:var(--ink);stroke-width:2}
-.st.dim{fill:light-dark(#d9d4c8,#2f405c)}
+.st.dim{fill:#d9d4c8}
 .st.got{fill:var(--good)}
 .st.miss{fill:var(--bad)}
 .st.wrong{fill:#334155;animation:shake .4s}
@@ -80,17 +85,16 @@ svg#map{width:100%;height:auto;display:block}
 .legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:16px;padding:6px 8px 0;color:var(--soft)}
 .legend i{display:inline-block;width:16px;height:16px;border-radius:5px;vertical-align:-2px;margin-right:6px}
 
-.panel{background:var(--card);border-radius:24px;padding:22px;border:3px solid var(--line);box-shadow:0 8px 0 var(--line)}
+.panel{background:var(--card);border-radius:16px;padding:22px;border:2px solid var(--ink);box-shadow:5px 5px 0 var(--ink)}
 .panel h2{font-size:32px;color:var(--band)}
-:root:not([data-theme=light]) .panel h2{color:light-dark(var(--band),#7fbfff)}
 .prompt{font-size:22px;margin:8px 0 6px}
-.big{font-family:"Lilita One",sans-serif;font-size:clamp(34px,4vw,46px);line-height:1.1;color:var(--band2);display:block;margin:4px 0}
-.clue{background:light-dark(#fff3cf,#3a3216);border-left:8px solid var(--sun);border-radius:12px;padding:12px 16px;margin:10px 0;font-size:22px}
+.big{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:clamp(34px,4vw,46px);line-height:1.1;color:var(--coral-text);display:block;margin:4px 0}
+.clue{background:#fff3cf;border:2px solid var(--ink);border-radius:12px;padding:12px 16px;margin:10px 0;font-size:22px}
 .prog{height:14px;background:var(--line);border-radius:99px;overflow:hidden;margin:6px 0 14px}
 .prog i{display:block;height:100%;background:linear-gradient(90deg,var(--band2),var(--sun));width:0;transition:width .3s}
 .tries{font-size:18px;color:var(--soft)}
 .fb{min-height:1.6em;font-weight:700;font-size:22px;margin:10px 0}
-.fb.ok{color:var(--good)}.fb.no{color:var(--bad)}
+.fb.ok{color:var(--good-text)}.fb.no{color:var(--bad-text)}
 form.spell{display:flex;gap:10px;flex-wrap:wrap;margin:10px 0}
 form.spell input{flex:1 1 220px;min-height:56px;font-size:26px;border-radius:14px;border:3px solid var(--line);background:var(--bg);color:var(--ink);padding:6px 14px;letter-spacing:.03em}
 form.spell input:focus{border-color:var(--band)}
@@ -103,22 +107,22 @@ form.spell input:focus{border-color:var(--band)}
 .fact h3 small{font-family:"Atkinson Hyperlegible",sans-serif;font-size:20px;color:var(--soft);margin-left:6px}
 .chips{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin:12px 0}
 .chip{background:var(--bg);border-radius:12px;padding:8px 12px;border:2px solid var(--line)}
-.chip small{display:block;font-size:15px;color:var(--soft)}
+.chip small{display:block;font-size:16px;color:var(--soft)}
 .chip b{font-size:19px}
 .fact ul{padding-left:1.1em;margin:8px 0}
 .fact li{margin:8px 0}
 .fact li::marker{color:var(--band2)}
-sup{line-height:0}sup a{font-size:12px;font-weight:700;text-decoration:none;background:var(--band);color:#fff;border-radius:5px;padding:1px 4px;margin-left:2px}
+sup{line-height:0}sup a{position:relative;display:inline-flex;align-items:center;justify-content:center;min-width:18px;height:18px;font-size:12px;font-weight:700;text-decoration:none;background:var(--band);color:#fff;border-radius:6px;padding:0 4px;margin-left:2px;vertical-align:baseline}sup a::after{content:"";position:absolute;inset:-4px}
 .more{font-size:17px;color:var(--soft)}.more-facts{min-height:44px;font-size:18px;margin:2px 0 12px}
 .misslist{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0;padding:0;list-style:none}
 .misslist button{border:2px solid var(--bad);background:transparent;color:var(--ink);border-radius:999px;padding:4px 12px;cursor:pointer;min-height:40px;font-size:18px}
 
 #sources{padding-top:34px;padding-bottom:50px}
-#sources h2{font-size:clamp(30px,4vw,42px);color:var(--band2)}
+#sources h2{font-size:clamp(30px,4vw,42px);color:var(--coral-text)}
 #sources p{max-width:75ch;color:var(--soft);font-size:18px}
 #sources ol{columns:2 420px;column-gap:56px;font-size:17px;padding-left:3.2em}
 #sources li{break-inside:avoid;margin:0 0 8px;padding-left:4px}
-#sources li:target{background:light-dark(#fff3cf,#3a3216);border-radius:8px}
+#sources li:target{background:#fff3cf;border-radius:8px}
 #sources li a{overflow-wrap:anywhere}
 
 .libbar{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;margin-left:auto}
@@ -127,7 +131,7 @@ sup{line-height:0}sup a{font-size:12px;font-weight:700;text-decoration:none;back
 .meter .ring::after{content:"";width:24px;height:24px;border-radius:50%;background:var(--card)}
 .meter.bump .ring{animation:bump .5s}
 @keyframes bump{40%{transform:scale(1.25)}}
-a.libbtn{display:inline-flex;align-items:center;gap:8px;text-decoration:none;background:var(--sun);color:#14213d;font-weight:700;border-radius:14px;padding:10px 18px;min-height:50px;box-shadow:0 4px 0 #b88a12}
+a.libbtn{display:inline-flex;align-items:center;gap:8px;text-decoration:none;background:var(--sun);color:#14213d;font-weight:700;border-radius:14px;padding:10px 18px;min-height:50px;box-shadow:3px 3px 0 var(--ink)}
 a.libbtn b{background:#14213d;color:var(--sun);border-radius:99px;padding:0 9px;font-size:17px}
 .locked-note{font-size:17px;color:var(--soft);margin:2px 0 10px;display:flex;gap:8px;align-items:center}
 .lockico{display:inline-block;width:14px;height:12px;border-radius:3px;background:currentColor;position:relative;margin-top:6px;flex:none}
@@ -136,10 +140,10 @@ a.libbtn b{background:#14213d;color:var(--sun);border-radius:99px;padding:0 9px;
 .ucard{position:relative;width:min(560px,100%);background:var(--card);color:var(--ink);border-radius:28px;border:4px solid var(--sun);padding:30px 26px 24px;text-align:center;box-shadow:0 10px 0 #b88a12;animation:flipin .7s cubic-bezier(.2,1.4,.4,1) both;overflow:hidden}
 .ucard .rays{position:absolute;left:50%;top:-160px;width:420px;height:420px;margin-left:-210px;border-radius:50%;background:repeating-conic-gradient(#ffc93c55 0 10deg,transparent 10deg 20deg);animation:spin 9s linear infinite;pointer-events:none}
 .ucard>*{position:relative}
-.ukick{font-family:"Lilita One",sans-serif;font-size:24px;color:var(--band2);margin:0;letter-spacing:.02em}
+.ukick{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:24px;color:var(--coral-text);margin:0;letter-spacing:.02em}
 .ucard h2{font-size:clamp(36px,6vw,50px);color:var(--band);margin:2px 0 6px}
 .ureg{display:inline-block;border-radius:99px;padding:2px 12px;font-size:16px;font-weight:700;color:#14213d}
-.utext{font-size:23px;margin:14px 0 8px;text-align:left;background:light-dark(#fff3cf,#3a3216);border-radius:14px;padding:14px 16px;border-left:8px solid var(--sun)}
+.utext{font-size:23px;margin:14px 0 8px;text-align:left;background:#fff3cf;border-radius:14px;padding:14px 16px;border:2px solid var(--ink)}
 .uwhy{font-size:18px;color:var(--soft);margin:6px 0 14px}
 .ucard .row{justify-content:center}
 @keyframes fadein{from{opacity:0}}
@@ -151,16 +155,16 @@ a.libbtn b{background:#14213d;color:var(--sun);border-radius:99px;padding:0 9px;
 .nextrow{margin:0 0 14px}
 .factbar{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:16px}
 /* Short, wide screens (school Chromebooks are 1366x768, about 650px tall
-   inside the browser): tighten the header and controls so the whole map
+   inside the browser): tighten the .game-top and controls so the whole map
    and the question fit on screen without scrolling. */
 @media (min-width:901px) and (max-height:900px){
- header{padding-top:12px}
- header .wrap{align-items:center}
+ .game-top{padding-top:12px}
+ .game-top .wrap{align-items:center}
  h1{font-size:40px}
  .tag{display:none}
- .stat{padding:2px 12px;min-width:84px;border-radius:12px;background:#0b55a6;border-color:#ffffff55}
+ .stat{padding:2px 12px;min-width:84px;border-radius:12px;background:#2d3a63;border-color:#ffffff55}
  .stat b{font-size:26px}
- .stat small{font-size:15px}
+ .stat small{font-size:16px}
  nav.modes{margin-top:10px}
  nav.modes button{min-height:46px;padding:8px 20px;font-size:21px}
  .opts{padding-block:16px 10px;gap:10px 16px}
@@ -172,9 +176,9 @@ a.libbtn b{background:#14213d;color:var(--sun);border-radius:99px;padding:0 9px;
  a.libbtn{min-height:46px;padding:8px 16px}
  main.wrap{padding-top:8px;gap:18px;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr)}
  .mapbox{padding:6px;border-radius:20px}
- svg#map{max-height:calc(100vh - 236px)}
- .legend{font-size:15px}
- .panel{padding:16px 18px;position:sticky;top:10px;max-height:calc(100vh - 20px);overflow:auto}
+ svg#map{max-height:calc(100vh - 262px)}
+ .legend{font-size:16px}
+ .panel{padding:16px 18px;position:sticky;top:10px;max-height:calc(100vh - 100px);overflow:auto}
  .panel h2{font-size:28px}
  .prog{margin:4px 0 8px}
  .prompt{margin:4px 0}
@@ -184,16 +188,16 @@ a.libbtn b{background:#14213d;color:var(--sun);border-radius:99px;padding:0 9px;
  .chip{padding:6px 10px}
  .fact h3{font-size:30px}
 }
-/* Chromebook-size screens (wide enough for one header row): title, mode tabs
+/* Chromebook-size screens (wide enough for one .game-top row): title, mode tabs
    and score share a single row so the map, legend, and fact panel all fit
    in one screen with no scrolling. */
+@media (min-width:901px) and (max-height:900px){
+ .site-header .wrap{min-height:56px;padding-block:4px}
+ .site-header .brand{font-size:22px;padding-block:4px}
+ .site-nav a,.site-search input,.site-search button{min-height:40px}
+}
 @media (min-width:1180px) and (max-height:900px){
- header{display:grid;grid-template-columns:auto 1fr auto;align-items:end;column-gap:24px;padding:6px max(18px,calc((100% - 1300px)/2 + 18px)) 0}
- header .wrap{display:contents}
- header .wrap>div:first-child{grid-column:1}
- header nav.modes{grid-column:2;margin:0;justify-self:start}
- header .board{grid-column:3;margin-bottom:6px;gap:8px}
- header .home{font-size:15px;margin:0}
+ .game-top .home{font-size:17px;margin:0}
  h1{font-size:36px}
  .opts{padding-block:14px 8px}
  .opts select{min-height:40px}
@@ -201,13 +205,13 @@ a.libbtn b{background:#14213d;color:var(--sun);border-radius:99px;padding:0 9px;
  a.libbtn{min-height:40px;padding:5px 14px}
  main.wrap{padding-top:6px;padding-bottom:8px;gap:16px;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr)}
  svg#map{max-height:calc(100vh - 238px)}
- .legend{font-size:13px;padding:4px 6px 0;gap:2px 12px;line-height:1.3}
- .panel{top:6px;max-height:calc(100vh - 192px)}
+ .legend{font-size:16px;padding:4px 6px 0;gap:2px 12px;line-height:1.3}
+ .panel{top:6px;max-height:calc(100vh - 262px)}
  .fact h3{font-size:28px;margin-top:2px}
  .chips{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:8px 0}
- .chip{padding:5px 9px}.chip small{font-size:13px}.chip b{font-size:16px;line-height:1.25}
+ .chip{padding:5px 9px}.chip small{font-size:16px}.chip b{font-size:17px;line-height:1.25}
  .fact li{margin:4px 0;font-size:17px;line-height:1.35}
- .locked-note{font-size:14px;margin:0 0 4px;line-height:1.3}
+ .locked-note{font-size:16px;margin:0 0 4px;line-height:1.3}
  .fact strong{font-size:17px}
  .panel{padding:12px 16px}
  .fact ul{margin:4px 0}
@@ -228,8 +232,8 @@ a.libbtn b{background:#14213d;color:var(--sun);border-radius:99px;padding:0 9px;
 .opts .btn{justify-content:center}
 .opts select,.opts .meter{box-shadow:0 4px 0 var(--line)}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.confetti{display:none}}
-header{padding:26px 0 30px}
-.back{display:inline-block;margin-top:14px;color:#fff;font-weight:700;font-size:20px}
+.game-top{padding:26px 0 30px}
+.back{display:inline-block;padding-block:4px;margin-top:14px;color:#fff;font-weight:700;font-size:20px}
 .libtop{display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center;padding:26px 0 8px}
 .found{flex:1 1 320px}
 .found .big{margin:0}
@@ -246,11 +250,11 @@ header{padding:26px 0 30px}
 .pill{font-family:"Atkinson Hyperlegible",sans-serif;font-size:16px;font-weight:700;border-radius:99px;padding:2px 12px;color:#14213d}
 .r-Northeast{--rc:var(--ne)}.r-Midwest{--rc:var(--mw)}.r-South{--rc:var(--so)}.r-West{--rc:var(--we)}
 .cards{list-style:none;padding:0;margin:12px 0 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
-.fc{background:var(--card);border:3px solid var(--line);border-left:12px solid var(--rc);border-radius:18px;padding:14px 16px 12px;display:flex;flex-direction:column;gap:8px}
+.fc{background:var(--card);border:2px solid var(--ink);border-radius:14px;padding:14px 16px 12px;display:flex;flex-direction:column;gap:8px}
 .fc p{margin:0}
-.fc .tagline{font-size:15px;font-weight:700;color:var(--soft);text-transform:uppercase;letter-spacing:.06em}
-.fc.new .tagline{color:var(--band2)}
-.fc.lock{background:repeating-linear-gradient(135deg,var(--bg) 0 14px,var(--card) 14px 28px);border-left-color:var(--line);color:var(--soft);justify-content:center;min-height:120px;font-size:18px}
+.fc .tagline{font-size:16px;font-weight:700;color:var(--soft)}
+.fc.new .tagline{color:var(--coral-text)}
+.fc.lock{background:repeating-linear-gradient(135deg,var(--bg) 0 14px,var(--card) 14px 28px);border-color:var(--rule,#D9D2BF);color:var(--soft);justify-content:center;min-height:120px;font-size:18px}
 .fc.lock b{display:flex;gap:8px;align-items:center;color:var(--ink)}
 .lockico{display:inline-block;width:14px;height:12px;border-radius:3px;background:currentColor;position:relative;margin-top:6px;flex:none}
 .lockico::before{content:"";position:absolute;left:2px;top:-7px;width:6px;height:7px;border:2px solid currentColor;border-bottom:0;border-radius:6px 6px 0 0}
@@ -260,21 +264,30 @@ header{padding:26px 0 30px}
 a.btn{display:inline-block;text-decoration:none}
 .privacy{color:var(--soft);font-size:17px;max-width:70ch;border-top:3px solid var(--line);margin-top:40px;padding:18px 0 50px}
 .privacy .btn.ghost{min-height:44px;font-size:17px;margin-top:6px}
-.home{display:inline-block;color:#fff;font-weight:700;font-size:19px;margin-bottom:8px;text-decoration:underline;text-underline-offset:3px}@media (min-width:901px) and (max-height:900px){.home{font-size:17px;margin-bottom:2px}}
+.home{display:inline-block;padding-block:3px;color:#fff;font-weight:700;font-size:19px;margin-bottom:8px;text-decoration:underline;text-underline-offset:3px}@media (min-width:901px) and (max-height:900px){.home{font-size:17px;margin-bottom:2px}}
+body>main{flex:1 0 auto}
+body>.wrap,body>main{width:100%}
 </style>
 </head>
 <body>
-<header>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+ <div class="wrap">
+  <a class="brand disp" href="/"><span class="mk">Mr. Maling's Website</span></a>
+  <nav class="site-nav" aria-label="Main"><a href="/#games" aria-current="page">Games</a><a href="/#reference">Reference</a></nav>
+  <form class="site-search" role="search" action="/search/" method="get"><label class="visually-hidden" for="q">Search posters and topics</label><input id="q" name="q" type="search" placeholder="Search posters and topics" autocomplete="off"><button type="submit">Search</button></form>
+ </div>
+</div>
+<div class="game-top">
   <div class="wrap">
     <div>
-      <a class="home" href="/">&larr; Mr. Maling's Website</a>
       <h1>My Fact <span>Library</span></h1>
       <p class="tag">Every fact you unlock in the Fifty States Challenge is saved here.</p>
       <a class="back" href="index.html">&larr; Back to the game</a>
     </div>
   </div>
 </header>
-<main class="wrap" style="display:block">
+<main class="wrap" id="main" tabindex="-1" style="display:block">
   <div class="libtop">
     <div class="found">
       <span class="big" id="foundN"></span>
@@ -296,11 +309,11 @@ a.btn{display:inline-block;text-decoration:none}
     <button class="btn ghost" id="reset" type="button">Start my library over</button>
   </div>
 </main>
-<script src="data.js"></script>
+<script src="data.js?v=20261216-9"></script>
 <script>
 {
 const $=id=>document.getElementById(id);
-const fn=(k,st)=>{const key=k==="b"?"b:"+st.name:k;const n=NUM[key];return `<sup><a href="sources.html#src-${n}" title="Source ${n}">${n}</a></sup>`};
+const fn=(k,st)=>{const key=k==="b"?"b:"+st.name:k;const n=NUM[key];return `<sup><a href="sources.html#src-${n}" aria-label="Source ${n}">${n}</a></sup>`};
 const L=libLoad();
 const lockable=FACTS.filter(f=>!f.free).length,free=FACTS.length-lockable;
 $("foundN").textContent=`${L.got.length} of ${lockable} facts unlocked`;

@@ -1,9 +1,11 @@
 # mrmaling.com
 
-Mr. Maling's class website — links and resources for students. Static
-HTML/CSS/JS, no build step. The look matches the Fifty States Challenge game:
-a blue header band, cream page, coral and sunshine-yellow accents, large
-Atkinson Hyperlegible text and Lilita One headings (both from Google Fonts).
+Mr. Maling's class website: a games area and a library of grammar reference
+posters for students in grades 6-8 (and for them to come back to later).
+Static HTML/CSS/JS, no build step. The look is a class binder: warm paper,
+navy ink, five highlighter colors (one per reference category) on staggered
+divider tabs. Fonts (Atkinson Hyperlegible, Bricolage Grotesque) are
+self-hosted.
 
 ## Local development
 
@@ -22,20 +24,21 @@ copy `public/assets/js/supabase-config.example.js` to
 
 ## Structure
 
-- `public/` — everything actually served to visitors, deployed as-is by
-  Wrangler (`wrangler.jsonc` points at this directory).
-  - `index.html` — the site's entry point.
-  - `assets/css/fonts.css` — loads the two fonts from Google Fonts.
-  - `assets/css/shared.css` — colour tokens and shared UI primitives
-    (buttons, badges, tables, forms, tabs).
-  - `assets/css/site.css` — the header band, page scaffold and cards used
-    on every page.
-  - `assets/css/resources.css` — resource-library page parts (resource
-    cards, "Did you know?" fact notes).
-  - `resources/live-tree-or-die/` — Live Tree or Die debate resources.
-  - `resources/fifty-states/` — the Fifty States Challenge map game
-    (`index.html`), its sources page, and shared state data (`data.js`).
-  - `_headers` — Cloudflare cache-control rules.
+- `public/` - everything actually served, deployed as-is by Wrangler.
+  - `index.html` - home: Games panel, five category binder cards.
+  - `reference/<category>/index.html` - one page per category (Sentences,
+    Punctuation, Parts of Speech, Usage & Capitals, Writing) with a slot per
+    topic. Replace a slot's "Poster coming soon" block when a poster exists.
+  - `search/index.html` + `assets/js/site-index.js` - site search. Add a line
+    to `site-index.js` for every new poster or page so search finds it.
+  - `resources/fifty-states/` - the Fifty States Challenge game, its fact
+    library, and its sources page (shared data in `data.js`).
+  - `resources/live-tree-or-die/` - the Live Tree or Die assignment resources.
+  - `assets/css/tokens.css` - colors, type, shape, motion. Change the look here.
+  - `assets/css/site.css` - header, buttons, binder cards, shelf pages, print.
+  - `assets/css/resources.css` - the Live Tree page only.
+  - `assets/css/fonts.css` and `assets/fonts/` - self-hosted fonts.
+- `_headers` — Cloudflare cache-control rules.
 - `wrangler.jsonc` — tells Cloudflare's Workers/Wrangler deploy which
   directory (`public/`) to serve as static assets.
 - `scripts/build-supabase-config.js` — generates the browser Supabase config

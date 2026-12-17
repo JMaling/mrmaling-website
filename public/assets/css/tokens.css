@@ -1,0 +1,69 @@
+/* Design tokens for mrmaling.com: the single source for color, type, shape
+   and motion. Every page loads this first.
+
+   Look: a class handout kept in a binder. Warm paper, ballpoint-navy ink,
+   hard ink outlines with an offset "shelf" shadow, and five highlighter
+   colors, one per reference category. Page chrome stays neutral so those
+   five colors are the only hues that mean something. */
+:root {
+  color-scheme: light;
+
+  /* Paper and ink */
+  --paper: #EAF3FF;        /* page */
+  --sheet: #FFFFFF;        /* cards, inputs */
+  --ink: #1B2440;          /* text and all outlines (15:1 on paper) */
+  --ink-soft: #3B4566;     /* secondary text (8:1 on paper) */
+  --rule: #C3D3EC;         /* dashed dividers, decorative only */
+  --wash: #D5E6FF;        /* hover wash on paper */
+  --ink-shelf: #AEB6CC;    /* shelf shadow under ink panels */
+
+  /* Category colors, pinned by the teacher.
+     --m-* is the marker fill (ink text on it is 6.9:1 or better).
+     --d-* is the deep sibling for lines and text on paper (>=4.5:1). */
+  --m-blue: #7DB6FF;   --d-blue: #1D5FC4;
+  --m-red: #FF8F88;    --d-red: #C4281F;
+  --m-green: #86D673;  --d-green: #1B7A36;
+  --m-purple: #C09CFF; --d-purple: #6B3FC0;
+  --m-orange: #FFB04D; --d-orange: #A85200;
+  --m-yellow: #FFE45C; /* the site title's highlighter */
+
+  /* Wood and shelf materials */
+  --wood: #B5835A;         /* plank face */
+  --wood-dark: #8F6139;    /* frame, plank edge */
+  --back: #E8DCC4;         /* inside back of the bookcase */
+  --plate: #FFF6DC;        /* cream label plate, gold bands */
+  --gold: #F2CF6B;
+
+  /* Textures: tiny inline SVG noise, tiled. No image files to download. */
+  --shapes: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%221440%22 height=%221300%22 viewBox=%220 0 1440 1300%22%3E%3Cpath fill=%22%237DB6FF%22 fill-opacity=%220.38%22 d=%22M318 69Q401 223 302 358Q204 494 93 515Q-18 537 -116 469Q-213 402 -244 230Q-275 58 -168 23Q-62 -13 87 -49Q235 -84 318 69Z%22/%3E%3Cpath fill=%22%23FFE45C%22 fill-opacity=%220.55%22 d=%22M1550 94Q1592 219 1565 358Q1537 498 1428 481Q1318 464 1282 387Q1246 310 1235 211Q1225 113 1271 53Q1318 -7 1413 -19Q1508 -31 1550 94Z%22/%3E%3Cpath fill=%22%23FF8F88%22 fill-opacity=%220.34%22 d=%22M1679 506Q1787 627 1708 787Q1629 946 1493 984Q1357 1023 1276 903Q1196 783 1166 564Q1136 345 1274 292Q1412 239 1491 312Q1570 385 1679 506Z%22/%3E%3Cpath fill=%22%2386D673%22 fill-opacity=%220.38%22 d=%22M223 631Q224 698 187 819Q151 939 37 946Q-78 953 -186 872Q-295 790 -248 733Q-202 675 -93 565Q15 455 118 510Q221 564 223 631Z%22/%3E%3Cpath fill=%22%23C09CFF%22 fill-opacity=%220.36%22 d=%22M287 992Q354 1033 264 1155Q173 1277 104 1297Q35 1317 -130 1234Q-295 1152 -252 1093Q-209 1035 -131 977Q-53 918 84 934Q220 950 287 992Z%22/%3E%3Cpath fill=%22%23FFB04D%22 fill-opacity=%220.4%22 d=%22M1641 881Q1690 1049 1668 1167Q1646 1285 1506 1335Q1366 1385 1251 1304Q1135 1223 1124 1089Q1114 956 1249 811Q1384 666 1488 690Q1592 714 1641 881Z%22/%3E%3Cpath fill=%22%237DB6FF%22 fill-opacity=%220.26%22 d=%22M915 1196Q985 1244 921 1308Q857 1373 774 1392Q690 1412 585 1364Q480 1317 475 1259Q469 1201 547 1187Q625 1174 735 1162Q845 1149 915 1196Z%22/%3E%3C/svg%3E");
+  --tex-paper: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.75' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .36 0 0 0 0 .26 0 0 0 0 .13 .45 0 0 0 -.12'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  --tex-wood: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='120'%3E%3Cfilter id='w'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.012 .42' numOctaves='3' seed='4' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .25 0 0 0 0 .13 0 0 0 0 .05 .9 0 0 0 -.28'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23w)'/%3E%3C/svg%3E");
+  --tex-back: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='b'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.55' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .4 0 0 0 0 .28 0 0 0 0 .14 .5 0 0 0 -.15'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23b)'/%3E%3C/svg%3E");
+
+  /* Type */
+  --font-display: "Bricolage Grotesque", "Atkinson Hyperlegible", system-ui, sans-serif;
+  --font-body: "Atkinson Hyperlegible", Verdana, system-ui, sans-serif;
+  --text: 18px;            /* body floor is 16px; this is the default */
+  --text-small: 16px;
+
+  /* Shape and depth */
+  --bw: 2px;
+  --radius: 12px;
+  --shelf: 5px 5px 0 var(--ink);
+  --shelf-lift: 8px 9px 0 var(--ink);
+
+  /* Motion: one exponential ease-out; everything is transform/opacity */
+  --ease: cubic-bezier(.16, 1, .3, 1);
+  --t: 280ms;
+
+  /* Layout */
+  --gutter: clamp(18px, 3.4vw, 48px);
+  --max: 1360px;
+}
+
+/* Category hooks: a page or card sets one class and gets both colors. */
+.c-blue   { --c: var(--m-blue);   --cd: var(--d-blue); }
+.c-red    { --c: var(--m-red);    --cd: var(--d-red); }
+.c-green  { --c: var(--m-green);  --cd: var(--d-green); }
+.c-purple { --c: var(--m-purple); --cd: var(--d-purple); }
+.c-orange { --c: var(--m-orange); --cd: var(--d-orange); }
