@@ -1,0 +1,996 @@
+[
+ {
+  "code": "af",
+  "cat": "geography",
+  "text": "Afghanistan has no coastline at all. It is landlocked, so its neighbors include Iran, Pakistan, and three countries to the north.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Afghanistan",
+    "u": "https://www.cia.gov/the-world-factbook/countries/afghanistan/"
+   },
+   {
+    "n": "Wikipedia: Afghanistan",
+    "u": "https://en.wikipedia.org/wiki/Afghanistan"
+   }
+  ]
+ },
+ {
+  "code": "af",
+  "cat": "nature",
+  "text": "Afghanistan is famous for lapis lazuli, a deep blue stone. People have dug it from mines there for thousands of years and used it in jewelry and art.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Afghanistan",
+    "u": "https://www.cia.gov/the-world-factbook/countries/afghanistan/"
+   },
+   {
+    "n": "Wikipedia: Lapis lazuli",
+    "u": "https://en.wikipedia.org/wiki/Lapis_lazuli"
+   },
+   {
+    "n": "Wikipedia: Afghanistan",
+    "u": "https://en.wikipedia.org/wiki/Afghanistan"
+   }
+  ]
+ },
+ {
+  "code": "az",
+  "cat": "nature",
+  "text": "At Yanar Dag in Azerbaijan, a hillside has been burning for decades. Natural gas leaks out of the ground and keeps the flames going.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Azerbaijan",
+    "u": "https://www.cia.gov/the-world-factbook/countries/azerbaijan/"
+   },
+   {
+    "n": "Wikipedia: Yanar Dag",
+    "u": "https://en.wikipedia.org/wiki/Yanar_Dag"
+   },
+   {
+    "n": "Wikipedia: Azerbaijan",
+    "u": "https://en.wikipedia.org/wiki/Azerbaijan"
+   }
+  ]
+ },
+ {
+  "code": "az",
+  "cat": "geography",
+  "text": "Azerbaijan has hundreds of mud volcanoes. Instead of lava, they bubble up mud and gas.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Azerbaijan",
+    "u": "https://www.cia.gov/the-world-factbook/countries/azerbaijan/"
+   },
+   {
+    "n": "Wikipedia: Mud volcano",
+    "u": "https://en.wikipedia.org/wiki/Mud_volcano"
+   },
+   {
+    "n": "Wikipedia: Azerbaijan",
+    "u": "https://en.wikipedia.org/wiki/Azerbaijan"
+   }
+  ]
+ },
+ {
+  "code": "cn",
+  "cat": "geography",
+  "text": "The Yangtze is China's longest river. At about 3,900 miles long, it is also the third-longest river in the world.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: China",
+    "u": "https://www.cia.gov/the-world-factbook/countries/china/"
+   },
+   {
+    "n": "Wikipedia: Yangtze",
+    "u": "https://en.wikipedia.org/wiki/Yangtze"
+   }
+  ]
+ },
+ {
+  "code": "cn",
+  "cat": "history",
+  "text": "The Qin dynasty began in 221 B.C. and was the first to unite China into one empire.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: China",
+    "u": "https://www.cia.gov/the-world-factbook/countries/china/"
+   },
+   {
+    "n": "Wikipedia: Qin dynasty",
+    "u": "https://en.wikipedia.org/wiki/Qin_dynasty"
+   },
+   {
+    "n": "Wikipedia: History of China",
+    "u": "https://en.wikipedia.org/wiki/History_of_China"
+   }
+  ]
+ },
+ {
+  "code": "cn",
+  "cat": "history",
+  "text": "Ancient China gave the world paper, printing, gunpowder, and the compass. People call these the Four Great Inventions.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: China",
+    "u": "https://www.cia.gov/the-world-factbook/countries/china/"
+   },
+   {
+    "n": "Wikipedia: Four Great Inventions",
+    "u": "https://en.wikipedia.org/wiki/Four_Great_Inventions"
+   }
+  ]
+ },
+ {
+  "code": "cn",
+  "cat": "nature",
+  "text": "Wild giant pandas live in the mountains of central China, where they eat mostly bamboo.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: China",
+    "u": "https://www.cia.gov/the-world-factbook/countries/china/"
+   },
+   {
+    "n": "Wikipedia: Giant panda",
+    "u": "https://en.wikipedia.org/wiki/Giant_panda"
+   },
+   {
+    "n": "Wikipedia: China",
+    "u": "https://en.wikipedia.org/wiki/China"
+   }
+  ]
+ },
+ {
+  "code": "il",
+  "cat": "government",
+  "text": "Israel's parliament is called the Knesset. It has 120 members who are chosen in national elections.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Israel",
+    "u": "https://www.cia.gov/the-world-factbook/countries/israel/"
+   },
+   {
+    "n": "Wikipedia: Knesset",
+    "u": "https://en.wikipedia.org/wiki/Knesset"
+   }
+  ]
+ },
+ {
+  "code": "il",
+  "cat": "nature",
+  "text": "A coral reef grows along the coast near the Israeli city of Eilat on the Red Sea. Turtles and many kinds of fish live there.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Israel",
+    "u": "https://www.cia.gov/the-world-factbook/countries/israel/"
+   },
+   {
+    "n": "Wikipedia: Eilat",
+    "u": "https://en.wikipedia.org/wiki/Eilat"
+   },
+   {
+    "n": "Wikipedia: Gulf of Aqaba",
+    "u": "https://en.wikipedia.org/wiki/Gulf_of_Aqaba"
+   }
+  ]
+ },
+ {
+  "code": "in",
+  "cat": "history",
+  "text": "About 5,000 years ago, a civilization grew up along the Indus River. Its cities, such as Harappa and Mohenjo-daro, had brick buildings and drainage systems.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: India",
+    "u": "https://www.cia.gov/the-world-factbook/countries/india/"
+   },
+   {
+    "n": "Wikipedia: Indus Valley Civilisation",
+    "u": "https://en.wikipedia.org/wiki/Indus_Valley_Civilisation"
+   }
+  ]
+ },
+ {
+  "code": "in",
+  "cat": "culture",
+  "text": "Buddhism, Sikhism, and Jainism all began in India.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: India",
+    "u": "https://www.cia.gov/the-world-factbook/countries/india/"
+   },
+   {
+    "n": "Wikipedia: Buddhism",
+    "u": "https://en.wikipedia.org/wiki/Buddhism"
+   },
+   {
+    "n": "Wikipedia: Sikhism",
+    "u": "https://en.wikipedia.org/wiki/Sikhism"
+   },
+   {
+    "n": "Wikipedia: Jainism",
+    "u": "https://en.wikipedia.org/wiki/Jainism"
+   }
+  ]
+ },
+ {
+  "code": "in",
+  "cat": "nature",
+  "text": "The Sundarbans, on the coast of the Bay of Bengal, is a huge mangrove forest. Tigers live there and swim in its waterways.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: India",
+    "u": "https://www.cia.gov/the-world-factbook/countries/india/"
+   },
+   {
+    "n": "Wikipedia: Sundarbans",
+    "u": "https://en.wikipedia.org/wiki/Sundarbans"
+   }
+  ]
+ },
+ {
+  "code": "iq",
+  "cat": "history",
+  "text": "Iraq's name probably comes from Uruk, a city built by the ancient Sumerians. Uruk is also where an early form of writing called cuneiform was developed.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Iraq",
+    "u": "https://www.cia.gov/the-world-factbook/countries/iraq/"
+   },
+   {
+    "n": "Wikipedia: Uruk",
+    "u": "https://en.wikipedia.org/wiki/Uruk"
+   }
+  ]
+ },
+ {
+  "code": "iq",
+  "cat": "history",
+  "text": "About 3,700 years ago, the Babylonian king Hammurabi had a list of laws carved into stone in what is now Iraq. It is one of the oldest known sets of written laws.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Iraq",
+    "u": "https://www.cia.gov/the-world-factbook/countries/iraq/"
+   },
+   {
+    "n": "Wikipedia: Code of Hammurabi",
+    "u": "https://en.wikipedia.org/wiki/Code_of_Hammurabi"
+   },
+   {
+    "n": "Wikipedia: Hammurabi",
+    "u": "https://en.wikipedia.org/wiki/Hammurabi"
+   }
+  ]
+ },
+ {
+  "code": "ir",
+  "cat": "history",
+  "text": "Iran was known as Persia until 1935. Many people still call its language Persian.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Iran",
+    "u": "https://www.cia.gov/the-world-factbook/countries/iran/"
+   },
+   {
+    "n": "Wikipedia: Iran",
+    "u": "https://en.wikipedia.org/wiki/Iran"
+   },
+   {
+    "n": "Wikipedia: Name of Iran",
+    "u": "https://en.wikipedia.org/wiki/Name_of_Iran"
+   }
+  ]
+ },
+ {
+  "code": "ir",
+  "cat": "geography",
+  "text": "Iran has coasts on two different bodies of water, the Persian Gulf in the south and the Caspian Sea in the north.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Iran",
+    "u": "https://www.cia.gov/the-world-factbook/countries/iran/"
+   },
+   {
+    "n": "Wikipedia: Geography of Iran",
+    "u": "https://en.wikipedia.org/wiki/Geography_of_Iran"
+   }
+  ]
+ },
+ {
+  "code": "jp",
+  "cat": "science",
+  "text": "Japan has about 1,500 earthquakes and tremors every year. Most are too small to cause damage, but a few are strong.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Japan",
+    "u": "https://www.cia.gov/the-world-factbook/countries/japan/"
+   },
+   {
+    "n": "Wikipedia: Japan",
+    "u": "https://en.wikipedia.org/wiki/Japan"
+   },
+   {
+    "n": "Wikipedia: Geology of Japan",
+    "u": "https://en.wikipedia.org/wiki/Geology_of_Japan"
+   }
+  ]
+ },
+ {
+  "code": "jp",
+  "cat": "government",
+  "text": "Japan's emperor is a symbol of the nation and does not run the government. Elected leaders make the decisions.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Japan",
+    "u": "https://www.cia.gov/the-world-factbook/countries/japan/"
+   },
+   {
+    "n": "Wikipedia: Emperor of Japan",
+    "u": "https://en.wikipedia.org/wiki/Emperor_of_Japan"
+   }
+  ]
+ },
+ {
+  "code": "jp",
+  "cat": "geography",
+  "text": "The Japanese Alps run down the middle of Honshu, Japan's biggest island.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Japan",
+    "u": "https://www.cia.gov/the-world-factbook/countries/japan/"
+   },
+   {
+    "n": "Wikipedia: Japanese Alps",
+    "u": "https://en.wikipedia.org/wiki/Japanese_Alps"
+   },
+   {
+    "n": "Wikipedia: Honshu",
+    "u": "https://en.wikipedia.org/wiki/Honshu"
+   }
+  ]
+ },
+ {
+  "code": "kp",
+  "cat": "geography",
+  "text": "A buffer strip called the Demilitarized Zone, or DMZ, separates North Korea from South Korea. It is about 155 miles long and about 2.5 miles wide.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: North Korea",
+    "u": "https://www.cia.gov/the-world-factbook/countries/north-korea/"
+   },
+   {
+    "n": "Wikipedia: Korean Demilitarized Zone",
+    "u": "https://en.wikipedia.org/wiki/Korean_Demilitarized_Zone"
+   },
+   {
+    "n": "Wikipedia: Korean Armistice Agreement",
+    "u": "https://en.wikipedia.org/wiki/Korean_Armistice_Agreement"
+   }
+  ]
+ },
+ {
+  "code": "kp",
+  "cat": "geography",
+  "text": "The Yalu River begins on Paektu-san and forms much of the border between North Korea and China.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: North Korea",
+    "u": "https://www.cia.gov/the-world-factbook/countries/north-korea/"
+   },
+   {
+    "n": "Wikipedia: Yalu River",
+    "u": "https://en.wikipedia.org/wiki/Yalu_River"
+   },
+   {
+    "n": "Wikipedia: Paektu Mountain",
+    "u": "https://en.wikipedia.org/wiki/Paektu_Mountain"
+   }
+  ]
+ },
+ {
+  "code": "kr",
+  "cat": "geography",
+  "text": "The Han River flows through Seoul, the capital of South Korea.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: South Korea",
+    "u": "https://www.cia.gov/the-world-factbook/countries/south-korea/"
+   },
+   {
+    "n": "Wikipedia: Han River (Korea)",
+    "u": "https://en.wikipedia.org/wiki/Han_River_%28Korea%29"
+   }
+  ]
+ },
+ {
+  "code": "kr",
+  "cat": "nature",
+  "text": "Jeju Island, off the southern coast of South Korea, was formed by volcanoes.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: South Korea",
+    "u": "https://www.cia.gov/the-world-factbook/countries/south-korea/"
+   },
+   {
+    "n": "Wikipedia: Jeju Island",
+    "u": "https://en.wikipedia.org/wiki/Jeju_Island"
+   },
+   {
+    "n": "Wikipedia: Hallasan",
+    "u": "https://en.wikipedia.org/wiki/Hallasan"
+   }
+  ]
+ },
+ {
+  "code": "la",
+  "cat": "nature",
+  "text": "Laos has a rainy season from May to November and a dry season from December to April.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Laos",
+    "u": "https://www.cia.gov/the-world-factbook/countries/laos/"
+   },
+   {
+    "n": "Wikipedia: Laos",
+    "u": "https://en.wikipedia.org/wiki/Laos"
+   }
+  ]
+ },
+ {
+  "code": "la",
+  "cat": "geography",
+  "text": "The Bolaven Plateau in southern Laos has rich soil and a cool climate. Coffee is a major crop there.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Laos",
+    "u": "https://www.cia.gov/the-world-factbook/countries/laos/"
+   },
+   {
+    "n": "Wikipedia: Bolaven Plateau",
+    "u": "https://en.wikipedia.org/wiki/Bolaven_Plateau"
+   },
+   {
+    "n": "Wikipedia: Laos",
+    "u": "https://en.wikipedia.org/wiki/Laos"
+   }
+  ]
+ },
+ {
+  "code": "mn",
+  "cat": "culture",
+  "text": "Naadam is Mongolia's biggest summer festival. The main events are wrestling, archery, and horse racing.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Mongolia",
+    "u": "https://www.cia.gov/the-world-factbook/countries/mongolia/"
+   },
+   {
+    "n": "Wikipedia: Naadam",
+    "u": "https://en.wikipedia.org/wiki/Naadam"
+   },
+   {
+    "n": "Wikipedia: Mongolia",
+    "u": "https://en.wikipedia.org/wiki/Mongolia"
+   }
+  ]
+ },
+ {
+  "code": "mn",
+  "cat": "culture",
+  "text": "Many Mongolian families live in gers, round tents that can be taken down and moved. People who move with their herds have used them for centuries.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Mongolia",
+    "u": "https://www.cia.gov/the-world-factbook/countries/mongolia/"
+   },
+   {
+    "n": "Wikipedia: Ger",
+    "u": "https://en.wikipedia.org/wiki/Ger"
+   },
+   {
+    "n": "Wikipedia: Yurt",
+    "u": "https://en.wikipedia.org/wiki/Yurt"
+   }
+  ]
+ },
+ {
+  "code": "mn",
+  "cat": "science",
+  "text": "The first dinosaur eggs ever identified were found in the Gobi Desert in the 1920s.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Mongolia",
+    "u": "https://www.cia.gov/the-world-factbook/countries/mongolia/"
+   },
+   {
+    "n": "Wikipedia: Gobi Desert",
+    "u": "https://en.wikipedia.org/wiki/Gobi_Desert"
+   },
+   {
+    "n": "Wikipedia: Roy Chapman Andrews",
+    "u": "https://en.wikipedia.org/wiki/Roy_Chapman_Andrews"
+   }
+  ]
+ },
+ {
+  "code": "my",
+  "cat": "geography",
+  "text": "Malaysia is split into two parts, Peninsular Malaysia and East Malaysia on the island of Borneo. The South China Sea lies between them.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Malaysia",
+    "u": "https://www.cia.gov/the-world-factbook/countries/malaysia/"
+   },
+   {
+    "n": "Wikipedia: Malaysia",
+    "u": "https://en.wikipedia.org/wiki/Malaysia"
+   }
+  ]
+ },
+ {
+  "code": "my",
+  "cat": "government",
+  "text": "Malaysia has 13 states and 3 federal territories. Kuala Lumpur, the capital, is one of the federal territories.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Malaysia",
+    "u": "https://www.cia.gov/the-world-factbook/countries/malaysia/"
+   },
+   {
+    "n": "Wikipedia: States and federal territories of Malaysia",
+    "u": "https://en.wikipedia.org/wiki/States_and_federal_territories_of_Malaysia"
+   }
+  ]
+ },
+ {
+  "code": "np",
+  "cat": "history",
+  "text": "In 2008, Nepal ended its monarchy and became a republic. Its first president was chosen soon after.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Nepal",
+    "u": "https://www.cia.gov/the-world-factbook/countries/nepal/"
+   },
+   {
+    "n": "Wikipedia: Nepal",
+    "u": "https://en.wikipedia.org/wiki/Nepal"
+   }
+  ]
+ },
+ {
+  "code": "np",
+  "cat": "science",
+  "text": "The Himalayas formed over millions of years as the landmass that is now India crashed into the rest of Asia and pushed the land upward.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Nepal",
+    "u": "https://www.cia.gov/the-world-factbook/countries/nepal/"
+   },
+   {
+    "n": "Wikipedia: Himalayas",
+    "u": "https://en.wikipedia.org/wiki/Himalayas"
+   },
+   {
+    "n": "Wikipedia: Geology of the Himalayas",
+    "u": "https://en.wikipedia.org/wiki/Geology_of_the_Himalayas"
+   }
+  ]
+ },
+ {
+  "code": "ph",
+  "cat": "science",
+  "text": "The Philippines lies along the Ring of Fire, so it has many volcanoes and earthquakes.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Philippines",
+    "u": "https://www.cia.gov/the-world-factbook/countries/philippines/"
+   },
+   {
+    "n": "Wikipedia: Philippines",
+    "u": "https://en.wikipedia.org/wiki/Philippines"
+   }
+  ]
+ },
+ {
+  "code": "ph",
+  "cat": "government",
+  "text": "Filipinos vote for their president, who serves a single six-year term and cannot run again.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Philippines",
+    "u": "https://www.cia.gov/the-world-factbook/countries/philippines/"
+   },
+   {
+    "n": "Wikipedia: President of the Philippines",
+    "u": "https://en.wikipedia.org/wiki/President_of_the_Philippines"
+   }
+  ]
+ },
+ {
+  "code": "ph",
+  "cat": "nature",
+  "text": "The tamaraw is a small wild buffalo found only on the island of Mindoro in the Philippines.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Philippines",
+    "u": "https://www.cia.gov/the-world-factbook/countries/philippines/"
+   },
+   {
+    "n": "Wikipedia: Tamaraw",
+    "u": "https://en.wikipedia.org/wiki/Tamaraw"
+   },
+   {
+    "n": "Wikipedia: Mindoro",
+    "u": "https://en.wikipedia.org/wiki/Mindoro"
+   }
+  ]
+ },
+ {
+  "code": "ph",
+  "cat": "nature",
+  "text": "The Philippine eagle, the national bird, is one of the largest eagles in the world. It hunts monkeys and other animals in the rainforest.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Philippines",
+    "u": "https://www.cia.gov/the-world-factbook/countries/philippines/"
+   },
+   {
+    "n": "Wikipedia: Philippine eagle",
+    "u": "https://en.wikipedia.org/wiki/Philippine_eagle"
+   },
+   {
+    "n": "Wikipedia: National symbols of the Philippines",
+    "u": "https://en.wikipedia.org/wiki/National_symbols_of_the_Philippines"
+   }
+  ]
+ },
+ {
+  "code": "sg",
+  "cat": "culture",
+  "text": "About three out of four people in Singapore are of Chinese descent. Malay and Indian people make up most of the rest.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Singapore",
+    "u": "https://www.cia.gov/the-world-factbook/countries/singapore/"
+   },
+   {
+    "n": "Wikipedia: Demographics of Singapore",
+    "u": "https://en.wikipedia.org/wiki/Demographics_of_Singapore"
+   }
+  ]
+ },
+ {
+  "code": "sg",
+  "cat": "government",
+  "text": "In 2017, Halimah Yacob became the first woman to serve as Singapore's president.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Singapore",
+    "u": "https://www.cia.gov/the-world-factbook/countries/singapore/"
+   },
+   {
+    "n": "Wikipedia: Halimah Yacob",
+    "u": "https://en.wikipedia.org/wiki/Halimah_Yacob"
+   }
+  ]
+ },
+ {
+  "code": "sy",
+  "cat": "geography",
+  "text": "Lake Assad is Syria's largest lake. It formed behind the Tabqa Dam, which was built across the Euphrates River.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Syria",
+    "u": "https://www.cia.gov/the-world-factbook/countries/syria/"
+   },
+   {
+    "n": "Wikipedia: Lake Assad",
+    "u": "https://en.wikipedia.org/wiki/Lake_Assad"
+   },
+   {
+    "n": "Wikipedia: Tabqa Dam",
+    "u": "https://en.wikipedia.org/wiki/Tabqa_Dam"
+   }
+  ]
+ },
+ {
+  "code": "sy",
+  "cat": "geography",
+  "text": "Much of Syria is desert or dry plateau, with a narrow coastal plain along the Mediterranean Sea.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Syria",
+    "u": "https://www.cia.gov/the-world-factbook/countries/syria/"
+   },
+   {
+    "n": "Wikipedia: Syrian Desert",
+    "u": "https://en.wikipedia.org/wiki/Syrian_Desert"
+   }
+  ]
+ },
+ {
+  "code": "sy",
+  "cat": "culture",
+  "text": "Jasmine is a beloved flower in Syria, and Damascus is sometimes called the City of Jasmine.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Syria",
+    "u": "https://www.cia.gov/the-world-factbook/countries/syria/"
+   },
+   {
+    "n": "Wikipedia: Damascus",
+    "u": "https://en.wikipedia.org/wiki/Damascus"
+   }
+  ]
+ },
+ {
+  "code": "th",
+  "cat": "history",
+  "text": "Thailand was called Siam until 1939.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Thailand",
+    "u": "https://www.cia.gov/the-world-factbook/countries/thailand/"
+   },
+   {
+    "n": "Wikipedia: Thailand",
+    "u": "https://en.wikipedia.org/wiki/Thailand"
+   }
+  ]
+ },
+ {
+  "code": "th",
+  "cat": "culture",
+  "text": "Bangkok has so many canals that it was once nicknamed the Venice of the East. Floating markets still sell fruit and food from boats.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Thailand",
+    "u": "https://www.cia.gov/the-world-factbook/countries/thailand/"
+   },
+   {
+    "n": "Wikipedia: Bangkok",
+    "u": "https://en.wikipedia.org/wiki/Bangkok"
+   },
+   {
+    "n": "Wikipedia: Floating market",
+    "u": "https://en.wikipedia.org/wiki/Floating_market"
+   }
+  ]
+ },
+ {
+  "code": "vn",
+  "cat": "geography",
+  "text": "The Mekong River ends in southern Vietnam, where it splits into many channels and spreads out into a huge delta.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Vietnam",
+    "u": "https://www.cia.gov/the-world-factbook/countries/vietnam/"
+   },
+   {
+    "n": "Wikipedia: Mekong Delta",
+    "u": "https://en.wikipedia.org/wiki/Mekong_Delta"
+   },
+   {
+    "n": "Wikipedia: Mekong",
+    "u": "https://en.wikipedia.org/wiki/Mekong"
+   }
+  ]
+ },
+ {
+  "code": "vn",
+  "cat": "geography",
+  "text": "The Red River Delta in the north is one of Vietnam's main rice-growing regions. Hanoi, the capital, is also there.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Vietnam",
+    "u": "https://www.cia.gov/the-world-factbook/countries/vietnam/"
+   },
+   {
+    "n": "Wikipedia: Red River Delta",
+    "u": "https://en.wikipedia.org/wiki/Red_River_Delta"
+   }
+  ]
+ },
+ {
+  "code": "vn",
+  "cat": "history",
+  "text": "Ho Chi Minh City, the biggest city in Vietnam, used to be called Saigon.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Vietnam",
+    "u": "https://www.cia.gov/the-world-factbook/countries/vietnam/"
+   },
+   {
+    "n": "Wikipedia: Ho Chi Minh City",
+    "u": "https://en.wikipedia.org/wiki/Ho_Chi_Minh_City"
+   }
+  ]
+ },
+ {
+  "code": "ye",
+  "cat": "geography",
+  "text": "Part of the Rub' al Khali, also called the Empty Quarter, is in Yemen. It is one of the largest sand deserts in the world.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Yemen",
+    "u": "https://www.cia.gov/the-world-factbook/countries/yemen/"
+   },
+   {
+    "n": "Wikipedia: Rub' al Khali",
+    "u": "https://en.wikipedia.org/wiki/Rub%27_al_Khali"
+   },
+   {
+    "n": "Wikipedia: Arabian Desert",
+    "u": "https://en.wikipedia.org/wiki/Arabian_Desert"
+   }
+  ]
+ },
+ {
+  "code": "ye",
+  "cat": "culture",
+  "text": "The old walled city of Shibam in Yemen is known for tall mud-brick buildings that are hundreds of years old. It is a UNESCO World Heritage Site.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Yemen",
+    "u": "https://www.cia.gov/the-world-factbook/countries/yemen/"
+   },
+   {
+    "n": "Wikipedia: Shibam",
+    "u": "https://en.wikipedia.org/wiki/Shibam"
+   }
+  ]
+ },
+ {
+  "code": "ye",
+  "cat": "geography",
+  "text": "Yemen has dry riverbeds called wadis. They fill with water only after heavy rain.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Yemen",
+    "u": "https://www.cia.gov/the-world-factbook/countries/yemen/"
+   },
+   {
+    "n": "Wikipedia: Wadi",
+    "u": "https://en.wikipedia.org/wiki/Wadi"
+   },
+   {
+    "n": "Wikipedia: Geography of Yemen",
+    "u": "https://en.wikipedia.org/wiki/Geography_of_Yemen"
+   }
+  ]
+ },
+ {
+  "code": "au",
+  "cat": "geography",
+  "text": "Uluru, a giant sandstone rock in the middle of Australia, is about 1,140 feet tall. It is sacred to the Aboriginal people of the area.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Australia",
+    "u": "https://www.cia.gov/the-world-factbook/countries/australia/"
+   },
+   {
+    "n": "Wikipedia: Uluru",
+    "u": "https://en.wikipedia.org/wiki/Uluru"
+   }
+  ]
+ },
+ {
+  "code": "au",
+  "cat": "geography",
+  "text": "The Great Artesian Basin under eastern Australia is a giant underground store of water. It is one of the largest in the world.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Australia",
+    "u": "https://www.cia.gov/the-world-factbook/countries/australia/"
+   },
+   {
+    "n": "Wikipedia: Great Artesian Basin",
+    "u": "https://en.wikipedia.org/wiki/Great_Artesian_Basin"
+   }
+  ]
+ },
+ {
+  "code": "au",
+  "cat": "culture",
+  "text": "Australian rules football was invented in Australia, in the 1850s. It is played on a big oval field.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Australia",
+    "u": "https://www.cia.gov/the-world-factbook/countries/australia/"
+   },
+   {
+    "n": "Wikipedia: Australian rules football",
+    "u": "https://en.wikipedia.org/wiki/Australian_rules_football"
+   },
+   {
+    "n": "Wikipedia: Australia",
+    "u": "https://en.wikipedia.org/wiki/Australia"
+   }
+  ]
+ },
+ {
+  "code": "au",
+  "cat": "nature",
+  "text": "The platypus and the echidna are mammals that lay eggs, and they live in Australia. Few other mammals do this.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Australia",
+    "u": "https://www.cia.gov/the-world-factbook/countries/australia/"
+   },
+   {
+    "n": "Wikipedia: Monotreme",
+    "u": "https://en.wikipedia.org/wiki/Monotreme"
+   },
+   {
+    "n": "Wikipedia: Platypus",
+    "u": "https://en.wikipedia.org/wiki/Platypus"
+   }
+  ]
+ },
+ {
+  "code": "nz",
+  "cat": "geography",
+  "text": "The Cook Strait separates New Zealand's North Island from its South Island.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: New Zealand",
+    "u": "https://www.cia.gov/the-world-factbook/countries/new-zealand/"
+   },
+   {
+    "n": "Wikipedia: Cook Strait",
+    "u": "https://en.wikipedia.org/wiki/Cook_Strait"
+   },
+   {
+    "n": "Wikipedia: New Zealand",
+    "u": "https://en.wikipedia.org/wiki/New_Zealand"
+   }
+  ]
+ },
+ {
+  "code": "nz",
+  "cat": "history",
+  "text": "The Maori name for New Zealand is Aotearoa, which is often translated as Land of the Long White Cloud.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: New Zealand",
+    "u": "https://www.cia.gov/the-world-factbook/countries/new-zealand/"
+   },
+   {
+    "n": "Wikipedia: New Zealand",
+    "u": "https://en.wikipedia.org/wiki/New_Zealand"
+   }
+  ]
+ },
+ {
+  "code": "nz",
+  "cat": "nature",
+  "text": "The kiwi is a bird that cannot fly. It is a national symbol of New Zealand.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: New Zealand",
+    "u": "https://www.cia.gov/the-world-factbook/countries/new-zealand/"
+   },
+   {
+    "n": "Wikipedia: Kiwi",
+    "u": "https://en.wikipedia.org/wiki/Kiwi"
+   }
+  ]
+ },
+ {
+  "code": "nz",
+  "cat": "nature",
+  "text": "Before people arrived, bats were the only land mammals in New Zealand. Birds and insects filled the roles that mammals have in many other places.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: New Zealand",
+    "u": "https://www.cia.gov/the-world-factbook/countries/new-zealand/"
+   },
+   {
+    "n": "Wikipedia: Fauna of New Zealand",
+    "u": "https://en.wikipedia.org/wiki/Fauna_of_New_Zealand"
+   },
+   {
+    "n": "Wikipedia: New Zealand",
+    "u": "https://en.wikipedia.org/wiki/New_Zealand"
+   }
+  ]
+ }
+]

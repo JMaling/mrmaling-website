@@ -1,0 +1,903 @@
+[
+ {
+  "code": "ar",
+  "cat": "geography",
+  "text": "Cerro Aconcagua in Argentina is the tallest mountain in South America. At more than 22,800 feet, it is also the tallest mountain in the Western Hemisphere.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Argentina",
+    "u": "https://www.cia.gov/the-world-factbook/countries/argentina/"
+   },
+   {
+    "n": "Wikipedia: Aconcagua",
+    "u": "https://en.wikipedia.org/wiki/Aconcagua"
+   }
+  ]
+ },
+ {
+  "code": "ar",
+  "cat": "geography",
+  "text": "Iguazú Falls, on the border of Argentina and Brazil, is the largest waterfall system in the world.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Argentina",
+    "u": "https://www.cia.gov/the-world-factbook/countries/argentina/"
+   },
+   {
+    "n": "Wikipedia: Iguazu Falls",
+    "u": "https://en.wikipedia.org/wiki/Iguazu_Falls"
+   }
+  ]
+ },
+ {
+  "code": "ar",
+  "cat": "geography",
+  "text": "Argentina is the second-largest country in South America. Only Brazil is bigger.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Argentina",
+    "u": "https://www.cia.gov/the-world-factbook/countries/argentina/"
+   },
+   {
+    "n": "Wikipedia: Argentina",
+    "u": "https://en.wikipedia.org/wiki/Argentina"
+   }
+  ]
+ },
+ {
+  "code": "ar",
+  "cat": "culture",
+  "text": "Spanish is Argentina's official language. Some people in Argentina also speak Indigenous languages, including Quechua, Guarani, and Mapudungun.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Argentina",
+    "u": "https://www.cia.gov/the-world-factbook/countries/argentina/"
+   },
+   {
+    "n": "Wikipedia: Languages of Argentina",
+    "u": "https://en.wikipedia.org/wiki/Languages_of_Argentina"
+   }
+  ]
+ },
+ {
+  "code": "ar",
+  "cat": "culture",
+  "text": "Argentina has 12 World Heritage Sites. Seven are cultural and five are natural. They include Iguazú National Park, Los Glaciares National Park, and the Quebrada de Humahuaca.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Argentina",
+    "u": "https://www.cia.gov/the-world-factbook/countries/argentina/"
+   },
+   {
+    "n": "Wikipedia: List of World Heritage Sites in Argentina",
+    "u": "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Argentina"
+   },
+   {
+    "n": "Wikipedia: Iguazú National Park",
+    "u": "https://en.wikipedia.org/wiki/Iguaz%C3%BA_National_Park"
+   }
+  ]
+ },
+ {
+  "code": "bo",
+  "cat": "geography",
+  "text": "Lake Titicaca, which Bolivia shares with Peru, is the world's highest navigable lake. It sits about 12,500 feet above sea level.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Bolivia",
+    "u": "https://www.cia.gov/the-world-factbook/countries/bolivia/"
+   },
+   {
+    "n": "Wikipedia: Lake Titicaca",
+    "u": "https://en.wikipedia.org/wiki/Lake_Titicaca"
+   }
+  ]
+ },
+ {
+  "code": "bo",
+  "cat": "geography",
+  "text": "Bolivia is landlocked, which means it has no coast on an ocean.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Bolivia",
+    "u": "https://www.cia.gov/the-world-factbook/countries/bolivia/"
+   },
+   {
+    "n": "Wikipedia: Bolivia",
+    "u": "https://en.wikipedia.org/wiki/Bolivia"
+   }
+  ]
+ },
+ {
+  "code": "bo",
+  "cat": "culture",
+  "text": "Spanish and all of Bolivia's Indigenous languages are official languages. Quechua, Aymara, and Guarani are among them.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Bolivia",
+    "u": "https://www.cia.gov/the-world-factbook/countries/bolivia/"
+   },
+   {
+    "n": "Wikipedia: Languages of Bolivia",
+    "u": "https://en.wikipedia.org/wiki/Languages_of_Bolivia"
+   }
+  ]
+ },
+ {
+  "code": "bo",
+  "cat": "nature",
+  "text": "Bolivia has lithium, tin, natural gas, zinc, silver, and gold in the ground.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Bolivia",
+    "u": "https://www.cia.gov/the-world-factbook/countries/bolivia/"
+   },
+   {
+    "n": "Wikipedia: Bolivia",
+    "u": "https://en.wikipedia.org/wiki/Bolivia"
+   }
+  ]
+ },
+ {
+  "code": "bo",
+  "cat": "geography",
+  "text": "Nevado Sajama, at about 21,500 feet, is the highest point in Bolivia.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Bolivia",
+    "u": "https://www.cia.gov/the-world-factbook/countries/bolivia/"
+   },
+   {
+    "n": "Wikipedia: Sajama",
+    "u": "https://en.wikipedia.org/wiki/Sajama"
+   }
+  ]
+ },
+ {
+  "code": "br",
+  "cat": "geography",
+  "text": "Brazil is the largest country in South America and in the Southern Hemisphere.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Brazil",
+    "u": "https://www.cia.gov/the-world-factbook/countries/brazil/"
+   },
+   {
+    "n": "Wikipedia: Brazil",
+    "u": "https://en.wikipedia.org/wiki/Brazil"
+   }
+  ]
+ },
+ {
+  "code": "br",
+  "cat": "geography",
+  "text": "The Amazon River flows through Brazil and is about 4,000 miles long.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Brazil",
+    "u": "https://www.cia.gov/the-world-factbook/countries/brazil/"
+   },
+   {
+    "n": "Wikipedia: Amazon River",
+    "u": "https://en.wikipedia.org/wiki/Amazon_River"
+   }
+  ]
+ },
+ {
+  "code": "br",
+  "cat": "nature",
+  "text": "The Pantanal, the world's largest tropical wetland, stretches across the west-central part of Brazil.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Brazil",
+    "u": "https://www.cia.gov/the-world-factbook/countries/brazil/"
+   },
+   {
+    "n": "Wikipedia: Pantanal",
+    "u": "https://en.wikipedia.org/wiki/Pantanal"
+   }
+  ]
+ },
+ {
+  "code": "br",
+  "cat": "geography",
+  "text": "Brazil shares a border with every South American country except Chile and Ecuador.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Brazil",
+    "u": "https://www.cia.gov/the-world-factbook/countries/brazil/"
+   },
+   {
+    "n": "Wikipedia: Brazil",
+    "u": "https://en.wikipedia.org/wiki/Brazil"
+   }
+  ]
+ },
+ {
+  "code": "br",
+  "cat": "culture",
+  "text": "Portuguese is Brazil's official language and the language most people speak. Spanish is used in border areas and taught in schools.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Brazil",
+    "u": "https://www.cia.gov/the-world-factbook/countries/brazil/"
+   },
+   {
+    "n": "Wikipedia: Brazil",
+    "u": "https://en.wikipedia.org/wiki/Brazil"
+   }
+  ]
+ },
+ {
+  "code": "cl",
+  "cat": "geography",
+  "text": "Chile is the longest country from north to south in the world. It stretches across 39 degrees of latitude.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Chile",
+    "u": "https://www.cia.gov/the-world-factbook/countries/chile/"
+   },
+   {
+    "n": "Wikipedia: Chile",
+    "u": "https://en.wikipedia.org/wiki/Chile"
+   }
+  ]
+ },
+ {
+  "code": "cl",
+  "cat": "nature",
+  "text": "The Atacama Desert in northern Chile is the driest desert in the world.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Chile",
+    "u": "https://www.cia.gov/the-world-factbook/countries/chile/"
+   },
+   {
+    "n": "Wikipedia: Atacama Desert",
+    "u": "https://en.wikipedia.org/wiki/Atacama_Desert"
+   }
+  ]
+ },
+ {
+  "code": "cl",
+  "cat": "geography",
+  "text": "Ojos del Salado, on the border between Chile and Argentina, is the highest volcano in the world. It is about 22,600 feet tall.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Chile",
+    "u": "https://www.cia.gov/the-world-factbook/countries/chile/"
+   },
+   {
+    "n": "Wikipedia: Ojos del Salado",
+    "u": "https://en.wikipedia.org/wiki/Ojos_del_Salado"
+   }
+  ]
+ },
+ {
+  "code": "cl",
+  "cat": "science",
+  "text": "Chile is part of the Ring of Fire, a belt around the Pacific Ocean. The Ring of Fire has most of the world's volcanoes and about 90% of its earthquakes.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Chile",
+    "u": "https://www.cia.gov/the-world-factbook/countries/chile/"
+   },
+   {
+    "n": "Wikipedia: Ring of Fire",
+    "u": "https://en.wikipedia.org/wiki/Ring_of_Fire"
+   }
+  ]
+ },
+ {
+  "code": "cl",
+  "cat": "economy",
+  "text": "Copper is Chile's biggest export. In 2023, copper ore and refined copper were its top two exports by value.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Chile",
+    "u": "https://www.cia.gov/the-world-factbook/countries/chile/"
+   },
+   {
+    "n": "Wikipedia: Chile",
+    "u": "https://en.wikipedia.org/wiki/Chile"
+   }
+  ]
+ },
+ {
+  "code": "co",
+  "cat": "geography",
+  "text": "Colombia is the only South American country with coastlines on both the Pacific Ocean and the Caribbean Sea.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Colombia",
+    "u": "https://www.cia.gov/the-world-factbook/countries/colombia/"
+   },
+   {
+    "n": "Wikipedia: Colombia",
+    "u": "https://en.wikipedia.org/wiki/Colombia"
+   }
+  ]
+ },
+ {
+  "code": "co",
+  "cat": "economy",
+  "text": "Coffee is one of Colombia's top five exports. The Coffee Cultural Landscape of Colombia is a World Heritage Site.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Colombia",
+    "u": "https://www.cia.gov/the-world-factbook/countries/colombia/"
+   },
+   {
+    "n": "Wikipedia: Coffee Cultural Landscape of Colombia",
+    "u": "https://en.wikipedia.org/wiki/Coffee_Cultural_Landscape_of_Colombia"
+   }
+  ]
+ },
+ {
+  "code": "co",
+  "cat": "culture",
+  "text": "Colombia has 65 Indigenous languages. Almost everyone speaks Spanish, which is the official language.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Colombia",
+    "u": "https://www.cia.gov/the-world-factbook/countries/colombia/"
+   },
+   {
+    "n": "Wikipedia: Languages of Colombia",
+    "u": "https://en.wikipedia.org/wiki/Languages_of_Colombia"
+   }
+  ]
+ },
+ {
+  "code": "co",
+  "cat": "nature",
+  "text": "Colombia's natural resources include petroleum, natural gas, coal, gold, and emeralds.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Colombia",
+    "u": "https://www.cia.gov/the-world-factbook/countries/colombia/"
+   },
+   {
+    "n": "Wikipedia: Colombia",
+    "u": "https://en.wikipedia.org/wiki/Colombia"
+   }
+  ]
+ },
+ {
+  "code": "ec",
+  "cat": "science",
+  "text": "Because Earth bulges at the equator, the point on Earth's surface that is farthest from the center of the Earth is the top of Mount Chimborazo in Ecuador, not Mount Everest. Everest is still the highest peak above sea level.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Ecuador",
+    "u": "https://www.cia.gov/the-world-factbook/countries/ecuador/"
+   },
+   {
+    "n": "Wikipedia: Chimborazo",
+    "u": "https://en.wikipedia.org/wiki/Chimborazo"
+   }
+  ]
+ },
+ {
+  "code": "ec",
+  "cat": "geography",
+  "text": "Cotopaxi, a volcano in the Andes of Ecuador, is the highest active volcano in the world.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Ecuador",
+    "u": "https://www.cia.gov/the-world-factbook/countries/ecuador/"
+   },
+   {
+    "n": "Wikipedia: Cotopaxi",
+    "u": "https://en.wikipedia.org/wiki/Cotopaxi"
+   }
+  ]
+ },
+ {
+  "code": "ec",
+  "cat": "nature",
+  "text": "The Galápagos Islands in Ecuador are a World Heritage Site.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Ecuador",
+    "u": "https://www.cia.gov/the-world-factbook/countries/ecuador/"
+   },
+   {
+    "n": "Wikipedia: Galápagos Islands",
+    "u": "https://en.wikipedia.org/wiki/Gal%C3%A1pagos_Islands"
+   }
+  ]
+ },
+ {
+  "code": "ec",
+  "cat": "economy",
+  "text": "Crude petroleum, shellfish, bananas, fish, and gold were Ecuador's top five exports by value in 2023.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Ecuador",
+    "u": "https://www.cia.gov/the-world-factbook/countries/ecuador/"
+   },
+   {
+    "n": "Wikipedia: Economy of Ecuador",
+    "u": "https://en.wikipedia.org/wiki/Economy_of_Ecuador"
+   }
+  ]
+ },
+ {
+  "code": "ec",
+  "cat": "geography",
+  "text": "Ecuador's climate is tropical along the coast and in the Amazon jungle lowlands. It becomes cooler inland at higher elevations.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Ecuador",
+    "u": "https://www.cia.gov/the-world-factbook/countries/ecuador/"
+   },
+   {
+    "n": "Wikipedia: Ecuador",
+    "u": "https://en.wikipedia.org/wiki/Ecuador"
+   }
+  ]
+ },
+ {
+  "code": "gy",
+  "cat": "geography",
+  "text": "Guyana is the third-smallest country in South America, after Suriname and Uruguay. It has some of the largest unspoiled rainforests on the continent.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Guyana",
+    "u": "https://www.cia.gov/the-world-factbook/countries/guyana/"
+   },
+   {
+    "n": "Wikipedia: Guyana",
+    "u": "https://en.wikipedia.org/wiki/Guyana"
+   }
+  ]
+ },
+ {
+  "code": "gy",
+  "cat": "culture",
+  "text": "English is the official language of Guyana. People there also speak Guyanese Creole, Amerindian languages, and Indian languages.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Guyana",
+    "u": "https://www.cia.gov/the-world-factbook/countries/guyana/"
+   },
+   {
+    "n": "Wikipedia: Guyana",
+    "u": "https://en.wikipedia.org/wiki/Guyana"
+   }
+  ]
+ },
+ {
+  "code": "gy",
+  "cat": "nature",
+  "text": "The hoatzin, also called the Canje pheasant, is the national bird of Guyana.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Guyana",
+    "u": "https://www.cia.gov/the-world-factbook/countries/guyana/"
+   },
+   {
+    "n": "Wikipedia: Guyana",
+    "u": "https://en.wikipedia.org/wiki/Guyana"
+   }
+  ]
+ },
+ {
+  "code": "gy",
+  "cat": "history",
+  "text": "Guyana was a Dutch colony in the 17th century and had become a British possession by 1815. It became independent from the United Kingdom in 1966.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Guyana",
+    "u": "https://www.cia.gov/the-world-factbook/countries/guyana/"
+   },
+   {
+    "n": "Wikipedia: Guyana",
+    "u": "https://en.wikipedia.org/wiki/Guyana"
+   }
+  ]
+ },
+ {
+  "code": "py",
+  "cat": "geography",
+  "text": "Paraguay is landlocked. It lies between Argentina, Bolivia, and Brazil.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Paraguay",
+    "u": "https://www.cia.gov/the-world-factbook/countries/paraguay/"
+   },
+   {
+    "n": "Wikipedia: Paraguay",
+    "u": "https://en.wikipedia.org/wiki/Paraguay"
+   }
+  ]
+ },
+ {
+  "code": "py",
+  "cat": "culture",
+  "text": "Spanish and Guarani are both official languages in Paraguay. About 46% of people speak both, and about 34% speak only Guarani.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Paraguay",
+    "u": "https://www.cia.gov/the-world-factbook/countries/paraguay/"
+   },
+   {
+    "n": "Wikipedia: Languages of Paraguay",
+    "u": "https://en.wikipedia.org/wiki/Languages_of_Paraguay"
+   }
+  ]
+ },
+ {
+  "code": "py",
+  "cat": "economy",
+  "text": "Electricity is one of Paraguay's top five exports. The others are soybeans, beef, corn, and soybean meal.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Paraguay",
+    "u": "https://www.cia.gov/the-world-factbook/countries/paraguay/"
+   },
+   {
+    "n": "Wikipedia: Economy of Paraguay",
+    "u": "https://en.wikipedia.org/wiki/Economy_of_Paraguay"
+   }
+  ]
+ },
+ {
+  "code": "py",
+  "cat": "history",
+  "text": "Paraguay became independent from Spain in 1811 with the help of neighboring states.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Paraguay",
+    "u": "https://www.cia.gov/the-world-factbook/countries/paraguay/"
+   },
+   {
+    "n": "Wikipedia: Paraguay",
+    "u": "https://en.wikipedia.org/wiki/Paraguay"
+   }
+  ]
+ },
+ {
+  "code": "pe",
+  "cat": "geography",
+  "text": "A remote slope of Nevado Mismi, a peak in Peru that is 17,441 feet tall, is the ultimate source of the Amazon River.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Peru",
+    "u": "https://www.cia.gov/the-world-factbook/countries/peru/"
+   },
+   {
+    "n": "Wikipedia: Amazon River",
+    "u": "https://en.wikipedia.org/wiki/Amazon_River"
+   }
+  ]
+ },
+ {
+  "code": "pe",
+  "cat": "history",
+  "text": "Peru was the center of several Andean civilizations. The most famous was the Inca. Spanish conquistadors captured the Inca empire in 1533.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Peru",
+    "u": "https://www.cia.gov/the-world-factbook/countries/peru/"
+   },
+   {
+    "n": "Wikipedia: Inca Empire",
+    "u": "https://en.wikipedia.org/wiki/Inca_Empire"
+   }
+  ]
+ },
+ {
+  "code": "pe",
+  "cat": "culture",
+  "text": "Peru has 13 World Heritage Sites. They include Machu Picchu, Cuzco, and the Lines and Geoglyphs of Nazca.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Peru",
+    "u": "https://www.cia.gov/the-world-factbook/countries/peru/"
+   },
+   {
+    "n": "Wikipedia: Machu Picchu",
+    "u": "https://en.wikipedia.org/wiki/Machu_Picchu"
+   },
+   {
+    "n": "Wikipedia: Nazca Lines",
+    "u": "https://en.wikipedia.org/wiki/Nazca_Lines"
+   }
+  ]
+ },
+ {
+  "code": "pe",
+  "cat": "nature",
+  "text": "The vicuña, a relative of the llama, is a national symbol of Peru.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Peru",
+    "u": "https://www.cia.gov/the-world-factbook/countries/peru/"
+   },
+   {
+    "n": "Wikipedia: Vicuña",
+    "u": "https://en.wikipedia.org/wiki/Vicu%C3%B1a"
+   }
+  ]
+ },
+ {
+  "code": "pe",
+  "cat": "culture",
+  "text": "Spanish, Quechua, and Aymara are all official languages in Peru.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Peru",
+    "u": "https://www.cia.gov/the-world-factbook/countries/peru/"
+   },
+   {
+    "n": "Wikipedia: Languages of Peru",
+    "u": "https://en.wikipedia.org/wiki/Languages_of_Peru"
+   }
+  ]
+ },
+ {
+  "code": "sr",
+  "cat": "geography",
+  "text": "Suriname is the smallest independent country on the South American continent. It is mostly tropical rainforest.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Suriname",
+    "u": "https://www.cia.gov/the-world-factbook/countries/suriname/"
+   },
+   {
+    "n": "Wikipedia: Suriname",
+    "u": "https://en.wikipedia.org/wiki/Suriname"
+   }
+  ]
+ },
+ {
+  "code": "sr",
+  "cat": "culture",
+  "text": "Dutch is the official language of Suriname. People there also speak English, Sranang Tongo, Caribbean Hindustani, and Javanese.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Suriname",
+    "u": "https://www.cia.gov/the-world-factbook/countries/suriname/"
+   },
+   {
+    "n": "Wikipedia: Suriname",
+    "u": "https://en.wikipedia.org/wiki/Suriname"
+   }
+  ]
+ },
+ {
+  "code": "sr",
+  "cat": "history",
+  "text": "Suriname became a Dutch colony in 1667. After African slavery ended in 1863, workers were brought in from India and Java. The Netherlands granted independence in 1975.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Suriname",
+    "u": "https://www.cia.gov/the-world-factbook/countries/suriname/"
+   },
+   {
+    "n": "Wikipedia: Suriname",
+    "u": "https://en.wikipedia.org/wiki/Suriname"
+   }
+  ]
+ },
+ {
+  "code": "sr",
+  "cat": "culture",
+  "text": "The Central Suriname Nature Reserve and the Historic Inner City of Paramaribo are World Heritage Sites.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Suriname",
+    "u": "https://www.cia.gov/the-world-factbook/countries/suriname/"
+   },
+   {
+    "n": "Wikipedia: Paramaribo",
+    "u": "https://en.wikipedia.org/wiki/Paramaribo"
+   },
+   {
+    "n": "Wikipedia: Central Suriname Nature Reserve",
+    "u": "https://en.wikipedia.org/wiki/Central_Suriname_Nature_Reserve"
+   }
+  ]
+ },
+ {
+  "code": "uy",
+  "cat": "geography",
+  "text": "Uruguay is the second-smallest country in South America, after Suriname.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Uruguay",
+    "u": "https://www.cia.gov/the-world-factbook/countries/uruguay/"
+   },
+   {
+    "n": "Wikipedia: Uruguay",
+    "u": "https://en.wikipedia.org/wiki/Uruguay"
+   }
+  ]
+ },
+ {
+  "code": "uy",
+  "cat": "history",
+  "text": "Spain founded Montevideo in 1726 as a military stronghold. It became an important center of trade because it has a natural harbor.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Uruguay",
+    "u": "https://www.cia.gov/the-world-factbook/countries/uruguay/"
+   },
+   {
+    "n": "Wikipedia: Montevideo",
+    "u": "https://en.wikipedia.org/wiki/Montevideo"
+   }
+  ]
+ },
+ {
+  "code": "uy",
+  "cat": "history",
+  "text": "Uruguay declared its independence in 1825 and won its freedom in 1828 after a three-year struggle.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Uruguay",
+    "u": "https://www.cia.gov/the-world-factbook/countries/uruguay/"
+   },
+   {
+    "n": "Wikipedia: Uruguay",
+    "u": "https://en.wikipedia.org/wiki/Uruguay"
+   }
+  ]
+ },
+ {
+  "code": "uy",
+  "cat": "economy",
+  "text": "Wood pulp, beef, milk, rice, and wood were Uruguay's top five exports by value in 2023.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Uruguay",
+    "u": "https://www.cia.gov/the-world-factbook/countries/uruguay/"
+   },
+   {
+    "n": "Wikipedia: Economy of Uruguay",
+    "u": "https://en.wikipedia.org/wiki/Economy_of_Uruguay"
+   }
+  ]
+ },
+ {
+  "code": "ve",
+  "cat": "nature",
+  "text": "Tepuis are huge, flat-topped mountains in Venezuela. Because they are so isolated, they are home to plants and animals found nowhere else.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Venezuela",
+    "u": "https://www.cia.gov/the-world-factbook/countries/venezuela/"
+   },
+   {
+    "n": "Wikipedia: Tepui",
+    "u": "https://en.wikipedia.org/wiki/Tepui"
+   }
+  ]
+ },
+ {
+  "code": "ve",
+  "cat": "geography",
+  "text": "Angel Falls in Venezuela is the world's highest waterfall. It drops 3,212 feet from Auyán-tepui.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Venezuela",
+    "u": "https://www.cia.gov/the-world-factbook/countries/venezuela/"
+   },
+   {
+    "n": "Wikipedia: Angel Falls",
+    "u": "https://en.wikipedia.org/wiki/Angel_Falls"
+   }
+  ]
+ },
+ {
+  "code": "ve",
+  "cat": "geography",
+  "text": "Pico Bolívar, at about 16,300 feet, is the highest point in Venezuela.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Venezuela",
+    "u": "https://www.cia.gov/the-world-factbook/countries/venezuela/"
+   },
+   {
+    "n": "Wikipedia: Pico Bolívar",
+    "u": "https://en.wikipedia.org/wiki/Pico_Bol%C3%ADvar"
+   }
+  ]
+ },
+ {
+  "code": "ve",
+  "cat": "nature",
+  "text": "Lake Maracaibo, in northwestern Venezuela, covers about 5,000 square miles.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Venezuela",
+    "u": "https://www.cia.gov/the-world-factbook/countries/venezuela/"
+   },
+   {
+    "n": "Wikipedia: Lake Maracaibo",
+    "u": "https://en.wikipedia.org/wiki/Lake_Maracaibo"
+   }
+  ]
+ },
+ {
+  "code": "ve",
+  "cat": "economy",
+  "text": "Venezuela has petroleum, natural gas, iron ore, gold, and bauxite. Crude petroleum was its top export in 2023.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Venezuela",
+    "u": "https://www.cia.gov/the-world-factbook/countries/venezuela/"
+   },
+   {
+    "n": "Wikipedia: Economy of Venezuela",
+    "u": "https://en.wikipedia.org/wiki/Economy_of_Venezuela"
+   }
+  ]
+ },
+ {
+  "code": "fk",
+  "cat": "history",
+  "text": "An English navigator first sighted the Falkland Islands in 1592. The first landing was in 1690, and the first settlement, a French one, was founded in 1764.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Falkland Islands",
+    "u": "https://www.cia.gov/the-world-factbook/countries/falkland-islands-islas-malvinas/"
+   },
+   {
+    "n": "Wikipedia: History of the Falkland Islands",
+    "u": "https://en.wikipedia.org/wiki/History_of_the_Falkland_Islands"
+   },
+   {
+    "n": "Wikipedia: Falkland Islands",
+    "u": "https://en.wikipedia.org/wiki/Falkland_Islands"
+   }
+  ]
+ },
+ {
+  "code": "fk",
+  "cat": "geography",
+  "text": "The Falkland Islands have a cold, windy climate. Rain falls on more than half of the days in the year.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Falkland Islands",
+    "u": "https://www.cia.gov/the-world-factbook/countries/falkland-islands-islas-malvinas/"
+   },
+   {
+    "n": "Wikipedia: Falkland Islands",
+    "u": "https://en.wikipedia.org/wiki/Falkland_Islands"
+   }
+  ]
+ },
+ {
+  "code": "fk",
+  "cat": "economy",
+  "text": "Shellfish, fish, wool, and sheep and goat meat are the Falkland Islands' main exports.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Falkland Islands",
+    "u": "https://www.cia.gov/the-world-factbook/countries/falkland-islands-islas-malvinas/"
+   },
+   {
+    "n": "Wikipedia: Economy of the Falkland Islands",
+    "u": "https://en.wikipedia.org/wiki/Economy_of_the_Falkland_Islands"
+   }
+  ]
+ },
+ {
+  "code": "fk",
+  "cat": "geography",
+  "text": "Mount Usborne, at about 2,300 feet, is the highest point in the Falkland Islands.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Falkland Islands",
+    "u": "https://www.cia.gov/the-world-factbook/countries/falkland-islands-islas-malvinas/"
+   },
+   {
+    "n": "Wikipedia: Mount Usborne",
+    "u": "https://en.wikipedia.org/wiki/Mount_Usborne"
+   }
+  ]
+ }
+]

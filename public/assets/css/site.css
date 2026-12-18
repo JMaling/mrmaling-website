@@ -12,7 +12,8 @@ body {
   display: flex;
   flex-direction: column;
 }
-main { flex: 1; }
+/* The footer always starts below the first screen: it shows only after scrolling down, even on short pages. */
+main { flex: 1; min-height: 100vh; }
 h1, h2, h3, .disp { font-family: var(--font-display); font-weight: 800; letter-spacing: -.01em; line-height: 1.1; margin: 0; }
 a { color: inherit; }
 p { margin: 0; }
@@ -152,6 +153,7 @@ a:hover > .mk, a:focus-visible > .mk { background-image: linear-gradient(var(--c
 /* ---- Print: posters and reference pages print without the site frame ---- */
 @media print {
   body { background: #fff; display: block; }
+  main { min-height: 0; }
   .site-header, .site-footer, .skip-link, .shelf-links, .more, .crumbs { display: none !important; }
   .shelf, .slot { animation: none; }
   .case { box-shadow: none; }

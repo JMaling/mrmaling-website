@@ -1,0 +1,814 @@
+[
+ {
+  "state": "Utah",
+  "facts": [
+   {
+    "text": "The first railroad across the country was completed at Promontory Summit on May 10, 1869. The spot is now Golden Spike National Historical Park.",
+    "category": "history",
+    "publisher": "National Park Service",
+    "title": "The Last Spike: History at a Glance - Golden Spike National Historical Park",
+    "url": "https://www.nps.gov/gosp/learn/historyculture/the-last-spike-history-at-a-glance.htm",
+    "quote": "The transcontinental line was completed May 10, 1869, but it wasn’t until July 30, 1965 that the U.S. government showed a tangible interest in protecting and preserving this important piece of our history and heritage.",
+    "origin": "existing"
+   },
+   {
+    "text": "The Great Salt Lake is the largest saltwater lake in the Western Hemisphere.",
+    "category": "geography",
+    "publisher": "U.S. Geological Survey",
+    "title": "Utah and Landsat",
+    "url": "https://pubs.usgs.gov/publication/fs20223023/full",
+    "quote": "The Great Salt Lake in northern Utah is the largest saltwater lake in the Western Hemisphere.",
+    "origin": "existing"
+   },
+   {
+    "text": "Arches National Park has more than 2,000 natural stone arches, plus hundreds of tall rock pinnacles and giant balanced rocks.",
+    "category": "geography",
+    "publisher": "National Park Service",
+    "title": "Arches National Park",
+    "url": "https://www.nps.gov/arch/index.htm",
+    "quote": "The park has over 2,000 natural stone arches, hundreds of soaring pinnacles, massive rock fins, and giant balanced rocks.",
+    "origin": "existing"
+   },
+   {
+    "text": "Bryce Canyon has the largest group of hoodoos, tall and uneven columns of rock, found anywhere on Earth.",
+    "category": "nature",
+    "publisher": "National Park Service",
+    "title": "Bryce Canyon National Park",
+    "url": "https://www.nps.gov/brca/index.htm",
+    "quote": "Hoodoos (irregular columns of rock) exist on every continent, but here is the largest concentration found anywhere on Earth.",
+    "origin": "existing"
+   },
+   {
+    "text": "The Great Salt Lake is too salty for fish, but it supports algae and brine shrimp, and its wetlands attract millions of migrating birds.",
+    "category": "nature",
+    "publisher": "U.S. Geological Survey",
+    "title": "Utah and Landsat",
+    "url": "https://pubs.usgs.gov/publication/fs20223023/full",
+    "quote": "The lake lacks fish but supports algae and brine shrimp, and extensive wetlands around the lake attract millions of migratory birds.",
+    "origin": "new"
+   },
+   {
+    "text": "At Dinosaur National Monument, more than 1,500 fossil dinosaur bones are still stuck in a cliff face, including the skull of a Camarasaurus.",
+    "category": "science",
+    "publisher": "National Park Service",
+    "title": "Dinosaur National Monument",
+    "url": "https://www.nps.gov/dino/index.htm",
+    "quote": "Over 1500 fossilized bones of various dinosaurs are still embedded in the cliff face including a skull and several neck vertebrae of a camarasaurus",
+    "origin": "new"
+   },
+   {
+    "text": "The Southern Paiute people called the canyon in Zion National Park \"Mukuntuweap,\" which means \"straight canyon.\"",
+    "category": "culture",
+    "publisher": "National Park Service",
+    "title": "History & Culture - Zion National Park",
+    "url": "https://www.nps.gov/zion/learn/historyculture/index.htm",
+    "quote": "The Southern Paiute called this place Mukuntuweap, which means “straight canyon.”",
+    "origin": "new"
+   },
+   {
+    "text": "In 2023, Utah ranked second in the nation in growing tart cherries.",
+    "category": "economy",
+    "publisher": "USDA National Agricultural Statistics Service",
+    "title": "Utah Agricultural Profile 2024",
+    "url": "https://www.nass.usda.gov/sites/default/files/Statistics_by_State/Utah/Publications/UT-AG-Profile-2024.pdf",
+    "quote": "Tart Cherry Production 2",
+    "origin": "new"
+   },
+   {
+    "text": "In 2025, about 3.54 million people lived in Utah, about 12.8 times as many as in 1900.",
+    "category": "people",
+    "publisher": "USAFacts",
+    "title": "How many people live in Utah?",
+    "url": "https://usafacts.org/data/topics/people-society/population-and-demographics/our-changing-population/state/utah/",
+    "data_from": "U.S. Census Bureau",
+    "quote": "The population of Utah was about 12.8 times higher than it was in 1900. Between 2024 and 2025, the population of Utah grew by about 35,900 people. About 3.54 million people lived in Utah in 2025.",
+    "origin": "new"
+   },
+   {
+    "text": "In 2024, 26.7% of Utah residents were under 18, a bigger share of kids than the 21.6% for the whole country.",
+    "category": "people",
+    "publisher": "USAFacts",
+    "title": "How many people live in Utah?",
+    "url": "https://usafacts.org/data/topics/people-society/population-and-demographics/our-changing-population/state/utah/",
+    "data_from": "U.S. Census Bureau",
+    "quote": "Another 933,600 Utah residents, or 26.7% of the state’s population, were aged under 18. For comparison, children account for 21.6% of the US population.",
+    "origin": "new"
+   }
+  ],
+  "dropped": [
+   {
+    "text": "The beehive on Utah's flag and seal stands for hard work and working together.",
+    "reason": "Claimed source is Britannica (not reachable). Could not find the meaning of the beehive symbol on any allowed site (NPS, Census, Archives, USGS searched)."
+   }
+  ]
+ },
+ {
+  "state": "Nevada",
+  "facts": [
+   {
+    "text": "Nevada is the driest state in the country, and much of it is covered by desert.",
+    "category": "geography",
+    "publisher": "U.S. Geological Survey",
+    "title": "Nevada and Landsat",
+    "url": "https://pubs.usgs.gov/publication/fs20223026/full",
+    "quote": "It is also the driest State and largely covered by desert.",
+    "origin": "existing"
+   },
+   {
+    "text": "Hoover Dam, started in 1931 on the Colorado River, created Lake Mead, a huge reservoir.",
+    "category": "history",
+    "publisher": "National Park Service",
+    "title": "History & Culture - Lake Mead National Recreation Area",
+    "url": "https://www.nps.gov/lake/learn/historyculture/index.htm",
+    "quote": "The Reclamation Act of 1902 thus instituted the construction of Boulder Dam, later to be named Hoover Dam which began in1931. The reservoir created by the damming of the Colorado River became Lake Mead",
+    "origin": "existing"
+   },
+   {
+    "text": "Bristlecone pines in Great Basin National Park can live for thousands of years. One tree there, called Prometheus, was estimated to be 4,700 to 5,200 years old.",
+    "category": "nature",
+    "publisher": "National Park Service",
+    "title": "Bristlecone Pines - Great Basin National Park",
+    "url": "https://www.nps.gov/grba/planyourvisit/identifying-bristlecone-pines.htm",
+    "quote": "Our park also features the remains of the famous Prometheus tree , a Great Basin Bristlecone Pine once recorded as the oldest living thing in the world, estimated between 4,700 and 5,200 years old.",
+    "origin": "existing"
+   },
+   {
+    "text": "In 1864, during the Civil War, Nevada's governor sent the entire state constitution to President Lincoln by telegram, in Morse code, so Nevada could become a state.",
+    "category": "history",
+    "publisher": "National Archives",
+    "title": "National Archives Celebrates the 145th Anniversary of Nevada Statehood",
+    "url": "https://www.archives.gov/press/press-releases/2009/nr09-127",
+    "quote": "On October 26, 1864, James W. Nye, Governor of the Territory of Nevada, began sending a telegram to President Abraham Lincoln. This message, transmitted in Morse code, contains the entire text of the Nevada State Constitution.",
+    "origin": "existing"
+   },
+   {
+    "text": "In 2024, Las Vegas was Nevada's largest city, with about 678,900 residents.",
+    "category": "people",
+    "publisher": "USAFacts",
+    "title": "How many people live in Nevada?",
+    "url": "https://usafacts.org/data/topics/people-society/population-and-demographics/our-changing-population/state/nevada/",
+    "data_from": "U.S. Census Bureau",
+    "quote": "The largest city in Nevada is Las Vegas with about 678,900 residents in 2024.",
+    "origin": "existing"
+   },
+   {
+    "text": "In 2025, about 3.28 million people lived in Nevada, about 76 times as many as in 1900.",
+    "category": "people",
+    "publisher": "USAFacts",
+    "title": "How many people live in Nevada?",
+    "url": "https://usafacts.org/data/topics/people-society/population-and-demographics/our-changing-population/state/nevada/",
+    "data_from": "U.S. Census Bureau",
+    "quote": "The population of Nevada was about 76.3 times higher than it was in 1900. Between 2024 and 2025, the population of Nevada grew by about 28,600 people. About 3.28 million people lived in Nevada in 2025.",
+    "origin": "new"
+   },
+   {
+    "text": "Nevada is one of the most mountainous states, and it shares Lake Tahoe, the second-deepest lake in the country, with California.",
+    "category": "geography",
+    "publisher": "U.S. Geological Survey",
+    "title": "Nevada and Landsat",
+    "url": "https://pubs.usgs.gov/publication/fs20223026/full",
+    "quote": "As one of the most mountainous States, Nevada shares the country’s second-deepest lake, Lake Tahoe, with neighboring California.",
+    "origin": "new"
+   },
+   {
+    "text": "Sagebrush, the state flower, is a tough shrub that feeds and shelters hundreds of kinds of wildlife in the Great Basin.",
+    "category": "nature",
+    "publisher": "U.S. Geological Survey",
+    "title": "Nevada and Landsat",
+    "url": "https://pubs.usgs.gov/publication/fs20223026/full",
+    "quote": "Sagebrush ( Artemisia tridentata ) is more than the State flower; it is a hardy, enduring shrub foundational to a vast ecosystem in the Great Basin that feeds and shelters hundreds of wildlife species.",
+    "origin": "new"
+   },
+   {
+    "text": "Lehman Caves in Great Basin National Park is the longest cave system in the state, and tours have explored it since 1885.",
+    "category": "science",
+    "publisher": "National Park Service",
+    "title": "Lehman Caves Tours - Great Basin National Park",
+    "url": "https://www.nps.gov/grba/planyourvisit/lehman-caves-tours.htm",
+    "quote": "Lehman Caves is the longest cave system in the state of Nevada. Tours have been entering the cave since 1885",
+    "origin": "new"
+   },
+   {
+    "text": "Mining and farming once powered Nevada's economy, but tourism, much of it in Las Vegas and Reno, later took the lead.",
+    "category": "economy",
+    "publisher": "U.S. Geological Survey",
+    "title": "Nevada and Landsat",
+    "url": "https://pubs.usgs.gov/publication/fs20223026/full",
+    "quote": "Although mining and agriculture once formed the base of Nevada’s economy, tourism now leads the way, mostly from gambling and entertainment in Las Vegas, Reno, and other cities.",
+    "origin": "new"
+   }
+  ],
+  "dropped": []
+ },
+ {
+  "state": "Idaho",
+  "facts": [
+   {
+    "text": "In 2021, Idaho grew more potatoes than any other state, about 32% of the nation's crop.",
+    "category": "economy",
+    "publisher": "USDA National Agricultural Statistics Service",
+    "title": "Idaho Agriculture Facts and Figures 2021",
+    "url": "https://www.nass.usda.gov/sites/default/files/Statistics_by_State/Idaho/Publications/left_nav/Idaho-Facts-and-Figures-2021.pdf",
+    "quote": "Potatoes 1 32.2",
+    "origin": "existing"
+   },
+   {
+    "text": "In 1969, Apollo 14 astronauts trained at Craters of the Moon, exploring its lava fields to learn about volcanic rock before going to the Moon.",
+    "category": "science",
+    "publisher": "National Park Service",
+    "title": "Space Exploration Research and Astronaut Training - Craters Of The Moon National Monument & Preserve",
+    "url": "https://www.nps.gov/crmo/learn/historyculture/space-exploration-research-and-astronaut-training.htm",
+    "quote": "On August 22, 1969, Apollo 14 astronauts Alan Shepard, Edgar Mitchell, Joe Engle, and Eugene Cernan landed at the airport in Arco.",
+    "origin": "existing"
+   },
+   {
+    "text": "Hells Canyon is North America's deepest river gorge, nearly 8,000 feet deep.",
+    "category": "geography",
+    "publisher": "U.S. Geological Survey",
+    "title": "Cave records reveal recent origin of North America’s deepest canyon",
+    "url": "https://pubs.usgs.gov/publication/70267475",
+    "quote": "We explore how and when Hells Canyon, North America’s deepest river gorge (~2,400 m deep), formed",
+    "origin": "existing"
+   },
+   {
+    "text": "Shoshone Falls on the Snake River drops 212 feet and is nicknamed the \"Niagara of the West.\" Oregon Trail travelers could hear it about 5 miles away.",
+    "category": "geography",
+    "publisher": "National Park Service",
+    "title": "Shoshone Falls",
+    "url": "https://www.nps.gov/places/shoshone-falls.htm",
+    "quote": "The roar of Shoshone Falls, a spectacular horseshoe-shaped cataract some 900 feet broad with a drop of 212 feet, could be heard by travelers along the Oregon Trail about 5 miles to the south.",
+    "origin": "existing"
+   },
+   {
+    "text": "Star garnets, which show a star of light when polished, are found in only a few places, including Idaho, India and Madagascar.",
+    "category": "science",
+    "publisher": "U.S. Geological Survey",
+    "title": "Garnet, an essential industrial mineral and January birthstone",
+    "url": "https://pubs.usgs.gov/fs/2006/3149/fs-2006-3149.pdf",
+    "quote": "Star garnets, found in Idaho, India, and Madagascar, contain inclusions of the fibrous mineral rutile that reflect light in two, four, or six rays when the stones are cut and polished.",
+    "origin": "existing"
+   },
+   {
+    "text": "The Nez Perce people, who call themselves nimíipuu, have lived in the valleys and mountains of the inland Northwest since time immemorial.",
+    "category": "culture",
+    "publisher": "National Park Service",
+    "title": "Nez Perce National Historical Park",
+    "url": "https://www.nps.gov/nepe/index.htm",
+    "quote": "Since time immemorial, the valleys, prairies, mountains, and plateaus of the inland northwest have been home to the nimíipuu (Nez Perce) people.",
+    "origin": "new"
+   },
+   {
+    "text": "During World War II, the U.S. government forced more than 13,000 Japanese Americans to live at the Minidoka camp in the Idaho desert.",
+    "category": "history",
+    "publisher": "National Park Service",
+    "title": "Minidoka National Historic Site",
+    "url": "https://www.nps.gov/miin/index.htm",
+    "quote": "Although little remains of the barbed-wire fences and tar-papered barracks, the Minidoka concentration camp once held over 13,000 Japanese Americans in the Idaho desert.",
+    "origin": "new"
+   },
+   {
+    "text": "Hagerman Fossil Beds holds fossils of ancient animals such as saber-toothed cats, mastodons, ground sloths and early horses.",
+    "category": "science",
+    "publisher": "National Park Service",
+    "title": "Hagerman Fossil Beds National Monument",
+    "url": "https://www.nps.gov/hafo/index.htm",
+    "quote": "From fascinating, now-extinct creatures like the saber-toothed cat, mastodon, and ground sloth, to more familiar animals like horses, beavers, and birds, the scientific study of Pliocene fossils is the key to Hagerman.",
+    "origin": "new"
+   },
+   {
+    "text": "In 2025, about 2.03 million people lived in Idaho, about 12.5 times as many as in 1900.",
+    "category": "people",
+    "publisher": "USAFacts",
+    "title": "How many people live in Idaho?",
+    "url": "https://usafacts.org/data/topics/people-society/population-and-demographics/our-changing-population/state/idaho/",
+    "data_from": "U.S. Census Bureau",
+    "quote": "The population of Idaho was about 12.5 times higher than it was in 1900. Between 2024 and 2025, the population of Idaho grew by about 28,900 people. About 2.03 million people lived in Idaho in 2025.",
+    "origin": "new"
+   },
+   {
+    "text": "In 2024, Boise was Idaho's largest city, with about 238,000 residents.",
+    "category": "people",
+    "publisher": "USAFacts",
+    "title": "How many people live in Idaho?",
+    "url": "https://usafacts.org/data/topics/people-society/population-and-demographics/our-changing-population/state/idaho/",
+    "data_from": "U.S. Census Bureau",
+    "quote": "The largest city in Idaho is Boise City with about 238,000 residents in 2024.",
+    "origin": "new"
+   }
+  ],
+  "dropped": []
+ },
+ {
+  "state": "Washington",
+  "facts": [
+   {
+    "text": "Mount St. Helens erupted on May 18, 1980. It was the most economically destructive volcanic event in U.S. history.",
+    "category": "science",
+    "publisher": "U.S. Geological Survey",
+    "title": "30 Cool Facts about Mount St. Helens",
+    "url": "https://pubs.usgs.gov/gip/103/",
+    "quote": "The May 18, 1980 eruption was the most economically destructive volcanic event in U.S. history.",
+    "origin": "existing"
+   },
+   {
+    "text": "Washington's orchards grow more than half of the apples sold in the United States.",
+    "category": "economy",
+    "publisher": "U.S. Geological Survey",
+    "title": "Washington and Landsat",
+    "url": "https://pubs.usgs.gov/publication/fs20223021/full",
+    "quote": "Half of Washington is forested, and its orchards grow more than one-half of the apples sold in the United States.",
+    "origin": "existing"
+   },
+   {
+    "text": "Olympic National Park has temperate rain forests that get 140 to 167 inches of rain every year, which is 12 to 14 feet.",
+    "category": "nature",
+    "publisher": "National Park Service",
+    "title": "Temperate Rain Forests - Olympic National Park",
+    "url": "https://www.nps.gov/olym/learn/nature/temperate-rain-forests.htm",
+    "quote": "Precipitation in Olympic's rain forest ranges from 140 to 167 inches (12 to 14 feet) every ye",
+    "origin": "existing"
+   },
+   {
+    "text": "Seattle's Space Needle was designed for the 1962 Seattle World's Fair. It was first called the \"Tower of Science.\"",
+    "category": "culture",
+    "publisher": "National Archives",
+    "title": "Century 21 Exposition. Architectural Drawings for the initial design of the Seattle Space Needle, dated June 22, 1961.",
+    "url": "https://www.archives.gov/seattle/highlights/century-21-exposition",
+    "quote": "This record is one of the architectural drawings for the Seattle Space Needle, which was originally referred to as the Tower of Science.",
+    "origin": "existing"
+   },
+   {
+    "text": "After the 1980 eruption, snow and rock piled up inside Mount St. Helens' crater and formed Crater Glacier, the youngest glacier on Earth.",
+    "category": "science",
+    "publisher": "U.S. Geological Survey",
+    "title": "30 Cool Facts about Mount St. Helens",
+    "url": "https://pubs.usgs.gov/gip/103/",
+    "quote": "Since 1986, snow and rock accumulating in the deep, shaded crater formed Crater Glacier, the youngest glacier on Earth.",
+    "origin": "new"
+   },
+   {
+    "text": "The Columbia River is the largest river in North America that flows into the Pacific Ocean.",
+    "category": "geography",
+    "publisher": "U.S. Geological Survey",
+    "title": "Washington and Landsat",
+    "url": "https://pubs.usgs.gov/publication/fs20223021/full",
+    "quote": "Rivers are important to the State, particularly the Columbia River, the largest North American river that flows into the Pacific Ocean.",
+    "origin": "new"
+   },
+   {
+    "text": "Grand Coulee Dam, in the Columbia River basin, produces more hydroelectric power than any other dam in the nation.",
+    "category": "economy",
+    "publisher": "U.S. Geological Survey",
+    "title": "Washington and Landsat",
+    "url": "https://pubs.usgs.gov/publication/fs20223021/full",
+    "quote": "Dozens of dams have been constructed in the river basin, including the largest hydroelectric producer in the Nation, the Grand Coulee Dam.",
+    "origin": "new"
+   },
+   {
+    "text": "In 1859, the United States and Great Britain nearly went to war over San Juan Island, and the crisis started with the death of a pig.",
+    "category": "history",
+    "publisher": "National Park Service",
+    "title": "San Juan Island National Historical Park",
+    "url": "https://www.nps.gov/sajh/index.htm",
+    "quote": "But it was also here in 1859 that the United States and Great Britain nearly went to war over possession of the island, the crisis ignited by the death of a pig.",
+    "origin": "new"
+   },
+   {
+    "text": "In 2025, about 8 million people lived in Washington, about 15 times as many as in 1900.",
+    "category": "people",
+    "publisher": "USAFacts",
+    "title": "How many people live in Washington state?",
+    "url": "https://usafacts.org/data/topics/people-society/population-and-demographics/our-changing-population/state/washington-state/",
+    "data_from": "U.S. Census Bureau",
+    "quote": "The population of Washington state was about 15.3 times higher than it was in 1900. Between 2024 and 2025, the population of Washington state grew by about 73,100 people. About 8 million people lived in Washington state in 2025.",
+    "origin": "new"
+   },
+   {
+    "text": "In 2025, the information industry was the biggest part of Washington's economy, worth $159.7 billion.",
+    "category": "economy",
+    "publisher": "USAFacts",
+    "title": "What is the gross domestic product (GDP) in Washington state?",
+    "url": "https://usafacts.org/answers/what-is-the-gross-domestic-product-gdp/state/washington-state/",
+    "data_from": "U.S. Bureau of Economic Analysis",
+    "quote": "The information industry contributed the most to Washington’s GDP in 2025, generating a value of $159.7 billion.",
+    "origin": "new"
+   }
+  ],
+  "dropped": [
+   {
+    "text": "Washington is the only state named after a U.S. president.",
+    "reason": "Britannica only. The National Archives says George Washington gave his name to \"one U.S. state\" but no allowed page confirms the \"only state named for a president\" claim; the fact also rests entirely on the state's name, which the game blanks."
+   }
+  ]
+ },
+ {
+  "state": "Oregon",
+  "facts": [
+   {
+    "text": "In the 1800s, settlers walked the roughly 2,000-mile Oregon Trail to reach the fertile, rainy Willamette Valley.",
+    "category": "history",
+    "publisher": "National Park Service",
+    "title": "First Year in Oregon, 1840-1869: A Narrative History",
+    "url": "https://www.nps.gov/articles/000/first-year-in-oregon-1840-1869-a-narrative-history.htm",
+    "quote": "After traversing the roughly 2,000-mile Oregon Trail, overlanders arrived at their destination: the fertile and rain-soaked Willamette Valley.",
+    "origin": "existing"
+   },
+   {
+    "text": "Crater Lake is the deepest lake in the United States, at 1,943 feet deep.",
+    "category": "geography",
+    "publisher": "U.S. Geological Survey",
+    "title": "Oregon and Landsat",
+    "url": "https://pubs.usgs.gov/publication/fs20213021/full",
+    "quote": "Crater Lake sinks to a depth of 1,943 feet, making it the deepest lake in the United States.",
+    "origin": "existing"
+   },
+   {
+    "text": "After reaching the Pacific Ocean in November 1805, Lewis and Clark's team spent the winter at Fort Clatsop, which housed 32 men, 1 woman, a baby and a dog.",
+    "category": "history",
+    "publisher": "National Park Service",
+    "title": "Fort Clatsop - Lewis & Clark National Historic Trail",
+    "url": "https://www.nps.gov/lecl/learn/historyculture/fort-clatsop.htm",
+    "quote": "Once completed, their home, a fortification measuring just fifty feet square, housed 32 men, 1 woman, a baby, and a dog.",
+    "origin": "existing"
+   },
+   {
+    "text": "In 2020, Oregon was one of four states with no general sales tax, along with Delaware, Montana and New Hampshire.",
+    "category": "government",
+    "publisher": "USAFacts",
+    "title": "Where do people pay the most and least in sales tax?",
+    "url": "https://usafacts.org/articles/where-do-people-pay-the-most-and-least-in-sales-tax/",
+    "data_from": "U.S. Census Bureau",
+    "quote": "Delaware, Montana, New Hampshire, and Oregon do not have general sales taxes.",
+    "origin": "existing"
+   },
+   {
+    "text": "Multnomah Falls in the Columbia River Gorge is 620 feet tall. Lewis and Clark's expedition noticed it in 1805.",
+    "category": "geography",
+    "publisher": "National Park Service",
+    "title": "Multnomah Falls",
+    "url": "https://www.nps.gov/articles/000/multnomah-falls.htm",
+    "quote": "The 620-foot falls are tucked back off the Columbia River, but were still significant enough for the Corps to notice.",
+    "origin": "existing"
+   },
+   {
+    "text": "In 2022, Oregon grew about 99% of the nation's hazelnuts.",
+    "category": "economy",
+    "publisher": "USDA National Agricultural Statistics Service",
+    "title": "Oregon Agriculture Facts & Figures 2022",
+    "url": "https://www.nass.usda.gov/sites/default/files/Statistics_by_State/Oregon/Publications/facts_and_figures/ORAgFactsFigures2022.pdf",
+    "quote": "Hazelnuts 1 99%",
+    "origin": "new"
+   },
+   {
+    "text": "In 2022, Oregon ranked first in the nation for Christmas trees, growing about one-third of the U.S. crop.",
+    "category": "economy",
+    "publisher": "USDA National Agricultural Statistics Service",
+    "title": "Oregon Agriculture Facts & Figures 2022",
+    "url": "https://www.nass.usda.gov/sites/default/files/Statistics_by_State/Oregon/Publications/facts_and_figures/ORAgFactsFigures2022.pdf",
+    "quote": "Christmas trees1 1 33%",
+    "origin": "new"
+   },
+   {
+    "text": "Fossils at John Day Fossil Beds show that dog-sized, three-toed horses and rhino-like animals once lived in a warm forest there.",
+    "category": "science",
+    "publisher": "National Park Service",
+    "title": "John Day Fossil Beds National Monument",
+    "url": "https://www.nps.gov/joda/index.htm",
+    "quote": "Large rhino-like brontotheres roam a semitropical forest. Dog-sized, three-toed horses dart between the trees.",
+    "origin": "new"
+   },
+   {
+    "text": "Over a very long time, acidic water seeping into marble rock carved the twisting passages of Oregon Caves National Monument.",
+    "category": "nature",
+    "publisher": "National Park Service",
+    "title": "Oregon Caves National Monument & Preserve",
+    "url": "https://www.nps.gov/orca/index.htm",
+    "quote": "Eons of acidic water seeping into marble rock created and decorated the wondrous “Marble Halls of Oregon.”",
+    "origin": "new"
+   },
+   {
+    "text": "In 2025, about 4.27 million people lived in Oregon, about 10 times as many as in 1900.",
+    "category": "people",
+    "publisher": "USAFacts",
+    "title": "How many people live in Oregon?",
+    "url": "https://usafacts.org/data/topics/people-society/population-and-demographics/our-changing-population/state/oregon/",
+    "data_from": "U.S. Census Bureau",
+    "quote": "The population of Oregon was about 10.3 times higher than it was in 1900. Between 2024 and 2025, the population of Oregon grew by about 8,300 people. About 4.27 million people lived in Oregon in 2025.",
+    "origin": "new"
+   }
+  ],
+  "dropped": []
+ },
+ {
+  "state": "California",
+  "facts": [
+   {
+    "text": "In 2025, about 39.4 million people lived in California, more than in any other state.",
+    "category": "people",
+    "publisher": "USAFacts",
+    "title": "How many people live in California?",
+    "url": "https://usafacts.org/data/topics/people-society/population-and-demographics/our-changing-population/state/california/",
+    "data_from": "U.S. Census Bureau",
+    "quote": "In 2025, there were 39.4 million people living in California. That makes California the first-most populous state, home to 11.5% of people living in the US.",
+    "origin": "existing"
+   },
+   {
+    "text": "Badwater Basin in Death Valley, 282 feet below sea level, is the lowest point in North America.",
+    "category": "geography",
+    "publisher": "National Park Service",
+    "title": "Badwater Basin",
+    "url": "https://www.nps.gov/places/badwater-basin.htm",
+    "quote": "Badwater Basin is the lowest point in North America at 282 ft (86 m) below sea level.",
+    "origin": "existing"
+   },
+   {
+    "text": "Gold was discovered at a sawmill in 1848, and by 1849 the largest migration in American history was heading to California.",
+    "category": "history",
+    "publisher": "National Park Service",
+    "title": "The California Gold Rush - California National Historic Trail",
+    "url": "https://www.nps.gov/cali/learn/historyculture/california-gold-rush.htm",
+    "quote": "But by the spring of 1849, the largest migration (25,000 that year alone) in American history was already taking place.",
+    "origin": "existing"
+   },
+   {
+    "text": "Redwood National and State Parks protect the world's tallest trees.",
+    "category": "nature",
+    "publisher": "National Park Service",
+    "title": "Redwood National and State Parks",
+    "url": "https://www.nps.gov/redw/index.htm",
+    "quote": "Renowned for the world’s tallest trees, Redwood’s landscapes span from open prairies and oak woodlands to pristine rivers and untamed coastline.",
+    "origin": "existing"
+   },
+   {
+    "text": "In 1864, President Lincoln signed a law protecting Yosemite Valley. It was the first time the U.S. government protected public land for its scenic beauty.",
+    "category": "history",
+    "publisher": "National Park Service",
+    "title": "Stories - Yosemite National Park",
+    "url": "https://www.nps.gov/yose/learn/historyculture/stories.htm",
+    "quote": "This watershed legislation granted to the State of California Yosemite Valley and the Mariposa Grove of Giant Sequoias under the condition they remain protected for public enjoyment—the first time the US government protected public land for its scenic value.",
+    "origin": "existing"
+   },
+   {
+    "text": "Mount Whitney, the highest peak in the lower 48 states at 14,494 feet, is just a 2.5-hour drive from Badwater Basin.",
+    "category": "geography",
+    "publisher": "U.S. Geological Survey",
+    "title": "California and Landsat",
+    "url": "https://pubs.usgs.gov/publication/fs20213034/full",
+    "quote": "Mount Whitney, the highest peak in the conterminous United States, stands at 14,494 feet above sea level in the Sierra Nevada mountain range. Just 2.5 hours away by car, Death Valley’s Badwater Basin",
+    "origin": "existing"
+   },
+   {
+    "text": "On July 10, 1913, Death Valley recorded a temperature of 134°F (57°C).",
+    "category": "science",
+    "publisher": "National Weather Service",
+    "title": "Weather and Climate of Death Valley National Park",
+    "url": "https://www.weather.gov/media/vef/Rec/PDF/DeathValleyWeatherBrochure.pdf",
+    "quote": "Hottest temperature of 134°F (57°C) recorded on July 10.",
+    "origin": "new"
+   },
+   {
+    "text": "California is the nation's most productive farm state, raising fruits, vegetables, nuts, grains, flowers, dairy and livestock.",
+    "category": "economy",
+    "publisher": "U.S. Geological Survey",
+    "title": "California and Landsat",
+    "url": "https://pubs.usgs.gov/publication/fs20213034/full",
+    "quote": "It’s also the most agriculturally productive State, raising a variety of fruits, vegetables, nuts, grains, grasses, and flowers in addition to dairy and livestock.",
+    "origin": "new"
+   },
+   {
+    "text": "NASA's Jet Propulsion Laboratory in Southern California has sent rovers to Mars and space probes to the farthest parts of our solar system.",
+    "category": "science",
+    "publisher": "NASA",
+    "title": "Jet Propulsion Laboratory - NASA",
+    "url": "https://www.nasa.gov/jpl/",
+    "quote": "A leader in robotic space exploration, JPL has sent rovers to Mars, probes to our solar system’s farthest reaches, telescopes into space to study the universe, and satellites into Earth orbit to better understand our home planet.",
+    "origin": "new"
+   },
+   {
+    "text": "In 2024, Los Angeles was California's largest city, with about 3.88 million residents.",
+    "category": "people",
+    "publisher": "USAFacts",
+    "title": "How many people live in California?",
+    "url": "https://usafacts.org/data/topics/people-society/population-and-demographics/our-changing-population/state/california/",
+    "data_from": "U.S. Census Bureau",
+    "quote": "The largest city in California is Los Angeles with about 3.88 million residents in 2024.",
+    "origin": "new"
+   }
+  ],
+  "dropped": []
+ },
+ {
+  "state": "Alaska",
+  "facts": [
+   {
+    "text": "Alaska is the largest state, covering 665,384 square miles, more than twice the area of Texas.",
+    "category": "geography",
+    "publisher": "U.S. Census Bureau",
+    "title": "State Area Measurements and Internal Point Coordinates",
+    "url": "https://www.census.gov/geographies/reference-files/2010/geo/state-area.html",
+    "quote": "Alaska 665,384 1,723,337",
+    "origin": "existing"
+   },
+   {
+    "text": "The United States bought Alaska from Russia for $7.2 million. The treaty was signed in 1867.",
+    "category": "history",
+    "publisher": "National Archives",
+    "title": "Check for the Purchase of Alaska (1868)",
+    "url": "https://www.archives.gov/milestone-documents/check-for-the-purchase-of-alaska",
+    "quote": "With this check, the United States purchased Alaska from Russia for $7.2 million.",
+    "origin": "existing"
+   },
+   {
+    "text": "North America's tallest mountain, 20,310 feet high, rises in Denali National Park.",
+    "category": "geography",
+    "publisher": "National Park Service",
+    "title": "Denali National Park & Preserve",
+    "url": "https://www.nps.gov/dena/index.htm",
+    "quote": "Travelers along it see the relatively low-elevation taiga forest give way to high alpine tundra and snowy mountains, culminating in North America's tallest peak, 20,310' Mount McKinley.",
+    "origin": "existing"
+   },
+   {
+    "text": "In Gates of the Arctic National Park, in far northern Alaska, the sun shines all day and night for at least 30 days each summer.",
+    "category": "nature",
+    "publisher": "National Park Service",
+    "title": "Weather - Gates Of The Arctic National Park & Preserve",
+    "url": "https://www.nps.gov/gaar/planyourvisit/weather.htm",
+    "quote": "The entire region receives continuous sunlight during the summer for at least 30 days, and there are long days of daylight for months on either end.",
+    "origin": "existing"
+   },
+   {
+    "text": "Wrangell-St. Elias National Park covers 13.2 million acres, as much land as Yellowstone, Yosemite and the country of Switzerland combined.",
+    "category": "geography",
+    "publisher": "National Park Service",
+    "title": "Wrangell - St Elias National Park & Preserve",
+    "url": "https://www.nps.gov/wrst/index.htm",
+    "quote": "At 13.2 million acres, the park is the same size as Yellowstone National Park, Yosemite National Park, and Switzerland combined!",
+    "origin": "new"
+   },
+   {
+    "text": "Every July at Brooks Falls in Katmai National Park, brown bears stand at the top of the waterfall to catch leaping salmon.",
+    "category": "nature",
+    "publisher": "National Park Service",
+    "title": "Katmai National Park & Preserve",
+    "url": "https://www.nps.gov/katm/index.htm",
+    "quote": "In July, brown bears often stand on the lip of Brooks Falls to try to catch leaping salmon.",
+    "origin": "new"
+   },
+   {
+    "text": "Glacier Bay National Park is the homeland of the Huna and Yakutat Lingít (Tlingit) people.",
+    "category": "culture",
+    "publisher": "National Park Service",
+    "title": "Glacier Bay National Park & Preserve",
+    "url": "https://www.nps.gov/glba/index.htm",
+    "quote": "Glacier Bay National Park and Preserve is known as Homeland to the Huna and Yakutat Lingít",
+    "origin": "new"
+   },
+   {
+    "text": "Alaska is so big that photo surveys from airplanes cost too much, so Landsat satellites provide the only public, up-to-date pictures of its land.",
+    "category": "science",
+    "publisher": "U.S. Geological Survey",
+    "title": "Alaska and Landsat",
+    "url": "https://pubs.usgs.gov/publication/fs20203068/full",
+    "quote": "That means the Landsat series of land-imaging satellites offer the only publicly available, up-to-date imagery of land conditions for Alaska.",
+    "origin": "new"
+   },
+   {
+    "text": "In 2025, about 737,300 people lived in Alaska, the 48th most of any state.",
+    "category": "people",
+    "publisher": "USAFacts",
+    "title": "How many people live in Alaska?",
+    "url": "https://usafacts.org/data/topics/people-society/population-and-demographics/our-changing-population/state/alaska/",
+    "data_from": "U.S. Census Bureau",
+    "quote": "In 2025, there were 737,300 people living in Alaska. That makes Alaska the 48th-most populous state",
+    "origin": "new"
+   },
+   {
+    "text": "In 2025, government was the biggest part of Alaska's economy, followed by mining and oil and gas.",
+    "category": "economy",
+    "publisher": "USAFacts",
+    "title": "What is the gross domestic product (GDP) in Alaska?",
+    "url": "https://usafacts.org/answers/what-is-the-gross-domestic-product-gdp/state/alaska/",
+    "data_from": "U.S. Bureau of Economic Analysis",
+    "quote": "The government industry contributed the most to Alaska’s GDP in 2025, generating a value of $10.2 billion. It was followed by mining, quarrying, and oil and gas extraction ($9.05B)",
+    "origin": "new"
+   }
+  ],
+  "dropped": [
+   {
+    "text": "Alaska has more coastline than all the other states combined.",
+    "reason": "Britannica only; no allowed page found that states this comparison (NOAA shoreline pages are on a host this session cannot reach)."
+   },
+   {
+    "text": "Juneau, the capital, cannot be reached by road from the rest of North America. People arrive by plane or boat.",
+    "reason": "Britannica only; could not find an allowed page confirming it before the search budget ran out."
+   }
+  ]
+ },
+ {
+  "state": "Hawaii",
+  "facts": [
+   {
+    "text": "Hawaii is a chain of islands made by undersea volcanoes. The closest of its eight main islands is 2,000 miles from the U.S. mainland.",
+    "category": "geography",
+    "publisher": "U.S. Geological Survey",
+    "title": "Hawaii and Landsat",
+    "url": "https://pubs.usgs.gov/publication/fs20223024/full",
+    "quote": "The nearest of the eight islands that make up the Hawaiian archipelago is 2,000 miles from the U.S. mainland.",
+    "origin": "existing"
+   },
+   {
+    "text": "Kīlauea and Mauna Loa, on the island of Hawaiʻi, are two of the most active volcanoes in the world.",
+    "category": "science",
+    "publisher": "National Park Service",
+    "title": "Hawaiʻi Volcanoes National Park",
+    "url": "https://www.nps.gov/havo/index.htm",
+    "quote": "the park encompasses the summits of two of the world's most active volcanoes - Kīlauea and Mauna Loa",
+    "origin": "existing"
+   },
+   {
+    "text": "In 1893, a group backed by U.S. Marines overthrew Hawaii's Queen Liliʻuokalani, and the United States annexed the islands in 1898.",
+    "category": "history",
+    "publisher": "National Archives",
+    "title": "Joint Resolution to Provide for Annexing the Hawaiian Islands to the United States (1898)",
+    "url": "https://www.archives.gov/milestone-documents/joint-resolution-for-annexing-the-hawaiian-islands",
+    "quote": "Supported by John Stevens, the U.S. Minister to Hawaii, and a contingent of Marines from the warship, U.S.S. Boston , the Committee overthrew Queen Lili'uokalani in a bloodless coup on January 17, 1893.",
+    "origin": "existing"
+   },
+   {
+    "text": "The attack on Pearl Harbor on December 7, 1941, brought the United States into World War II.",
+    "category": "history",
+    "publisher": "National Park Service",
+    "title": "Pearl Harbor National Memorial",
+    "url": "https://www.nps.gov/valr/index.htm",
+    "quote": "At Pearl Harbor National Memorial, we honor the lives affected by the December 7, 1941, attack. This pivotal moment in global history marked the United States' entry into World War II",
+    "origin": "existing"
+   },
+   {
+    "text": "Haleakalā silverswords can live 90 years or more, but they flower only once, then die and scatter their seeds on the wind.",
+    "category": "nature",
+    "publisher": "National Park Service",
+    "title": "Haleakalā Silverswords - Haleakalā National Park",
+    "url": "https://www.nps.gov/hale/learn/nature/silversword.htm",
+    "quote": "Silverswords live between 3 and 90 years or more. They flower once, sending up a spectacular flowering stalk, and then die soon afterward, scattering drying seeds to the wind.",
+    "origin": "new"
+   },
+   {
+    "text": "At Puʻuhonua o Hōnaunau, a place of refuge, people who broke sacred laws called kapu, defeated warriors and others could be safe from harm.",
+    "category": "culture",
+    "publisher": "National Park Service",
+    "title": "Puʻuhonua o Hōnaunau National Historical Park",
+    "url": "https://www.nps.gov/puho/index.htm",
+    "quote": "The Puʻuhonua protected the kapu breaker, defeated warriors, as well as civilians during the time of battle. No physical harm could come to those who reached the boundaries of the Puʻuhonua.",
+    "origin": "new"
+   },
+   {
+    "text": "Mauna Loa is the largest active volcano in the world.",
+    "category": "geography",
+    "publisher": "U.S. Geological Survey",
+    "title": "Hawaii and Landsat",
+    "url": "https://pubs.usgs.gov/publication/fs20223024/full",
+    "quote": "Some of them, like the constantly erupting Kīlauea or Mauna Loa, the world’s largest active volcano, can threaten human life and property.",
+    "origin": "new"
+   },
+   {
+    "text": "Hawaii grows coffee. In the 2022–2023 season, its farms were expected to harvest about 24.8 million pounds of coffee cherries.",
+    "category": "economy",
+    "publisher": "USDA National Agricultural Statistics Service",
+    "title": "Coffee (Hawaii), January 2023",
+    "url": "https://www.nass.usda.gov/sites/default/files/Statistics_by_State/Hawaii/Publications/Fruits_and_Nuts/Coffee_Jan23.pdf",
+    "quote": "Hawaii utilized coffee production is forecast at 24.8 million pounds (cherry basis) for the 2022-2023 season",
+    "origin": "new"
+   },
+   {
+    "text": "In 2025, about 1.43 million people lived in Hawaii, about 1.9 times as many as in 1970.",
+    "category": "people",
+    "publisher": "USAFacts",
+    "title": "How many people live in Hawaii?",
+    "url": "https://usafacts.org/data/topics/people-society/population-and-demographics/our-changing-population/state/hawaii/",
+    "data_from": "U.S. Census Bureau",
+    "quote": "The population of Hawaii was about 1.9 times higher than it was in 1970. Between 2024 and 2025, the population of Hawaii shrunk by about 2,100 people. About 1.43 million people lived in Hawaii in 2025.",
+    "origin": "new"
+   },
+   {
+    "text": "In 2024, about 20.4% of Hawaii residents identified with two or more races, a much bigger share than in the U.S. overall.",
+    "category": "people",
+    "publisher": "USAFacts",
+    "title": "How many people live in Hawaii?",
+    "url": "https://usafacts.org/data/topics/people-society/population-and-demographics/our-changing-population/state/hawaii/",
+    "data_from": "U.S. Census Bureau",
+    "quote": "Non-Hispanic two or more races residents make up 20.4% of Hawaii’s population, higher than the national share of 2",
+    "origin": "new"
+   }
+  ],
+  "dropped": [
+   {
+    "text": "Hawaiian is an official state language, along with English.",
+    "reason": "Britannica only; no allowed page found confirming it."
+   },
+   {
+    "text": "Measured from its base on the ocean floor, Mauna Kea is taller than Mount Everest.",
+    "reason": "Britannica only; no allowed page found confirming it. Replaced with a USGS-sourced Mauna Loa fact."
+   }
+  ]
+ }
+]

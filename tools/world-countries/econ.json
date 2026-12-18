@@ -1,0 +1,1147 @@
+{
+"af": {
+"big": "Kabul",
+"gdp": 17778508876,
+"gy": 2024
+},
+"al": {
+"big": "Tirana",
+"gdp": 30511562039,
+"gy": 2025
+},
+"dz": {
+"big": "Algiers",
+"gdp": 287031225988,
+"gy": 2025
+},
+"ad": {
+"big": "Andorra la Vella",
+"gdp": 4571685777,
+"gy": 2025
+},
+"ao": {
+"big": "Luanda",
+"gdp": 121273965487,
+"gy": 2025
+},
+"ag": {
+"big": "Saint John’s",
+"gdp": 2249425926,
+"gy": 2025
+},
+"ar": {
+"big": "Buenos Aires",
+"gdp": 685206867644,
+"gy": 2025
+},
+"am": {
+"big": "Yerevan",
+"gdp": 29308526136,
+"gy": 2025
+},
+"au": {
+"big": "Sydney",
+"gdp": 1804898443664,
+"gy": 2025
+},
+"at": {
+"big": "Vienna",
+"gdp": 585552838971,
+"gy": 2025
+},
+"az": {
+"big": "Baku",
+"gdp": 75937647059,
+"gy": 2025
+},
+"bs": {
+"big": "Nassau",
+"gdp": 17218700000,
+"gy": 2025
+},
+"bh": {
+"big": "Manama",
+"gdp": 48965725532,
+"gy": 2025
+},
+"bd": {
+"big": "Dhaka",
+"gdp": 456319229256,
+"gy": 2025
+},
+"bb": {
+"big": "Bridgetown",
+"gdp": 8016550000,
+"gy": 2025
+},
+"by": {
+"big": "Minsk",
+"gdp": 93397215864,
+"gy": 2025
+},
+"be": {
+"big": "Brussels",
+"gdp": 725466462860,
+"gy": 2025
+},
+"bz": {
+"big": "Belize City",
+"gdp": 3334451638,
+"gy": 2025
+},
+"bj": {
+"big": "Cotonou",
+"gdp": 24613000000,
+"gy": 2025
+},
+"bt": {
+"big": "Thimphu",
+"gdp": 3654054510,
+"gy": 2025
+},
+"bo": {
+"big": "La Paz",
+"gdp": 64768947525,
+"gy": 2025
+},
+"ba": {
+"big": "Sarajevo",
+"gdp": 33509972470,
+"gy": 2025
+},
+"bw": {
+"big": "Gaborone",
+"gdp": 19926211679,
+"gy": 2025
+},
+"br": {
+"big": "São Paulo",
+"gdp": 2279920092492,
+"gy": 2025
+},
+"bn": {
+"big": "Bandar Seri Begawan",
+"gdp": 14997074782,
+"gy": 2025
+},
+"bg": {
+"big": "Sofia",
+"gdp": 131374927524,
+"gy": 2025
+},
+"bf": {
+"big": "Ouagadougou",
+"gdp": 27627297461,
+"gy": 2025
+},
+"bi": {
+"big": "Bujumbura",
+"gdp": null,
+"gy": null
+},
+"cv": {
+"big": "Praia",
+"gdp": 3056630435,
+"gy": 2025
+},
+"kh": {
+"big": "Phnom Penh",
+"gdp": 51267065843,
+"gy": 2025
+},
+"cm": {
+"big": "Douala",
+"gdp": 59240956794,
+"gy": 2025
+},
+"ca": {
+"big": "Toronto",
+"gdp": 2321181506742,
+"gy": 2025
+},
+"cf": {
+"big": "Bangui",
+"gdp": 4816325531,
+"gy": 2025
+},
+"td": {
+"big": "N'Djamena",
+"gdp": 21465515793,
+"gy": 2025
+},
+"cl": {
+"big": "Santiago",
+"gdp": 357371159575,
+"gy": 2025
+},
+"cn": {
+"big": "Shanghai",
+"gdp": 19498039388043,
+"gy": 2025
+},
+"co": {
+"big": "Bogotá",
+"gdp": 457095462916,
+"gy": 2025
+},
+"km": {
+"big": "Moroni",
+"gdp": 1795766564,
+"gy": 2025
+},
+"cg": {
+"big": "Brazzaville",
+"gdp": 16306633779,
+"gy": 2025
+},
+"cr": {
+"big": "San José",
+"gdp": 102904921157,
+"gy": 2025
+},
+"ci": {
+"big": "Abidjan",
+"gdp": 99773555666,
+"gy": 2025
+},
+"hr": {
+"big": "Zagreb",
+"gdp": 106247911304,
+"gy": 2025
+},
+"cu": {
+"big": "Havana",
+"gdp": null,
+"gy": null
+},
+"cy": {
+"big": "Nicosia",
+"gdp": 43294241720,
+"gy": 2025
+},
+"cz": {
+"big": "Prague",
+"gdp": 391026962800,
+"gy": 2025
+},
+"kp": {
+"big": "Pyongyang",
+"gdp": null,
+"gy": null
+},
+"cd": {
+"big": "Kinshasa",
+"gdp": 92833570213,
+"gy": 2025
+},
+"dk": {
+"big": "Copenhagen",
+"gdp": 470948359667,
+"gy": 2025
+},
+"dj": {
+"big": "Djibouti",
+"gdp": 4489378395,
+"gy": 2025
+},
+"dm": {
+"big": "Roseau",
+"gdp": 738200000,
+"gy": 2025
+},
+"do": {
+"big": "Santo Domingo",
+"gdp": 127407463759,
+"gy": 2025
+},
+"ec": {
+"big": "Guayaquil",
+"gdp": 130320560400,
+"gy": 2025
+},
+"eg": {
+"big": "Cairo",
+"gdp": 365254631391,
+"gy": 2025
+},
+"sv": {
+"big": "San Salvador",
+"gdp": 36708110000,
+"gy": 2025
+},
+"gq": {
+"big": "Bata",
+"gdp": 12823210426,
+"gy": 2025
+},
+"er": {
+"big": "Asmara",
+"gdp": null,
+"gy": null
+},
+"ee": {
+"big": "Tallinn",
+"gdp": 47317799796,
+"gy": 2025
+},
+"sz": {
+"big": "Mbabane",
+"gdp": 5400996516,
+"gy": 2025
+},
+"et": {
+"big": "Addis Ababa",
+"gdp": 126358758692,
+"gy": 2025
+},
+"fj": {
+"big": "Suva",
+"gdp": 6175050853,
+"gy": 2025
+},
+"fi": {
+"big": "Helsinki",
+"gdp": 318410038365,
+"gy": 2025
+},
+"fr": {
+"big": "Paris",
+"gdp": 3379842729587,
+"gy": 2025
+},
+"ga": {
+"big": "Libreville",
+"gdp": 23752244220,
+"gy": 2025
+},
+"gm": {
+"big": "Serekunda",
+"gdp": 2801736135,
+"gy": 2025
+},
+"ge": {
+"big": "Tbilisi",
+"gdp": 39536648804,
+"gy": 2025
+},
+"de": {
+"big": "Berlin",
+"gdp": 5118495916655,
+"gy": 2025
+},
+"gh": {
+"big": "Kumasi",
+"gdp": 114209908310,
+"gy": 2025
+},
+"gr": {
+"big": "Athens",
+"gdp": 280635521324,
+"gy": 2025
+},
+"gd": {
+"big": "Saint George's",
+"gdp": 1460345626,
+"gy": 2025
+},
+"gt": {
+"big": "Guatemala City",
+"gdp": 123306008821,
+"gy": 2025
+},
+"gn": {
+"big": "Conakry",
+"gdp": 42451085900,
+"gy": 2025
+},
+"gw": {
+"big": "Bissau",
+"gdp": 2525431818,
+"gy": 2025
+},
+"gy": {
+"big": "Georgetown",
+"gdp": 26764944844,
+"gy": 2025
+},
+"ht": {
+"big": "Port-au-Prince",
+"gdp": 32077278491,
+"gy": 2025
+},
+"hn": {
+"big": "Tegucigalpa",
+"gdp": 39601409103,
+"gy": 2025
+},
+"hu": {
+"big": "Budapest",
+"gdp": 246490213513,
+"gy": 2025
+},
+"is": {
+"big": "Reykjavík",
+"gdp": 38470520938,
+"gy": 2025
+},
+"in": {
+"big": "Delhi",
+"gdp": 3908963178796,
+"gy": 2025
+},
+"id": {
+"big": "Jakarta",
+"gdp": 1445642584145,
+"gy": 2025
+},
+"ir": {
+"big": "Tehran",
+"gdp": 443227989277,
+"gy": 2025
+},
+"iq": {
+"big": "Baghdad",
+"gdp": 229225210892,
+"gy": 2025
+},
+"ie": {
+"big": "Dublin",
+"gdp": 680748080792,
+"gy": 2025
+},
+"il": {
+"big": "Jerusalem",
+"gdp": 616594871569,
+"gy": 2025
+},
+"it": {
+"big": "Rome",
+"gdp": 2559414630840,
+"gy": 2025
+},
+"jm": {
+"big": "Kingston",
+"gdp": 22704903218,
+"gy": 2025
+},
+"jp": {
+"big": "Tokyo",
+"gdp": 4435162999977,
+"gy": 2025
+},
+"jo": {
+"big": "Amman",
+"gdp": 61610052535,
+"gy": 2025
+},
+"kz": {
+"big": "Almaty",
+"gdp": 306329810665,
+"gy": 2025
+},
+"ke": {
+"big": "Nairobi",
+"gdp": 135941278879,
+"gy": 2025
+},
+"ki": {
+"big": "Tarawa",
+"gdp": 382771503,
+"gy": 2025
+},
+"kw": {
+"big": "Kuwait City",
+"gdp": 157209026926,
+"gy": 2025
+},
+"kg": {
+"big": "Bishkek",
+"gdp": 22623752095,
+"gy": 2025
+},
+"la": {
+"big": "Vientiane",
+"gdp": 18302970218,
+"gy": 2025
+},
+"lv": {
+"big": "Riga",
+"gdp": 49328176525,
+"gy": 2025
+},
+"lb": {
+"big": "Beirut",
+"gdp": 36878382492,
+"gy": 2025
+},
+"ls": {
+"big": "Maseru",
+"gdp": 2518975653,
+"gy": 2025
+},
+"lr": {
+"big": "Monrovia",
+"gdp": 5216000000,
+"gy": 2025
+},
+"ly": {
+"big": "Tripoli",
+"gdp": 44553798502,
+"gy": 2025
+},
+"li": {
+"big": "Vaduz",
+"gdp": 8905764270,
+"gy": 2024
+},
+"lt": {
+"big": "Vilnius",
+"gdp": 96175331565,
+"gy": 2025
+},
+"lu": {
+"big": "Luxembourg",
+"gdp": 101157829491,
+"gy": 2025
+},
+"mg": {
+"big": "Antananarivo",
+"gdp": 19478810486,
+"gy": 2025
+},
+"mw": {
+"big": "Lilongwe",
+"gdp": 14139877625,
+"gy": 2025
+},
+"my": {
+"big": "Kuala Lumpur",
+"gdp": 472730756807,
+"gy": 2025
+},
+"mv": {
+"big": "Malé",
+"gdp": 7742275185,
+"gy": 2025
+},
+"ml": {
+"big": "Bamako",
+"gdp": 30134169939,
+"gy": 2025
+},
+"mt": {
+"big": "St. Paul's Bay",
+"gdp": 27898853474,
+"gy": 2025
+},
+"mh": {
+"big": "Majuro",
+"gdp": 303160600,
+"gy": 2025
+},
+"mr": {
+"big": "Nouakchott",
+"gdp": 12358009683,
+"gy": 2025
+},
+"mu": {
+"big": "Port Louis",
+"gdp": 17616574588,
+"gy": 2025
+},
+"mx": {
+"big": "Mexico City",
+"gdp": 1835039399230,
+"gy": 2025
+},
+"fm": {
+"big": "Palikir",
+"gdp": 514520300,
+"gy": 2025
+},
+"mc": {
+"big": "Monaco",
+"gdp": 11974544304,
+"gy": 2025
+},
+"mn": {
+"big": "Ulaanbaatar",
+"gdp": 25369107325,
+"gy": 2025
+},
+"me": {
+"big": "Podgorica",
+"gdp": 9343898474,
+"gy": 2025
+},
+"ma": {
+"big": "Casablanca",
+"gdp": 183972813707,
+"gy": 2025
+},
+"mz": {
+"big": "Maputo",
+"gdp": 23538139596,
+"gy": 2025
+},
+"mm": {
+"big": "Yangon",
+"gdp": 84501873571,
+"gy": 2025
+},
+"na": {
+"big": "Windhoek",
+"gdp": 15080340654,
+"gy": 2025
+},
+"nr": {
+"big": null,
+"gdp": 176040044,
+"gy": 2025
+},
+"np": {
+"big": "Kathmandu",
+"gdp": 45489810283,
+"gy": 2025
+},
+"nl": {
+"big": "Amsterdam",
+"gdp": 1322734530825,
+"gy": 2025
+},
+"nz": {
+"big": "Auckland",
+"gdp": 264057413740,
+"gy": 2025
+},
+"ni": {
+"big": "Managua",
+"gdp": 22237175864,
+"gy": 2025
+},
+"ne": {
+"big": "Niamey",
+"gdp": 21229612235,
+"gy": 2025
+},
+"ng": {
+"big": "Lagos",
+"gdp": 290794361542,
+"gy": 2025
+},
+"mk": {
+"big": "Skopje",
+"gdp": 20222114610,
+"gy": 2025
+},
+"no": {
+"big": "Oslo",
+"gdp": 530755719439,
+"gy": 2025
+},
+"om": {
+"big": "Muscat",
+"gdp": 109726984321,
+"gy": 2025
+},
+"pk": {
+"big": "Karachi",
+"gdp": 408629049469,
+"gy": 2025
+},
+"pw": {
+"big": "Ngerulmud",
+"gdp": 351677062,
+"gy": 2025
+},
+"pa": {
+"big": "Panama City",
+"gdp": 90698788153,
+"gy": 2025
+},
+"pg": {
+"big": "Port Moresby",
+"gdp": 33105616141,
+"gy": 2025
+},
+"py": {
+"big": "Asunción",
+"gdp": 49278227554,
+"gy": 2025
+},
+"pe": {
+"big": "Lima",
+"gdp": 334854659182,
+"gy": 2025
+},
+"ph": {
+"big": "Quezon City",
+"gdp": 487086127339,
+"gy": 2025
+},
+"pl": {
+"big": "Warsaw",
+"gdp": 1041178199053,
+"gy": 2025
+},
+"pt": {
+"big": "Lisbon",
+"gdp": 348643001618,
+"gy": 2025
+},
+"qa": {
+"big": "Doha",
+"gdp": 215559590920,
+"gy": 2025
+},
+"kr": {
+"big": "Seoul",
+"gdp": 1881747723984,
+"gy": 2025
+},
+"md": {
+"big": "Chisinau",
+"gdp": 20351796275,
+"gy": 2025
+},
+"ro": {
+"big": "Bucharest",
+"gdp": 431700170005,
+"gy": 2025
+},
+"ru": {
+"big": "Moscow",
+"gdp": 2561310169359,
+"gy": 2025
+},
+"rw": {
+"big": "Kigali",
+"gdp": 16372132985,
+"gy": 2025
+},
+"kn": {
+"big": "Basseterre",
+"gdp": 1173518519,
+"gy": 2025
+},
+"lc": {
+"big": "Castries",
+"gdp": 2656448148,
+"gy": 2025
+},
+"vc": {
+"big": "Kingstown",
+"gdp": 1195514815,
+"gy": 2025
+},
+"ws": {
+"big": "Apia",
+"gdp": 1287936622,
+"gy": 2025
+},
+"sm": {
+"big": "San Marino",
+"gdp": 2027243194,
+"gy": 2023
+},
+"st": {
+"big": "São Tomé",
+"gdp": 971563701,
+"gy": 2025
+},
+"sa": {
+"big": "Riyadh",
+"gdp": 1273554666667,
+"gy": 2025
+},
+"sn": {
+"big": "Dakar",
+"gdp": 42486288398,
+"gy": 2025
+},
+"rs": {
+"big": "Belgrade",
+"gdp": 101547466035,
+"gy": 2025
+},
+"sc": {
+"big": "Victoria",
+"gdp": 2387022853,
+"gy": 2025
+},
+"sl": {
+"big": "Freetown",
+"gdp": 7464157904,
+"gy": 2025
+},
+"sg": {
+"big": "Singapore",
+"gdp": 603869516999,
+"gy": 2025
+},
+"sk": {
+"big": "Bratislava",
+"gdp": 154530066507,
+"gy": 2025
+},
+"si": {
+"big": "Ljubljana",
+"gdp": 80421666007,
+"gy": 2025
+},
+"sb": {
+"big": "Honiara",
+"gdp": 1749572443,
+"gy": 2025
+},
+"so": {
+"big": "Mogadishu",
+"gdp": 13234000000,
+"gy": 2025
+},
+"za": {
+"big": "Johannesburg",
+"gdp": 449658292724,
+"gy": 2025
+},
+"ss": {
+"big": "Juba",
+"gdp": null,
+"gy": null
+},
+"es": {
+"big": "Madrid",
+"gdp": 1909685061758,
+"gy": 2025
+},
+"lk": {
+"big": "Colombo",
+"gdp": 108825231841,
+"gy": 2025
+},
+"sd": {
+"big": "Khartoum",
+"gdp": null,
+"gy": null
+},
+"sr": {
+"big": "Paramaribo",
+"gdp": 4745177947,
+"gy": 2025
+},
+"se": {
+"big": "Stockholm",
+"gdp": 676540484618,
+"gy": 2025
+},
+"ch": {
+"big": "Zürich",
+"gdp": 1043529899251,
+"gy": 2025
+},
+"sy": {
+"big": "Damascus",
+"gdp": 23737634644,
+"gy": 2022
+},
+"tj": {
+"big": "Dushanbe",
+"gdp": 17660626562,
+"gy": 2025
+},
+"th": {
+"big": "Bangkok",
+"gdp": 576949980155,
+"gy": 2025
+},
+"tl": {
+"big": "Dili",
+"gdp": 2000599600,
+"gy": 2025
+},
+"tg": {
+"big": "Lomé",
+"gdp": 11889949067,
+"gy": 2025
+},
+"to": {
+"big": "Nuku‘alofa",
+"gdp": 683971012,
+"gy": 2025
+},
+"tt": {
+"big": "Chaguanas",
+"gdp": 25925646607,
+"gy": 2025
+},
+"tn": {
+"big": "Tunis",
+"gdp": 57278949476,
+"gy": 2025
+},
+"tr": {
+"big": "Istanbul",
+"gdp": 1602859554620,
+"gy": 2025
+},
+"tm": {
+"big": "Ashgabat",
+"gdp": null,
+"gy": null
+},
+"tv": {
+"big": "Funafuti",
+"gdp": 70232049,
+"gy": 2025
+},
+"ug": {
+"big": "Kampala",
+"gdp": 61985829290,
+"gy": 2025
+},
+"ua": {
+"big": "Kyiv",
+"gdp": 214233312784,
+"gy": 2025
+},
+"ae": {
+"big": "Dubai",
+"gdp": 614398363861,
+"gy": 2025
+},
+"gb": {
+"big": "London",
+"gdp": 4008819486937,
+"gy": 2025
+},
+"tz": {
+"big": "Dar Es Salaam",
+"gdp": 95897488050,
+"gy": 2025
+},
+"us": {
+"big": "New York City",
+"gdp": 30769700000000,
+"gy": 2025
+},
+"uy": {
+"big": "Montevideo",
+"gdp": 85346772166,
+"gy": 2025
+},
+"uz": {
+"big": "Tashkent",
+"gdp": 169071621508,
+"gy": 2025
+},
+"vu": {
+"big": "Port-Vila",
+"gdp": 1343602743,
+"gy": 2025
+},
+"ve": {
+"big": "Caracas",
+"gdp": 99661244156,
+"gy": 2025
+},
+"vn": {
+"big": "Ho Chi Minh City",
+"gdp": 514697215172,
+"gy": 2025
+},
+"ye": {
+"big": "Sanaa",
+"gdp": null,
+"gy": null
+},
+"zm": {
+"big": "Lusaka",
+"gdp": 31278084482,
+"gy": 2025
+},
+"zw": {
+"big": "Harare",
+"gdp": 48763723498,
+"gy": 2025
+},
+"va": {
+"big": "Vatican City",
+"gdp": null,
+"gy": null
+},
+"ps": {
+"big": null,
+"gdp": 17167100000,
+"gy": 2025
+},
+"nf": {
+"big": null,
+"gdp": null,
+"gy": null
+},
+"mo": {
+"big": "Macau",
+"gdp": 51640823382,
+"gy": 2025
+},
+"hk": {
+"big": "Hong Kong",
+"gdp": 427062659202,
+"gy": 2025
+},
+"gl": {
+"big": "Nuuk",
+"gdp": 3326543974,
+"gy": 2023
+},
+"fo": {
+"big": "Tórshavn",
+"gdp": 4452035448,
+"gy": 2025
+},
+"pm": {
+"big": "Saint-Pierre",
+"gdp": null,
+"gy": null
+},
+"wf": {
+"big": "Mata-Utu",
+"gdp": null,
+"gy": null
+},
+"mf": {
+"big": "Marigot",
+"gdp": 649206263,
+"gy": 2021
+},
+"bl": {
+"big": "Gustavia",
+"gdp": null,
+"gy": null
+},
+"pf": {
+"big": "Faaa",
+"gdp": 6888999319,
+"gy": 2025
+},
+"nc": {
+"big": "Nouméa",
+"gdp": 8643129545,
+"gy": 2025
+},
+"aw": {
+"big": "Oranjestad",
+"gdp": 4358268325,
+"gy": 2025
+},
+"cw": {
+"big": "Willemstad",
+"gdp": 3820443873,
+"gy": 2025
+},
+"sx": {
+"big": "Philipsburg",
+"gdp": 1894919827,
+"gy": 2025
+},
+"nu": {
+"big": "Alofi",
+"gdp": null,
+"gy": null
+},
+"ck": {
+"big": "Avarua",
+"gdp": null,
+"gy": null
+},
+"sh": {
+"big": "Jamestown",
+"gdp": null,
+"gy": null
+},
+"pn": {
+"big": "Adamstown",
+"gdp": null,
+"gy": null
+},
+"ai": {
+"big": "The Valley",
+"gdp": null,
+"gy": null
+},
+"fk": {
+"big": "Stanley",
+"gdp": null,
+"gy": null
+},
+"ky": {
+"big": "George Town",
+"gdp": 8116592466,
+"gy": 2025
+},
+"bm": {
+"big": "Hamilton",
+"gdp": 9420000000,
+"gy": 2025
+},
+"vg": {
+"big": "Road Town",
+"gdp": null,
+"gy": null
+},
+"tc": {
+"big": "Providenciales",
+"gdp": 1839400000,
+"gy": 2025
+},
+"ms": {
+"big": null,
+"gdp": null,
+"gy": null
+},
+"je": {
+"big": "Saint Helier",
+"gdp": null,
+"gy": null
+},
+"gg": {
+"big": "Saint Peter Port",
+"gdp": null,
+"gy": null
+},
+"im": {
+"big": "Douglas",
+"gdp": 7576129933,
+"gy": 2023
+},
+"mp": {
+"big": "Saipan",
+"gdp": 1096000000,
+"gy": 2022
+},
+"vi": {
+"big": "Charlotte Amalie",
+"gdp": 4672000000,
+"gy": 2022
+},
+"gu": {
+"big": "Dededo",
+"gdp": 6910000000,
+"gy": 2022
+},
+"as": {
+"big": "Pago Pago",
+"gdp": 871000000,
+"gy": 2022
+},
+"pr": {
+"big": "San Juan",
+"gdp": 129368484000,
+"gy": 2025
+},
+"us-hi": {
+"big": "Honolulu",
+"gdp": null,
+"gy": null
+}
+}

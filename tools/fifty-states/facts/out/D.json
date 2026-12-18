@@ -1,0 +1,750 @@
+[
+ {
+  "state": "Arkansas",
+  "facts": [
+   {
+    "text": "Crater of Diamonds State Park is a place where visitors dig for real diamonds. In one count, about 80,000 visitors found a total of 315 carats of diamonds there.",
+    "category": "science",
+    "publisher": "U.S. Geological Survey",
+    "title": "Natural Gemstones - U.S. Production",
+    "url": "https://pubs.usgs.gov/gip/gemstones/production.html",
+    "quote": "An estimated 80,000 visitors found a total of 315 carats of diamonds in the Crater of Diamonds State Park in Arkansas",
+    "origin": "existing"
+   },
+   {
+    "text": "In 1957, nine Black teenagers, known as the Little Rock Nine, became the first African American students to attend Little Rock Central High School.",
+    "category": "history",
+    "publisher": "National Park Service",
+    "title": "The Little Rock Nine (U.S. National Park Service)",
+    "url": "https://www.nps.gov/people/the-little-rock-nine.htm",
+    "quote": "The media coined the name “Little Rock Nine\" to identify the first African American students to desegregate and attend classes at Little Rock Central High School.",
+    "origin": "existing"
+   },
+   {
+    "text": "Hot Springs was set aside by the federal government in 1832. That makes it the oldest park in today's National Park System, 40 years older than Yellowstone.",
+    "category": "government",
+    "publisher": "National Park Service",
+    "title": "History & Culture - Hot Springs National Park (U.S. National Park Service)",
+    "url": "https://www.nps.gov/hosp/learn/historyculture/index.htm",
+    "quote": "This makes Hot Springs National Park the oldest national park among current National Park units, predating Yellowstone National Park by forty years.",
+    "origin": "new"
+   },
+   {
+    "text": "Health seekers have come to soak in the natural hot springs at Hot Springs since the 1800s, and its many bathhouses made the town known as the \"Great American Spa\" of the 1800s and 1900s.",
+    "category": "culture",
+    "publisher": "National Park Service",
+    "title": "History & Culture - Hot Springs National Park (U.S. National Park Service)",
+    "url": "https://www.nps.gov/hosp/learn/historyculture/index.htm",
+    "quote": "The resultant bathing industry led to Hot Springs becoming known as the \"Great American Spa.\"",
+    "origin": "existing"
+   },
+   {
+    "text": "In 1972, Congress made the Buffalo River the country's first national river.",
+    "category": "nature",
+    "publisher": "National Park Service",
+    "title": "Learn About the Park - Buffalo National River (U.S. National Park Service)",
+    "url": "https://www.nps.gov/buff/learn/index.htm",
+    "quote": "Buffalo National River was established by Congress in 1972 (Public Law 92-237) as the country’s first national river",
+    "origin": "existing"
+   },
+   {
+    "text": "President Bill Clinton's first home was a two-story house in the town of Hope, which is now a national historic site.",
+    "category": "people",
+    "publisher": "National Park Service",
+    "title": "Clinton Birthplace Home (U.S. National Park Service)",
+    "url": "https://www.nps.gov/places/clinton-birthplace-home.htm",
+    "quote": "This two-story home in Hope, Arkansas was the first residence of President Bill Clinton.",
+    "origin": "new"
+   },
+   {
+    "text": "Central Arkansas has produced far more bauxite, the main rock used to make aluminum, than all other U.S. bauxite areas combined.",
+    "category": "economy",
+    "publisher": "U.S. Geological Survey",
+    "title": "Reconnaissance study of the major and trace element content of bauxite deposits in the Arkansas bauxite region, Saline and Pulaski Counties, central Arkansas",
+    "url": "https://pubs.usgs.gov/publication/ofr20211073",
+    "quote": "produced an order of magnitude more bauxite and alumina than the other bauxite districts in the United States combined.",
+    "origin": "new"
+   },
+   {
+    "text": "In 2024, Little Rock was the state's largest city, with about 204,800 residents.",
+    "category": "geography",
+    "publisher": "USAFacts",
+    "title": "How many people live in Arkansas? | USAFacts",
+    "url": "https://usafacts.org/answers/how-many-people-live-in-the-us/state/arkansas/",
+    "data_from": "U.S. Census Bureau",
+    "quote": "The largest city in Arkansas is Little Rock with about 204,800 residents in 2024.",
+    "origin": "new"
+   },
+   {
+    "text": "In 2025, about 258,400 people age 5 and older in the state spoke a language other than English at home. That's about one in 11 people.",
+    "category": "culture",
+    "publisher": "USAFacts",
+    "title": "How many people in Arkansas speak a language other than English at home? | USAFacts",
+    "url": "https://usafacts.org/answers/how-many-people-speak-a-language-other-than-english-at-home/state/arkansas/",
+    "data_from": "U.S. Census Bureau",
+    "quote": "In 2025, about 258,400 people age 5 and older in Arkansas spoke a language other than English at home. That's about one in 11 Arkansans.",
+    "origin": "new"
+   },
+   {
+    "text": "The 2020 Census counted 3,011,524 people in the state, 3.3% more than in 2010.",
+    "category": "people",
+    "publisher": "U.S. Census Bureau",
+    "title": "Arkansas Population Topped 3 Million in 2020",
+    "url": "https://www.census.gov/library/stories/state-by-state/arkansas.html",
+    "quote": "The Natural State’s population grew 3.3% to 3,011,524 from 2010 to 2020.",
+    "origin": "new"
+   }
+  ],
+  "dropped": [
+   {
+    "text": "Arkansas grows more rice than any other state.",
+    "reason": "Not confirmed. The USDA NASS pages that rank rice production by state redirect to a host this session can't reach, and no other allowed source (Census, USAFacts, USGS, NPS) ranked states by rice."
+   }
+  ]
+ },
+ {
+  "state": "Louisiana",
+  "facts": [
+   {
+    "text": "New Orleans is known as the birthplace of jazz, and many of the places where early jazz was played still stand.",
+    "category": "culture",
+    "publisher": "National Park Service",
+    "title": "Basic Information - New Orleans Jazz National Historical Park (U.S. National Park Service)",
+    "url": "https://www.nps.gov/jazz/planyourvisit/basicinfo.htm",
+    "quote": "New Orleans is known as the birthplace of jazz, with many historical sites still present.",
+    "origin": "existing"
+   },
+   {
+    "text": "In 1803, the United States bought the Louisiana Territory from France for $15 million. For about 4 cents an acre, the country doubled in size.",
+    "category": "history",
+    "publisher": "National Archives",
+    "title": "Louisiana Purchase Treaty (1803) | National Archives",
+    "url": "https://www.archives.gov/milestone-documents/louisiana-purchase-treaty",
+    "quote": "For roughly 4 cents an acre, the United States doubled its size, expanding the nation westward.",
+    "origin": "existing"
+   },
+   {
+    "text": "Instead of counties, the state is divided into parishes.",
+    "category": "government",
+    "publisher": "U.S. Census Bureau",
+    "title": "Geography Program Glossary",
+    "url": "https://www.census.gov/programs-surveys/geography/about/glossary.html",
+    "quote": "In Louisiana, these divisions are known as parishes.",
+    "origin": "existing"
+   },
+   {
+    "text": "The wetlands along the state's coast, where the Mississippi River reaches the sea, make up the seventh-largest delta on Earth.",
+    "category": "geography",
+    "publisher": "U.S. Geological Survey",
+    "title": "Land area change in coastal Louisiana from 1932 to 2010",
+    "url": "https://pubs.usgs.gov/publication/sim3164",
+    "quote": "Coastal Louisiana wetlands make up the seventh largest delta on Earth",
+    "origin": "existing"
+   },
+   {
+    "text": "Cajuns descend from French-speaking Acadians whom the British forced out of Acadie, now Nova Scotia, starting in 1755. By the early 1800s, nearly 4,000 Acadians had settled in south Louisiana.",
+    "category": "people",
+    "publisher": "National Park Service",
+    "title": "From Acadian to Cajun - Jean Lafitte National Historical Park and Preserve (U.S. National Park Service)",
+    "url": "https://www.nps.gov/jela/learn/historyculture/from-acadian-to-cajun.htm",
+    "quote": "By the early 1800s, nearly 4000 Acadians had arrived and settled in Louisiana.",
+    "origin": "existing"
+   },
+   {
+    "text": "From 1932 to 2016, coastal Louisiana lost about one-fourth of its land to the water. At the fastest rate, a football field's worth of wetland disappeared about every 34 minutes.",
+    "category": "science",
+    "publisher": "U.S. Geological Survey",
+    "title": "Land area change in coastal Louisiana (1932 to 2016)",
+    "url": "https://pubs.usgs.gov/publication/sim3381",
+    "quote": "this equates to long-term average loss rates of approximately an American football field’s worth of coastal wetlands within 34 minutes when losses are rapid",
+    "origin": "new"
+   },
+   {
+    "text": "A 2011 U.S. Geological Survey report found that the state's coastal wetlands support the largest commercial fishery in the lower 48 states.",
+    "category": "economy",
+    "publisher": "U.S. Geological Survey",
+    "title": "Land area change in coastal Louisiana from 1932 to 2010",
+    "url": "https://pubs.usgs.gov/publication/sim3164",
+    "quote": "support the largest commercial fishery in the lower 48 States",
+    "origin": "new"
+   },
+   {
+    "text": "Barataria Preserve, part of Jean Lafitte National Historical Park, protects swamps, marshes and bayous full of alligators and birds just 17 miles from New Orleans.",
+    "category": "nature",
+    "publisher": "National Park Service",
+    "title": "Jean Lafitte National Historical Park and Preserve (U.S. National Park Service)",
+    "url": "https://www.nps.gov/jela/index.htm",
+    "quote": "Explore Louisiana's wild wetlands---swamp, marsh, bayous, alligators, birds---just 17 miles from New Orleans.",
+    "origin": "new"
+   },
+   {
+    "text": "In 2025, Spanish was the most common language other than English spoken in homes, followed by French, including Cajun French.",
+    "category": "culture",
+    "publisher": "USAFacts",
+    "title": "How many people in Louisiana speak a language other than English at home? | USAFacts",
+    "url": "https://usafacts.org/answers/how-many-people-speak-a-language-other-than-english-at-home/state/louisiana/",
+    "data_from": "U.S. Census Bureau",
+    "quote": "Spanish is the most-spoken non-English language in Louisiana homes, followed by French (incl. Cajun) and Vietnamese.",
+    "origin": "new"
+   },
+   {
+    "text": "In 2024, New Orleans was the state's largest city, with about 362,700 residents.",
+    "category": "geography",
+    "publisher": "USAFacts",
+    "title": "How many people live in Louisiana? | USAFacts",
+    "url": "https://usafacts.org/answers/how-many-people-live-in-the-us/state/louisiana/",
+    "data_from": "U.S. Census Bureau",
+    "quote": "The largest city in Louisiana is New Orleans with about 362,700 residents in 2024.",
+    "origin": "new"
+   }
+  ],
+  "dropped": [
+   {
+    "text": "Louisiana's laws are based partly on French and Spanish civil law, unlike every other state.",
+    "reason": "Not confirmed. No page on the allowed sites (National Archives, NPS, Census, Library of Congress search results) described the state's civil-law system, and loc.gov pages could not be opened."
+   }
+  ]
+ },
+ {
+  "state": "Oklahoma",
+  "facts": [
+   {
+    "text": "In the 1830s, the U.S. government forced about 100,000 American Indians, including Cherokee, Choctaw, Chickasaw, Muscogee (Creek) and Seminole people, to move west to Indian Territory, now this state.",
+    "category": "history",
+    "publisher": "National Park Service",
+    "title": "The Trail of Tears and the Forced Relocation of the Cherokee Nation (Teaching with Historic Places) (U.S. National Park Service)",
+    "url": "https://www.nps.gov/articles/the-trail-of-tears-and-the-forced-relocation-of-the-cherokee-nation-teaching-with-historic-places.htm",
+    "quote": "Some 100,000 American Indians forcibly removed from what is now the eastern United States to what was called Indian Territory included members of the Cherokee, Choctaw, Chickasaw, Creek, and Seminole tribes.",
+    "origin": "existing"
+   },
+   {
+    "text": "The nickname \"Sooner\" comes from people who sneaked in before the official start of the 1889 Land Rush to grab land early. At first, being called a Sooner was an insult.",
+    "category": "history",
+    "publisher": "U.S. Census Bureau",
+    "title": "April 2024: 1889 Oklahoma Land Rush",
+    "url": "https://www.census.gov/about/history/stories/monthly/2024/april-2024.html",
+    "quote": "Many Sooners still secretly entered the territory early, claimed desirable parcels of land, and angered legal land rushers.",
+    "origin": "existing"
+   },
+   {
+    "text": "In the 2020 Census, this state had a larger American Indian population than any other state.",
+    "category": "people",
+    "publisher": "U.S. Census Bureau",
+    "title": "A Look at the Largest American Indian and Alaska Native Tribes and Villages in the Nation, Tribal Areas and States",
+    "url": "https://www.census.gov/library/stories/2023/10/2020-census-dhc-a-aian-population.html",
+    "quote": "Oklahoma had the largest American Indian alone population (14.2%), followed by Arizona (12.9%), California (9.9%), New Mexico (9.1%) and Texas (4.8%).",
+    "origin": "new"
+   },
+   {
+    "text": "The Oklahoma City National Memorial has 168 empty chairs, one for each person who died in the 1995 bombing of a federal building there.",
+    "category": "history",
+    "publisher": "National Park Service",
+    "title": "History & Culture - Oklahoma City National Memorial (U.S. National Park Service)",
+    "url": "https://www.nps.gov/okci/learn/historyculture/index.htm",
+    "quote": "On the footprint of the Murrah Building are 168 empty chairs.",
+    "origin": "existing"
+   },
+   {
+    "text": "On November 16, 1907, President Theodore Roosevelt signed a proclamation making it the 46th state.",
+    "category": "government",
+    "publisher": "National Archives",
+    "title": "Oklahoma Statehood, November 16, 1907 | National Archives",
+    "url": "https://www.archives.gov/legislative/features/oklahoma",
+    "quote": "on November 16, 1907, Roosevelt issued Presidential Proclamation 780 admitting Oklahoma as the forty-sixth state.",
+    "origin": "new"
+   },
+   {
+    "text": "Most of the land that is now this state became part of the United States in 1803 through the Louisiana Purchase.",
+    "category": "geography",
+    "publisher": "National Archives",
+    "title": "Oklahoma Statehood, November 16, 1907 | National Archives",
+    "url": "https://www.archives.gov/legislative/features/oklahoma",
+    "quote": "Most of the land that is now Oklahoma was acquired by the U.S. in 1803 as part of the Louisiana Purchase.",
+    "origin": "new"
+   },
+   {
+    "text": "In 1902, the federal government bought 33 mineral springs near Sulphur from the Choctaw and Chickasaw nations. Today they are part of Chickasaw National Recreation Area.",
+    "category": "nature",
+    "publisher": "National Park Service",
+    "title": "The Early Years: 1902-1932 - Chickasaw National Recreation Area (U.S. National Park Service)",
+    "url": "https://www.nps.gov/chic/learn/historyculture/pnp-1900s.htm",
+    "quote": "In 1902 the Federal Government purchased 33 mineral springs near Sulphur, Oklahoma Territory, from the Choctaw and Chickasaw nations to create the Sulphur Springs Reservation, also under Interior’s jurisdiction.",
+    "origin": "new"
+   },
+   {
+    "text": "Gordon Cooper, one of NASA's first seven astronauts, was born in Shawnee in 1927.",
+    "category": "science",
+    "publisher": "NASA",
+    "title": "Mercury Seven Astronaut Biographies - NASA",
+    "url": "https://www.nasa.gov/history/mercury-seven-astronaut-biographies/",
+    "quote": "was born on March 6, 1927, in Shawnee, Oklahoma, to parents Leroy Gordon Cooper, Sr.",
+    "origin": "new"
+   },
+   {
+    "text": "In 2025, the most common languages spoken at home other than English were Spanish, Vietnamese and Native languages of North America.",
+    "category": "culture",
+    "publisher": "USAFacts",
+    "title": "How many people in Oklahoma speak a language other than English at home? | USAFacts",
+    "url": "https://usafacts.org/answers/how-many-people-speak-a-language-other-than-english-at-home/state/oklahoma/",
+    "data_from": "U.S. Census Bureau",
+    "quote": "Spanish is the most-spoken non-English language in Oklahoma homes, followed by Vietnamese and Other Native languages of North America.",
+    "origin": "new"
+   },
+   {
+    "text": "In 2025, about 4.12 million people lived in the state, about 5.2 times as many as in 1900.",
+    "category": "people",
+    "publisher": "USAFacts",
+    "title": "How many people live in Oklahoma? | USAFacts",
+    "url": "https://usafacts.org/answers/how-many-people-live-in-the-us/state/oklahoma/",
+    "data_from": "U.S. Census Bureau",
+    "quote": "About 4.12 million people lived in Oklahoma in 2025. That's about 5.2 times more than in 1900.",
+    "origin": "new"
+   }
+  ],
+  "dropped": [
+   {
+    "text": "The name Oklahoma comes from two Choctaw words meaning \"red people.\"",
+    "reason": "Not confirmed. No page on the allowed sites (NPS, National Archives, Census) explained the name's origin; Britannica and loc.gov could not be opened."
+   },
+   {
+    "text": "Dozens of Native nations have their governments in Oklahoma today.",
+    "reason": "Not confirmed. No allowed page gave a count of tribal governments based in the state. Replaced with a Census Bureau fact about the state's American Indian population."
+   }
+  ]
+ },
+ {
+  "state": "Texas",
+  "facts": [
+   {
+    "text": "In 1836, during the Texas Revolution, a Mexican army of about 5,000 soldiers under Santa Anna surrounded the Alamo in San Antonio for 13 days.",
+    "category": "history",
+    "publisher": "National Park Service",
+    "title": "Mission San Antonio de Valero, The Alamo - Spanish Missions/Misiones Españolas (U.S. National Park Service)",
+    "url": "https://www.nps.gov/subjects/travelspanishmissions/mission-san-antonio-de-valero-the-alamo.htm",
+    "quote": "A force of 5,000 Mexican soldiers arrived in San Antonio on February 23, 1836. Santa Anna's siege lasted 13 days",
+    "origin": "existing"
+   },
+   {
+    "text": "Mission Control at NASA's Johnson Space Center in Houston is the hub of human spaceflight. Flight controllers there watch over astronauts on the International Space Station 24 hours a day.",
+    "category": "science",
+    "publisher": "NASA",
+    "title": "JSC Mission Control Center - NASA",
+    "url": "https://www.nasa.gov/johnson/jsc-mission-control-center/",
+    "quote": "The Christopher C. Kraft, Jr. Mission Control Center at NASA’s Johnson Space Center in Houston is the hub of human spaceflight.",
+    "origin": "existing"
+   },
+   {
+    "text": "After breaking away from Mexico in 1836, Texas was its own country, the Republic of Texas, until it joined the United States on December 29, 1845.",
+    "category": "government",
+    "publisher": "National Park Service",
+    "title": "A fight for Texas - Palo Alto Battlefield National Historical Park (U.S. National Park Service)",
+    "url": "https://www.nps.gov/paal/learn/historyculture/fight_tx_overview.htm",
+    "quote": "Polk fulfilled a long-standing campaign promise by welcoming the former Republic of Texas into the Union.",
+    "origin": "existing"
+   },
+   {
+    "text": "Big Bend National Park is named for a sharp turn in the Rio Grande, the river that forms the border between the United States and Mexico.",
+    "category": "geography",
+    "publisher": "National Park Service",
+    "title": "The Rio Grande - Big Bend National Park (U.S. National Park Service)",
+    "url": "https://www.nps.gov/bibe/learn/nature/riogrand.htm",
+    "quote": "It is within this stretch that the Rio Grande’s southeasterly flow changes abruptly to the northeast and forms the “big bend” of the Rio Grande.",
+    "origin": "existing"
+   },
+   {
+    "text": "The state covers about 268,600 square miles of land and water. Only Alaska is bigger.",
+    "category": "geography",
+    "publisher": "U.S. Census Bureau",
+    "title": "State Area Measurements and Internal Point Coordinates",
+    "url": "https://www.census.gov/geographies/reference-files/2010/geo/state-area.html",
+    "quote": "Texas 268,596 695,662",
+    "origin": "existing"
+   },
+   {
+    "text": "On June 19, 1865, General Gordon Granger announced in Galveston that all enslaved people in the state were free. That day is now celebrated as Juneteenth.",
+    "category": "history",
+    "publisher": "National Archives",
+    "title": "National Archives Safeguards Original ‘Juneteenth’ General Order | National Archives",
+    "url": "https://www.archives.gov/news/articles/juneteenth-original-document",
+    "quote": "U.S. Maj. Gen. Gordon Granger issued General Order No. 3, which informed the people of Texas that all enslaved people were now free.",
+    "origin": "new"
+   },
+   {
+    "text": "More Kemp's ridley sea turtles, the world's most endangered sea turtle, nest at Padre Island National Seashore than anywhere else in the United States.",
+    "category": "nature",
+    "publisher": "National Park Service",
+    "title": "Kemp's ridley sea turtles - Padre Island National Seashore (U.S. National Park Service)",
+    "url": "https://www.nps.gov/pais/learn/nature/kridley.htm",
+    "quote": "Though their main nesting beach is in Mexico, more Kemp’s ridleys nest at Padre Island National Seashore than any other place in the United States.",
+    "origin": "new"
+   },
+   {
+    "text": "In 2025, about one in three people age 5 and older spoke a language other than English at home, most often Spanish.",
+    "category": "culture",
+    "publisher": "USAFacts",
+    "title": "How many people in Texas speak a language other than English at home? | USAFacts",
+    "url": "https://usafacts.org/answers/how-many-people-speak-a-language-other-than-english-at-home/state/texas/",
+    "data_from": "U.S. Census Bureau",
+    "quote": "In 2025, about 10.5M people age 5 and older in Texas spoke a language other than English at home. That's about one in three Texans.",
+    "origin": "new"
+   },
+   {
+    "text": "In 2025, the state's economy produced about $2.28 trillion worth of goods and services.",
+    "category": "economy",
+    "publisher": "USAFacts",
+    "title": "What is the gross domestic product (GDP) in Texas? | USAFacts",
+    "url": "https://usafacts.org/answers/what-is-the-gross-domestic-product-gdp/state/texas/",
+    "data_from": "U.S. Bureau of Economic Analysis",
+    "quote": "The gross domestic product (GDP) was $2.28T in 2025.",
+    "origin": "new"
+   },
+   {
+    "text": "The 2020 Census counted 29,145,505 people, making it the second-most populous state after California. That was nearly 4 million more people than in 2010.",
+    "category": "people",
+    "publisher": "U.S. Census Bureau",
+    "title": "Texas Added Almost 4 Million People in Last Decade",
+    "url": "https://www.census.gov/library/stories/state-by-state/texas.html",
+    "quote": "The Lone Star State, the nation’s second-most populous after California, grew 15.9% to 29,145,505 from 2010 to 2020.",
+    "origin": "existing"
+   }
+  ],
+  "dropped": []
+ },
+ {
+  "state": "Ohio",
+  "facts": [
+   {
+    "text": "In Dayton, Wilbur and Orville Wright ran a printing business and a bicycle business before they solved the mystery of flight.",
+    "category": "history",
+    "publisher": "National Park Service",
+    "title": "Places - Dayton Aviation Heritage National Historical Park (U.S. National Park Service)",
+    "url": "https://www.nps.gov/daav/learn/historyculture/places.htm",
+    "quote": "This is the neighborhood in which they started their printing business, entered into the bicycle business and became involved with the mystery of flight.",
+    "origin": "existing"
+   },
+   {
+    "text": "Neil Armstrong, the first person to walk on the Moon, was born in Wapakoneta in 1930.",
+    "category": "people",
+    "publisher": "NASA",
+    "title": "Neil A. Armstrong - NASA",
+    "url": "https://www.nasa.gov/people/neil-a-armstrong/",
+    "quote": "Armstrong was born August 5, 1930, in Wapakoneta, Ohio.",
+    "origin": "existing"
+   },
+   {
+    "text": "Cuyahoga Valley National Park lies just a short drive from the big cities of Cleveland and Akron.",
+    "category": "geography",
+    "publisher": "National Park Service",
+    "title": "Directions - Cuyahoga Valley National Park (U.S. National Park Service)",
+    "url": "https://www.nps.gov/cuva/planyourvisit/directions.htm",
+    "quote": "Just a short distance from the urban areas of Cleveland and Akron, Cuyahoga Valley National Park can be easily reached by car.",
+    "origin": "existing"
+   },
+   {
+    "text": "The Ohio & Erie Canal ran through the Cuyahoga Valley, connecting the Ohio River with Lake Erie. Canal boats carried goods and helped build a national market.",
+    "category": "history",
+    "publisher": "National Park Service",
+    "title": "The Ohio & Erie Canal - Cuyahoga Valley National Park (U.S. National Park Service)",
+    "url": "https://www.nps.gov/cuva/planyourvisit/the-ohio-and-erie-canal.htm",
+    "quote": "The Ohio & Erie Canal traveled through the Cuyahoga Valley on its way to connecting the Ohio River with Lake Erie.",
+    "origin": "new"
+   },
+   {
+    "text": "In 2023, the ancient earthworks of Hopewell Culture National Historical Park became part of the nation's 25th World Heritage Site.",
+    "category": "culture",
+    "publisher": "National Park Service",
+    "title": "Hopewell Culture National Historical Park (U.S. National Park Service)",
+    "url": "https://www.nps.gov/hocu/index.htm",
+    "quote": "Photos from the October 14th, 2023 event celebrating the park's inscription as the nation's 25th World Heritage site.",
+    "origin": "new"
+   },
+   {
+    "text": "Perry's Victory and International Peace Memorial, a 352-foot tower rising above Lake Erie, remembers the Battle of Lake Erie in 1813.",
+    "category": "history",
+    "publisher": "National Park Service",
+    "title": "History & Culture - Perry's Victory & International Peace Memorial (U.S. National Park Service)",
+    "url": "https://www.nps.gov/pevi/learn/historyculture/index.htm",
+    "quote": "Perry’s Victory and International Peace Memorial, 352 feet tall, was an engineering marvel of its time and an architectural statement.",
+    "origin": "new"
+   },
+   {
+    "text": "In 2025, about 1 in 10 U.S. speakers of the language group that includes Pennsylvania Dutch and Yiddish lived in the state, a bigger share than for any other language.",
+    "category": "culture",
+    "publisher": "USAFacts",
+    "title": "How many people in Ohio speak a language other than English at home? | USAFacts",
+    "url": "https://usafacts.org/answers/how-many-people-speak-a-language-other-than-english-at-home/state/ohio/",
+    "data_from": "U.S. Census Bureau",
+    "quote": "Yiddish, Pennsylvania Dutch or other West Germanic languages was the language for which Ohio accounted for the largest share of US speakers, at 10.1%.",
+    "origin": "new"
+   },
+   {
+    "text": "In 2025, manufacturing was the state's biggest industry, adding about $106.9 billion to its economy.",
+    "category": "economy",
+    "publisher": "USAFacts",
+    "title": "What is the gross domestic product (GDP) in Ohio? | USAFacts",
+    "url": "https://usafacts.org/answers/what-is-the-gross-domestic-product-gdp/state/ohio/",
+    "data_from": "U.S. Bureau of Economic Analysis",
+    "quote": "The manufacturing industry contributed the most to Ohio’s GDP in 2025, generating a value of $106.9 billion.",
+    "origin": "new"
+   },
+   {
+    "text": "In 2024, Columbus was the state's largest city, with about 933,300 residents.",
+    "category": "geography",
+    "publisher": "USAFacts",
+    "title": "How many people live in Ohio? | USAFacts",
+    "url": "https://usafacts.org/answers/how-many-people-live-in-the-us/state/ohio/",
+    "data_from": "U.S. Census Bureau",
+    "quote": "The largest city in Ohio is Columbus with about 933,300 residents in 2024.",
+    "origin": "new"
+   },
+   {
+    "text": "The 2020 Census counted 11,799,448 people in the state, 2.3% more than in 2010.",
+    "category": "people",
+    "publisher": "U.S. Census Bureau",
+    "title": "Ohio Population Climbs 2.3% From 2010 to 2020",
+    "url": "https://www.census.gov/library/stories/state-by-state/ohio.html",
+    "quote": "The Buckeye State’s 2020 population was 11,799,448, up 2.3% from 2010.",
+    "origin": "new"
+   }
+  ],
+  "dropped": [
+   {
+    "text": "Seven U.S. presidents were born in Ohio.",
+    "reason": "Not confirmed. No allowed page (NPS, National Archives, Census, USAFacts) stated the count, and the web search budget for this run ran out before another source could be found."
+   },
+   {
+    "text": "Lake Erie forms much of Ohio's northern border.",
+    "reason": "Not confirmed on an allowed site; USGS and NOAA pages that might state it could not be found before the web search budget ran out. Lake Erie appears instead in the Ohio & Erie Canal and Perry's Victory facts."
+   },
+   {
+    "text": "The Rock and Roll Hall of Fame is in Cleveland.",
+    "reason": "Not confirmed. No allowed government source covers it, and Britannica can't be opened."
+   }
+  ]
+ },
+ {
+  "state": "Indiana",
+  "facts": [
+   {
+    "text": "Abraham Lincoln and his family lived in southern Indiana from 1816 to 1830, while he grew from a boy into a young man.",
+    "category": "history",
+    "publisher": "National Park Service",
+    "title": "History & Culture - Lincoln Boyhood National Memorial (U.S. National Park Service)",
+    "url": "https://www.nps.gov/libo/learn/historyculture/index.htm",
+    "quote": "Abraham Lincoln and his family moved from Kentucky to Indiana in 1816 and stayed until 1830 when they moved to Illinois.",
+    "origin": "existing"
+   },
+   {
+    "text": "Indiana Dunes National Park stretches along 15 miles of the southern shore of Lake Michigan.",
+    "category": "geography",
+    "publisher": "National Park Service",
+    "title": "Basic Information - Indiana Dunes National Park (U.S. National Park Service)",
+    "url": "https://www.nps.gov/indu/planyourvisit/basicinfo.htm",
+    "quote": "Stretching along 15 miles of the southern shore of Lake Michigan, this national park offers an incredible diversity of habitats and visitor experiences.",
+    "origin": "existing"
+   },
+   {
+    "text": "Indiana Dunes National Park has 28 kinds of wild orchids. That's more native orchid species than the whole state of Hawaii!",
+    "category": "nature",
+    "publisher": "National Park Service",
+    "title": "Frequently Asked Questions - Indiana Dunes National Park (U.S. National Park Service)",
+    "url": "https://www.nps.gov/indu/faqs.htm",
+    "quote": "28 species of orchids (more native orchid species than the state of Hawaii).",
+    "origin": "new"
+   },
+   {
+    "text": "In 1779, during the American Revolution, George Rogers Clark and his men marched across flooded prairies to capture the British fort at Vincennes.",
+    "category": "history",
+    "publisher": "National Park Service",
+    "title": "George Rogers Clark National Historical Park (U.S. National Park Service)",
+    "url": "https://www.nps.gov/gero/index.htm",
+    "quote": "To capture British forces, George Rogers Clark and his men marched across flooded prairies to reach Fort Sackville",
+    "origin": "new"
+   },
+   {
+    "text": "Astronaut Gus Grissom, one of NASA's first seven astronauts, was born in 1926 in Mitchell, a small town of about 3,000 people.",
+    "category": "science",
+    "publisher": "NASA",
+    "title": "Mercury Seven Astronaut Biographies - NASA",
+    "url": "https://www.nasa.gov/history/mercury-seven-astronaut-biographies/",
+    "quote": "Virgil Ivan Grissom was born on April 3, 1926 in Mitchell, Indiana, a tiny Midwestern community of about three thousand residents tucked away in the southern half of the state.",
+    "origin": "new"
+   },
+   {
+    "text": "In 2025, manufacturing was the state's biggest industry, adding about $114.6 billion to its economy.",
+    "category": "economy",
+    "publisher": "USAFacts",
+    "title": "What is the gross domestic product (GDP) in Indiana? | USAFacts",
+    "url": "https://usafacts.org/answers/what-is-the-gross-domestic-product-gdp/state/indiana/",
+    "data_from": "U.S. Bureau of Economic Analysis",
+    "quote": "The manufacturing industry contributed the most to Indiana’s GDP in 2025, generating a value of $114.6 billion.",
+    "origin": "new"
+   },
+   {
+    "text": "In 2024, Indianapolis was the state's largest city, with about 891,500 residents.",
+    "category": "geography",
+    "publisher": "USAFacts",
+    "title": "How many people live in Indiana? | USAFacts",
+    "url": "https://usafacts.org/answers/how-many-people-live-in-the-us/state/indiana/",
+    "data_from": "U.S. Census Bureau",
+    "quote": "The largest city in Indiana is Indianapolis with about 891,500 residents in 2024.",
+    "origin": "new"
+   },
+   {
+    "text": "From 2000 to 2025, the state's population grew every single year, 25 years in a row.",
+    "category": "people",
+    "publisher": "USAFacts",
+    "title": "Is Indiana's population growing or shrinking? | USAFacts",
+    "url": "https://usafacts.org/answers/is-the-population-growing-or-shrinking/state/indiana/",
+    "data_from": "U.S. Census Bureau",
+    "quote": "Since 2000, Indiana's population increased in 25 of 25 years.",
+    "origin": "new"
+   },
+   {
+    "text": "In 2025, after Spanish, the most common languages spoken at home were a group that includes Pennsylvania Dutch and Yiddish, followed by Haitian.",
+    "category": "culture",
+    "publisher": "USAFacts",
+    "title": "How many people in Indiana speak a language other than English at home? | USAFacts",
+    "url": "https://usafacts.org/answers/how-many-people-speak-a-language-other-than-english-at-home/state/indiana/",
+    "data_from": "U.S. Census Bureau",
+    "quote": "Spanish is the most-spoken non-English language in Indiana homes, followed by Yiddish, Pennsylvania Dutch or other West Germanic languages and Haitian.",
+    "origin": "new"
+   },
+   {
+    "text": "The 2020 Census counted 6,785,528 people in the state, 4.7% more than in 2010.",
+    "category": "people",
+    "publisher": "U.S. Census Bureau",
+    "title": "Indiana’s Population Rose 4.7% Since 2010",
+    "url": "https://www.census.gov/library/stories/state-by-state/indiana.html",
+    "quote": "The Hoosier State’s population was 6,785,528 in 2020, up 4.7% since 2010.",
+    "origin": "new"
+   }
+  ],
+  "dropped": [
+   {
+    "text": "Nobody knows for sure where the word \"Hoosier\" comes from!",
+    "reason": "Not confirmed on any allowed site (only Britannica was cited). It also mostly repeats the state nickname, which the game blanks."
+   },
+   {
+    "text": "The Indianapolis 500 car race was first held in 1911.",
+    "reason": "Not confirmed. No allowed government source covered it; loc.gov pages could not be opened and the web search budget ran out."
+   },
+   {
+    "text": "Indiana is one of the top popcorn-growing states.",
+    "reason": "Not confirmed. USDA NASS pages redirect to a host this session can't reach, and no other allowed source ranked popcorn production."
+   }
+  ]
+ },
+ {
+  "state": "Illinois",
+  "facts": [
+   {
+    "text": "Abraham Lincoln's house in Springfield was the first and only home he ever owned.",
+    "category": "people",
+    "publisher": "National Park Service",
+    "title": "History & Culture - Lincoln Home National Historic Site (U.S. National Park Service)",
+    "url": "https://www.nps.gov/liho/learn/historyculture/index.htm",
+    "quote": "The first and only home Abraham Lincoln owned has many stories of its own to learn",
+    "origin": "existing"
+   },
+   {
+    "text": "In 2024, Chicago was the state's largest city by far, with about 2.72 million residents.",
+    "category": "geography",
+    "publisher": "USAFacts",
+    "title": "How many people live in Illinois? | USAFacts",
+    "url": "https://usafacts.org/answers/how-many-people-live-in-the-us/state/illinois/",
+    "data_from": "U.S. Census Bureau",
+    "quote": "The largest city in Illinois is Chicago with about 2.72 million residents in 2024.",
+    "origin": "existing"
+   },
+   {
+    "text": "The 2020 Census found that the state's population had dropped slightly since 2010. Only two other states, West Virginia and Mississippi, lost people.",
+    "category": "people",
+    "publisher": "U.S. Census Bureau",
+    "title": "Illinois Population Down 0.1% in 2020",
+    "url": "https://www.census.gov/library/stories/state-by-state/illinois.html",
+    "quote": "Only two other states lost population: West Virginia and Mississippi (along with Puerto Rico).",
+    "origin": "new"
+   },
+   {
+    "text": "In 2025, about one-third (33.4%) of all Polish speakers in the United States lived in the state.",
+    "category": "culture",
+    "publisher": "USAFacts",
+    "title": "How many people in Illinois speak a language other than English at home? | USAFacts",
+    "url": "https://usafacts.org/answers/how-many-people-speak-a-language-other-than-english-at-home/state/illinois/",
+    "data_from": "U.S. Census Bureau",
+    "quote": "The non-English languages most concentrated in Illinois were Polish (33.4% of all US speakers)",
+    "origin": "new"
+   },
+   {
+    "text": "In 2025, professional and business services were the state's biggest industry, adding about $141 billion to its economy.",
+    "category": "economy",
+    "publisher": "USAFacts",
+    "title": "What is the gross domestic product (GDP) in Illinois? | USAFacts",
+    "url": "https://usafacts.org/answers/what-is-the-gross-domestic-product-gdp/state/illinois/",
+    "data_from": "U.S. Bureau of Economic Analysis",
+    "quote": "The professional and business services industry contributed the most to Illinois’s GDP in 2025, generating a value of $141 billion.",
+    "origin": "new"
+   },
+   {
+    "text": "Pullman, in Chicago, was one of the first planned factory towns in the United States, built around a company that made railroad sleeping cars.",
+    "category": "history",
+    "publisher": "National Park Service",
+    "title": "History & Culture - Pullman National Historical Park (U.S. National Park Service)",
+    "url": "https://www.nps.gov/pull/learn/historyculture/index.htm",
+    "quote": "The park tells the story of one of the first planned industrial communities in the United States, the sleeping car magnate who helped create it, and the workers who lived there.",
+    "origin": "new"
+   },
+   {
+    "text": "A museum in Chicago's Pullman neighborhood is named for labor leader A. Philip Randolph and explores African American labor history.",
+    "category": "people",
+    "publisher": "National Park Service",
+    "title": "History & Culture - Pullman National Historical Park (U.S. National Park Service)",
+    "url": "https://www.nps.gov/pull/learn/historyculture/index.htm",
+    "quote": "Also within the district is the A. Philip Randolph Pullman Porter Museum, named for the prominent leader A. Philip Randolph, which recognizes and explores African American labor history.",
+    "origin": "new"
+   },
+   {
+    "text": "In 1778, during the American Revolution, George Rogers Clark's army captured British posts at Kaskaskia and Cahokia along the Mississippi River.",
+    "category": "history",
+    "publisher": "National Park Service",
+    "title": "History & Culture - George Rogers Clark National Historical Park (U.S. National Park Service)",
+    "url": "https://www.nps.gov/gero/learn/historyculture/index.htm",
+    "quote": "During the summer of 1778 Clark directed his army down the Ohio River then overland some 120 miles to capture the British posts at Kaskaskia and Cahokia along the Mississippi River, near St.",
+    "origin": "new"
+   },
+   {
+    "text": "Cahokia Mounds State Historic Site is on the World Heritage List, along with places like the Statue of Liberty and Everglades National Park.",
+    "category": "culture",
+    "publisher": "National Park Service",
+    "title": "The World's Greatest Places - the World Heritage Convention - International Cooperation (U.S. National Park Service)",
+    "url": "https://www.nps.gov/subjects/internationalcooperation/worldheritage.htm",
+    "quote": "Carlsbad Caverns National Park Cahokia Mounds State Historic Site Chaco Culture Everglades National Park",
+    "origin": "new"
+   },
+   {
+    "text": "The Northwest Ordinance of 1787 planned a western state bordered by the Mississippi, Ohio and Wabash rivers. Those three rivers still form much of this state's border.",
+    "category": "government",
+    "publisher": "National Archives",
+    "title": "Northwest Ordinance (1787) | National Archives",
+    "url": "https://www.archives.gov/milestone-documents/northwest-ordinance",
+    "quote": "The western State in the said territory, shall be bounded by the Mississippi, the Ohio, and Wabash Rivers",
+    "origin": "new"
+   }
+  ],
+  "dropped": [
+   {
+    "text": "The Home Insurance Building, built in Chicago in 1885, is often called the world's first skyscraper.",
+    "reason": "Not confirmed. No allowed page covered it; loc.gov could not be opened and the web search budget ran out."
+   },
+   {
+    "text": "Ronald Reagan is the only U.S. president who was born in Illinois.",
+    "reason": "Not confirmed on an allowed site (no NPS or National Archives page found before the web search budget ran out)."
+   },
+   {
+    "text": "Around the year 1100, Cahokia, near today's Collinsville, was the largest city north of Mexico.",
+    "reason": "Not confirmed. The only allowed page found lists Cahokia Mounds as a World Heritage Site but gives no size or date; replaced with that fact."
+   }
+  ]
+ }
+]

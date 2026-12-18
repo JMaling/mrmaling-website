@@ -1,0 +1,765 @@
+[
+ {
+  "state": "Connecticut",
+  "facts": [
+   {
+    "text": "The Connecticut River, the longest river in New England at 407 miles, flows through the middle of the state into Long Island Sound.",
+    "category": "geography",
+    "publisher": "U.S. Geological Survey",
+    "title": "Connecticut and Landsat",
+    "url": "https://pubs.usgs.gov/publication/fs20223045",
+    "quote": "The Connecticut River, the longest in New England at 407 miles, cuts through the State’s center and drains into Long Island Sound",
+    "origin": "existing"
+   },
+   {
+    "text": "USS Nautilus, the world's first nuclear-powered submarine, is now kept in Groton.",
+    "category": "science",
+    "publisher": "National Park Service",
+    "title": "Protecting America: National Historic Landmark (NHL) Cold War Theme Study",
+    "url": "https://www.nps.gov/articles/000/cold-war-theme-study.htm",
+    "quote": "the USS Nautilus, the world’s first nuclear-powered submarine, now located in Groton, Connecticut",
+    "origin": "existing"
+   },
+   {
+    "text": "Connecticut approved the U.S. Constitution on January 9, 1788, making it the fifth of the original 13 states to join the Union.",
+    "category": "government",
+    "publisher": "U.S. Census Bureau",
+    "title": "Connecticut",
+    "url": "https://www.census.gov/geographies/reference-files/2010/geo/state-local-geo-guides-2010/connecticut.html",
+    "quote": "Connecticut ratified the U.S. Constitution on January 9, 1788; it was the fifth of the original 13 states to join the Union.",
+    "origin": "new"
+   },
+   {
+    "text": "At the 1787 Constitutional Convention, Roger Sherman helped create the Connecticut Compromise, also called the Great Compromise, which settled how large and small states would be represented.",
+    "category": "people",
+    "publisher": "National Archives",
+    "title": "The Founding Fathers: Connecticut",
+    "url": "https://www.archives.gov/founding-docs/founding-fathers-connecticut",
+    "quote": "was a prime mover behind the Connecticut, or Great, Compromise, which broke the deadlock between the large and small states over representation.",
+    "origin": "new"
+   },
+   {
+    "text": "In 2025, about 3.69 million people lived in Connecticut.",
+    "category": "economy",
+    "publisher": "USAFacts",
+    "title": "How many people live in Connecticut?",
+    "url": "https://usafacts.org/data/topics/people-society/population-and-demographics/our-changing-population/state/connecticut/",
+    "data_from": "U.S. Census Bureau",
+    "quote": "In 2025, there were 3.69 million people living in Connecticut.",
+    "origin": "new"
+   },
+   {
+    "text": "In 2025, about 1 in 4 Connecticut residents age 5 and older spoke a language other than English at home, most often Spanish.",
+    "category": "culture",
+    "publisher": "USAFacts",
+    "title": "How many people in Connecticut speak a language other than English at home?",
+    "url": "https://usafacts.org/answers/how-many-people-speak-a-language-other-than-english-at-home/state/connecticut/",
+    "data_from": "U.S. Census Bureau",
+    "quote": "In 2025, about 823,300 people age 5 and older in Connecticut spoke a language other than English at home. That’s about one in 4 Connecticuters.",
+    "origin": "new"
+   },
+   {
+    "text": "Africans who took over the ship Amistad were jailed in New Haven. In 1841, the U.S. Supreme Court ruled 7-1 that they had been taken illegally and should go home to Africa.",
+    "category": "history",
+    "publisher": "National Park Service",
+    "title": "Amistad: Legal Battle",
+    "url": "https://www.nps.gov/articles/amistad-legal-battle.htm",
+    "quote": "The Supreme Court ruled 7-1 on the side of the captive Africans. They found that they were not Spanish, were taken illegally from Africa, and should return to Africa.",
+    "origin": "new"
+   },
+   {
+    "text": "Weir Farm in Wilton and Ridgefield was home to three generations of artists, starting with Impressionist painter Julian Alden Weir in 1882.",
+    "category": "culture",
+    "publisher": "National Park Service",
+    "title": "Weir Farm National Historical Park",
+    "url": "https://www.nps.gov/wefa/index.htm",
+    "quote": "The Weir House was home to three generations of artists, beginning with Impressionist painter Julian Alden Weir in 1882.",
+    "origin": "new"
+   },
+   {
+    "text": "The New England National Scenic Trail runs 235 miles, from Long Island Sound up to mountain summits in Connecticut and Massachusetts.",
+    "category": "nature",
+    "publisher": "National Park Service",
+    "title": "New England National Scenic Trail",
+    "url": "https://www.nps.gov/neen/index.htm",
+    "quote": "the New England Trail covers 235 miles from Long Island Sound across long ridges to scenic mountain summits in Connecticut and Massachusetts.",
+    "origin": "new"
+   },
+   {
+    "text": "On September 21, 1938, a powerful hurricane hit Long Island and southern Connecticut while racing forward at 47 miles per hour.",
+    "category": "science",
+    "publisher": "National Weather Service",
+    "title": "The Great New England Hurricane of 1938",
+    "url": "https://www.weather.gov/okx/1938hurricanehome",
+    "quote": "The storm hit Long Island and Southern Connecticut on September 21, moving at a forward speed of 47 mph!",
+    "origin": "new"
+   }
+  ],
+  "dropped": [
+   {
+    "text": "The nickname \"Constitution State\" comes from the Fundamental Orders of 1638–39, one of the first written plans of government in the colonies.",
+    "reason": "Could not confirm on an allowed site. The Library of Congress item page (loc.gov) blocks automated readers, and searches of nps.gov and archives.gov found no page about the Fundamental Orders or the nickname."
+   },
+   {
+    "text": "Yale University in New Haven was founded in 1701.",
+    "reason": "Could not confirm on an allowed site. The only pages giving the 1701 date were on npgallery.nps.gov and blogs.archives.gov, which this session cannot open. Pages on nps.gov and archives.gov mention Yale but not its founding date."
+   },
+   {
+    "text": "Mark Twain wrote The Adventures of Tom Sawyer while living in Hartford.",
+    "reason": "Could not confirm on an allowed site. The Library of Congress record (loc.gov) blocks automated readers, the NPS register files are on npgallery.nps.gov (not allowed), and no nps.gov or archives.gov page found ties Tom Sawyer to Hartford."
+   }
+  ]
+ },
+ {
+  "state": "Maine",
+  "facts": [
+   {
+    "text": "From October 7 to March 6, Cadillac Mountain in Acadia National Park is the first place in the country where you can see the sunrise.",
+    "category": "geography",
+    "publisher": "National Park Service",
+    "title": "Cadillac Mountain - Acadia National Park",
+    "url": "https://www.nps.gov/acad/planyourvisit/cadillac-mountain.htm",
+    "quote": "From October 7 to March 6, Cadillac Mountain is the first place in the country you can see the sun rise.",
+    "origin": "existing"
+   },
+   {
+    "text": "Maine is the only state that borders just one other state: New Hampshire.",
+    "category": "geography",
+    "publisher": "U.S. Census Bureau",
+    "title": "Maine",
+    "url": "https://www.census.gov/geographies/reference-files/2010/geo/state-local-geo-guides-2010/maine.html",
+    "quote": "Maine is the only state that borders only one other state.",
+    "origin": "existing"
+   },
+   {
+    "text": "Acadia National Park protects the highest rocky headlands along the Atlantic coast of the United States.",
+    "category": "nature",
+    "publisher": "National Park Service",
+    "title": "Acadia National Park",
+    "url": "https://www.nps.gov/acad/index.htm",
+    "quote": "Acadia National Park protects the natural beauty of the highest rocky headlands along the Atlantic coastline of the United States",
+    "origin": "new"
+   },
+   {
+    "text": "Mount Katahdin, at 5,268 feet, is the highest point in Maine.",
+    "category": "geography",
+    "publisher": "U.S. Geological Survey",
+    "title": "Elevations and Distances",
+    "url": "https://pubs.usgs.gov/gip/Elevations-Distances/elvadist.html",
+    "quote": "Maine Mount Katahdin Piscataquis 5,268",
+    "origin": "new"
+   },
+   {
+    "text": "In 1820, Congress admitted Maine as a free state and Missouri as a slave state at the same time, to keep the number of free and slave states equal.",
+    "category": "history",
+    "publisher": "National Archives",
+    "title": "Missouri Compromise (1820)",
+    "url": "https://www.archives.gov/milestone-documents/missouri-compromise",
+    "quote": "This legislation admitted Missouri as a slave state and Maine as a non-slave state at the same time, so as not to upset the balance between slave and free states in the nation.",
+    "origin": "new"
+   },
+   {
+    "text": "Frances Perkins, honored at a national monument in Newcastle, was the first woman to serve in a president's cabinet. As Secretary of Labor, she championed Social Security and safer workplaces.",
+    "category": "people",
+    "publisher": "National Park Service",
+    "title": "Frances Perkins National Monument",
+    "url": "https://www.nps.gov/frpe/index.htm",
+    "quote": "Known as the first woman to hold a presidential cabinet position and the “Woman behind the New Deal,” Frances Perkins championed many labor rights that Americans enjoy today, including safety standards, Social Security, and shorter workweeks.",
+    "origin": "new"
+   },
+   {
+    "text": "In 2022, Maine farms produced 77.5 million pounds of wild blueberries.",
+    "category": "economy",
+    "publisher": "USDA National Agricultural Statistics Service",
+    "title": "Maine wild blueberry production down 26% from 2021",
+    "url": "https://www.nass.usda.gov/sites/default/files/Statistics_by_State/New_England_includes/Publications/Current_News_Release/2023/May2023-Maine-Wild-Blueberries.pdf",
+    "quote": "Utilized production in Maine for 2022 totaled 77.5 million pounds",
+    "origin": "new"
+   },
+   {
+    "text": "In 2025, about 1.41 million people lived in Maine.",
+    "category": "economy",
+    "publisher": "USAFacts",
+    "title": "How many people live in Maine?",
+    "url": "https://usafacts.org/data/topics/people-society/population-and-demographics/our-changing-population/state/maine/",
+    "data_from": "U.S. Census Bureau",
+    "quote": "In 2025, there were 1.41 million people living in Maine.",
+    "origin": "new"
+   },
+   {
+    "text": "In 2025, French was the most common language other than English spoken in Maine homes.",
+    "category": "culture",
+    "publisher": "USAFacts",
+    "title": "How many people in Maine speak a language other than English at home?",
+    "url": "https://usafacts.org/answers/how-many-people-speak-a-language-other-than-english-at-home/state/maine/",
+    "data_from": "U.S. Census Bureau",
+    "quote": "Excluding English, French (incl. Cajun) is the most common language spoken in Maine homes.",
+    "origin": "new"
+   },
+   {
+    "text": "Census Bureau geographers call Maine the most sparsely populated state east of the Mississippi River.",
+    "category": "geography",
+    "publisher": "U.S. Census Bureau",
+    "title": "Maine",
+    "url": "https://www.census.gov/geographies/reference-files/2010/geo/state-local-geo-guides-2010/maine.html",
+    "quote": "Maine is the most sparsely populated state east of the Mississippi River.",
+    "origin": "new"
+   }
+  ],
+  "dropped": [
+   {
+    "text": "Maine catches more lobster than any other state.",
+    "reason": "Could not confirm on an allowed site. The best source (NOAA Fisheries) is blocked in this session, and no allowed page found gives state lobster rankings."
+   },
+   {
+    "text": "More than 60 lighthouses stand along Maine's rocky coast.",
+    "reason": "Not confirmed as written. The NPS Acadia lighthouse page counts 65 lighthouses along the whole Gulf of Maine, which also reaches other states and Canada, so it does not support a count for Maine alone."
+   },
+   {
+    "text": "West Quoddy Head in Lubec is the easternmost point in the 48 contiguous states.",
+    "reason": "Not clearly confirmed. The USGS Elevations and Distances page uses West Quoddy Head as the eastern end point in a distance table but never calls it the easternmost point, and no other allowed page said so."
+   }
+  ]
+ },
+ {
+  "state": "Massachusetts",
+  "facts": [
+   {
+    "text": "The first battles of the American Revolution were fought on April 19, 1775, at Lexington and Concord.",
+    "category": "history",
+    "publisher": "National Park Service",
+    "title": "April 19, 1775 - Minute Man National Historical Park",
+    "url": "https://www.nps.gov/mima/learn/historyculture/april-19-1775.htm",
+    "quote": "Minute Man National Historical Park in Lexington, Lincoln, and Concord, Massachusetts, preserves and interprets the sites, structures, and landscapes that became the field of battle during the first armed conflict of the American Revolution on April 19, 1775.",
+    "origin": "existing"
+   },
+   {
+    "text": "The Mayflower's Pilgrims first sighted Cape Cod on November 11, 1620. After a month of searching, they decided to settle at Plymouth.",
+    "category": "history",
+    "publisher": "National Park Service",
+    "title": "Pilgrims - Cape Cod National Seashore",
+    "url": "https://www.nps.gov/caco/learn/historyculture/pilgrims.htm",
+    "quote": "Cape Cod had many good features, but after a month of searching, it was decided to finally settle in Plymouth.",
+    "origin": "existing"
+   },
+   {
+    "text": "Boston Latin School is the oldest public school in America. Puritan settlers built its first schoolhouse in 1635, and Benjamin Franklin and John Hancock were students there.",
+    "category": "history",
+    "publisher": "National Park Service",
+    "title": "First Public School Site",
+    "url": "https://www.nps.gov/places/first-public-school-site.htm",
+    "quote": "Latin School, the oldest public school in America. Franklin, Samuel Adams , and John Hancock all attended the Latin School. Puritan settlers built the first schoolhouse on this location in 1635.",
+    "origin": "existing"
+   },
+   {
+    "text": "James Naismith invented basketball in Springfield, and the first game under his rules was played on December 21, 1891, using peach baskets as goals.",
+    "category": "culture",
+    "publisher": "U.S. Census Bureau",
+    "title": "December 2024: Basketball",
+    "url": "https://www.census.gov/about/history/stories/monthly/2024/december-2024.html",
+    "quote": "James Naismith developed the game of basketball in Springfield, MA. The first game based on his rules was played at Springfield College on December 21, 1891.",
+    "origin": "existing"
+   },
+   {
+    "text": "On March 16, 1926, Robert Goddard launched the world's first liquid-fueled rocket from a farm in Auburn. It flew 41 feet high and landed in a cabbage field.",
+    "category": "science",
+    "publisher": "NASA",
+    "title": "95 Years Ago: Goddard’s First Liquid-Fueled Rocket",
+    "url": "https://www.nasa.gov/history/95-years-ago-goddards-first-liquid-fueled-rocket/",
+    "quote": "The rocket rose 41 feet in the air during its 2.5-second flight, landing 184 feet away in a cabbage field.",
+    "origin": "new"
+   },
+   {
+    "text": "In Quincy, the birthplaces of Presidents John Adams and John Quincy Adams, a father and son, sit right next to each other.",
+    "category": "people",
+    "publisher": "National Park Service",
+    "title": "Adams National Historical Park",
+    "url": "https://www.nps.gov/adam/index.htm",
+    "quote": "The Birthplaces of John and John Quincy Adams sit right next to each other on Franklin Street.",
+    "origin": "new"
+   },
+   {
+    "text": "When Massachusetts debated the U.S. Constitution in 1788, a promise to recommend a bill of rights helped break the deadlock and win approval.",
+    "category": "government",
+    "publisher": "National Archives",
+    "title": "Observing Constitution Day",
+    "url": "https://www.archives.gov/education/lessons/constitution-day/ratification.html",
+    "quote": "The first real test for ratification occurred in Massachusetts, where the fully recorded debates reveal that the recommendation for a bill of rights proved to be a remedy for the logjam in the ratifying convention.",
+    "origin": "new"
+   },
+   {
+    "text": "Massachusetts cranberry growers were expected to harvest 2.20 million barrels of cranberries in 2024.",
+    "category": "economy",
+    "publisher": "USDA National Agricultural Statistics Service",
+    "title": "Massachusetts cranberry production forecast up from 2023",
+    "url": "https://www.nass.usda.gov/sites/default/files/Statistics_by_State/New_England_includes/Publications/Current_News_Release/2024/Aug2024-MA-Cranberry-Forecast.pdf",
+    "quote": "Massachusetts 2024 cranberry production is forecast at 2.20 million barrels, up 12% from 2023 production",
+    "origin": "new"
+   },
+   {
+    "text": "In 2025, about 7.15 million people lived in Massachusetts.",
+    "category": "economy",
+    "publisher": "USAFacts",
+    "title": "How many people live in Massachusetts?",
+    "url": "https://usafacts.org/data/topics/people-society/population-and-demographics/our-changing-population/state/massachusetts/",
+    "data_from": "U.S. Census Bureau",
+    "quote": "In 2025, there were 7.15 million people living in Massachusetts.",
+    "origin": "new"
+   },
+   {
+    "text": "In 2025, about 1 in 4 Massachusetts residents age 5 and older spoke a language other than English at home, most often Spanish.",
+    "category": "culture",
+    "publisher": "USAFacts",
+    "title": "How many people in Massachusetts speak a language other than English at home?",
+    "url": "https://usafacts.org/answers/how-many-people-speak-a-language-other-than-english-at-home/state/massachusetts/",
+    "data_from": "U.S. Census Bureau",
+    "quote": "In 2025, about 1.79M people age 5 and older in Massachusetts spoke a language other than English at home. That's about one in 4 Massachusetts residents.",
+    "origin": "new"
+   }
+  ],
+  "dropped": [
+   {
+    "text": "Harvard, founded in 1636, is the oldest college in the United States.",
+    "reason": "Could not confirm on an allowed site. Searches of nps.gov, archives.gov and census.gov found no page giving Harvard's founding date or calling it the oldest college."
+   }
+  ]
+ },
+ {
+  "state": "New Hampshire",
+  "facts": [
+   {
+    "text": "Mount Washington, at 6,288 feet, is the highest point in New Hampshire.",
+    "category": "geography",
+    "publisher": "U.S. Geological Survey",
+    "title": "Elevations and Distances",
+    "url": "https://pubs.usgs.gov/gip/Elevations-Distances/elvadist.html",
+    "quote": "New Hampshire Mount Washington Coos 6,288",
+    "origin": "new"
+   },
+   {
+    "text": "In 1788, New Hampshire became the ninth state to approve the U.S. Constitution. Nine states were needed, so Congress then began putting the new government into operation.",
+    "category": "government",
+    "publisher": "National Archives",
+    "title": "Constitution of the United States—A History",
+    "url": "https://www.archives.gov/founding-docs/more-perfect-union",
+    "quote": "New Hampshire thus became the ninth state to ratify. The Congress appointed a committee \"for putting the said Constitution into operation.\"",
+    "origin": "new"
+   },
+   {
+    "text": "Alan Shepard, who was born and raised in East Derry, became the first American in space on May 5, 1961.",
+    "category": "science",
+    "publisher": "NASA",
+    "title": "Who Was Alan Shepard?",
+    "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/who-was-alan-shepard/",
+    "quote": "On May 5, 1961, Alan Shepard became the first American in space.",
+    "origin": "new"
+   },
+   {
+    "text": "Saint-Gaudens National Historical Park in Cornish preserves the home and studio of the sculptor Augustus Saint-Gaudens.",
+    "category": "culture",
+    "publisher": "National Park Service",
+    "title": "Saint-Gaudens National Historical Park",
+    "url": "https://www.nps.gov/saga/index.htm",
+    "quote": "Your National Park for the Arts preserves the home and studio of sculptor Augustus Saint-Gaudens (1848-1907).",
+    "origin": "existing"
+   },
+   {
+    "text": "Augustus Saint-Gaudens, who lived and worked in Cornish, designed gold coins for the United States at the request of President Theodore Roosevelt.",
+    "category": "people",
+    "publisher": "National Park Service",
+    "title": "Augustus Saint-Gaudens",
+    "url": "https://www.nps.gov/people/augustus-saint-gaudens.htm",
+    "quote": "The gold coins he designed at the request of President Theodore Roosevelt remain one of his lasting legacies.",
+    "origin": "new"
+   },
+   {
+    "text": "In New Hampshire, local government is run by towns and cities, and many towns govern themselves through a town meeting.",
+    "category": "government",
+    "publisher": "U.S. Census Bureau",
+    "title": "New Hampshire",
+    "url": "https://www.census.gov/geographies/reference-files/2010/geo/state-local-geo-guides-2010/new-hampshire.html",
+    "quote": "Towns and cities differ mainly because cities do not have a “town-meeting” form of government",
+    "origin": "new"
+   },
+   {
+    "text": "In 2025, about 1.42 million people lived in New Hampshire.",
+    "category": "economy",
+    "publisher": "USAFacts",
+    "title": "How many people live in New Hampshire?",
+    "url": "https://usafacts.org/data/topics/people-society/population-and-demographics/our-changing-population/state/new-hampshire/",
+    "data_from": "U.S. Census Bureau",
+    "quote": "In 2025, there were 1.42 million people living in New Hampshire.",
+    "origin": "new"
+   },
+   {
+    "text": "In 2024, Manchester was New Hampshire's largest city, with about 116,400 residents.",
+    "category": "geography",
+    "publisher": "USAFacts",
+    "title": "How many people live in New Hampshire?",
+    "url": "https://usafacts.org/data/topics/people-society/population-and-demographics/our-changing-population/state/new-hampshire/",
+    "data_from": "U.S. Census Bureau",
+    "quote": "The largest city in New Hampshire is Manchester with about 116,400 residents in 2024.",
+    "origin": "new"
+   },
+   {
+    "text": "During the 2024–25 school year, New Hampshire public schools had about 11 students for every teacher, compared with about 15 nationwide.",
+    "category": "economy",
+    "publisher": "USAFacts",
+    "title": "What is the student-teacher ratio of public schools in New Hampshire?",
+    "url": "https://usafacts.org/answers/what-is-the-student-teacher-ratio-of-public-schools/state/new-hampshire/",
+    "data_from": "National Center for Education Statistics",
+    "quote": "During the 2024-25 school year, there were 11.3 public school students for every teacher in New Hampshire",
+    "origin": "new"
+   },
+   {
+    "text": "The geographic center of New Hampshire is in Belknap County, 3 miles east of the town of Ashland.",
+    "category": "geography",
+    "publisher": "U.S. Geological Survey",
+    "title": "Elevations and Distances",
+    "url": "https://pubs.usgs.gov/gip/Elevations-Distances/elvadist.html",
+    "quote": "New Hampshire Belknap 3 miles east of Ashland",
+    "origin": "new"
+   }
+  ],
+  "dropped": [
+   {
+    "text": "The state motto is \"Live Free or Die.\"",
+    "reason": "Could not confirm on an allowed site. No nps.gov, archives.gov or census.gov page found states the motto, and the web search budget ran out before other allowed sites could be checked."
+   },
+   {
+    "text": "In 1934, a wind gust of 231 miles per hour was measured on Mount Washington, a world record at the time.",
+    "reason": "Could not confirm on an allowed site. NWS Gray (weather.gov/gyx) pages checked do not give the record, and the web search budget ran out before a supporting page could be found."
+   },
+   {
+    "text": "New Hampshire traditionally holds the first presidential primary election.",
+    "reason": "Not confirmed on an allowed site. It is also time-sensitive and tied to current party politics, which the brief asks to avoid."
+   },
+   {
+    "text": "New Hampshire has the shortest ocean coastline of any coastal state, about 18 miles.",
+    "reason": "Could not confirm. The best source (NOAA shoreline data) is blocked in this session, and no allowed page found gives the figure."
+   },
+   {
+    "text": "The Old Man of the Mountain, a famous rock face on Cannon Mountain, fell in 2003 but still appears on the state's quarter.",
+    "reason": "Could not confirm on an allowed site. The web search budget ran out before a supporting page could be found."
+   }
+  ]
+ },
+ {
+  "state": "Rhode Island",
+  "facts": [
+   {
+    "text": "Rhode Island is the smallest of the 50 states in land area.",
+    "category": "geography",
+    "publisher": "U.S. Census Bureau",
+    "title": "Rhode Island",
+    "url": "https://www.census.gov/geographies/reference-files/2010/geo/state-local-geo-guides-2010/rhode-island.html",
+    "quote": "Rhode Island is the smallest in land area of the 50 states.",
+    "origin": "existing"
+   },
+   {
+    "text": "Roger Williams, who was banished by the English colonists and helped by Native peoples, founded Providence in 1636.",
+    "category": "history",
+    "publisher": "National Park Service",
+    "title": "Roger Williams National Memorial",
+    "url": "https://www.nps.gov/rowi/index.htm",
+    "quote": "Banished by the English and saved by the First Peoples, Roger Williams founded Providence here in 1636.",
+    "origin": "existing"
+   },
+   {
+    "text": "Rhode Island was the last of the original 13 states to approve the Constitution. It finally said yes on May 29, 1790, by just two votes.",
+    "category": "government",
+    "publisher": "National Archives",
+    "title": "Observing Constitution Day",
+    "url": "https://www.archives.gov/education/lessons/constitution-day/ratification.html",
+    "quote": "it ratified the Constitution by the narrowest margin (two votes) on May 29, 1790.",
+    "origin": "existing"
+   },
+   {
+    "text": "Rhode Island was the only state that refused to send delegates to the Constitutional Convention in 1787.",
+    "category": "history",
+    "publisher": "National Archives",
+    "title": "Constitution of the United States—A History",
+    "url": "https://www.archives.gov/founding-docs/more-perfect-union",
+    "quote": "Rhode Island was the only state that refused to send delegates.",
+    "origin": "new"
+   },
+   {
+    "text": "The success of Samuel Slater's cotton-spinning mill in Pawtucket started a chain reaction that helped launch America's Age of Industry.",
+    "category": "economy",
+    "publisher": "National Park Service",
+    "title": "Blackstone River Valley National Historical Park",
+    "url": "https://www.nps.gov/blrv/index.htm",
+    "quote": "The success of Samuel Slater's cotton spinning mill in Pawtucket, RI touched off a chain reaction that changed how people worked and where they lived.",
+    "origin": "existing"
+   },
+   {
+    "text": "Touro Synagogue in Newport, dedicated in 1763, is the oldest synagogue in the United States.",
+    "category": "culture",
+    "publisher": "National Park Service",
+    "title": "Touro Synagogue National Historic Site",
+    "url": "https://www.nps.gov/tosy/index.htm",
+    "quote": "Visit the oldest synagogue in the United States.",
+    "origin": "new"
+   },
+   {
+    "text": "Jerimoth Hill, the highest point in Rhode Island, is only 812 feet tall.",
+    "category": "geography",
+    "publisher": "U.S. Geological Survey",
+    "title": "Elevations and Distances",
+    "url": "https://pubs.usgs.gov/gip/Elevations-Distances/elvadist.html",
+    "quote": "Rhode Island Jerimoth Hill Providence 812",
+    "origin": "new"
+   },
+   {
+    "text": "During the Great Hurricane of 1938, a storm tide of nearly 20 feet flooded downtown Providence.",
+    "category": "science",
+    "publisher": "National Weather Service",
+    "title": "NWS Boston - The Great Hurricane of 1938",
+    "url": "https://www.weather.gov/box/1938hurricane",
+    "quote": "Downtown Providence, Rhode Island was submerged under a storm tide of nearly 20 feet.",
+    "origin": "new"
+   },
+   {
+    "text": "In 2025, about 1.11 million people lived in Rhode Island.",
+    "category": "economy",
+    "publisher": "USAFacts",
+    "title": "How many people live in Rhode Island?",
+    "url": "https://usafacts.org/data/topics/people-society/population-and-demographics/our-changing-population/state/rhode-island/",
+    "data_from": "U.S. Census Bureau",
+    "quote": "In 2025, there were 1.11 million people living in Rhode Island.",
+    "origin": "new"
+   },
+   {
+    "text": "In 2025, about 1 in 4 Rhode Island residents age 5 and older spoke a language other than English at home, most often Spanish.",
+    "category": "culture",
+    "publisher": "USAFacts",
+    "title": "How many people in Rhode Island speak a language other than English at home?",
+    "url": "https://usafacts.org/answers/how-many-people-speak-a-language-other-than-english-at-home/state/rhode-island/",
+    "data_from": "U.S. Census Bureau",
+    "quote": "In 2025, about 243,000 people age 5 and older in Rhode Island spoke a language other than English at home. That's about one in 4 Rhode Islanders.",
+    "origin": "new"
+   }
+  ],
+  "dropped": [
+   {
+    "text": "Even though it is tiny, Narragansett Bay gives it about 400 miles of coastline.",
+    "reason": "Could not confirm. The best source (NOAA shoreline data) is blocked in this session, and no allowed page found gives the figure."
+   },
+   {
+    "text": "Newport is famous for the huge mansions wealthy families built as summer homes in the late 1800s.",
+    "reason": "Could not confirm on an allowed site. The Newport mansions are not run by the National Park Service, and no allowed page found describes them."
+   }
+  ]
+ },
+ {
+  "state": "Vermont",
+  "facts": [
+   {
+    "text": "In 2023, Vermont was the top maple syrup producing state in the nation.",
+    "category": "economy",
+    "publisher": "USDA National Agricultural Statistics Service",
+    "title": "Maple syrup production down 20% from historic production in Vermont",
+    "url": "https://www.nass.usda.gov/sites/default/files/Statistics_by_State/New_England_includes/Publications/Current_News_Release/2023/Vermont-2023-Maple-Production.pdf",
+    "quote": "Vermont remains the top producing state in the Nation.",
+    "origin": "existing"
+   },
+   {
+    "text": "In 1777, people from 51 towns declared an independent state called “New Connecticut alias Vermont.” It joined the Union as the 14th state in 1791.",
+    "category": "history",
+    "publisher": "U.S. Census Bureau",
+    "title": "Vermont",
+    "url": "https://www.census.gov/geographies/reference-files/2010/geo/state-local-geo-guides-2010/vermont.html",
+    "quote": "Representatives of 51 towns in the present area declared an independent state of “New Connecticut alias Vermont” in 1777",
+    "origin": "existing"
+   },
+   {
+    "text": "Marsh-Billings-Rockefeller National Historical Park in Woodstock tells the story of conservation. Its Mount Tom Forest is the oldest continuously managed scientific forest in the United States.",
+    "category": "nature",
+    "publisher": "National Park Service",
+    "title": "Marsh - Billings - Rockefeller National Historical Park",
+    "url": "https://www.nps.gov/mabi/index.htm",
+    "quote": "the Mount Tom Forest, the oldest continuously managed scientific forest in the United States.",
+    "origin": "existing"
+   },
+   {
+    "text": "Vermont has led the nation in the number of maple trees tapped for sap every year since 1916.",
+    "category": "nature",
+    "publisher": "USDA National Agricultural Statistics Service",
+    "title": "Maple syrup production down 20% from historic production in Vermont",
+    "url": "https://www.nass.usda.gov/sites/default/files/Statistics_by_State/New_England_includes/Publications/Current_News_Release/2023/Vermont-2023-Maple-Production.pdf",
+    "quote": "Vermont has led the U.S. in the number of maple taps every year since 1916",
+    "origin": "new"
+   },
+   {
+    "text": "Mount Mansfield, at 4,393 feet, is Vermont's highest point. Its lowest point is Lake Champlain, at 95 feet above sea level.",
+    "category": "geography",
+    "publisher": "U.S. Geological Survey",
+    "title": "Elevations and Distances",
+    "url": "https://pubs.usgs.gov/gip/Elevations-Distances/elvadist.html",
+    "quote": "Vermont Mount Mansfield Chittenden 4,393 Lake Champlain - - 95",
+    "origin": "new"
+   },
+   {
+    "text": "The North Country National Scenic Trail stretches across seven states, all the way from North Dakota to Vermont.",
+    "category": "nature",
+    "publisher": "National Park Service",
+    "title": "North Country National Scenic Trail",
+    "url": "https://www.nps.gov/noco/index.htm",
+    "quote": "From North Dakota to Vermont, adventure is never far away.",
+    "origin": "new"
+   },
+   {
+    "text": "Vermont has three “gores” and one “grant,” pieces of land that have no local government of their own.",
+    "category": "government",
+    "publisher": "U.S. Census Bureau",
+    "title": "Vermont",
+    "url": "https://www.census.gov/geographies/reference-files/2010/geo/state-local-geo-guides-2010/vermont.html",
+    "quote": "The three gores and one grant are nonfunctioning nongovernmental geographic subdivisions of the county.",
+    "origin": "new"
+   },
+   {
+    "text": "In 2025, about 644,700 people lived in Vermont.",
+    "category": "economy",
+    "publisher": "USAFacts",
+    "title": "How many people live in Vermont?",
+    "url": "https://usafacts.org/data/topics/people-society/population-and-demographics/our-changing-population/state/vermont/",
+    "data_from": "U.S. Census Bureau",
+    "quote": "In 2025, there were 644,700 people living in Vermont.",
+    "origin": "new"
+   },
+   {
+    "text": "In 2024, Burlington was Vermont's largest city, with about 44,400 residents.",
+    "category": "geography",
+    "publisher": "USAFacts",
+    "title": "How many people live in Vermont?",
+    "url": "https://usafacts.org/data/topics/people-society/population-and-demographics/our-changing-population/state/vermont/",
+    "data_from": "U.S. Census Bureau",
+    "quote": "The largest city in Vermont is Burlington with about 44,400 residents in 2024.",
+    "origin": "new"
+   },
+   {
+    "text": "In the 2024–25 school year, Vermont had the lowest student-teacher ratio of any state, with about 10 public school students for every teacher.",
+    "category": "economy",
+    "publisher": "USAFacts",
+    "title": "What is the student-teacher ratio of public schools in Vermont?",
+    "url": "https://usafacts.org/answers/what-is-the-student-teacher-ratio-of-public-schools/state/vermont/",
+    "data_from": "National Center for Education Statistics",
+    "quote": "During the 2024-25 school year, there were 10.3 public school students for every teacher in Vermont",
+    "origin": "new"
+   }
+  ],
+  "dropped": [
+   {
+    "text": "Montpelier is the smallest state capital by population.",
+    "reason": "Could not confirm on an allowed site. The Census population pages that would allow a comparison could not be found before the web search budget ran out."
+   },
+   {
+    "text": "Vermont's 1777 constitution was the first in America to ban adult slavery.",
+    "reason": "Could not confirm on an allowed site. The web search budget ran out before a supporting page on nps.gov, archives.gov or census.gov could be found."
+   }
+  ]
+ },
+ {
+  "state": "New Jersey",
+  "facts": [
+   {
+    "text": "In 2010, New Jersey had more people per square mile than any other state.",
+    "category": "geography",
+    "publisher": "U.S. Census Bureau",
+    "title": "New Jersey",
+    "url": "https://www.census.gov/geographies/reference-files/2010/geo/state-local-geo-guides-2010/new-jersey.html",
+    "quote": "New Jersey is highly urbanized and the average population density is the highest of any other state.",
+    "origin": "existing"
+   },
+   {
+    "text": "At his Menlo Park lab, Thomas Edison invented the phonograph, the first machine that could record and play back sound.",
+    "category": "science",
+    "publisher": "National Park Service",
+    "title": "Edison Biography - Thomas Edison National Historical Park",
+    "url": "https://www.nps.gov/edis/learn/historyculture/edison-biography.htm",
+    "quote": "The first great invention developed by Edison in Menlo Park was the tin foil phonograph. The first machine that could record and reproduce sound created a sensation and brought Edison international fame.",
+    "origin": "existing"
+   },
+   {
+    "text": "George Washington's Continental Army camped at Morristown from December 1779 to June 1780, surviving the coldest winter on record.",
+    "category": "history",
+    "publisher": "National Park Service",
+    "title": "Morristown National Historical Park",
+    "url": "https://www.nps.gov/morr/index.htm",
+    "quote": "Morristown National Historical Park commemorates the sites of General Washington and the Continental Army’s winter encampment from December 1779 to June 1780, where soldiers survived the coldest winter on record.",
+    "origin": "existing"
+   },
+   {
+    "text": "New Jersey approved the U.S. Constitution on December 18, 1787, making it the third of the original 13 states to join the Union.",
+    "category": "government",
+    "publisher": "U.S. Census Bureau",
+    "title": "New Jersey",
+    "url": "https://www.census.gov/geographies/reference-files/2010/geo/state-local-geo-guides-2010/new-jersey.html",
+    "quote": "New Jersey ratified the U.S. Constitution on December 18, 1787; it was the third of the original 13 states to join the Union",
+    "origin": "new"
+   },
+   {
+    "text": "At the 1787 Constitutional Convention, smaller states rallied behind a plan offered by New Jersey delegate William Paterson.",
+    "category": "government",
+    "publisher": "National Archives",
+    "title": "Constitution of the United States—A History",
+    "url": "https://www.archives.gov/founding-docs/more-perfect-union",
+    "quote": "On June 13 delegates from smaller states rallied around proposals offered by New Jersey delegate William Paterson.",
+    "origin": "new"
+   },
+   {
+    "text": "Edison began making movies in 1893 inside the Black Maria, an odd-looking building on his lab grounds that was built for filming.",
+    "category": "culture",
+    "publisher": "National Park Service",
+    "title": "Edison Biography - Thomas Edison National Historical Park",
+    "url": "https://www.nps.gov/edis/learn/historyculture/edison-biography.htm",
+    "quote": "Edison first demonstrated motion pictures in 1891, and began commercial production of \"movies\" two years later in a peculiar looking structure, built on the laboratory grounds, known as the Black Maria.",
+    "origin": "new"
+   },
+   {
+    "text": "In 1792, Paterson was founded around the Great Falls of the Passaic River as America's first planned industrial city.",
+    "category": "economy",
+    "publisher": "National Park Service",
+    "title": "Paterson Great Falls National Historical Park",
+    "url": "https://www.nps.gov/pagr/index.htm",
+    "quote": "In 1792, Paterson was established as America's first planned industrial city, centered around the Great Falls of the Passaic River.",
+    "origin": "new"
+   },
+   {
+    "text": "Delaware Water Gap National Recreation Area protects 40 miles of the Delaware River, the longest free-flowing river east of the Mississippi.",
+    "category": "nature",
+    "publisher": "National Park Service",
+    "title": "Delaware Water Gap National Recreation Area",
+    "url": "https://www.nps.gov/dewa/index.htm",
+    "quote": "40 miles of the longest free-flowing river east of the Mississippi.",
+    "origin": "new"
+   },
+   {
+    "text": "In 2025, about 9.55 million people lived in New Jersey.",
+    "category": "economy",
+    "publisher": "USAFacts",
+    "title": "How many people live in New Jersey?",
+    "url": "https://usafacts.org/data/topics/people-society/population-and-demographics/our-changing-population/state/new-jersey/",
+    "data_from": "U.S. Census Bureau",
+    "quote": "In 2025, there were 9.55 million people living in New Jersey.",
+    "origin": "new"
+   },
+   {
+    "text": "In 2025, about 1 in 3 New Jersey residents age 5 and older spoke a language other than English at home, most often Spanish.",
+    "category": "culture",
+    "publisher": "USAFacts",
+    "title": "How many people in New Jersey speak a language other than English at home?",
+    "url": "https://usafacts.org/answers/how-many-people-speak-a-language-other-than-english-at-home/state/new-jersey/",
+    "data_from": "U.S. Census Bureau",
+    "quote": "In 2025, about 3.07M people age 5 and older in New Jersey spoke a language other than English at home. That's about one in 3 New Jerseyans.",
+    "origin": "new"
+   }
+  ],
+  "dropped": [
+   {
+    "text": "One of the first baseball games played under modern rules took place in Hoboken in 1846.",
+    "reason": "Could not confirm on an allowed site. No supporting page on nps.gov, archives.gov or census.gov was found before the web search budget ran out."
+   }
+  ]
+ }
+]

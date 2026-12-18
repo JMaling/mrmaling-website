@@ -1,0 +1,92 @@
+[
+ {
+  "code": "vi",
+  "cat": "geography",
+  "text": "The three main islands of the U.S. Virgin Islands are Saint Thomas, Saint Croix, and Saint John.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: U.S. Virgin Islands",
+    "u": "https://www.cia.gov/the-world-factbook/countries/u.s.-virgin-islands/"
+   },
+   {
+    "n": "Wikipedia: United States Virgin Islands",
+    "u": "https://en.wikipedia.org/wiki/United_States_Virgin_Islands"
+   }
+  ]
+ },
+ {
+  "code": "vi",
+  "cat": "history",
+  "text": "The United States bought the Danish Virgin Islands from Denmark in 1917.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: U.S. Virgin Islands",
+    "u": "https://www.cia.gov/the-world-factbook/countries/u.s.-virgin-islands/"
+   },
+   {
+    "n": "Wikipedia: United States Virgin Islands",
+    "u": "https://en.wikipedia.org/wiki/United_States_Virgin_Islands"
+   }
+  ]
+ },
+ {
+  "code": "pr",
+  "cat": "culture",
+  "text": "Spanish and English are both official languages in Puerto Rico.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Puerto Rico",
+    "u": "https://www.cia.gov/the-world-factbook/countries/puerto-rico/"
+   },
+   {
+    "n": "Wikipedia: Puerto Rico",
+    "u": "https://en.wikipedia.org/wiki/Puerto_Rico"
+   }
+  ]
+ },
+ {
+  "code": "pr",
+  "cat": "geography",
+  "text": "Cerro de Punta is the highest point in Puerto Rico. It is about 4,390 feet tall.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Puerto Rico",
+    "u": "https://www.cia.gov/the-world-factbook/countries/puerto-rico/"
+   },
+   {
+    "n": "Wikipedia: Cerro de Punta",
+    "u": "https://en.wikipedia.org/wiki/Cerro_de_Punta"
+   }
+  ]
+ },
+ {
+  "code": "pr",
+  "cat": "history",
+  "text": "La Fortaleza and the San Juan National Historic Site in Puerto Rico is a World Heritage Site.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Puerto Rico",
+    "u": "https://www.cia.gov/the-world-factbook/countries/puerto-rico/"
+   },
+   {
+    "n": "Wikipedia: La Fortaleza and San Juan National Historic Site in Puerto Rico",
+    "u": "https://en.wikipedia.org/wiki/La_Fortaleza_and_San_Juan_National_Historic_Site_in_Puerto_Rico"
+   }
+  ]
+ },
+ {
+  "code": "pr",
+  "cat": "history",
+  "text": "Puerto Rico became a US territory in 1898, after the Spanish-American War.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Puerto Rico",
+    "u": "https://www.cia.gov/the-world-factbook/countries/puerto-rico/"
+   },
+   {
+    "n": "Wikipedia: Puerto Rico",
+    "u": "https://en.wikipedia.org/wiki/Puerto_Rico"
+   }
+  ]
+ }
+]

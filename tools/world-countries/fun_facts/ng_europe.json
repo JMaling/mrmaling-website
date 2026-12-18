@@ -1,0 +1,998 @@
+[
+ {
+  "code": "ba",
+  "cat": "history",
+  "text": "A war in Bosnia and Herzegovina in the 1990s forced more than two million people from their homes. It ended with a peace agreement reached at Dayton, Ohio, in 1995.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Bosnia and Herzegovina",
+    "u": "https://www.cia.gov/the-world-factbook/countries/bosnia-and-herzegovina/"
+   },
+   {
+    "n": "Wikipedia: Dayton Agreement",
+    "u": "https://en.wikipedia.org/wiki/Dayton_Agreement"
+   }
+  ]
+ },
+ {
+  "code": "ba",
+  "cat": "government",
+  "text": "Bosnia and Herzegovina has a presidency with three members, one each from the Bosniak, Serb, and Croat communities. The chair of the presidency changes every eight months.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Bosnia and Herzegovina",
+    "u": "https://www.cia.gov/the-world-factbook/countries/bosnia-and-herzegovina/"
+   },
+   {
+    "n": "Wikipedia: Presidency of Bosnia and Herzegovina",
+    "u": "https://en.wikipedia.org/wiki/Presidency_of_Bosnia_and_Herzegovina"
+   }
+  ]
+ },
+ {
+  "code": "be",
+  "cat": "history",
+  "text": "Belgium became an independent country in 1830, when it broke away from the Netherlands.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Belgium",
+    "u": "https://www.cia.gov/the-world-factbook/countries/belgium/"
+   },
+   {
+    "n": "Wikipedia: Belgian Revolution",
+    "u": "https://en.wikipedia.org/wiki/Belgian_Revolution"
+   }
+  ]
+ },
+ {
+  "code": "be",
+  "cat": "government",
+  "text": "Belgium is divided into three regions: Flanders, Wallonia, and the Brussels-Capital Region.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Belgium",
+    "u": "https://www.cia.gov/the-world-factbook/countries/belgium/"
+   },
+   {
+    "n": "Wikipedia: Regions of Belgium",
+    "u": "https://en.wikipedia.org/wiki/Regions_of_Belgium"
+   }
+  ]
+ },
+ {
+  "code": "be",
+  "cat": "culture",
+  "text": "Two world-famous comic series, Tintin and The Smurfs, were created in Belgium.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Belgium",
+    "u": "https://www.cia.gov/the-world-factbook/countries/belgium/"
+   },
+   {
+    "n": "Wikipedia: The Adventures of Tintin",
+    "u": "https://en.wikipedia.org/wiki/The_Adventures_of_Tintin"
+   },
+   {
+    "n": "Wikipedia: The Smurfs",
+    "u": "https://en.wikipedia.org/wiki/The_Smurfs"
+   }
+  ]
+ },
+ {
+  "code": "ch",
+  "cat": "history",
+  "text": "Switzerland did not join the United Nations until 2002, even though many UN offices are based there.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Switzerland",
+    "u": "https://www.cia.gov/the-world-factbook/countries/switzerland/"
+   },
+   {
+    "n": "Wikipedia: Switzerland",
+    "u": "https://en.wikipedia.org/wiki/Switzerland"
+   },
+   {
+    "n": "Wikipedia: Foreign relations of Switzerland",
+    "u": "https://en.wikipedia.org/wiki/Foreign_relations_of_Switzerland"
+   }
+  ]
+ },
+ {
+  "code": "ch",
+  "cat": "government",
+  "text": "Switzerland is made up of 26 cantons, which are like states. Each canton has its own courts.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Switzerland",
+    "u": "https://www.cia.gov/the-world-factbook/countries/switzerland/"
+   },
+   {
+    "n": "Wikipedia: Cantons of Switzerland",
+    "u": "https://en.wikipedia.org/wiki/Cantons_of_Switzerland"
+   }
+  ]
+ },
+ {
+  "code": "ch",
+  "cat": "history",
+  "text": "Switzerland has a long tradition of neutrality and stayed out of both world wars.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Switzerland",
+    "u": "https://www.cia.gov/the-world-factbook/countries/switzerland/"
+   },
+   {
+    "n": "Wikipedia: Swiss neutrality",
+    "u": "https://en.wikipedia.org/wiki/Swiss_neutrality"
+   }
+  ]
+ },
+ {
+  "code": "ch",
+  "cat": "geography",
+  "text": "Most Swiss people live on a central plateau between the high Alps in the south and the Jura mountains in the northwest.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Switzerland",
+    "u": "https://www.cia.gov/the-world-factbook/countries/switzerland/"
+   },
+   {
+    "n": "Wikipedia: Swiss Plateau",
+    "u": "https://en.wikipedia.org/wiki/Swiss_Plateau"
+   }
+  ]
+ },
+ {
+  "code": "de",
+  "cat": "geography",
+  "text": "Germany shares borders with nine other countries, including France, Poland, Austria, and Denmark.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Germany",
+    "u": "https://www.cia.gov/the-world-factbook/countries/germany/"
+   },
+   {
+    "n": "Wikipedia: Germany",
+    "u": "https://en.wikipedia.org/wiki/Germany"
+   },
+   {
+    "n": "Wikipedia: Geography of Germany",
+    "u": "https://en.wikipedia.org/wiki/Geography_of_Germany"
+   }
+  ]
+ },
+ {
+  "code": "de",
+  "cat": "history",
+  "text": "Germany became a united country in 1871 under the leadership of Otto von Bismarck.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Germany",
+    "u": "https://www.cia.gov/the-world-factbook/countries/germany/"
+   },
+   {
+    "n": "Wikipedia: German Empire",
+    "u": "https://en.wikipedia.org/wiki/German_Empire"
+   }
+  ]
+ },
+ {
+  "code": "de",
+  "cat": "history",
+  "text": "East and West Germany were reunited in 1990, ending the split that followed World War II.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Germany",
+    "u": "https://www.cia.gov/the-world-factbook/countries/germany/"
+   },
+   {
+    "n": "Wikipedia: German reunification",
+    "u": "https://en.wikipedia.org/wiki/German_reunification"
+   }
+  ]
+ },
+ {
+  "code": "dk",
+  "cat": "government",
+  "text": "Denmark's parliament, the Folketing, has just one chamber and 179 members.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Denmark",
+    "u": "https://www.cia.gov/the-world-factbook/countries/denmark/"
+   },
+   {
+    "n": "Wikipedia: Folketing",
+    "u": "https://en.wikipedia.org/wiki/Folketing"
+   }
+  ]
+ },
+ {
+  "code": "dk",
+  "cat": "history",
+  "text": "In 1397, Denmark, Norway, and Sweden were joined together in the Kalmar Union. The union was set up under Queen Margaret.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Denmark",
+    "u": "https://www.cia.gov/the-world-factbook/countries/denmark/"
+   },
+   {
+    "n": "Wikipedia: Kalmar Union",
+    "u": "https://en.wikipedia.org/wiki/Kalmar_Union"
+   },
+   {
+    "n": "Wikipedia: Margaret I of Denmark",
+    "u": "https://en.wikipedia.org/wiki/Margaret_I_of_Denmark"
+   }
+  ]
+ },
+ {
+  "code": "dk",
+  "cat": "culture",
+  "text": "Smorrebrod is a classic Danish lunch. It is an open-faced sandwich on dark rye bread.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Denmark",
+    "u": "https://www.cia.gov/the-world-factbook/countries/denmark/"
+   },
+   {
+    "n": "Wikipedia: Smørrebrød",
+    "u": "https://en.wikipedia.org/wiki/Sm%C3%B8rrebr%C3%B8d"
+   },
+   {
+    "n": "Wikipedia: Danish cuisine",
+    "u": "https://en.wikipedia.org/wiki/Danish_cuisine"
+   }
+  ]
+ },
+ {
+  "code": "es",
+  "cat": "geography",
+  "text": "Spain includes the Balearic and Canary Islands, plus two small cities on the coast of North Africa, Ceuta and Melilla.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Spain",
+    "u": "https://www.cia.gov/the-world-factbook/countries/spain/"
+   },
+   {
+    "n": "Wikipedia: Autonomous communities of Spain",
+    "u": "https://en.wikipedia.org/wiki/Autonomous_communities_of_Spain"
+   }
+  ]
+ },
+ {
+  "code": "es",
+  "cat": "government",
+  "text": "Spain is split into 17 autonomous communities. Each one runs many of its own services, such as schools and hospitals.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Spain",
+    "u": "https://www.cia.gov/the-world-factbook/countries/spain/"
+   },
+   {
+    "n": "Wikipedia: Autonomous communities of Spain",
+    "u": "https://en.wikipedia.org/wiki/Autonomous_communities_of_Spain"
+   }
+  ]
+ },
+ {
+  "code": "es",
+  "cat": "nature",
+  "text": "Doñana National Park is a World Heritage Site in southern Spain. Its marshes and sand dunes shelter rare animals such as the Iberian lynx.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Spain",
+    "u": "https://www.cia.gov/the-world-factbook/countries/spain/"
+   },
+   {
+    "n": "Wikipedia: Doñana National Park",
+    "u": "https://en.wikipedia.org/wiki/Do%C3%B1ana_National_Park"
+   }
+  ]
+ },
+ {
+  "code": "fi",
+  "cat": "geography",
+  "text": "About three-quarters of Finland is covered by forest.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Finland",
+    "u": "https://www.cia.gov/the-world-factbook/countries/finland/"
+   },
+   {
+    "n": "Wikipedia: Finland",
+    "u": "https://en.wikipedia.org/wiki/Finland"
+   }
+  ]
+ },
+ {
+  "code": "fi",
+  "cat": "nature",
+  "text": "The Saimaa ringed seal lives only in Lake Saimaa in Finland. It is a freshwater seal and is endangered.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Finland",
+    "u": "https://www.cia.gov/the-world-factbook/countries/finland/"
+   },
+   {
+    "n": "Wikipedia: Saimaa ringed seal",
+    "u": "https://en.wikipedia.org/wiki/Saimaa_ringed_seal"
+   },
+   {
+    "n": "Wikipedia: Lake Saimaa",
+    "u": "https://en.wikipedia.org/wiki/Lake_Saimaa"
+   }
+  ]
+ },
+ {
+  "code": "fi",
+  "cat": "culture",
+  "text": "The Sámi people of northern Finland have traditionally herded reindeer.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Finland",
+    "u": "https://www.cia.gov/the-world-factbook/countries/finland/"
+   },
+   {
+    "n": "Wikipedia: Sámi people",
+    "u": "https://en.wikipedia.org/wiki/S%C3%A1mi_people"
+   }
+  ]
+ },
+ {
+  "code": "fi",
+  "cat": "history",
+  "text": "Finland became independent from Russia in 1917.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Finland",
+    "u": "https://www.cia.gov/the-world-factbook/countries/finland/"
+   },
+   {
+    "n": "Wikipedia: Finnish Declaration of Independence",
+    "u": "https://en.wikipedia.org/wiki/Finnish_Declaration_of_Independence"
+   }
+  ]
+ },
+ {
+  "code": "fr",
+  "cat": "geography",
+  "text": "France has overseas regions far from Europe, such as French Guiana in South America and Martinique and Guadeloupe in the Caribbean.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: France",
+    "u": "https://www.cia.gov/the-world-factbook/countries/france/"
+   },
+   {
+    "n": "Wikipedia: Overseas France",
+    "u": "https://en.wikipedia.org/wiki/Overseas_France"
+   }
+  ]
+ },
+ {
+  "code": "fr",
+  "cat": "geography",
+  "text": "The Massif Central is an area of old mountains and extinct volcanoes in the middle and south of France.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: France",
+    "u": "https://www.cia.gov/the-world-factbook/countries/france/"
+   },
+   {
+    "n": "Wikipedia: Massif Central",
+    "u": "https://en.wikipedia.org/wiki/Massif_Central"
+   },
+   {
+    "n": "Wikipedia: Chaîne des Puys",
+    "u": "https://en.wikipedia.org/wiki/Cha%C3%AEne_des_Puys"
+   }
+  ]
+ },
+ {
+  "code": "gb",
+  "cat": "geography",
+  "text": "Lough Neagh in Northern Ireland is the largest lake in the British Isles.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: United Kingdom",
+    "u": "https://www.cia.gov/the-world-factbook/countries/united-kingdom/"
+   },
+   {
+    "n": "Wikipedia: Lough Neagh",
+    "u": "https://en.wikipedia.org/wiki/Lough_Neagh"
+   },
+   {
+    "n": "Wikipedia: Northern Ireland",
+    "u": "https://en.wikipedia.org/wiki/Northern_Ireland"
+   }
+  ]
+ },
+ {
+  "code": "gb",
+  "cat": "history",
+  "text": "The Romans invaded Britain in the year 43.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: United Kingdom",
+    "u": "https://www.cia.gov/the-world-factbook/countries/united-kingdom/"
+   },
+   {
+    "n": "Wikipedia: Roman conquest of Britain",
+    "u": "https://en.wikipedia.org/wiki/Roman_conquest_of_Britain"
+   },
+   {
+    "n": "Wikipedia: Roman Britain",
+    "u": "https://en.wikipedia.org/wiki/Roman_Britain"
+   }
+  ]
+ },
+ {
+  "code": "gr",
+  "cat": "history",
+  "text": "Greece got rid of its monarchy in 1974 and became a parliamentary republic. It joined what is now the European Union in 1981.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Greece",
+    "u": "https://www.cia.gov/the-world-factbook/countries/greece/"
+   },
+   {
+    "n": "Wikipedia: Greece",
+    "u": "https://en.wikipedia.org/wiki/Greece"
+   }
+  ]
+ },
+ {
+  "code": "gr",
+  "cat": "economy",
+  "text": "Olive oil is one of Greece's top exports. Olive trees have been grown there for thousands of years.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Greece",
+    "u": "https://www.cia.gov/the-world-factbook/countries/greece/"
+   },
+   {
+    "n": "Wikipedia: Olive oil",
+    "u": "https://en.wikipedia.org/wiki/Olive_oil"
+   },
+   {
+    "n": "Wikipedia: Economy of Greece",
+    "u": "https://en.wikipedia.org/wiki/Economy_of_Greece"
+   }
+  ]
+ },
+ {
+  "code": "hr",
+  "cat": "history",
+  "text": "Croatia declared independence from Yugoslavia in 1991. It joined the European Union in 2013 and began using the euro in 2023.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Croatia",
+    "u": "https://www.cia.gov/the-world-factbook/countries/croatia/"
+   },
+   {
+    "n": "Wikipedia: Croatia",
+    "u": "https://en.wikipedia.org/wiki/Croatia"
+   }
+  ]
+ },
+ {
+  "code": "hr",
+  "cat": "culture",
+  "text": "The Pula Arena in Croatia is a huge Roman amphitheater that is still standing.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Croatia",
+    "u": "https://www.cia.gov/the-world-factbook/countries/croatia/"
+   },
+   {
+    "n": "Wikipedia: Pula Arena",
+    "u": "https://en.wikipedia.org/wiki/Pula_Arena"
+   },
+   {
+    "n": "Wikipedia: Pula",
+    "u": "https://en.wikipedia.org/wiki/Pula"
+   }
+  ]
+ },
+ {
+  "code": "ie",
+  "cat": "government",
+  "text": "Ireland's head of government is called the Taoiseach, an Irish word that means chief.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Ireland",
+    "u": "https://www.cia.gov/the-world-factbook/countries/ireland/"
+   },
+   {
+    "n": "Wikipedia: Taoiseach",
+    "u": "https://en.wikipedia.org/wiki/Taoiseach"
+   }
+  ]
+ },
+ {
+  "code": "ie",
+  "cat": "economy",
+  "text": "Ireland's economy grew very fast between about 1995 and 2007. This boom was nicknamed the Celtic Tiger.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Ireland",
+    "u": "https://www.cia.gov/the-world-factbook/countries/ireland/"
+   },
+   {
+    "n": "Wikipedia: Celtic Tiger",
+    "u": "https://en.wikipedia.org/wiki/Celtic_Tiger"
+   }
+  ]
+ },
+ {
+  "code": "ie",
+  "cat": "history",
+  "text": "Ireland won independence from the United Kingdom in 1921, when the Anglo-Irish Treaty was signed.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Ireland",
+    "u": "https://www.cia.gov/the-world-factbook/countries/ireland/"
+   },
+   {
+    "n": "Wikipedia: Anglo-Irish Treaty",
+    "u": "https://en.wikipedia.org/wiki/Anglo-Irish_Treaty"
+   }
+  ]
+ },
+ {
+  "code": "ie",
+  "cat": "nature",
+  "text": "There are no wild snakes in Ireland.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Ireland",
+    "u": "https://www.cia.gov/the-world-factbook/countries/ireland/"
+   },
+   {
+    "n": "Wikipedia: Fauna of Ireland",
+    "u": "https://en.wikipedia.org/wiki/Fauna_of_Ireland"
+   },
+   {
+    "n": "Wikipedia: Ireland",
+    "u": "https://en.wikipedia.org/wiki/Ireland"
+   }
+  ]
+ },
+ {
+  "code": "is",
+  "cat": "nature",
+  "text": "In 2010, the Eyjafjallajökull volcano in Iceland erupted and sent so much ash into the sky that it disrupted air travel across Europe.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Iceland",
+    "u": "https://www.cia.gov/the-world-factbook/countries/iceland/"
+   },
+   {
+    "n": "Wikipedia: Eyjafjallajökull",
+    "u": "https://en.wikipedia.org/wiki/Eyjafjallaj%C3%B6kull"
+   }
+  ]
+ },
+ {
+  "code": "is",
+  "cat": "geography",
+  "text": "Reykjavík, the capital of Iceland, is the northernmost capital of a sovereign country in the world.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Iceland",
+    "u": "https://www.cia.gov/the-world-factbook/countries/iceland/"
+   },
+   {
+    "n": "Wikipedia: Reykjavík",
+    "u": "https://en.wikipedia.org/wiki/Reykjav%C3%ADk"
+   },
+   {
+    "n": "Wikipedia: Iceland",
+    "u": "https://en.wikipedia.org/wiki/Iceland"
+   }
+  ]
+ },
+ {
+  "code": "it",
+  "cat": "history",
+  "text": "At its biggest, in the year 117, the Roman Empire stretched from Britain to North Africa and from Portugal to Syria.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Italy",
+    "u": "https://www.cia.gov/the-world-factbook/countries/italy/"
+   },
+   {
+    "n": "Wikipedia: Roman Empire",
+    "u": "https://en.wikipedia.org/wiki/Roman_Empire"
+   },
+   {
+    "n": "Wikipedia: Trajan",
+    "u": "https://en.wikipedia.org/wiki/Trajan"
+   }
+  ]
+ },
+ {
+  "code": "it",
+  "cat": "geography",
+  "text": "Italy is a peninsula that sticks out into the Mediterranean Sea. The Alps cross its northern edge and the Apennine Mountains run down the length of the peninsula.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Italy",
+    "u": "https://www.cia.gov/the-world-factbook/countries/italy/"
+   },
+   {
+    "n": "Wikipedia: Apennine Mountains",
+    "u": "https://en.wikipedia.org/wiki/Apennine_Mountains"
+   }
+  ]
+ },
+ {
+  "code": "nl",
+  "cat": "history",
+  "text": "The Dutch fought for independence from Spain in the Eighty Years' War. Spain finally recognized the Netherlands as independent in 1648.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Netherlands",
+    "u": "https://www.cia.gov/the-world-factbook/countries/netherlands/"
+   },
+   {
+    "n": "Wikipedia: Eighty Years' War",
+    "u": "https://en.wikipedia.org/wiki/Eighty_Years%27_War"
+   }
+  ]
+ },
+ {
+  "code": "nl",
+  "cat": "culture",
+  "text": "People often call the Netherlands Holland, but Holland is really just two of its provinces, North Holland and South Holland.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Netherlands",
+    "u": "https://www.cia.gov/the-world-factbook/countries/netherlands/"
+   },
+   {
+    "n": "Wikipedia: Holland",
+    "u": "https://en.wikipedia.org/wiki/Holland"
+   }
+  ]
+ },
+ {
+  "code": "no",
+  "cat": "government",
+  "text": "Norway's parliament, the Storting, has one chamber and 169 members.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Norway",
+    "u": "https://www.cia.gov/the-world-factbook/countries/norway/"
+   },
+   {
+    "n": "Wikipedia: Storting",
+    "u": "https://en.wikipedia.org/wiki/Storting"
+   }
+  ]
+ },
+ {
+  "code": "no",
+  "cat": "history",
+  "text": "Harald Fairhair is remembered as the first king to unite most of Norway, in about the year 872.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Norway",
+    "u": "https://www.cia.gov/the-world-factbook/countries/norway/"
+   },
+   {
+    "n": "Wikipedia: Harald Fairhair",
+    "u": "https://en.wikipedia.org/wiki/Harald_Fairhair"
+   },
+   {
+    "n": "Wikipedia: Unification of Norway",
+    "u": "https://en.wikipedia.org/wiki/Unification_of_Norway"
+   }
+  ]
+ },
+ {
+  "code": "no",
+  "cat": "nature",
+  "text": "Beerenberg, on Jan Mayen Island in the Norwegian Sea, is an active volcano that is more than 7,000 feet tall.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Norway",
+    "u": "https://www.cia.gov/the-world-factbook/countries/norway/"
+   },
+   {
+    "n": "Wikipedia: Beerenberg",
+    "u": "https://en.wikipedia.org/wiki/Beerenberg"
+   }
+  ]
+ },
+ {
+  "code": "pl",
+  "cat": "history",
+  "text": "Poland's traditional founding date is 966, when its first ruler, Mieszko I, accepted Christianity.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Poland",
+    "u": "https://www.cia.gov/the-world-factbook/countries/poland/"
+   },
+   {
+    "n": "Wikipedia: Mieszko I of Poland",
+    "u": "https://en.wikipedia.org/wiki/Mieszko_I_of_Poland"
+   }
+  ]
+ },
+ {
+  "code": "pl",
+  "cat": "history",
+  "text": "In 1795, Russia, Prussia, and Austria divided up Poland. It disappeared from the map until 1918.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Poland",
+    "u": "https://www.cia.gov/the-world-factbook/countries/poland/"
+   },
+   {
+    "n": "Wikipedia: Partitions of Poland",
+    "u": "https://en.wikipedia.org/wiki/Partitions_of_Poland"
+   }
+  ]
+ },
+ {
+  "code": "pl",
+  "cat": "nature",
+  "text": "Białowieża Forest in Poland is home to many wisents, also called European bison.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Poland",
+    "u": "https://www.cia.gov/the-world-factbook/countries/poland/"
+   },
+   {
+    "n": "Wikipedia: Białowieża Forest",
+    "u": "https://en.wikipedia.org/wiki/Bia%C5%82owie%C5%BCa_Forest"
+   },
+   {
+    "n": "Wikipedia: European bison",
+    "u": "https://en.wikipedia.org/wiki/European_bison"
+   }
+  ]
+ },
+ {
+  "code": "pt",
+  "cat": "geography",
+  "text": "Cabo da Roca in Portugal is the westernmost point of mainland Europe.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Portugal",
+    "u": "https://www.cia.gov/the-world-factbook/countries/portugal/"
+   },
+   {
+    "n": "Wikipedia: Cabo da Roca",
+    "u": "https://en.wikipedia.org/wiki/Cabo_da_Roca"
+   },
+   {
+    "n": "Wikipedia: Sintra",
+    "u": "https://en.wikipedia.org/wiki/Sintra"
+   }
+  ]
+ },
+ {
+  "code": "pt",
+  "cat": "culture",
+  "text": "Azulejos are painted ceramic tiles, often blue and white, that decorate buildings all over Portugal.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Portugal",
+    "u": "https://www.cia.gov/the-world-factbook/countries/portugal/"
+   },
+   {
+    "n": "Wikipedia: Azulejo",
+    "u": "https://en.wikipedia.org/wiki/Azulejo"
+   },
+   {
+    "n": "Wikipedia: Culture of Portugal",
+    "u": "https://en.wikipedia.org/wiki/Culture_of_Portugal"
+   }
+  ]
+ },
+ {
+  "code": "ru",
+  "cat": "geography",
+  "text": "Russia has 11 time zones, more than any other country that has its time zones all connected.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Russia",
+    "u": "https://www.cia.gov/the-world-factbook/countries/russia/"
+   },
+   {
+    "n": "Wikipedia: Time in Russia",
+    "u": "https://en.wikipedia.org/wiki/Time_in_Russia"
+   }
+  ]
+ },
+ {
+  "code": "ru",
+  "cat": "geography",
+  "text": "Lake Ladoga and Lake Onega, in northwestern Russia, are the two biggest lakes in Europe.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Russia",
+    "u": "https://www.cia.gov/the-world-factbook/countries/russia/"
+   },
+   {
+    "n": "Wikipedia: Lake Ladoga",
+    "u": "https://en.wikipedia.org/wiki/Lake_Ladoga"
+   },
+   {
+    "n": "Wikipedia: Lake Onega",
+    "u": "https://en.wikipedia.org/wiki/Lake_Onega"
+   }
+  ]
+ },
+ {
+  "code": "ru",
+  "cat": "geography",
+  "text": "The Volga is the longest river in Europe. It is about 2,260 miles long and flows through western Russia.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Russia",
+    "u": "https://www.cia.gov/the-world-factbook/countries/russia/"
+   },
+   {
+    "n": "Wikipedia: Volga",
+    "u": "https://en.wikipedia.org/wiki/Volga"
+   }
+  ]
+ },
+ {
+  "code": "ru",
+  "cat": "nature",
+  "text": "The Siberian tiger is one of the two biggest kinds of tigers, which makes it one of the biggest cats in the world. It is endangered and lives in the forests of eastern Russia.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Russia",
+    "u": "https://www.cia.gov/the-world-factbook/countries/russia/"
+   },
+   {
+    "n": "Wikipedia: Siberian tiger",
+    "u": "https://en.wikipedia.org/wiki/Siberian_tiger"
+   },
+   {
+    "n": "Wikipedia: Tiger",
+    "u": "https://en.wikipedia.org/wiki/Tiger"
+   }
+  ]
+ },
+ {
+  "code": "se",
+  "cat": "government",
+  "text": "Sweden's parliament, the Riksdag, has one chamber and 349 members.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Sweden",
+    "u": "https://www.cia.gov/the-world-factbook/countries/sweden/"
+   },
+   {
+    "n": "Wikipedia: Riksdag",
+    "u": "https://en.wikipedia.org/wiki/Riksdag"
+   }
+  ]
+ },
+ {
+  "code": "se",
+  "cat": "science",
+  "text": "Carl Linnaeus, a Swedish scientist, created the system of giving each living thing a two-part Latin name, such as Homo sapiens. Scientists still use this system today.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Sweden",
+    "u": "https://www.cia.gov/the-world-factbook/countries/sweden/"
+   },
+   {
+    "n": "Wikipedia: Carl Linnaeus",
+    "u": "https://en.wikipedia.org/wiki/Carl_Linnaeus"
+   },
+   {
+    "n": "Wikipedia: Binomial nomenclature",
+    "u": "https://en.wikipedia.org/wiki/Binomial_nomenclature"
+   }
+  ]
+ },
+ {
+  "code": "se",
+  "cat": "culture",
+  "text": "A Swedish tradition called allemansrätten lets people walk, camp, and pick berries on most land, even if it is not theirs, as long as they respect nature.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Sweden",
+    "u": "https://www.cia.gov/the-world-factbook/countries/sweden/"
+   },
+   {
+    "n": "Wikipedia: Freedom to roam",
+    "u": "https://en.wikipedia.org/wiki/Freedom_to_roam"
+   },
+   {
+    "n": "Wikipedia: Allemansrätten",
+    "u": "https://en.wikipedia.org/wiki/Allemansr%C3%A4tten"
+   }
+  ]
+ },
+ {
+  "code": "se",
+  "cat": "nature",
+  "text": "Sweden set up its first national parks in 1909, the first in Europe.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Sweden",
+    "u": "https://www.cia.gov/the-world-factbook/countries/sweden/"
+   },
+   {
+    "n": "Wikipedia: National parks of Sweden",
+    "u": "https://en.wikipedia.org/wiki/National_parks_of_Sweden"
+   },
+   {
+    "n": "Wikipedia: Sarek National Park",
+    "u": "https://en.wikipedia.org/wiki/Sarek_National_Park"
+   }
+  ]
+ },
+ {
+  "code": "ua",
+  "cat": "culture",
+  "text": "Arsenalna station in Kyiv is one of the deepest subway stations in the world, about 346 feet underground.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Ukraine",
+    "u": "https://www.cia.gov/the-world-factbook/countries/ukraine/"
+   },
+   {
+    "n": "Wikipedia: Arsenalna (Kyiv Metro)",
+    "u": "https://en.wikipedia.org/wiki/Arsenalna_%28Kyiv_Metro%29"
+   },
+   {
+    "n": "Wikipedia: Kyiv Metro",
+    "u": "https://en.wikipedia.org/wiki/Kyiv_Metro"
+   }
+  ]
+ },
+ {
+  "code": "ua",
+  "cat": "geography",
+  "text": "The Dnieper River flows through the middle of Ukraine on its way to the Black Sea.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Ukraine",
+    "u": "https://www.cia.gov/the-world-factbook/countries/ukraine/"
+   },
+   {
+    "n": "Wikipedia: Dnieper",
+    "u": "https://en.wikipedia.org/wiki/Dnieper"
+   }
+  ]
+ },
+ {
+  "code": "ua",
+  "cat": "history",
+  "text": "Ukraine voted for independence in 1991, when the Soviet Union broke apart.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Ukraine",
+    "u": "https://www.cia.gov/the-world-factbook/countries/ukraine/"
+   },
+   {
+    "n": "Wikipedia: Ukraine",
+    "u": "https://en.wikipedia.org/wiki/Ukraine"
+   }
+  ]
+ },
+ {
+  "code": "ua",
+  "cat": "history",
+  "text": "In 1986, a reactor at the Chernobyl power plant in Ukraine exploded in the worst nuclear accident in history.",
+  "sources": [
+   {
+    "n": "CIA World Factbook: Ukraine",
+    "u": "https://www.cia.gov/the-world-factbook/countries/ukraine/"
+   },
+   {
+    "n": "Wikipedia: Chernobyl disaster",
+    "u": "https://en.wikipedia.org/wiki/Chernobyl_disaster"
+   }
+  ]
+ }
+]

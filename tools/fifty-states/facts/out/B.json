@@ -1,0 +1,709 @@
+[
+ {
+  "state": "New York",
+  "facts": [
+   {
+    "text": "The Statue of Liberty, a gift of friendship from the people of France, was dedicated on October 28, 1886.",
+    "category": "history",
+    "publisher": "National Park Service",
+    "title": "Statue Of Liberty National Monument (U.S. National Park Service)",
+    "url": "https://www.nps.gov/stli/index.htm",
+    "quote": "A gift of friendship from the people of France to the United States \"Liberty Enlightening the World\" is recognized as a universal symbol of freedom and democracy. It was dedicated by President Grover Cleveland on October 28, 1886.",
+    "origin": "existing"
+   },
+   {
+    "text": "In 2025, New York City was the most populous city in the nation, home to about 8.58 million people. That is about 1 in 40 people in the U.S.",
+    "category": "people",
+    "publisher": "USAFacts",
+    "title": "How many people live in the US? | USAFacts",
+    "url": "https://usafacts.org/answers/how-many-people-live-in-the-us/country/united-states/",
+    "data_from": "U.S. Census Bureau",
+    "quote": "The nation’s most populous city was New York, home to 8.58 million people in 2025. That’s about 1 in 40 people in the US.",
+    "origin": "existing"
+   },
+   {
+    "text": "From 1892 to 1924, more than 12 million immigrants were processed at Ellis Island, the nation's largest and busiest immigration station.",
+    "category": "history",
+    "publisher": "National Park Service",
+    "title": "History & Culture - Ellis Island Part of Statue of Liberty National Monument (U.S. National Park Service)",
+    "url": "https://www.nps.gov/elis/learn/historyculture/index.htm",
+    "quote": "From 1892 to 1924, Ellis Island was America's largest and most active immigration station, where over 12 million immigrants were processed.",
+    "origin": "existing"
+   },
+   {
+    "text": "On April 30, 1789, George Washington took the oath of office as the first president on the balcony of Federal Hall in New York City, the nation's first Capitol.",
+    "category": "government",
+    "publisher": "National Park Service",
+    "title": "Inaugural Balcony - Federal Hall National Memorial (U.S. National Park Service)",
+    "url": "https://www.nps.gov/feha/learn/historyculture/inaugural-balcony.htm",
+    "quote": "On April 30, 1789 George Washington took his oath of office as the first President of the United States at 26 Wall Street on the balcony of the original Federal Hall, the first Capitol",
+    "origin": "existing"
+   },
+   {
+    "text": "The Erie Canal, which opened in 1825, linked the Hudson River with Lake Erie at Buffalo.",
+    "category": "economy",
+    "publisher": "National Park Service",
+    "title": "History of the Ohio & Erie Canal (U.S. National Park Service)",
+    "url": "https://www.nps.gov/articles/000/history-of-the-ohio-erie-canal.htm",
+    "quote": "This canal linked New York’s Hudson River with Lake Erie at Buffalo. The Erie Canal opened in 1825, immediately benefiting New York and beyond.",
+    "origin": "existing"
+   },
+   {
+    "text": "In 2025, about 20 million people lived in New York, making it the fourth-most populous state.",
+    "category": "people",
+    "publisher": "USAFacts",
+    "title": "How many people live in New York? | USAFacts",
+    "url": "https://usafacts.org/answers/how-many-people-live-in-the-us/state/new-york/",
+    "data_from": "U.S. Census Bureau",
+    "quote": "In 2025, there were 20 million people living in New York. That makes New York the fourth-most populous state",
+    "origin": "new"
+   },
+   {
+    "text": "Niagara Falls lies in the oldest state park in the United States.",
+    "category": "nature",
+    "publisher": "National Park Service",
+    "title": "Niagara Falls National Heritage Area (U.S. National Park Service)",
+    "url": "https://www.nps.gov/places/niagara-falls-national-heritage-area.htm",
+    "quote": "Today, over 8 million people visit the oldest state park in the United States yearly to gaze at the mighty waters of Niagara Falls.",
+    "origin": "new"
+   },
+   {
+    "text": "The first Women's Rights Convention was held in Seneca Falls on July 19-20, 1848. The town is now home to Women's Rights National Historical Park.",
+    "category": "history",
+    "publisher": "National Park Service",
+    "title": "Women's Rights National Historical Park (U.S. National Park Service)",
+    "url": "https://www.nps.gov/wori/index.htm",
+    "quote": "Women’s Rights National Historical Park tells the story of the first Women’s Rights Convention, held in Seneca Falls, New York on July 19-20, 1848.",
+    "origin": "new"
+   },
+   {
+    "text": "Mount Marcy, in Essex County, is the state's highest point at 5,344 feet.",
+    "category": "geography",
+    "publisher": "U.S. Geological Survey",
+    "title": "Elevations and Distances in the United States",
+    "url": "https://pubs.usgs.gov/gip/Elevations-Distances/elvadist.html",
+    "quote": "New York Mount Marcy Essex 5,344",
+    "origin": "new"
+   },
+   {
+    "text": "In 2022, New York produced more yogurt than any other state, with California second.",
+    "category": "economy",
+    "publisher": "USDA National Agricultural Statistics Service",
+    "title": "Northeastern States’ Ranking in the Nation’s Agriculture: 2022",
+    "url": "https://www.nass.usda.gov/sites/default/files/Statistics_by_State/Regional_Office/Northeastern/includes/Publications/Rankings/2022%20Northeast%20States%20Ranking.pdf",
+    "quote": "Yogurt .................................................(lbs) New York California",
+    "origin": "new"
+   }
+  ],
+  "dropped": [
+   {
+    "text": "Niagara Falls sits on New York's border with Canada.",
+    "reason": "Claimed source was Britannica. The allowed USGS and Library of Congress pages that state the border detail refused automated access, and the NPS Niagara Falls National Heritage Area page does not mention the border. Replaced with a verified Niagara Falls fact (oldest state park)."
+   }
+  ]
+ },
+ {
+  "state": "Pennsylvania",
+  "facts": [
+   {
+    "text": "Both the Declaration of Independence and the U.S. Constitution were debated and signed inside Independence Hall in Philadelphia.",
+    "category": "history",
+    "publisher": "National Park Service",
+    "title": "Independence National Historical Park (U.S. National Park Service)",
+    "url": "https://www.nps.gov/inde/index.htm",
+    "quote": "The Declaration of Independence and US Constitution were both debated and signed inside Independence Hall, a UNESCO World Heritage Site.",
+    "origin": "existing"
+   },
+   {
+    "text": "The Liberty Bell, famous for its crack, is on display at Independence National Historical Park.",
+    "category": "culture",
+    "publisher": "National Park Service",
+    "title": "Independence National Historical Park (U.S. National Park Service)",
+    "url": "https://www.nps.gov/inde/index.htm",
+    "quote": "Recognizable for its crack, the Liberty Bell remains significant today for its message of liberty.",
+    "origin": "existing"
+   },
+   {
+    "text": "The Battle of Gettysburg was a turning point in the Civil War. The Union victory ended General Robert E. Lee's most ambitious invasion of the North.",
+    "category": "history",
+    "publisher": "National Park Service",
+    "title": "Gettysburg National Military Park (U.S. National Park Service)",
+    "url": "https://www.nps.gov/gett/index.htm",
+    "quote": "The Battle of Gettysburg was a turning point in the Civil War, the Union victory that ended General Robert E. Lee's second and most ambitious invasion of the North.",
+    "origin": "existing"
+   },
+   {
+    "text": "George Washington and the Continental Army took refuge at Valley Forge during the winter of 1777-1778.",
+    "category": "history",
+    "publisher": "National Park Service",
+    "title": "Valley Forge National Historical Park (U.S. National Park Service)",
+    "url": "https://www.nps.gov/vafo/index.htm",
+    "quote": "Valley Forge is the place where George Washington and the Continental Army took refuge during the winter of 1777-1778.",
+    "origin": "existing"
+   },
+   {
+    "text": "William Penn promised religious freedom in his colony to attract Quakers and people of other faiths.",
+    "category": "government",
+    "publisher": "National Park Service",
+    "title": "William Penn (U.S. National Park Service)",
+    "url": "https://www.nps.gov/people/william-penn.htm",
+    "quote": "To entice Quakers and other faiths to move to this new land, Penn would promise religious freedom in his “Framework of Government” and marketed it throughout Europe.",
+    "origin": "existing"
+   },
+   {
+    "text": "In 2025, about 13.1 million people lived in Pennsylvania, making it the fifth-most populous state.",
+    "category": "people",
+    "publisher": "USAFacts",
+    "title": "How many people live in Pennsylvania? | USAFacts",
+    "url": "https://usafacts.org/answers/how-many-people-live-in-the-us/state/pennsylvania/",
+    "data_from": "U.S. Census Bureau",
+    "quote": "In 2025, there were 13.1 million people living in Pennsylvania. That makes Pennsylvania the fifth-most populous state",
+    "origin": "new"
+   },
+   {
+    "text": "In 2024, Philadelphia was the state's largest city, with about 1.57 million residents.",
+    "category": "people",
+    "publisher": "USAFacts",
+    "title": "How many people live in Pennsylvania? | USAFacts",
+    "url": "https://usafacts.org/answers/how-many-people-live-in-the-us/state/pennsylvania/",
+    "data_from": "U.S. Census Bureau",
+    "quote": "The largest city in Pennsylvania is Philadelphia with about 1.57 million residents in 2024.",
+    "origin": "new"
+   },
+   {
+    "text": "In 2022, Pennsylvania grew more mushrooms than any other state.",
+    "category": "economy",
+    "publisher": "USDA National Agricultural Statistics Service",
+    "title": "Northeastern States’ Ranking in the Nation’s Agriculture: 2022",
+    "url": "https://www.nass.usda.gov/sites/default/files/Statistics_by_State/Regional_Office/Northeastern/includes/Publications/Rankings/2022%20Northeast%20States%20Ranking.pdf",
+    "quote": "Mushrooms, Agaricus4 ......................(lbs) Pennsylvania California",
+    "origin": "new"
+   },
+   {
+    "text": "Surveyors Charles Mason and Jeremiah Dixon set stones marked P on one side and M on the other to map the border with Maryland. It became the famous Mason-Dixon line.",
+    "category": "geography",
+    "publisher": "National Park Service",
+    "title": "William Penn (U.S. National Park Service)",
+    "url": "https://www.nps.gov/people/william-penn.htm",
+    "quote": "They chose Charles Mason and Jeremiah Dixon, who were able to place monument stones with a P on one side and an M on the other to map the border between the two states.",
+    "origin": "new"
+   },
+   {
+    "text": "The state's highest point is Mount Davis, in Somerset County, at 3,213 feet.",
+    "category": "geography",
+    "publisher": "U.S. Geological Survey",
+    "title": "Elevations and Distances in the United States",
+    "url": "https://pubs.usgs.gov/gip/Elevations-Distances/elvadist.html",
+    "quote": "Pennsylvania Mount Davis Somerset 3,213",
+    "origin": "new"
+   }
+  ],
+  "dropped": []
+ },
+ {
+  "state": "Delaware",
+  "facts": [
+   {
+    "text": "Delaware was the first state to ratify the U.S. Constitution, on December 7, 1787, by a unanimous vote of 30 to 0.",
+    "category": "government",
+    "publisher": "National Archives",
+    "title": "Observing Constitution Day | National Archives",
+    "url": "https://www.archives.gov/education/lessons/constitution-day/ratification.html",
+    "quote": "The first state to ratify was Delaware, on December 7, 1787, by a unanimous vote, 30 - 0.",
+    "origin": "existing"
+   },
+   {
+    "text": "In 2024, New Castle County was home to 56% of the state's people. It is one of only three counties in the state.",
+    "category": "geography",
+    "publisher": "USAFacts",
+    "title": "How many people live in Delaware? | USAFacts",
+    "url": "https://usafacts.org/answers/how-many-people-live-in-the-us/state/delaware/",
+    "data_from": "U.S. Census Bureau",
+    "quote": "In 2024, one out of three counties accounted for over half of Delaware’s population: New Castle County, 588,100 (56% of the population)",
+    "origin": "existing"
+   },
+   {
+    "text": "First State National Historical Park tells how the state was born out of a conflict among three world powers over the Delaware Valley.",
+    "category": "history",
+    "publisher": "National Park Service",
+    "title": "First State National Historical Park (U.S. National Park Service)",
+    "url": "https://www.nps.gov/frst/index.htm",
+    "quote": "Famous as the First State to ratify the Constitution, Delaware was born out of a conflict among three world powers for dominance of the Delaware Valley.",
+    "origin": "existing"
+   },
+   {
+    "text": "When William Penn first arrived in America, he landed at New Castle on October 27, 1682, before going on to Philadelphia.",
+    "category": "people",
+    "publisher": "National Park Service",
+    "title": "William Penn (U.S. National Park Service)",
+    "url": "https://www.nps.gov/people/william-penn.htm",
+    "quote": "When he arrived in America, he landed first in New Castle on October 27, 1682, and would make his way to his newly designed city of Philadelphia.",
+    "origin": "new"
+   },
+   {
+    "text": "John Dickinson is famous as the \"Penman of the Revolution.\" His home is one of the sites of First State National Historical Park.",
+    "category": "people",
+    "publisher": "National Park Service",
+    "title": "First State National Historical Park (U.S. National Park Service)",
+    "url": "https://www.nps.gov/frst/index.htm",
+    "quote": "John Dickinson is most famously known as the \"Penman of the Revolution\" at this site, visitors learn the stories of the many residents",
+    "origin": "new"
+   },
+   {
+    "text": "In 2025, about 1.06 million people lived in Delaware. That was about 5.7 times as many as in 1900.",
+    "category": "people",
+    "publisher": "USAFacts",
+    "title": "How many people live in Delaware? | USAFacts",
+    "url": "https://usafacts.org/answers/how-many-people-live-in-the-us/state/delaware/",
+    "data_from": "U.S. Census Bureau",
+    "quote": "About 1.06 million people lived in Delaware in 2025. That's about 5.7 times more than in 1900.",
+    "origin": "new"
+   },
+   {
+    "text": "In 2024, the largest city was Wilmington, with about 73,200 residents.",
+    "category": "people",
+    "publisher": "USAFacts",
+    "title": "How many people live in Delaware? | USAFacts",
+    "url": "https://usafacts.org/answers/how-many-people-live-in-the-us/state/delaware/",
+    "data_from": "U.S. Census Bureau",
+    "quote": "The largest city in Delaware is Wilmington with about 73,200 residents in 2024.",
+    "origin": "new"
+   },
+   {
+    "text": "In 2025, finance and insurance added more to the state's economy than any other industry, about $20 billion.",
+    "category": "economy",
+    "publisher": "USAFacts",
+    "title": "What is the gross domestic product (GDP) in Delaware? | USAFacts",
+    "url": "https://usafacts.org/answers/what-is-the-gross-domestic-product-gdp/state/delaware/",
+    "data_from": "U.S. Bureau of Economic Analysis",
+    "quote": "The finance and insurance industry contributed the most to Delaware’s GDP in 2025, generating a value of $20 billion.",
+    "origin": "new"
+   },
+   {
+    "text": "The state's highest point is not a mountain peak. It is a spot on Ebright Road, at the Pennsylvania state line, just 448 feet above sea level.",
+    "category": "geography",
+    "publisher": "U.S. Geological Survey",
+    "title": "Elevations and Distances in the United States",
+    "url": "https://pubs.usgs.gov/gip/Elevations-Distances/elvadist.html",
+    "quote": "Delaware On Ebright Road at Delaware-Pennsylvania State line New Castle 1 448",
+    "origin": "new"
+   },
+   {
+    "text": "The geographic center of the state is in Kent County, 11 miles south of Dover.",
+    "category": "geography",
+    "publisher": "U.S. Geological Survey",
+    "title": "Elevations and Distances in the United States",
+    "url": "https://pubs.usgs.gov/gip/Elevations-Distances/elvadist.html",
+    "quote": "Delaware Kent 11 miles south of Dover",
+    "origin": "new"
+   }
+  ],
+  "dropped": [
+   {
+    "text": "It is the second-smallest state by area. Only Rhode Island is smaller.",
+    "reason": "Census Bureau pages refused automated access, and no allowed page that could be opened states the ranking (the only match was on parkplanning.nps.gov, which is not an allowed host)."
+   },
+   {
+    "text": "Many large companies are officially incorporated in Delaware because of its business laws.",
+    "reason": "Claimed source was Britannica; no page on the allowed sites (NPS, USAFacts, National Archives) supports it."
+   }
+  ]
+ },
+ {
+  "state": "Maryland",
+  "facts": [
+   {
+    "text": "The defense of Fort McHenry during the Battle of Baltimore in 1814 inspired Francis Scott Key to write the words of the national anthem.",
+    "category": "history",
+    "publisher": "National Park Service",
+    "title": "Fort McHenry National Monument and Historic Shrine (U.S. National Park Service)",
+    "url": "https://www.nps.gov/fomc/index.htm",
+    "quote": "The valiant defense of the fort during the Battle of Baltimore on September 13-14, 1814, inspired Francis Scott Key to write the words that became the U.S. national anthem.",
+    "origin": "existing"
+   },
+   {
+    "text": "Harriet Tubman was born into slavery in 1822 in Dorchester County, on the Eastern Shore.",
+    "category": "people",
+    "publisher": "National Park Service",
+    "title": "HTubman - Harriet Tubman Underground Railroad National Historical Park (U.S. National Park Service)",
+    "url": "https://www.nps.gov/hatu/learn/historyculture/htubman.htm",
+    "quote": "Araminta Ross (Harriet Tubman) was born enslaved in 1822 in Maryland's Eastern shore in Dorchester County.",
+    "origin": "existing"
+   },
+   {
+    "text": "The Chesapeake Bay is the largest estuary in the U.S. It has over 11,684 miles of shoreline, more than the entire U.S. West Coast.",
+    "category": "nature",
+    "publisher": "National Park Service",
+    "title": "On the Water - Chesapeake Bay Watershed (U.S. National Park Service)",
+    "url": "https://www.nps.gov/locations/chesapeakebaywatershed/on-the-water.htm",
+    "quote": "the Bay itself has over 11,684 miles of shoreline – that's more shoreline than the entire U.S. West Coast! As the largest estuary in the U.S.",
+    "origin": "existing"
+   },
+   {
+    "text": "The Naval School at Annapolis opened for classes on October 10, 1845. In 1850 it became the U.S. Naval Academy.",
+    "category": "government",
+    "publisher": "National Archives",
+    "title": "NARA's Oldest Partnerships | National Archives",
+    "url": "https://www.archives.gov/publications/prologue/2006/summer/affiliates.html",
+    "quote": "on October 10, 1845, the Naval School at Annapolis opened for classes, and in 1850 the Naval School became the U.S. Naval Academy.",
+    "origin": "existing"
+   },
+   {
+    "text": "The Residence Act of 1790 let the president choose land in Maryland, along the Potomac River, for the new capital city.",
+    "category": "government",
+    "publisher": "National Park Service",
+    "title": "The Octagon of Washington, D.C.: The House that Helped Build a Capital (Teaching with Historic Places) (U.S. National Park Service)",
+    "url": "https://www.nps.gov/articles/the-octagon-of-washington-d-c-the-house-that-helped-build-a-capital-teaching-with-historic-places.htm",
+    "quote": "The Residence Act gave the president power to select land in Maryland, on the eastern bank of the Potomac River, to establish the capital city.",
+    "origin": "existing"
+   },
+   {
+    "text": "In 2025, about 6.27 million people lived in Maryland, making it the 19th-most populous state.",
+    "category": "people",
+    "publisher": "USAFacts",
+    "title": "How many people live in Maryland? | USAFacts",
+    "url": "https://usafacts.org/answers/how-many-people-live-in-the-us/state/maryland/",
+    "data_from": "U.S. Census Bureau",
+    "quote": "In 2025, there were 6.27 million people living in Maryland. That makes Maryland the 19th-most populous state",
+    "origin": "new"
+   },
+   {
+    "text": "In 2025, government added more to the state's economy than any other industry, about $85.8 billion.",
+    "category": "economy",
+    "publisher": "USAFacts",
+    "title": "What is the gross domestic product (GDP) in Maryland? | USAFacts",
+    "url": "https://usafacts.org/answers/what-is-the-gross-domestic-product-gdp/state/maryland/",
+    "data_from": "U.S. Bureau of Economic Analysis",
+    "quote": "The government industry contributed the most to Maryland’s GDP in 2025, generating a value of $85.8 billion.",
+    "origin": "new"
+   },
+   {
+    "text": "Wild horses live on Assateague Island, where they can often be found grazing in salt marshes.",
+    "category": "nature",
+    "publisher": "National Park Service",
+    "title": "Assateague Island National Seashore (U.S. National Park Service)",
+    "url": "https://www.nps.gov/asis/index.htm",
+    "quote": "Assateague's wild horses can often be found grazing in salt marshes.",
+    "origin": "new"
+   },
+   {
+    "text": "The state's highest point is Hoye Crest, in Garrett County, at 3,360 feet.",
+    "category": "geography",
+    "publisher": "U.S. Geological Survey",
+    "title": "Elevations and Distances in the United States",
+    "url": "https://pubs.usgs.gov/gip/Elevations-Distances/elvadist.html",
+    "quote": "Maryland Hoye Crest Garrett 3,360",
+    "origin": "new"
+   },
+   {
+    "text": "Clara Barton dedicated her life to helping others in times of need. Her home in Glen Echo is now a national historic site.",
+    "category": "people",
+    "publisher": "National Park Service",
+    "title": "Clara Barton National Historic Site (U.S. National Park Service)",
+    "url": "https://www.nps.gov/clba/index.htm",
+    "quote": "Clara Barton dedicated her life and energies to help others in times of need",
+    "origin": "new"
+   }
+  ],
+  "dropped": []
+ },
+ {
+  "state": "Virginia",
+  "facts": [
+   {
+    "text": "Jamestown, settled in 1607, is where successful English colonization of North America began.",
+    "category": "history",
+    "publisher": "National Park Service",
+    "title": "Historic Jamestowne Part of Colonial National Historical Park (U.S. National Park Service)",
+    "url": "https://www.nps.gov/jame/index.htm",
+    "quote": "Walk in the steps of Captain John Smith and Pocahontas where a successful English colonization of North America began. Despite early struggles to survive, the 1607 settlement evolved into a prosperous colony.",
+    "origin": "existing"
+   },
+   {
+    "text": "George Washington was born in 1732 in the Northern Neck, where seven generations of his family lived.",
+    "category": "people",
+    "publisher": "National Park Service",
+    "title": "George Washington Birthplace National Monument (U.S. National Park Service)",
+    "url": "https://www.nps.gov/gewa/index.htm",
+    "quote": "George Washington Birthplace National Monument is located in the Northern Neck of Virginia. It encompasses 551 acres of land where seven generations of the Washington family lived and where George Washington was born in 1732.",
+    "origin": "new"
+   },
+   {
+    "text": "Thomas Jefferson turned his plantation home, Monticello, near Charlottesville, into a 21-room house in a style he saw in France.",
+    "category": "culture",
+    "publisher": "National Park Service",
+    "title": "Monticello and the University of Virginia in Charlottesville: World Heritage Site (U.S. National Park Service)",
+    "url": "https://www.nps.gov/articles/000/monticello-and-the-university-of-virginia-world-heritage-site.htm",
+    "quote": "He transformed the original eight room Palladian villa, with its tall two-story portico, into a 21-room house designed in the fashionable Neoclassical style he saw in France.",
+    "origin": "existing"
+   },
+   {
+    "text": "On April 9, 1865, the surrender of the Army of Northern Virginia at Appomattox Court House signaled the effective end of the Civil War.",
+    "category": "history",
+    "publisher": "National Park Service",
+    "title": "Appomattox Court House National Historical Park (U.S. National Park Service)",
+    "url": "https://www.nps.gov/apco/index.htm",
+    "quote": "On April 9, 1865, the surrender of the Army of Northern Virginia in the McLean House in the village of Appomattox Court House, Virginia signaled the effective end of the nation's largest war.",
+    "origin": "existing"
+   },
+   {
+    "text": "Skyline Drive runs 105 miles along the crest of the Blue Ridge Mountains in Shenandoah National Park.",
+    "category": "geography",
+    "publisher": "National Park Service",
+    "title": "Driving Skyline Drive - Shenandoah National Park (U.S. National Park Service)",
+    "url": "https://www.nps.gov/shen/planyourvisit/driving-skyline-drive.htm",
+    "quote": "The Skyline Drive runs 105 miles north and south along the crest of the Blue Ridge Mountains in Shenandoah National Park and is the only public road through the Park.",
+    "origin": "existing"
+   },
+   {
+    "text": "Maggie L. Walker was the first African American woman to charter a bank in the United States. She served as the bank's first president.",
+    "category": "people",
+    "publisher": "National Park Service",
+    "title": "Maggie Lena Walker - Maggie L Walker National Historic Site (U.S. National Park Service)",
+    "url": "https://www.nps.gov/mawa/learn/historyculture/maggie-lena-walker.htm",
+    "quote": "Mrs. Walker served as the bank's first president, which earned her the recognition of being the first African American woman to charter a bank in the United States.",
+    "origin": "new"
+   },
+   {
+    "text": "Founding Father James Madison was born in 1751 at Port Conway, while his mother was visiting her parents.",
+    "category": "people",
+    "publisher": "National Archives",
+    "title": "The Founding Fathers: Virginia | National Archives",
+    "url": "https://www.archives.gov/founding-docs/founding-fathers-virginia",
+    "quote": "Madison was born in 1751 at Port Conway, King George County, VA, while his mother was visiting her parents.",
+    "origin": "new"
+   },
+   {
+    "text": "In 2025, about 8.88 million people lived in Virginia, making it the 12th-most populous state.",
+    "category": "people",
+    "publisher": "USAFacts",
+    "title": "How many people live in Virginia? | USAFacts",
+    "url": "https://usafacts.org/answers/how-many-people-live-in-the-us/state/virginia/",
+    "data_from": "U.S. Census Bureau",
+    "quote": "In 2025, there were 8.88 million people living in Virginia. That makes Virginia the 12th-most populous state",
+    "origin": "new"
+   },
+   {
+    "text": "In 2025, professional and business services added more to the state's economy than any other industry, about $142.6 billion.",
+    "category": "economy",
+    "publisher": "USAFacts",
+    "title": "What is the gross domestic product (GDP) in Virginia? | USAFacts",
+    "url": "https://usafacts.org/answers/what-is-the-gross-domestic-product-gdp/state/virginia/",
+    "data_from": "U.S. Bureau of Economic Analysis",
+    "quote": "The professional and business services industry contributed the most to Virginia’s GDP in 2025, generating a value of $142.6 billion.",
+    "origin": "new"
+   },
+   {
+    "text": "The state's highest point is Mount Rogers, at 5,729 feet.",
+    "category": "geography",
+    "publisher": "U.S. Geological Survey",
+    "title": "Elevations and Distances in the United States",
+    "url": "https://pubs.usgs.gov/gip/Elevations-Distances/elvadist.html",
+    "quote": "Virginia Mount Rogers Grayson-Smyth 5,729",
+    "origin": "new"
+   }
+  ],
+  "dropped": [
+   {
+    "text": "Eight U.S. presidents were born in Virginia, more than in any other state.",
+    "reason": "Claimed source was Britannica; no page on the allowed sites (NPS, National Archives, USAFacts) that could be opened gives the count."
+   }
+  ]
+ },
+ {
+  "state": "West Virginia",
+  "facts": [
+   {
+    "text": "On June 20, 1863, during the Civil War, President Lincoln proclaimed that West Virginia was officially a state.",
+    "category": "history",
+    "publisher": "National Archives",
+    "title": "West Virginia Statehood, June 20, 1863 | National Archives",
+    "url": "https://www.archives.gov/legislative/features/west-virginia",
+    "quote": "President Lincoln proclaimed that West Virginia would officially be recognized as a state on June 20, 1863.",
+    "origin": "existing"
+   },
+   {
+    "text": "All of the state lies within the Appalachian Basin, a region of about 207,000 square miles. The other 11 states in the basin are only partly inside it.",
+    "category": "geography",
+    "publisher": "U.S. Geological Survey",
+    "title": "Geologic Summary of the Appalachian Basin (Open-File Report 62-28)",
+    "url": "https://pubs.usgs.gov/publication/ofr6228",
+    "quote": "It encompasses an area of about 207,000 square miles, including all of West Virginia and parts of New York, New Jersey, Pennsylvania, Ohio, Maryland, Virginia, Kentucky, Tennessee, North Carolina, Georgia, and Alabama.",
+    "origin": "existing"
+   },
+   {
+    "text": "Congress changed New River Gorge National River into New River Gorge National Park and Preserve, making it a full national park.",
+    "category": "government",
+    "publisher": "National Park Service",
+    "title": "New River Gorge is Now a National Park and Preserve - New River Gorge National Park & Preserve (U.S. National Park Service)",
+    "url": "https://www.nps.gov/neri/learn/news/new-river-gorge-is-now-a-national-park-and-preserve.htm",
+    "quote": "Congress has redesignated New River Gorge National River as New River Gorge National Park and Preserve.",
+    "origin": "existing"
+   },
+   {
+    "text": "On October 16, 1859, John Brown and 21 followers captured the U.S. armory at Harpers Ferry.",
+    "category": "history",
+    "publisher": "National Park Service",
+    "title": "John Brown (U.S. National Park Service)",
+    "url": "https://www.nps.gov/people/john-brown.htm",
+    "quote": "On the night of October 16, 1859, John Brown and 21 followers captured the U.S. Armory, Arsenal and Rifle Factory at Harpers Ferry.",
+    "origin": "existing"
+   },
+   {
+    "text": "Almost 50 coal-mining towns sprang up along the New River to meet the growing nation's need for coal. One of them was Nuttallburg.",
+    "category": "economy",
+    "publisher": "National Park Service",
+    "title": "Nuttallburg - New River Gorge National Park & Preserve (U.S. National Park Service)",
+    "url": "https://www.nps.gov/neri/learn/historyculture/nuttallburg.htm",
+    "quote": "Nuttallburg was one of almost fifty towns that sprang up along the New River in response to a growing nation's need for coal",
+    "origin": "existing"
+   },
+   {
+    "text": "NASA mathematician Katherine Johnson was born in White Sulphur Springs in 1918. She was so good with numbers that she skipped ahead several grades in school.",
+    "category": "science",
+    "publisher": "NASA",
+    "title": "Katherine Johnson Biography - NASA",
+    "url": "https://www.nasa.gov/centers-and-facilities/langley/katherine-johnson-biography/",
+    "quote": "Born in White Sulphur Springs, West Virginia, in 1918, her intense curiosity and brilliance with numbers vaulted her ahead several grades in school.",
+    "origin": "new"
+   },
+   {
+    "text": "The New River, which flows north through deep canyons, is among the oldest rivers on the continent.",
+    "category": "nature",
+    "publisher": "National Park Service",
+    "title": "New River Gorge National Park & Preserve (U.S. National Park Service)",
+    "url": "https://www.nps.gov/neri/index.htm",
+    "quote": "A rugged, whitewater river flowing northward through deep canyons, the New River is among the oldest rivers on the continent.",
+    "origin": "new"
+   },
+   {
+    "text": "In 2025, about 1.77 million people lived in West Virginia, making it the 39th-most populous state.",
+    "category": "people",
+    "publisher": "USAFacts",
+    "title": "How many people live in West Virginia? | USAFacts",
+    "url": "https://usafacts.org/answers/how-many-people-live-in-the-us/state/west-virginia/",
+    "data_from": "U.S. Census Bureau",
+    "quote": "In 2025, there were 1.77 million people living in West Virginia. That makes West Virginia the 39th-most populous state",
+    "origin": "new"
+   },
+   {
+    "text": "In 2025, mining, quarrying, and oil and gas extraction was one of the three biggest industries in the state's economy, worth about $10.1 billion.",
+    "category": "economy",
+    "publisher": "USAFacts",
+    "title": "What is the gross domestic product (GDP) in West Virginia? | USAFacts",
+    "url": "https://usafacts.org/answers/what-is-the-gross-domestic-product-gdp/state/west-virginia/",
+    "data_from": "U.S. Bureau of Economic Analysis",
+    "quote": "It was followed by educational services, health care, and social assistance ($10.9 billion) and mining, quarrying, and oil and gas extraction ($10.1 billion).",
+    "origin": "new"
+   },
+   {
+    "text": "The state's highest point is Spruce Knob, at 4,863 feet. Its lowest point is the Potomac River, at 240 feet.",
+    "category": "geography",
+    "publisher": "U.S. Geological Survey",
+    "title": "Elevations and Distances in the United States",
+    "url": "https://pubs.usgs.gov/gip/Elevations-Distances/elvadist.html",
+    "quote": "West Virginia Spruce Knob Pendleton 4,863 Potomac River Jefferson 240",
+    "origin": "new"
+   }
+  ],
+  "dropped": []
+ },
+ {
+  "state": "North Carolina",
+  "facts": [
+   {
+    "text": "Wilbur and Orville Wright made the first successful airplane flights near Kitty Hawk on December 17, 1903.",
+    "category": "science",
+    "publisher": "National Park Service",
+    "title": "Wright Brothers National Memorial (U.S. National Park Service)",
+    "url": "https://www.nps.gov/wrbr/index.htm",
+    "quote": "Wind, sand, and a dream of flight brought Wilbur and Orville Wright to Kitty Hawk, North Carolina where, after four years of scientific experimentation, they achieved the first successful airplane flights on December 17, 1903.",
+    "origin": "existing"
+   },
+   {
+    "text": "Mount Mitchell is the highest mountain summit east of the Mississippi River.",
+    "category": "geography",
+    "publisher": "U.S. Geological Survey",
+    "title": "Elevations and Distances in the United States",
+    "url": "https://pubs.usgs.gov/gip/Elevations-Distances/elvadist.html",
+    "quote": "Highest summit east of the Mississippi River.",
+    "origin": "existing"
+   },
+   {
+    "text": "England's \"Lost Colony\" of 116 men, women and children disappeared from Roanoke Island. What happened to them is still a mystery.",
+    "category": "history",
+    "publisher": "National Park Service",
+    "title": "History & Culture - Fort Raleigh National Historic Site (U.S. National Park Service)",
+    "url": "https://www.nps.gov/fora/learn/historyculture/index.htm",
+    "quote": "These efforts, sponsored by Sir Walter Raleigh, ended with the disappearance of 116 men, women and children, including two that were born in the New World. The fate of this “lost colony” remains one of the world’s great mysteries.",
+    "origin": "existing"
+   },
+   {
+    "text": "The Cape Hatteras Lighthouse is the tallest brick lighthouse in the United States.",
+    "category": "culture",
+    "publisher": "National Park Service",
+    "title": "Cape Hatteras Light Station - Cape Hatteras National Seashore (U.S. National Park Service)",
+    "url": "https://www.nps.gov/caha/planyourvisit/chls.htm",
+    "quote": "It is the tallest brick lighthouse in the United States",
+    "origin": "existing"
+   },
+   {
+    "text": "In 2024, the state ranked first in the nation for sweet potatoes, growing more than half (52.6%) of the U.S. crop.",
+    "category": "economy",
+    "publisher": "USDA National Agricultural Statistics Service",
+    "title": "North Carolina's Rank in U.S. Agriculture, 2024 (North Carolina Agricultural Highlights)",
+    "url": "https://www.nass.usda.gov/sites/default/files/Statistics_by_State/North_Carolina/Publications/Annual_Statistical_Bulletin/AgStat/NCHighlights.pdf",
+    "quote": "1 Sweetpotatoes 12,975.0 (000 Cwt) 52.6 NC CA MS",
+    "origin": "existing"
+   },
+   {
+    "text": "In 2025, about 11.2 million people lived in North Carolina, making it the ninth-most populous state.",
+    "category": "people",
+    "publisher": "USAFacts",
+    "title": "How many people live in North Carolina? | USAFacts",
+    "url": "https://usafacts.org/answers/how-many-people-live-in-the-us/state/north-carolina/",
+    "data_from": "U.S. Census Bureau",
+    "quote": "In 2025, there were 11.2 million people living in North Carolina. That makes North Carolina the ninth-most populous state",
+    "origin": "new"
+   },
+   {
+    "text": "In 2024, the largest city was Charlotte, with about 943,500 residents.",
+    "category": "people",
+    "publisher": "USAFacts",
+    "title": "How many people live in North Carolina? | USAFacts",
+    "url": "https://usafacts.org/answers/how-many-people-live-in-the-us/state/north-carolina/",
+    "data_from": "U.S. Census Bureau",
+    "quote": "The largest city in North Carolina is Charlotte with about 943,500 residents in 2024.",
+    "origin": "new"
+   },
+   {
+    "text": "The Great Smoky Mountains get their name from mists that often rise like smoke from the mountains.",
+    "category": "nature",
+    "publisher": "National Park Service",
+    "title": "Great Smoky Mountains National Park (U.S. National Park Service)",
+    "url": "https://www.nps.gov/grsm/index.htm",
+    "quote": "The park gets its name from mists that often rise like smoke from the mountains.",
+    "origin": "new"
+   },
+   {
+    "text": "The Blue Ridge Parkway winds for 469 miles, protecting many kinds of plants and animals.",
+    "category": "geography",
+    "publisher": "National Park Service",
+    "title": "Blue Ridge Parkway (U.S. National Park Service)",
+    "url": "https://www.nps.gov/blri/index.htm",
+    "quote": "The Parkway meanders for 469 miles, protecting a diversity of plants and animals",
+    "origin": "new"
+   },
+   {
+    "text": "Carl Sandburg's family lived in the Carolina mountains with 12,000 books and a herd of dairy goats.",
+    "category": "culture",
+    "publisher": "National Park Service",
+    "title": "Carl Sandburg Home National Historic Site (U.S. National Park Service)",
+    "url": "https://www.nps.gov/carl/index.htm",
+    "quote": "The Sandburg family enjoyed living in the Carolina mountains along with a collection of 12,000 books and a herd of dairy goats.",
+    "origin": "new"
+   }
+  ],
+  "dropped": []
+ }
+]

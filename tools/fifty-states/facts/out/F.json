@@ -1,0 +1,697 @@
+[
+ {
+  "state": "North Dakota",
+  "facts": [
+   {
+    "text": "Theodore Roosevelt first came to the Dakota Badlands in 1883 to hunt bison and soon started raising cattle there. Theodore Roosevelt National Park is named for him.",
+    "category": "people",
+    "publisher": "National Park Service",
+    "title": "Theodore Roosevelt the Rancher - Theodore Roosevelt National Park",
+    "url": "https://www.nps.gov/thro/learn/historyculture/theodore-roosevelt-the-rancher.htm",
+    "quote": "Theodore Roosevelt originally came to Dakota Territory in 1883 to hunt bison.",
+    "origin": "existing"
+   },
+   {
+    "text": "The Lewis and Clark Expedition spent the winter of 1804–1805 at Fort Mandan, where Sacagawea and her husband joined the expedition.",
+    "category": "history",
+    "publisher": "National Park Service",
+    "title": "Hiring of Charbonneau and Sacagawea",
+    "url": "https://www.nps.gov/places/hiring-of-charbonneau-and-sacagawea.htm",
+    "quote": "Location of the reconstructed Fort Mandan where the Lewis and Clark Expedition spent the winter of 1804–1805. Sacagawea and her husband, Toussaint Charbonneau, joined the expedition here.",
+    "origin": "existing"
+   },
+   {
+    "text": "The U.S. Census Bureau names the town of Rugby as the geographic center of North America.",
+    "category": "geography",
+    "publisher": "U.S. Census Bureau",
+    "title": "North Dakota (Guide to 2010 State and Local Census Geography)",
+    "url": "https://www.census.gov/geographies/reference-files/2010/geo/state-local-geo-guides-2010/north-dakota.html",
+    "quote": "The town of Rugby is the geographical center of North America.",
+    "origin": "existing"
+   },
+   {
+    "text": "In 2024, North Dakota grew more spring wheat than any other state, about 57 percent of all the spring wheat grown in the U.S.",
+    "category": "economy",
+    "publisher": "USDA National Agricultural Statistics Service",
+    "title": "North Dakota Agriculture Ag Statistics No. 94, August 2025",
+    "url": "https://www.nass.usda.gov/sites/default/files/Statistics_by_State/North_Dakota/Publications/Annual_Statistical_Bulletin/2025/ND-Annual-Bulletin25.pdf",
+    "quote": "North Dakota’s production of spring wheat and durum wheat last year accounted for 57 and 64 percent of the total U.S. production, respectively.",
+    "origin": "existing"
+   },
+   {
+    "text": "The International Peace Garden lies on the border and is shared by North Dakota and Canada.",
+    "category": "geography",
+    "publisher": "National Park Service",
+    "title": "National Park System",
+    "url": "https://www.nps.gov/aboutus/national-park-system.htm",
+    "quote": "International Peace Garden, North Dakota and Canada",
+    "origin": "existing"
+   },
+   {
+    "text": "In 2025, about 799,400 people lived in North Dakota. That is about 2.5 times more people than lived there in 1900.",
+    "category": "people",
+    "publisher": "USAFacts",
+    "title": "How many people live in North Dakota?",
+    "url": "https://usafacts.org/answers/how-many-people-live-in-the-us/state/north-dakota/",
+    "data_from": "U.S. Census Bureau",
+    "quote": "About 799,400 people lived in North Dakota in 2025. That's about 2.5 times more than in 1900.",
+    "origin": "new"
+   },
+   {
+    "text": "In 2024, Fargo was the state's largest city, with about 136,300 residents.",
+    "category": "geography",
+    "publisher": "USAFacts",
+    "title": "How many people live in North Dakota?",
+    "url": "https://usafacts.org/answers/how-many-people-live-in-the-us/state/north-dakota/",
+    "data_from": "U.S. Census Bureau",
+    "quote": "The largest city in North Dakota is Fargo with about 136,300 residents in 2024.",
+    "origin": "new"
+   },
+   {
+    "text": "North Dakota joined the Union on November 2, 1889, the same day as its southern neighbor.",
+    "category": "government",
+    "publisher": "U.S. Census Bureau",
+    "title": "North Dakota Was Fourth Fastest Growing State Last Decade",
+    "url": "https://www.census.gov/library/stories/state-by-state/north-dakota.html",
+    "quote": "North Dakota joined the Union on November 2, 1889.",
+    "origin": "new"
+   },
+   {
+    "text": "For hundreds of years, the earthlodge villages along the Knife River were a major Native American trade center, long before fur traders arrived.",
+    "category": "history",
+    "publisher": "National Park Service",
+    "title": "Knife River Indian Villages National Historic Site",
+    "url": "https://www.nps.gov/knri/index.htm",
+    "quote": "The site was a major Native American trade center for hundreds of years prior to becoming an important market place for fur traders after 1750.",
+    "origin": "new"
+   },
+   {
+    "text": "The Prairie Pothole wetlands in the eastern part of the state are home to more than half of North America's migratory birds.",
+    "category": "nature",
+    "publisher": "U.S. Geological Survey",
+    "title": "North Dakota and Landsat (Fact Sheet 2022-3053)",
+    "url": "https://pubs.usgs.gov/publication/fs20223053",
+    "quote": "These critical breeding areas for waterfowl, which stretch across Minnesota, South Dakota, North Dakota, and Canada, are home to more than 50 percent of North America’s migratory birds.",
+    "origin": "new"
+   }
+  ],
+  "dropped": []
+ },
+ {
+  "state": "South Dakota",
+  "facts": [
+   {
+    "text": "Mount Rushmore shows the faces of four presidents: George Washington, Thomas Jefferson, Theodore Roosevelt, and Abraham Lincoln.",
+    "category": "culture",
+    "publisher": "National Park Service",
+    "title": "Mount Rushmore National Memorial",
+    "url": "https://www.nps.gov/moru/index.htm",
+    "quote": "Majestic figures of George Washington, Thomas Jefferson, Theodore Roosevelt and Abraham Lincoln, surrounded by the beauty of the Black Hills of South Dakota",
+    "origin": "existing"
+   },
+   {
+    "text": "Badlands National Park has one of the world's richest fossil beds. Ancient horses and rhinos once roamed there.",
+    "category": "science",
+    "publisher": "National Park Service",
+    "title": "Badlands National Park",
+    "url": "https://www.nps.gov/badl/index.htm",
+    "quote": "These striking geologic deposits contain one of the world’s richest fossil beds. Ancient horses and rhinos once roamed here.",
+    "origin": "existing"
+   },
+   {
+    "text": "The Black Hills, called Paha Sapa in the Lakota language, hold deep cultural and spiritual value for the Lakota and other Native nations.",
+    "category": "culture",
+    "publisher": "National Park Service",
+    "title": "Mount Rushmore National Memorial Cultural Landscape",
+    "url": "https://www.nps.gov/articles/000/mount-rushmore-national-memorial-501080.htm",
+    "quote": "The entire Black Hills hold cultural and spiritual value for several Native American tribes and are considered by many of these tribes to be a Traditional Cultural Place (TCP).",
+    "origin": "existing"
+   },
+   {
+    "text": "In 1903, Wind Cave became the eighth national park and the first one created to protect a cave.",
+    "category": "nature",
+    "publisher": "National Park Service",
+    "title": "Birth of a National Park - A National Park is Created - Wind Cave National Park",
+    "url": "https://www.nps.gov/wica/learn/historyculture/birth-of-a-national-park-a-national-park-is-created.htm",
+    "quote": "Wind Cave was the eighth national park and the first to protect a cave.",
+    "origin": "existing"
+   },
+   {
+    "text": "The Lakota leader Crazy Horse was born in or near the Black Hills, probably in 1840.",
+    "category": "people",
+    "publisher": "National Park Service",
+    "title": "Crazy Horse (tashunka witco) - Little Bighorn Battlefield National Monument",
+    "url": "https://www.nps.gov/libi/learn/historyculture/crazy-horse.htm",
+    "quote": "He was born in or near the Black Hills of South Dakota, probably in 1840.",
+    "origin": "new"
+   },
+   {
+    "text": "In 2016, the state's highest peak was renamed Black Elk Peak to honor Black Elk, a Lakota holy man.",
+    "category": "geography",
+    "publisher": "National Park Service",
+    "title": "Black Elk",
+    "url": "https://www.nps.gov/people/black-elk.htm",
+    "quote": "On August 11, 2016, officials renamed South Dakota’s highest peak after Black Elk to honor the mountain’s role in Black Elk’s vision and respect its spiritual significance to the Lakota people.",
+    "origin": "new"
+   },
+   {
+    "text": "In 2025, about 935,100 people lived in South Dakota, about 2.3 times as many as in 1900.",
+    "category": "people",
+    "publisher": "USAFacts",
+    "title": "How many people live in South Dakota?",
+    "url": "https://usafacts.org/answers/how-many-people-live-in-the-us/state/south-dakota/",
+    "data_from": "U.S. Census Bureau",
+    "quote": "About 935,100 people lived in South Dakota in 2025. That's about 2.3 times more than in 1900.",
+    "origin": "new"
+   },
+   {
+    "text": "In 2024, Sioux Falls was the state's largest city, with about 209,300 residents.",
+    "category": "geography",
+    "publisher": "USAFacts",
+    "title": "How many people live in South Dakota?",
+    "url": "https://usafacts.org/answers/how-many-people-live-in-the-us/state/south-dakota/",
+    "data_from": "U.S. Census Bureau",
+    "quote": "The largest city in South Dakota is Sioux Falls with about 209,300 residents in 2024.",
+    "origin": "new"
+   },
+   {
+    "text": "Satellite images from the Landsat program are stored at a U.S. Geological Survey science center just outside Sioux Falls.",
+    "category": "science",
+    "publisher": "U.S. Geological Survey",
+    "title": "South Dakota and Landsat (Fact Sheet 2021-3035)",
+    "url": "https://pubs.usgs.gov/publication/fs20213035",
+    "quote": "Data from the U.S. Geological Survey Landsat program, archived at the U.S. Geological Survey Earth Resources Observation and Science Center just outside Sioux Falls, South Dakota",
+    "origin": "new"
+   },
+   {
+    "text": "South Dakota became the 40th state on November 2, 1889.",
+    "category": "government",
+    "publisher": "U.S. Census Bureau",
+    "title": "South Dakota (Guide to 2010 State and Local Census Geography)",
+    "url": "https://www.census.gov/geographies/reference-files/2010/geo/state-local-geo-guides-2010/south-dakota.html",
+    "quote": "Became a State: November 2, 1889 (40 th )",
+    "origin": "new"
+   }
+  ],
+  "dropped": [
+   {
+    "text": "The Crazy Horse Memorial, still being carved in the Black Hills, honors the Lakota leader Crazy Horse.",
+    "reason": "Could not confirm on an allowed, reachable page: the Library of Congress pages about the memorial are blocked to automated readers, and the NPS Crazy Horse page does not mention the memorial. Replaced with a verified fact about Crazy Horse's birthplace."
+   },
+   {
+    "text": "Pierre is one of the smallest state capitals by population.",
+    "reason": "Not confirmed: no reachable allowed page compares capital city populations (Census QuickFacts is blocked to automated readers), and it is a ranking that can change."
+   }
+  ]
+ },
+ {
+  "state": "Montana",
+  "facts": [
+   {
+    "text": "Glacier National Park has more than 700 miles of trails, plus glaciers, alpine meadows, and the famous Going-to-the-Sun Road.",
+    "category": "nature",
+    "publisher": "National Park Service",
+    "title": "Glacier National Park",
+    "url": "https://www.nps.gov/glac/index.htm",
+    "quote": "With over 700 miles of trails, Glacier is a paradise for adventurous visitors seeking a landscape steeped in human culture.",
+    "origin": "existing"
+   },
+   {
+    "text": "In June 1876, Lakota, Cheyenne, and Arapaho warriors defeated the U.S. Army's 7th Cavalry, led by George Custer, at the Battle of the Little Bighorn.",
+    "category": "history",
+    "publisher": "National Park Service",
+    "title": "Little Bighorn Battlefield National Monument",
+    "url": "https://www.nps.gov/libi/index.htm",
+    "quote": "the sacrifices made here on June 25 and 26, 1876, when Lakota, Cheyenne, and Arapaho warriors fought against a deliberate attack by the U.S. Army's 7th Cavalry, led by Lt. Col. George Custer",
+    "origin": "existing"
+   },
+   {
+    "text": "Part of Yellowstone, which became the first national park on March 1, 1872, lies in Montana.",
+    "category": "geography",
+    "publisher": "National Park Service",
+    "title": "Yellowstone National Park",
+    "url": "https://www.nps.gov/yell/index.htm",
+    "quote": "On March 1, 1872, Yellowstone became the first national park for all to enjoy the unique hydrothermal wonders.",
+    "origin": "existing"
+   },
+   {
+    "text": "Montana is the fourth-largest state by land area.",
+    "category": "geography",
+    "publisher": "U.S. Geological Survey",
+    "title": "Montana and Landsat (Fact Sheet 2022-3041)",
+    "url": "https://pubs.usgs.gov/publication/fs20223041",
+    "quote": "Montana is the fourth-largest State by land area",
+    "origin": "existing"
+   },
+   {
+    "text": "In 1932, Glacier National Park and Canada's Waterton Lakes National Park became the world's first International Peace Park.",
+    "category": "government",
+    "publisher": "National Park Service",
+    "title": "General Information about Waterton and Glacier National Parks - Glacier National Park",
+    "url": "https://www.nps.gov/glac/learn/education/general_info.htm",
+    "quote": "May 2, 1932 – Waterton Lakes and Glacier National Parks were designated as the world's first International Peace Park.",
+    "origin": "existing"
+   },
+   {
+    "text": "The Missouri River begins at Three Forks and flows 2,341 miles before it joins the Mississippi River.",
+    "category": "geography",
+    "publisher": "U.S. Geological Survey",
+    "title": "Montana and Landsat (Fact Sheet 2022-3041)",
+    "url": "https://pubs.usgs.gov/publication/fs20223041",
+    "quote": "The headwaters of the Missouri River, which covers 2,341 miles before merging with the Mississippi River, are located in Three Forks, Montana.",
+    "origin": "new"
+   },
+   {
+    "text": "In 2025, about 1.14 million people lived in Montana, about 4.7 times as many as in 1900.",
+    "category": "people",
+    "publisher": "USAFacts",
+    "title": "How many people live in Montana?",
+    "url": "https://usafacts.org/answers/how-many-people-live-in-the-us/state/montana/",
+    "data_from": "U.S. Census Bureau",
+    "quote": "About 1.14 million people lived in Montana in 2025. That's about 4.7 times more than in 1900.",
+    "origin": "new"
+   },
+   {
+    "text": "In 2024, Billings was the state's largest city, with about 121,500 residents.",
+    "category": "geography",
+    "publisher": "USAFacts",
+    "title": "How many people live in Montana?",
+    "url": "https://usafacts.org/answers/how-many-people-live-in-the-us/state/montana/",
+    "data_from": "U.S. Census Bureau",
+    "quote": "The largest city in Montana is Billings with about 121,500 residents in 2024.",
+    "origin": "new"
+   },
+   {
+    "text": "A 2024 USDA report counted about 57.6 million acres of farms and ranches in Montana, second only to Texas.",
+    "category": "economy",
+    "publisher": "USDA National Agricultural Statistics Service",
+    "title": "Montana Agricultural Statistics 2024 (Annual Bulletin)",
+    "url": "https://www.nass.usda.gov/sites/default/files/Statistics_by_State/Montana/Publications/Annual_Statistical_Bulletin/2024/Montana-Annual-Bulletin-2024.pdf",
+    "quote": "Montana's 57.6 million acres of land in farms and ranches ranks second in the nation behind Texas.",
+    "origin": "new"
+   },
+   {
+    "text": "Montana became a state on November 8, 1889. It was the 41st state.",
+    "category": "government",
+    "publisher": "U.S. Census Bureau",
+    "title": "Montana (Guide to 2010 State and Local Census Geography)",
+    "url": "https://www.census.gov/geographies/reference-files/2010/geo/state-local-geo-guides-2010/montana.html",
+    "quote": "Became a State: November 8, 1889 (41 st )",
+    "origin": "new"
+   }
+  ],
+  "dropped": []
+ },
+ {
+  "state": "Wyoming",
+  "facts": [
+   {
+    "text": "About 96 percent of Yellowstone National Park lies in Wyoming. Only 3 percent is in Montana and 1 percent in Idaho.",
+    "category": "geography",
+    "publisher": "National Park Service",
+    "title": "Park Facts - Yellowstone National Park",
+    "url": "https://www.nps.gov/yell/planyourvisit/parkfacts.htm",
+    "quote": "96% in Wyoming, 3% in Montana, 1% in Idaho",
+    "origin": "existing"
+   },
+   {
+    "text": "In 1869, Wyoming Territory passed a law giving women the right to vote, the first territory or state in the nation to do so.",
+    "category": "government",
+    "publisher": "National Park Service",
+    "title": "Wyoming and the 19th Amendment",
+    "url": "https://www.nps.gov/articles/wyoming-women-s-history.htm",
+    "quote": "Wyoming was the first territory or state in our nation's history to grant women the right to vote. When Wyoming was still a territory, legislators passed the Wyoming Suffrage Act of 1869.",
+    "origin": "existing"
+   },
+   {
+    "text": "In 1906, President Theodore Roosevelt made Devils Tower the first national monument in the United States.",
+    "category": "history",
+    "publisher": "National Park Service",
+    "title": "Basic Information - Devils Tower National Monument",
+    "url": "https://www.nps.gov/deto/planyourvisit/basicinfo.htm",
+    "quote": "Devils Tower was designated as America's first national monument in 1906 by President Theodore Roosevelt.",
+    "origin": "existing"
+   },
+   {
+    "text": "As of January 2025, Old Faithful geyser erupted about every 102 minutes, give or take 10 minutes.",
+    "category": "science",
+    "publisher": "National Park Service",
+    "title": "Old Faithful - Yellowstone National Park",
+    "url": "https://www.nps.gov/yell/planyourvisit/exploreoldfaithful.htm",
+    "quote": "as of January 2025, it is 102 minutes ± 10 minutes, with intervals ranging from 54 to 118 minutes.",
+    "origin": "existing"
+   },
+   {
+    "text": "Movement along the Teton fault raised the Teton Range and dropped the valley of Jackson Hole, making a height difference of more than 6,900 feet.",
+    "category": "nature",
+    "publisher": "National Park Service",
+    "title": "NPS Geodiversity Atlas—Grand Teton National Park, Wyoming",
+    "url": "https://www.nps.gov/articles/nps-geodiversity-atlas-grand-teton-national-park-wyoming.htm",
+    "quote": "Tectonic forces along the Teton fault have raised the Teton Range and dropped Jackson Hole to create more than 2,100 m (6,900 ft) of topographic relief.",
+    "origin": "existing"
+   },
+   {
+    "text": "In 2025, about 588,800 people lived in Wyoming, the smallest population of any state.",
+    "category": "people",
+    "publisher": "USAFacts",
+    "title": "How many people live in Wyoming?",
+    "url": "https://usafacts.org/answers/how-many-people-live-in-the-us/state/wyoming/",
+    "data_from": "U.S. Census Bureau",
+    "quote": "In 2025, there were 588,800 people living in Wyoming. That makes Wyoming the 51st-most populous state",
+    "origin": "existing"
+   },
+   {
+    "text": "In 2024, Cheyenne was the state's largest city, with about 65,700 residents.",
+    "category": "geography",
+    "publisher": "USAFacts",
+    "title": "How many people live in Wyoming?",
+    "url": "https://usafacts.org/answers/how-many-people-live-in-the-us/state/wyoming/",
+    "data_from": "U.S. Census Bureau",
+    "quote": "The largest city in Wyoming is Cheyenne with about 65,700 residents in 2024.",
+    "origin": "new"
+   },
+   {
+    "text": "Yellowstone is one of the world's largest active volcanic systems, and scientists watch it closely at the Yellowstone Volcano Observatory.",
+    "category": "science",
+    "publisher": "U.S. Geological Survey",
+    "title": "Steam explosions, earthquakes, and volcanic eruptions -- what's in Yellowstone's future? (Fact Sheet 2005-3024)",
+    "url": "https://pubs.usgs.gov/publication/fs20053024",
+    "quote": "Yellowstone, one of the world’s largest active volcanic systems, has produced several giant volcanic eruptions in the past few million years",
+    "origin": "new"
+   },
+   {
+    "text": "Fossil Butte holds some of the best-preserved fossils in the world, from an ancient lake where stingrays swam and turtles basked in the sun.",
+    "category": "nature",
+    "publisher": "National Park Service",
+    "title": "Fossil Butte National Monument",
+    "url": "https://www.nps.gov/fobu/index.htm",
+    "quote": "In the ridges of southwest Wyoming are some of the best-preserved fossils in the world.",
+    "origin": "new"
+   },
+   {
+    "text": "Wyoming joined the Union on July 10, 1890, as the 44th state.",
+    "category": "government",
+    "publisher": "U.S. Census Bureau",
+    "title": "Wyoming (Guide to 2010 State and Local Census Geography)",
+    "url": "https://www.census.gov/geographies/reference-files/2010/geo/state-local-geo-guides-2010/wyoming.html",
+    "quote": "Became a State: July 10, 1890 (44 th )",
+    "origin": "new"
+   }
+  ],
+  "dropped": []
+ },
+ {
+  "state": "Colorado",
+  "facts": [
+   {
+    "text": "More than 50 of Colorado's mountain peaks rise at least 14,000 feet above sea level. Hikers call these peaks \"fourteeners\" for short.",
+    "category": "geography",
+    "publisher": "U.S. Geological Survey",
+    "title": "Colorado and Landsat (Fact Sheet 2022-3004)",
+    "url": "https://pubs.usgs.gov/publication/fs20223004",
+    "quote": "more than 50 of its peaks rise at least 14,000 feet above sea level—far more “fourteeners” than any other State.",
+    "origin": "existing"
+   },
+   {
+    "text": "For over 700 years, Ancestral Pueblo people built communities on the mesas and in the cliffs of Mesa Verde.",
+    "category": "history",
+    "publisher": "National Park Service",
+    "title": "Mesa Verde National Park",
+    "url": "https://www.nps.gov/meve/index.htm",
+    "quote": "For over 700 years, the Ancestral Pueblo people built thriving communities on the mesas and in the cliffs of Mesa Verde.",
+    "origin": "existing"
+   },
+   {
+    "text": "Great Sand Dunes National Park and Preserve has the tallest sand dunes in North America.",
+    "category": "nature",
+    "publisher": "National Park Service",
+    "title": "Great Sand Dunes National Park & Preserve",
+    "url": "https://www.nps.gov/grsa/index.htm",
+    "quote": "The tallest dunes in North America are the centerpiece in a diverse landscape",
+    "origin": "existing"
+   },
+   {
+    "text": "The Colorado River begins on the west side of Rocky Mountain National Park. Streams on the park's east side flow toward the Mississippi instead.",
+    "category": "geography",
+    "publisher": "National Park Service",
+    "title": "Water Quality - Rocky Mountain National Park",
+    "url": "https://www.nps.gov/romo/learn/nature/waterquality.htm",
+    "quote": "Waters on the park's west side form the headwaters of the Colorado River, while east side streams and rivers are part of the Mississippi drainage.",
+    "origin": "existing"
+   },
+   {
+    "text": "Denver sits about one mile above sea level. Its land ranges from 5,130 to 5,470 feet high.",
+    "category": "geography",
+    "publisher": "U.S. Geological Survey",
+    "title": "Elevations and Distances in the United States",
+    "url": "https://pubs.usgs.gov/gip/Elevations-Distances/elvadist.html",
+    "quote": "Denver Colorado 24 5,470 5,130",
+    "origin": "existing"
+   },
+   {
+    "text": "In 2025, about 6.01 million people lived in Colorado, about 11 times as many as in 1900.",
+    "category": "people",
+    "publisher": "USAFacts",
+    "title": "How many people live in Colorado?",
+    "url": "https://usafacts.org/answers/how-many-people-live-in-the-us/state/colorado/",
+    "data_from": "U.S. Census Bureau",
+    "quote": "About 6.01 million people lived in Colorado in 2025. That's about 11.1 times more than in 1900.",
+    "origin": "new"
+   },
+   {
+    "text": "In 2024, Denver was the state's largest city, with about 729,000 residents.",
+    "category": "geography",
+    "publisher": "USAFacts",
+    "title": "How many people live in Colorado?",
+    "url": "https://usafacts.org/answers/how-many-people-live-in-the-us/state/colorado/",
+    "data_from": "U.S. Census Bureau",
+    "quote": "The largest city in Colorado is Denver with about 729,000 residents in 2024.",
+    "origin": "new"
+   },
+   {
+    "text": "Colorado joined the Union on August 1, 1876, the year the United States turned 100. That is why it is called the Centennial State.",
+    "category": "government",
+    "publisher": "U.S. Census Bureau",
+    "title": "Colorado Among Fastest-Growing States Last Decade",
+    "url": "https://www.census.gov/library/stories/state-by-state/colorado.html",
+    "quote": "Colorado joined the Union on August 1, 1876. Learn about the Centennial State's demographic data",
+    "origin": "new"
+   },
+   {
+    "text": "At Florissant Fossil Beds, petrified redwood stumps are up to 14 feet wide, and thousands of fossil insects and plants are preserved.",
+    "category": "science",
+    "publisher": "National Park Service",
+    "title": "Florissant Fossil Beds National Monument",
+    "url": "https://www.nps.gov/flfo/index.htm",
+    "quote": "Petrified redwood stumps up to 14 feet wide and thousands of detailed fossils of insects and plants reveal the story of a very different, prehistoric Colorado.",
+    "origin": "new"
+   },
+   {
+    "text": "Three of the seven longest rivers in the United States start in Colorado's mountains: the Rio Grande, the Colorado, and the Arkansas.",
+    "category": "nature",
+    "publisher": "U.S. Geological Survey",
+    "title": "Colorado and Landsat (Fact Sheet 2022-3004)",
+    "url": "https://pubs.usgs.gov/publication/fs20223004",
+    "quote": "Three of the United States’ seven longest rivers originate in Colorado’s mountains: the Rio Grande, the Colorado, and the Arkansas Rivers.",
+    "origin": "new"
+   }
+  ],
+  "dropped": []
+ },
+ {
+  "state": "New Mexico",
+  "facts": [
+   {
+    "text": "At White Sands National Park, wave-like dunes of gypsum sand cover 275 square miles, the world's largest gypsum dunefield.",
+    "category": "nature",
+    "publisher": "National Park Service",
+    "title": "White Sands National Park",
+    "url": "https://www.nps.gov/whsa/index.htm",
+    "quote": "Great wave-like dunes of gypsum sand have engulfed 275 square miles of desert, creating the world's largest gypsum dunefield.",
+    "origin": "existing"
+   },
+   {
+    "text": "Santa Fe, founded in 1610, is the oldest capital city in the United States. At 7,000 feet, it is also the highest.",
+    "category": "history",
+    "publisher": "National Park Service",
+    "title": "Santa Fe New Mexico",
+    "url": "https://www.nps.gov/places/santa-fe-new-mexico.htm",
+    "quote": "Santa Fe is the oldest capital city in the US, founded in 1610, and the highest US capital at 7,000 feet.",
+    "origin": "existing"
+   },
+   {
+    "text": "The Big Room at Carlsbad Caverns is the largest single cave chamber by volume in North America.",
+    "category": "geography",
+    "publisher": "National Park Service",
+    "title": "Carlsbad Cavern",
+    "url": "https://www.nps.gov/places/carlsbad-cavern.htm",
+    "quote": "The most popular route, the Big Room, is the largest single cave chamber by volume in North America.",
+    "origin": "existing"
+   },
+   {
+    "text": "Native American people have called Taos Pueblo home for about 1,000 years, and they still keep its traditions alive.",
+    "category": "culture",
+    "publisher": "National Park Service",
+    "title": "Taos Pueblo: World Heritage Site",
+    "url": "https://www.nps.gov/articles/000/taos-pueblo-world-heritage-site.htm",
+    "quote": "members who have called this place home for the past 1000 years -- Taos Pueblo and its living culture have been successfully preserved.",
+    "origin": "existing"
+   },
+   {
+    "text": "On July 16, 1945, scientists tested the world's first atomic bomb at the Trinity Site in the New Mexico desert.",
+    "category": "science",
+    "publisher": "National Park Service",
+    "title": "Trinity Site - White Sands National Park",
+    "url": "https://www.nps.gov/whsa/learn/historyculture/trinity-site.htm",
+    "quote": "On July 16, 1945, the world's first atomic bomb was detonated approximately 60 miles north of White Sands National Monument.",
+    "origin": "existing"
+   },
+   {
+    "text": "In 2025, about 2.13 million people lived in New Mexico.",
+    "category": "people",
+    "publisher": "USAFacts",
+    "title": "How many people live in New Mexico?",
+    "url": "https://usafacts.org/answers/how-many-people-live-in-the-us/state/new-mexico/",
+    "data_from": "U.S. Census Bureau",
+    "quote": "In 2025, there were 2.13 million people living in New Mexico.",
+    "origin": "new"
+   },
+   {
+    "text": "In 2024, Albuquerque was the state's largest city, with about 560,300 residents.",
+    "category": "geography",
+    "publisher": "USAFacts",
+    "title": "How many people live in New Mexico?",
+    "url": "https://usafacts.org/answers/how-many-people-live-in-the-us/state/new-mexico/",
+    "data_from": "U.S. Census Bureau",
+    "quote": "The largest city in New Mexico is Albuquerque with about 560,300 residents in 2024.",
+    "origin": "new"
+   },
+   {
+    "text": "In 2025, New Mexico ranked in the top two states in the nation for growing both chile peppers and pecans.",
+    "category": "economy",
+    "publisher": "USDA National Agricultural Statistics Service",
+    "title": "2025 New Mexico Agricultural Statistics (Annual Bulletin)",
+    "url": "https://www.nass.usda.gov/sites/default/files/Statistics_by_State/New_Mexico/Publications/Annual_Statistical_Bulletin/2025/2025-NM-Ag-Statistics.pdf",
+    "quote": "In 2025, New Mexico chile and pecan production ranked in the top two spots in the nation.",
+    "origin": "new"
+   },
+   {
+    "text": "About 400,000 Brazilian free-tailed bats live in Carlsbad Cavern.",
+    "category": "nature",
+    "publisher": "National Park Service",
+    "title": "Interesting Facts About Carlsbad Caverns - Carlsbad Caverns National Park",
+    "url": "https://www.nps.gov/cave/learn/news/interesting-facts-about-carlsbad-caverns.htm",
+    "quote": "The largest colony is of Brazilian free-tailed bats, Tadarida brasiliensis-- population estimated at about 400,000.",
+    "origin": "new"
+   },
+   {
+    "text": "New Mexico became the 47th state on January 6, 1912.",
+    "category": "government",
+    "publisher": "U.S. Census Bureau",
+    "title": "New Mexico (Guide to 2010 State and Local Census Geography)",
+    "url": "https://www.census.gov/geographies/reference-files/2010/geo/state-local-geo-guides-2010/new-mexico.html",
+    "quote": "Became a State: January 6, 1912 (47 th )",
+    "origin": "new"
+   }
+  ],
+  "dropped": []
+ },
+ {
+  "state": "Arizona",
+  "facts": [
+   {
+    "text": "The Grand Canyon, carved by the Colorado River, is about a mile deep.",
+    "category": "geography",
+    "publisher": "National Park Service",
+    "title": "Grand Canyon National Park",
+    "url": "https://www.nps.gov/grca/index.htm",
+    "quote": "Grand Canyon is one of the most spectacular examples of erosion anywhere in the world—a mile deep canyon",
+    "origin": "existing"
+   },
+   {
+    "text": "The saguaro is the largest cactus in the U.S. and commonly grows to 40 feet tall.",
+    "category": "nature",
+    "publisher": "National Park Service",
+    "title": "Saguaro Cactus: Sentinel of the Southwest",
+    "url": "https://www.nps.gov/articles/saguaro-cactus-facts.htm",
+    "quote": "The saguaro cactus, Carnegiea gigantea , is the largest cactus in the U.S., commonly reaching 40 feet in height.",
+    "origin": "existing"
+   },
+   {
+    "text": "The Navajo Nation covers much of the Four Corners area of northeastern Arizona.",
+    "category": "geography",
+    "publisher": "National Weather Service",
+    "title": "About Our Office and Northern Arizona",
+    "url": "https://www.weather.gov/fgz/OurOffice",
+    "quote": "Navajo Nation Encompasses much of the Four Corners area of northeast Arizona",
+    "origin": "existing"
+   },
+   {
+    "text": "Most of Arizona does not switch to daylight saving time, but the Navajo Nation does.",
+    "category": "government",
+    "publisher": "National Weather Service",
+    "title": "About Our Office and Northern Arizona",
+    "url": "https://www.weather.gov/fgz/OurOffice",
+    "quote": "Unlike most of Arizona, Navajo Nation does observe Daylight Savings Time.",
+    "origin": "existing"
+   },
+   {
+    "text": "At Petrified Forest National Park, logs that washed into an ancient river over 200 million years ago slowly turned to stone.",
+    "category": "science",
+    "publisher": "National Park Service",
+    "title": "Petrified Wood - Petrified Forest National Park",
+    "url": "https://www.nps.gov/pefo/learn/nature/petrified-wood.htm",
+    "quote": "Over 200 million years ago, the logs washed into an ancient river system and were buried quick enough and deep enough by massive amounts of sediment",
+    "origin": "existing"
+   },
+   {
+    "text": "In 2025, about 7.62 million people lived in Arizona. That is about 61 times as many as in 1900.",
+    "category": "people",
+    "publisher": "USAFacts",
+    "title": "How many people live in Arizona?",
+    "url": "https://usafacts.org/answers/how-many-people-live-in-the-us/state/arizona/",
+    "data_from": "U.S. Census Bureau",
+    "quote": "About 7.62 million people lived in Arizona in 2025. That's about 61.5 times more than in 1900.",
+    "origin": "new"
+   },
+   {
+    "text": "In 2024, Phoenix, the state capital, was the largest city, with about 1.67 million residents.",
+    "category": "geography",
+    "publisher": "USAFacts",
+    "title": "How many people live in Arizona?",
+    "url": "https://usafacts.org/answers/how-many-people-live-in-the-us/state/arizona/",
+    "data_from": "U.S. Census Bureau",
+    "quote": "The largest city in Arizona is Phoenix with about 1.67 million residents in 2024.",
+    "origin": "new"
+   },
+   {
+    "text": "During World War II, the U.S. Marine Corps enlisted Navajo men as \"code talkers\" to send secret messages in the Navajo language.",
+    "category": "history",
+    "publisher": "National Archives",
+    "title": "Memorandum Regarding the Enlistment of Navajo Indians",
+    "url": "https://www.archives.gov/education/lessons/code-talkers",
+    "quote": "During World War II, the U.S. Marine Corps, in an effort to find quicker and more secure ways to send and receive code enlisted Navajos as \"code talkers.\"",
+    "origin": "new"
+   },
+   {
+    "text": "The walls of the Grand Canyon reveal nearly two billion years of Earth's history.",
+    "category": "science",
+    "publisher": "U.S. Geological Survey",
+    "title": "Arizona and Landsat (Fact Sheet 2021-3039)",
+    "url": "https://pubs.usgs.gov/publication/fs20213039",
+    "quote": "was created when the Colorado River carved a channel through northern Arizona, revealing nearly two billion years of the Earth's history.",
+    "origin": "new"
+   },
+   {
+    "text": "Arizona became the 48th state on February 14, 1912, which was Valentine's Day.",
+    "category": "government",
+    "publisher": "U.S. Census Bureau",
+    "title": "Arizona (Guide to 2010 State and Local Census Geography)",
+    "url": "https://www.census.gov/geographies/reference-files/2010/geo/state-local-geo-guides-2010/arizona.html",
+    "quote": "Became a State: February 14, 1912 (48 th )",
+    "origin": "new"
+   }
+  ],
+  "dropped": []
+ }
+]

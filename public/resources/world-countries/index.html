@@ -1,0 +1,1265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>World Countries Challenge &mdash; Mr. Maling's Website</title>
+<link rel="preload" href="/assets/fonts/atkinson-hyperlegible-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/atkinson-hyperlegible-700-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/fonts.css?v=20261216-2">
+<link rel="stylesheet" href="/assets/css/tokens.css?v=20261216-6">
+<link rel="stylesheet" href="/assets/css/site.css?v=20261218-1">
+<style>
+:root{color-scheme:light;
+--bg:#EAF3FF;
+--ink:#1B2440;
+--soft:#3B4566;
+--card:#ffffff;
+--line:#D9D2BF;
+--sea:#d7efff;
+--band:#0d5fb8;--band2:#ff5a4e;--sun:#ffc93c;
+--ne:#ff9f7a;--mw:#ffd65c;--so:#8fdc9b;--we:#9fd3ff;
+--coral-text:#b8281d;--good:#0f7a3a;--good-text:#0f7a3a;--bad:#e11d48;--bad-text:#be123c}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:20px}
+body{display:flex;flex-direction:column;min-height:100vh;margin:0;background:var(--bg);color:var(--ink);font:20px/1.55 "Atkinson Hyperlegible",Verdana,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.disp{font-family:"Bricolage Grotesque","Atkinson Hyperlegible",system-ui,sans-serif;font-weight:800;letter-spacing:.01em;line-height:1.08;margin:0}
+a{color:inherit}
+button,select,input{font:inherit}
+.wrap{max-width:1300px;margin:0 auto;padding:0 18px}
+
+.game-top{background:var(--ink);color:#fff;padding:22px 0 0}
+.game-top .wrap{display:flex;flex-wrap:wrap;gap:14px 28px;align-items:end;justify-content:space-between}
+h1{font-size:clamp(38px,6vw,64px)}
+h1 span{color:var(--sun)}
+.tag{margin:6px 0 0;font-size:21px;max-width:40ch;color:#e6f0ff}
+.board{display:flex;gap:10px;flex-wrap:wrap}
+.stat{background:#ffffff1f;border:2px solid #ffffff40;border-radius:16px;padding:6px 16px;text-align:center;min-width:96px}
+.stat b{display:block;font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:34px;line-height:1.1;color:var(--sun)}
+.stat small{font-size:16px;color:#e6f0ff}
+nav.modes{display:flex;gap:8px;flex-wrap:wrap;margin-top:20px}
+nav.modes button{border:0;border-radius:16px 16px 0 0;padding:12px 22px;min-height:52px;background:#ffffff2a;color:#fff;cursor:pointer;font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:23px}
+nav.modes button[aria-pressed=true]{background:var(--bg);color:var(--ink)}
+nav.modes button:hover{background:#ffffff45}
+nav.modes button[aria-pressed=true]:hover{background:var(--bg)}
+:focus-visible{outline:4px solid #14213d;outline-offset:2px;box-shadow:0 0 0 7px #fff}
+.cn:focus{outline:none}.cn:focus-visible{outline:none;box-shadow:none;stroke:var(--ink);stroke-width:4;filter:drop-shadow(0 0 3px #fff)}
+.skip-link{position:absolute;left:12px;top:-80px;z-index:50;background:#fff;color:#14213d;padding:12px 18px;border-radius:12px;font-weight:700;border:3px solid #14213d}.skip-link:focus{top:12px}
+
+.opts{display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center;padding-block:24px 12px;font-size:19px}
+.opts label{display:flex;gap:8px;align-items:center}
+select{min-height:50px;border-radius:12px;border:2px solid var(--ink);background:var(--card);color:var(--ink);padding:4px 10px}
+.btn{border:2px solid var(--ink);border-radius:12px;padding:10px 22px;min-height:50px;cursor:pointer;background:var(--band2);color:#14213d;font-weight:700;font-size:20px;box-shadow:3px 3px 0 var(--ink)}
+.btn:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--ink)}
+.btn.alt{background:var(--band);color:#fff;box-shadow:3px 3px 0 var(--ink)}
+.btn.ghost{background:transparent;color:var(--ink);border:2px solid var(--line);box-shadow:none}
+
+main.wrap{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(0,1fr);gap:22px;padding-top:10px;padding-bottom:30px;align-items:start}
+@media(max-width:900px){main.wrap{grid-template-columns:minmax(0,1fr)}}
+.mapbox{background:var(--sea);border-radius:16px;padding:10px;position:relative;border:2px solid var(--ink)}
+svg#map{width:100%;height:auto;display:block}
+.cn{stroke:var(--card);stroke-width:1.4;cursor:pointer;transition:fill .25s}
+.cn path,.cn circle{fill:inherit;stroke:inherit;stroke-width:inherit}
+.cn .hit{fill:transparent;stroke:none}
+.cn.s0{fill:var(--ne)}.cn.s1{fill:var(--mw)}.cn.s2{fill:var(--so)}.cn.s3{fill:var(--we)}.cn.s4{fill:#d6bcff}
+.ctx{fill:#d9d4c8;stroke:#fff;stroke-width:.8;pointer-events:none}
+.cn:hover{filter:brightness(1.12) saturate(1.2);stroke:var(--ink);stroke-width:2}
+.cn.dim{fill:#d9d4c8}
+.cn.got{fill:var(--good)}
+.cn.miss{fill:url(#hatch)}
+.cn.miss.last{fill:url(#hatchLast);stroke:var(--ink);stroke-width:3}
+.cn.wrong{fill:#334155;animation:shake .4s}
+.cn.target{fill:#8b2cf5;stroke:var(--ink);stroke-width:3;animation:pulse 1.1s ease-in-out infinite}
+.cn.sel{fill:#8b2cf5;stroke:var(--ink);stroke-width:2.5}
+.lab{font:800 20px "Atkinson Hyperlegible",sans-serif;fill:#fff;pointer-events:none;paint-order:stroke;stroke:#0008;stroke-width:2.5px;text-anchor:middle;dominant-baseline:central}
+.call rect{fill:var(--card);stroke:var(--line);stroke-width:2;cursor:pointer;rx:8}
+.call text{font:700 19px "Atkinson Hyperlegible",sans-serif;fill:var(--ink);text-anchor:middle;dominant-baseline:central;pointer-events:none}
+.call line{stroke:var(--soft);stroke-width:1.2;stroke-dasharray:3 3}
+.call:hover rect{stroke:var(--ink)}
+.call.got rect{fill:var(--good);stroke:var(--good)}.call.got text{fill:#fff}
+.call.miss rect{fill:var(--bad);stroke:var(--ink);stroke-dasharray:6 4}.call.miss text{fill:#fff}
+.call.wrong rect{fill:#334155}.call.wrong text{fill:#fff}
+.call.target rect{fill:#8b2cf5;stroke:var(--ink);stroke-width:3}.call.target text{fill:#fff}
+.call.sel rect{fill:#8b2cf5}.call.sel text{fill:#fff}
+.call.dim rect{opacity:.35}
+@keyframes pulse{50%{opacity:.55}}
+@keyframes shake{25%{transform:translateX(-4px)}75%{transform:translateX(4px)}}
+.tip{position:absolute;left:50%;top:14px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:6px 16px;border-radius:999px;font-weight:700;font-size:19px;opacity:0;transition:opacity .2s;pointer-events:none;white-space:nowrap}
+.tip.on{opacity:1}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:16px;padding:6px 8px 0;color:var(--soft)}
+.legend i.lastkey{background:repeating-linear-gradient(135deg,#ffc93c 0 4px,#1B2440 4px 7px);border:1.5px solid var(--ink)}
+.legend i{display:inline-block;width:16px;height:16px;border-radius:5px;vertical-align:-2px;margin-right:6px}
+
+.panel{background:var(--card);border-radius:16px;padding:22px;border:2px solid var(--ink);box-shadow:5px 5px 0 var(--ink)}
+.panel h2{font-size:32px;color:var(--band)}
+.prompt{font-size:22px;margin:8px 0 6px}
+.big{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:clamp(34px,4vw,46px);line-height:1.1;color:var(--coral-text);display:block;margin:4px 0}
+.clue{background:#fff3cf;border:2px solid var(--ink);border-radius:12px;padding:12px 16px;margin:10px 0;font-size:22px}
+.prog{height:14px;background:var(--line);box-shadow:inset 0 0 0 2px var(--soft);border-radius:99px;overflow:hidden;margin:6px 0 14px}
+.prog i{display:block;height:100%;background:linear-gradient(90deg,var(--band2),var(--sun));width:0;transition:width .3s}
+.tries{font-size:18px;color:var(--soft)}
+.fb{min-height:1.6em;font-weight:700;font-size:22px;margin:10px 0}
+.fb:empty{min-height:0;margin:0}
+.fb.ok{color:var(--good-text)}.fb.no{color:var(--bad-text)}
+form.spell{display:flex;gap:10px;flex-wrap:wrap;margin:10px 0}
+form.spell input{flex:1 1 220px;min-height:56px;font-size:26px;border-radius:14px;border:3px solid var(--line);background:var(--bg);color:var(--ink);padding:6px 14px;letter-spacing:.03em}
+form.spell input:focus{border-color:var(--band)}
+.tiles{display:flex;flex-wrap:wrap;gap:5px;margin:8px 0}
+.tiles span{display:inline-grid;place-items:center;width:36px;height:44px;border-radius:8px;font-weight:700;font-size:22px;background:var(--line);text-transform:uppercase}
+.tiles span.q{background:#6b6f76;opacity:.45}.tiles span.x{opacity:.4}.tiles span.y{background:var(--good);color:#fff;text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:3px}.tiles span.m{background:#f2c230;color:#1b1b1b;text-decoration:underline dotted;text-decoration-thickness:3px;text-underline-offset:3px}.tiles span.n{background:#6b6f76;color:#fff}.tiles span.sp{background:transparent;width:14px}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:8px}
+
+.fact h3{font-size:34px;margin-top:6px}
+.fact h3 small{font-family:"Atkinson Hyperlegible",sans-serif;font-size:20px;color:var(--soft);margin-left:6px}
+.chips{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:12px 0}
+.chip{background:var(--bg);border-radius:12px;padding:8px 12px;border:2px solid var(--line)}
+.chip small{display:block;font-size:16px;color:var(--soft)}
+.chip b{font-size:19px}
+.fact ul{list-style:disc outside;padding-left:1.4em;margin:10px 0}
+.fact li{margin:0 0 10px;padding-left:.2em;line-height:1.45}
+.fact li:last-child{margin-bottom:0}
+.fact li::marker{color:var(--band2);font-size:1.4em}
+.fact li sup a{margin-left:5px}
+.fact .locked-note{margin-top:14px;margin-bottom:10px}
+.fact .more{margin-top:14px;line-height:1.3}
+sup{line-height:0}sup a{position:relative;display:inline-flex;align-items:center;justify-content:center;min-width:18px;height:18px;font-size:12px;font-weight:700;text-decoration:none;background:var(--band);color:#fff;border-radius:6px;padding:0 4px;margin-left:2px;vertical-align:baseline}sup a::after{content:"";position:absolute;inset:-4px}
+.more{font-size:17px;color:var(--soft)}.more-facts{min-height:44px;font-size:18px;margin:2px 0 12px}
+.misslist{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0;padding:0;list-style:none}
+.misslist button{border:2px solid var(--bad);background:transparent;color:var(--ink);border-radius:999px;padding:4px 12px;cursor:pointer;min-height:40px;font-size:18px}
+
+#srcLink{background:var(--ink);color:#fff;padding:18px 0 20px;margin-top:10px}
+#srcLink .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 28px}
+#srcLink .srctext{flex:1 1 360px;min-width:0}
+#srcLink h2{font-size:24px;margin:0 0 2px}
+#srcLink p{margin:0;font-size:18px}
+#srcLink .srcbtn{flex:none;min-height:60px;padding:12px 32px;font-size:24px;border-radius:14px}
+#sources{padding:34px 0 50px}
+#sources h2{font-size:clamp(30px,4vw,42px);color:var(--coral-text)}
+#sources p{max-width:75ch;color:var(--soft);font-size:18px}
+#sources ol{columns:2 420px;column-gap:56px;font-size:17px;padding-left:3.2em}
+#sources li{break-inside:avoid;margin:0 0 8px;padding-left:4px}
+#sources li:target{background:#fff3cf;border-radius:8px}
+#sources li a{overflow-wrap:anywhere}
+
+.libbar{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;margin-left:auto}
+.meter{display:flex;align-items:center;gap:10px;background:var(--card);border:2px solid var(--line);border-radius:999px;padding:6px 16px 6px 8px;font-size:18px}
+.meter .ring{--p:0;width:38px;height:38px;border-radius:50%;background:conic-gradient(var(--band2) calc(var(--p)*1%),var(--line) 0);display:grid;place-items:center;flex:none}
+.meter .ring::after{content:"";width:24px;height:24px;border-radius:50%;background:var(--card)}
+.meter.bump .ring{animation:bump .5s}
+@keyframes bump{40%{transform:scale(1.25)}}
+a.libbtn{display:inline-flex;align-items:center;gap:8px;text-decoration:none;background:var(--sun);color:#14213d;font-weight:700;border-radius:14px;padding:10px 18px;min-height:50px;box-shadow:3px 3px 0 var(--ink)}
+a.libbtn b{background:#14213d;color:var(--sun);border-radius:99px;padding:0 9px;font-size:17px}
+.locked-note{font-size:17px;color:var(--soft);margin:2px 0 10px;display:flex;gap:8px;align-items:center}
+.lockico{flex:none;display:block;color:var(--soft)}
+.unlock{position:fixed;inset:0;z-index:20;display:grid;place-items:center;padding:18px;background:#0b1830cc;animation:fadein .25s}
+.ucard{position:relative;width:min(560px,100%);background:var(--card);color:var(--ink);border-radius:28px;border:4px solid var(--sun);padding:30px 26px 24px;text-align:center;box-shadow:0 10px 0 #b88a12;animation:flipin .7s cubic-bezier(.2,1.4,.4,1) both;overflow:hidden}
+.ucard .rays{position:absolute;left:50%;top:-160px;width:420px;height:420px;margin-left:-210px;border-radius:50%;background:repeating-conic-gradient(#ffc93c55 0 10deg,transparent 10deg 20deg);animation:spin 9s linear infinite;pointer-events:none}
+.ucard>*{position:relative}
+.ukick{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:24px;color:var(--coral-text);margin:0;letter-spacing:.02em}
+.ucard h2{font-size:clamp(36px,6vw,50px);color:var(--band);margin:2px 0 6px}
+.ureg{display:inline-block;border-radius:99px;padding:2px 12px;font-size:16px;font-weight:700;color:#14213d}
+.utext{font-size:23px;margin:14px 0 8px;text-align:left;background:#fff3cf;border-radius:14px;padding:14px 16px;border:2px solid var(--ink)}
+.uwhy{font-size:18px;color:var(--soft);margin:6px 0 14px}
+.ucard .row{justify-content:center}
+@keyframes fadein{from{opacity:0}}
+@keyframes flipin{from{transform:perspective(900px) rotateY(80deg) scale(.6);opacity:0}}
+@keyframes spin{to{transform:rotate(360deg)}}
+.confetti{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:30}
+.confetti i{position:absolute;top:-20px;width:12px;height:18px;border-radius:3px;animation:fall 2.4s linear forwards}
+@keyframes fall{to{transform:translateY(110vh) rotate(720deg)}}
+.nextrow{margin:0 0 14px}
+.factbar{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:16px}
+.factbar h3{margin:0;flex:1 1 auto;min-width:0;font-size:30px;line-height:1.1;overflow-wrap:anywhere}
+.factbar h3 small{font-family:"Atkinson Hyperlegible",sans-serif;font-size:16px;color:var(--soft);margin-left:6px}
+.factbar .btn{flex:0 0 auto}
+/* Short, wide screens (school Chromebooks are 1366x768, about 650px tall
+   inside the browser): tighten the .game-top and controls so the whole map
+   and the question fit on screen without scrolling. */
+@media (min-width:901px) and (max-height:900px){
+ .game-top{padding-top:12px}
+ .game-top .wrap{align-items:center}
+ h1{font-size:40px}
+ .tag{display:none}
+ .stat{padding:2px 12px;min-width:84px;border-radius:12px;background:#2d3a63;border-color:#ffffff55}
+ .stat b{font-size:26px}
+ .stat small{font-size:16px}
+ nav.modes{margin-top:10px}
+ nav.modes button{min-height:46px;padding:8px 20px;font-size:21px}
+ .opts{padding-block:16px 10px;gap:10px 16px}
+ .opts select{min-height:46px}
+ .opts .btn{min-height:46px;padding:8px 18px}
+ .libbar{margin-left:auto}
+ .meter{padding:4px 14px 4px 6px;font-size:17px}
+ .meter .ring{width:32px;height:32px}.meter .ring::after{width:20px;height:20px}
+ a.libbtn{min-height:46px;padding:8px 16px}
+ main.wrap{padding-top:8px;gap:18px;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr)}
+ .mapbox{padding:6px;border-radius:20px}
+ svg#map{max-height:calc(100vh - 262px)}
+ .legend{font-size:16px}
+ .side{position:sticky;top:10px}
+ .panel{padding:16px 18px;max-height:calc(100vh - 290px);overflow:auto}
+ .panel h2{font-size:28px}
+ .prog{margin:4px 0 8px}
+ .prompt{margin:4px 0}
+ .clue{margin:8px 0;padding:10px 14px}
+ .fb{margin:6px 0}
+ .chips{gap:6px;margin:8px 0}
+ .chip{padding:6px 10px}
+ .fact h3{font-size:30px}
+}
+/* Chromebook-size screens (wide enough for one .game-top row): title, mode tabs
+   and score share a single row so the map, legend, and fact panel all fit
+   in one screen with no scrolling. */
+@media (min-width:901px) and (max-height:900px){
+ .site-header .wrap{min-height:56px;padding-block:4px}
+ .site-header .brand{font-size:22px;padding-block:4px}
+ .site-nav a,.site-search input,.site-search button{min-height:40px}
+}
+@media (min-width:1180px) and (max-height:900px){
+ .game-top{display:grid;grid-template-columns:auto 1fr auto;align-items:end;column-gap:24px;padding:6px max(18px,calc((100% - 1300px)/2 + 18px)) 0}
+ .game-top .wrap{display:contents}
+ .game-top .wrap>div:first-child{grid-column:1}
+ .game-top nav.modes{grid-column:2;margin:0;justify-self:start}
+ .game-top .board{grid-column:3;margin-bottom:6px;gap:8px}
+ .game-top .home{font-size:17px;margin:0}
+ h1{font-size:36px}
+ .opts{padding-block:14px 8px}
+ .opts select{min-height:40px}
+ .opts .btn{min-height:40px;padding:5px 16px}
+ a.libbtn{min-height:40px;padding:5px 14px}
+ main.wrap{padding-top:6px;padding-bottom:8px;gap:16px;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr)}
+ svg#map{max-height:calc(100vh - 284px)}
+ .legend{font-size:16px;padding:4px 6px 0;gap:0 12px;line-height:1.3}
+ .side{top:6px}
+ .panel{max-height:calc(100vh - 450px)}
+ .fact h3{font-size:28px;margin-top:2px}
+ .chips{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;margin:8px 0}
+ .chip{padding:5px 9px}.chip small{font-size:16px}.chip b{font-size:17px;line-height:1.25}
+ .fact li{margin:0 0 6px;font-size:17px;line-height:1.35}
+ .locked-note{font-size:16px;margin:0 0 4px;line-height:1.3}
+ .fact strong{font-size:17px}
+ .panel{padding:12px 16px}
+ .fact ul{margin:4px 0}
+ .factbar .btn{min-height:44px;padding:6px 18px}
+ .factbar{margin-bottom:12px}
+}
+@media (min-width:901px) and (max-height:900px) and (max-width:1200px){
+ .opts > label:first-child{margin-right:0}
+ .meter #meterT{font-size:16px}
+}
+/* Every control in the options row shares one height (--ctl). The raised buttons
+   have a 4px lower edge, so the dropdown and meter get a matching one. */
+.opts{--ctl:50px}
+@media (min-width:901px) and (max-height:900px){.opts{--ctl:46px}}
+@media (min-width:1180px) and (max-height:900px){.opts{--ctl:40px}}
+.opts select,.opts .btn,.opts .meter,.opts a.libbtn{box-sizing:border-box;height:var(--ctl);min-height:0;padding-block:0;display:flex;align-items:center}
+.opts a.libbtn{display:inline-flex}
+.opts .btn{justify-content:center}
+.opts select,.opts .meter{box-shadow:0 4px 0 var(--line)}
+.opts .meter{background:none;border:0;box-shadow:none;padding:0;height:auto;gap:0}
+.opts .meter #meterT{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.opts .meter .ring{width:46px;height:46px}.opts .meter .ring::after{content:attr(data-n);display:flex;align-items:center;justify-content:center;width:34px;height:34px;font:800 17px/1 "Atkinson Hyperlegible",sans-serif;color:var(--ink)}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.confetti{display:none}}
+.home{display:inline-block;padding-block:3px;color:#fff;font-weight:700;font-size:19px;margin-bottom:8px;text-decoration:underline;text-underline-offset:3px}@media (min-width:901px) and (max-height:900px){.home{font-size:17px;margin-bottom:2px}}
+
+/* Compact game header: one row (title, mode tabs, score). The active tab
+   sits on the header's bottom line and opens into the page below. */
+.site-search input{font-size:18px;line-height:normal}
+.site-header::after{display:none}
+.game-top{padding-top:12px;position:relative}
+.game-top h1{font-size:42px;line-height:1.05;margin:0 0 12px}
+.game-top .tag{display:none}
+.stat{padding:2px 12px 3px;min-width:78px;border-radius:12px;background:#2d3a63;border-color:#ffffff55}
+.stat b{font-size:30px;font-weight:800;letter-spacing:-.01em;line-height:1.05}
+.stat small{display:block;font-size:15px;font-weight:700;line-height:1.1;margin-top:1px}
+.stat{line-height:1.1;display:flex;flex-direction:column;justify-content:center}
+button.stat{font:inherit;color:inherit;cursor:pointer;-webkit-appearance:none;appearance:none}
+button.stat:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+.pbbtn{overflow:hidden;perspective:300px}
+.pbstack{display:grid}
+.pbi{grid-area:1/1;display:flex;flex-direction:column;align-items:center;justify-content:center;opacity:0;transform:translateY(-65%) rotateX(-75deg);transform-origin:50% 0;transition:transform .45s cubic-bezier(.2,.8,.3,1),opacity .35s}
+.pbi.on{opacity:1;transform:none}
+.pbi.out{opacity:0;transform:translateY(65%) rotateX(75deg);transform-origin:50% 100%}
+@media (prefers-reduced-motion:reduce){.pbi{transition:none}}
+nav.modes{margin:0;gap:6px;position:relative;z-index:2;margin-bottom:-2px}
+nav.modes button{min-height:46px;padding:8px 20px;font-size:21px;white-space:nowrap;line-height:1.2;border-radius:14px 14px 0 0;border:2px solid #ffffff55;border-bottom:0}
+nav.modes button[aria-pressed=true]{background:var(--bg);color:var(--ink);border-color:var(--ink);padding-bottom:10px}
+@media (min-width:1260px){
+ .game-top{display:grid;grid-template-columns:auto 1fr auto;align-items:end;column-gap:28px;padding:12px max(18px,calc((100% - 1300px)/2 + 18px)) 0}
+ .game-top .wrap{display:contents}
+ .game-top .wrap>div:first-child{grid-column:1;grid-row:1}
+ .game-top nav.modes{grid-column:2;grid-row:1;justify-self:center;flex-wrap:nowrap}
+ .game-top .board{grid-column:3;grid-row:1;justify-self:end;margin-bottom:8px;gap:8px;flex-wrap:nowrap}
+}
+@media (min-width:1260px){ .game-top h1{font-size:clamp(26px,2.7vw,36px);line-height:1}
+ .game-top h1 span{display:block} nav.modes button{padding:8px 16px} .game-top{column-gap:20px} .stat{min-width:70px;padding-inline:8px} }
+@media (max-width:1259px){ .game-top .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:end;justify-content:space-between} nav.modes{margin-top:6px} }
+@media (max-width:900px){ .game-top .board{margin-bottom:10px} .game-top h1{font-size:28px} }
+
+/* "Correct!" pop-up over the map: pops in, holds, floats away. */
+.toast{position:absolute;left:50%;top:50%;z-index:6;transform:translate(-50%,-50%);width:max-content;max-width:min(92%,640px);padding:12px 24px;border:3px solid var(--ink);border-radius:16px;background:var(--good,#1B7A36);color:#fff;font:800 clamp(22px,2.6vw,30px)/1.15 "Bricolage Grotesque",sans-serif;text-align:center;box-shadow:5px 5px 0 var(--ink);opacity:0;pointer-events:none}
+.toast.no{background:#be123c}
+.toast.show{opacity:1;animation:toastpop var(--td,1900ms) cubic-bezier(.16,1,.3,1) forwards}
+@keyframes toastpop{
+ 0%{opacity:0;transform:translate(-50%,calc(-50% + 14px)) scale(.6) rotate(-3deg)}
+ 14%{opacity:1;transform:translate(-50%,-50%) scale(1.08) rotate(1deg)}
+ 24%{transform:translate(-50%,-50%) scale(1) rotate(0)}
+ 78%{opacity:1;transform:translate(-50%,-50%) scale(1)}
+ 100%{opacity:0;transform:translate(-50%,calc(-50% - 18px)) scale(.96)}
+}
+body>main{flex:1 0 auto}
+body>.wrap,body>main{width:100%}
+
+/* "It's here!" label with an arrow that points at the state, never on top of it. */
+.pointer{position:absolute;left:0;top:0;z-index:6;display:none;flex-direction:column;align-items:center;pointer-events:none;translate:-50% -100%;transform-origin:50% 100%}
+.pointer.up{translate:-50% 0;flex-direction:column-reverse;transform-origin:50% 0}
+.pointer.show{display:flex;animation:ptrpop var(--td,2800ms) cubic-bezier(.16,1,.3,1) forwards}
+.pointer .bub{translate:var(--bx,0) 0;padding:8px 20px;border:3px solid var(--ink);border-radius:14px;background:#be123c;color:#fff;font:800 clamp(22px,2.4vw,28px)/1.1 "Bricolage Grotesque",sans-serif;box-shadow:4px 4px 0 var(--ink);white-space:nowrap}
+.pointer svg{display:block;margin-top:-3px;animation:ptrbob 700ms ease-in-out infinite}
+.pointer.up svg{margin-top:0;margin-bottom:-3px;transform:rotate(180deg);animation-name:ptrbobup}
+@keyframes ptrbob{50%{transform:translateY(7px)}}
+@keyframes ptrbobup{0%,100%{transform:rotate(180deg) translateY(0)}50%{transform:rotate(180deg) translateY(7px)}}
+@keyframes ptrpop{
+ 0%{opacity:0;scale:.5}
+ 12%{opacity:1;scale:1.1}
+ 20%{scale:1}
+ 82%{opacity:1;scale:1}
+ 100%{opacity:0;scale:.96}
+}
+
+/* Score / streak boxes: always vertically centered in the dark header band. */
+@media (min-width:1260px){ .game-top .board{align-self:center;margin-bottom:12px} }
+@media (min-width:901px) and (max-width:1259px){
+ .game-top{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:20px;align-items:end;padding:12px 18px 0}
+ .game-top .wrap{display:contents}
+ .game-top .wrap>div:first-child{grid-column:1;grid-row:1}
+ .game-top nav.modes{grid-column:1;grid-row:2;margin-top:0}
+ .game-top .board{grid-column:2;grid-row:1/3;align-self:center;margin-bottom:12px}
+}
+@media (max-width:900px){
+ .game-top{padding-top:14px}
+ .game-top .wrap{padding-block:0;min-height:0}
+ .game-top .wrap:first-child{align-items:center;margin-bottom:14px}
+ .game-top h1{margin-bottom:0}
+ .game-top .board{display:grid;grid-template-columns:repeat(3,minmax(84px,1fr));gap:8px;margin-bottom:0}
+ .game-top nav.modes{margin-top:0}
+ .stat{align-items:center;text-align:center;min-width:0;padding:6px 10px}
+ .stat b,.stat small{width:100%;text-align:center}
+}
+@media (max-width:600px){
+ .game-top nav.modes{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;width:100%}
+ .game-top nav.modes button{padding:8px 2px;font-size:clamp(14px,4.3vw,19px);min-width:0}
+ .game-top .wrap:first-child{flex-direction:column;align-items:stretch;gap:14px}
+ .game-top .board{width:100%;grid-template-columns:repeat(3,1fr)}
+}
+
+/* legend swatches for sub-regions */
+.legend i.s0{background:var(--ne)}.legend i.s1{background:var(--mw)}.legend i.s2{background:var(--so)}.legend i.s3{background:var(--we)}.legend i.s4{background:#d6bcff}.legend i.s5{background:#ffd37a}
+.chip b .na{font-weight:400;color:var(--soft)}
+.chip b{overflow-wrap:anywhere}
+.mapbox{min-height:120px}
+
+/* Fact boxes: tighter line spacing for the bold text; Government and Independence stop at three lines (full text is a footnote) */
+.chip b{display:block;line-height:1.25}
+.chip b.lim{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}
+.chip b.lim sup.fnb{position:static}
+sup.fnb{display:inline-flex;align-items:center;justify-content:center;min-width:17px;height:17px;margin-left:4px;padding:0 4px;font:700 12px/1 "Atkinson Hyperlegible",sans-serif;background:var(--band);color:#fff;border-radius:6px;vertical-align:2px}
+.note{font-size:16px;line-height:1.4;color:var(--soft);margin:6px 0 0}
+.note b{font-size:inherit;display:inline}
+.note sup{display:inline-flex;align-items:center;justify-content:center;min-width:17px;height:17px;padding:0 4px;font:700 12px/1 "Atkinson Hyperlegible",sans-serif;background:var(--band);color:#fff;border-radius:6px;vertical-align:1px}
+.cn.tiny path{stroke:none}
+
+.chip small sup.fnb{margin-left:5px;vertical-align:1px}
+details.note{font-size:16px;line-height:1.4;color:var(--soft);margin:6px 0 0}
+details.note summary{cursor:pointer;min-height:32px}
+details.note .showfull{text-decoration:underline;color:var(--band)}
+/* Black outlines: the same thin line (1px on screen, whatever the map scale) for every country */
+.cn:hover path,.cn.miss.last path,.cn.target path,.cn.sel path{stroke:var(--ink);stroke-width:1px;vector-effect:non-scaling-stroke}
+
+.side{display:grid;gap:16px;align-items:start}
+.zoombox{margin:0;background:#1B2440;transition:background .25s;border:2px solid var(--ink);border-radius:16px;box-shadow:5px 5px 0 var(--ink);padding:8px 10px}
+.zoombox[hidden]{display:none}
+.zoombox svg{display:block;width:100%;height:150px}
+.zterr{mix-blend-mode:multiply;pointer-events:none}
+.zoombox .cn{cursor:default;pointer-events:none}
+.zoombox .cn path{stroke:none}
+
+.tgl{display:inline-flex;align-items:center;gap:8px;cursor:pointer;font-weight:700;font-size:15px;line-height:1.1;min-height:0}
+.tgl span:last-child{display:block}
+.tgl input{position:absolute;opacity:0;width:1px;height:1px}
+.tgl .trk{width:50px;height:28px;border-radius:999px;background:#fff;border:2px solid var(--ink);position:relative;transition:background .2s;flex:none}
+.tgl .trk::after{content:"";position:absolute;top:2px;left:2px;width:20px;height:20px;border-radius:50%;background:var(--ink);transition:transform .2s}
+.tgl input:checked + .trk{background:var(--good)}
+.tgl input:checked + .trk::after{transform:translateX(22px)}
+.tgl input:focus-visible + .trk{outline:3px solid var(--ink);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){.tgl .trk,.tgl .trk::after{transition:none}}
+details.note p{margin:6px 0 0}
+.note .srcs{display:block;font-size:14px;opacity:.8}
+
+.mapbox{transition:background .25s}.mapbox.fl-good{background:#8fe3a6}.mapbox.fl-bad{background:#f5949e}
+
+/* Drag and zoom */
+svg#map{touch-action:none;cursor:grab;-webkit-user-select:none;user-select:none}
+svg#map.panning,svg#map.panning .cn{cursor:grabbing}
+.zctl{position:absolute;top:16px;right:16px;display:flex;flex-direction:column;gap:6px;z-index:4}
+.zctl button{width:40px;height:40px;border-radius:10px;border:2px solid var(--ink);background:var(--card);color:var(--ink);font:800 22px/1 "Atkinson Hyperlegible",sans-serif;cursor:pointer;display:grid;place-items:center;padding:0}
+.zctl button:hover:not(:disabled){background:var(--band);color:#fff}
+.zctl button:disabled{opacity:.4;cursor:default}
+.zhint{position:absolute;left:16px;bottom:14px;font:700 13px "Atkinson Hyperlegible",sans-serif;color:var(--ink);background:#fffc;padding:3px 9px;border-radius:999px;pointer-events:none;transition:opacity .4s}
+.mapbox.zoomed .zhint{opacity:0}
+.cn path{vector-effect:non-scaling-stroke}
+.ctx{vector-effect:non-scaling-stroke}
+.cn .hit{r:calc(10px / var(--z,1))}
+.lab{font-size:calc(20px / var(--z,1));stroke-width:calc(2.5px / var(--z,1))}
+.cn.s5{fill:#ffd37a}
+.mapbox{margin-inline:0 auto}
+.mapbox{padding:0!important}svg#map{border-radius:14px}
+
+/* Globe */
+#globe{position:fixed;inset:0;z-index:-1;pointer-events:none;display:none}
+body.globe-on #globe{display:block}
+#gwebgl,#gtop{position:fixed;inset:0;z-index:-1;pointer-events:none;display:none}
+body.globe-on.gl-ok #gwebgl,body.globe-on.gl-ok #gtop{display:block}
+body.globe-on.gl-ok #globe{display:none}
+body.globe-on .mapbox{background:transparent;border-color:transparent;height:min(calc(100vh - 262px),640px);min-height:320px;max-width:none!important}
+body.globe-on svg#map{position:absolute;left:0;top:0;width:100%;visibility:hidden;pointer-events:none}
+body.globe-on{cursor:grab}body.globe-on.gpan{cursor:grabbing}
+body.globe-on .opts,body.globe-on .legend{position:relative}
+#gkb{position:absolute;inset:0;border-radius:16px;pointer-events:none}
+#gkb:focus{outline:none}#gkb:focus-visible{outline:3px solid var(--ink);outline-offset:-3px}
+#gkb[hidden]{display:none}
+html{background:var(--bg)}
+body.globe-on{background:transparent!important}
+body.globe-on .opts>label,body.globe-on .legend{text-shadow:0 0 4px #fff,0 0 8px #fff}
+body.globe-on{-webkit-user-select:none;user-select:none}
+body.globe-on input,body.globe-on textarea,body.globe-on select{-webkit-user-select:text;user-select:text}
+/* The globe fills the page, so the card has room to grow down the side instead of being squeezed under the map */
+@media (min-width:901px){body.globe-on .panel{max-height:calc(100vh - 252px)}}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+ <div class="wrap">
+  <a class="brand disp" href="/"><span class="mk">Mr. Maling's Website</span></a>
+  <nav class="site-nav" aria-label="Main"><a href="/#games" aria-current="page">Games</a><a href="/#reference">Reference</a></nav>
+  <form class="site-search" role="search" action="/search/" method="get"><label class="visually-hidden" for="q">Search posters and topics</label><input id="q" name="q" type="search" placeholder="Search posters and topics" autocomplete="off"><button type="submit">Search</button></form>
+ </div>
+</div>
+<div class="game-top">
+  <div class="wrap">
+    <div>
+      <h1>World Countries <span>Challenge</span></h1>
+      <p class="tag">Find them, spell them, and learn about every country, one continent at a time or the whole world at once.</p>
+    </div>
+    <div class="board" aria-live="polite">
+      <div class="stat"><b id="sScore">0</b><small>Score</small></div>
+<div class="stat"><b id="sRounds">0</b><small>Rounds</small></div>
+      <button type="button" class="stat pbbtn" id="pbBox"><span class="pbstack" aria-hidden="true"><span class="pbi on" data-m="find"><b>0</b><small>Best: Find It</small></span><span class="pbi" data-m="spell"><b>0</b><small>Best: Spell It</small></span><span class="pbi" data-m="clue"><b>0</b><small>Best: Clue Hunt</small></span></span><span class="visually-hidden" id="pbSR"></span></button>
+    </div>
+  </div>
+  <div class="wrap">
+    <nav class="modes" aria-label="Game modes">
+      <button data-mode="find" aria-pressed="true">Find It</button>
+      <button data-mode="spell" aria-pressed="false">Spell It</button>
+      <button data-mode="clue" aria-pressed="false">Clue Hunt</button>
+      <button data-mode="explore" aria-pressed="false">Explore</button>
+    </nav>
+  </div>
+</header>
+
+<div class="wrap opts" id="opts">
+  <label>Continent
+    <select id="continent">
+      <option selected>World</option><option>Africa</option><option>Asia</option><option>Europe</option><option>North America</option><option>Oceania</option><option>South America</option>
+    </select>
+  </label>
+  <button class="btn alt" id="newRound">New Round</button>
+  <label class="tgl"><input type="checkbox" id="terrT" role="switch"><span class="trk" aria-hidden="true"></span><span>Include<br>Territories</span></label>
+  <label class="tgl"><input type="checkbox" id="limitT" role="switch"><span class="trk" aria-hidden="true"></span><span>Limit<br>Popups</span></label>
+  <label class="tgl"><input type="checkbox" id="terrainT" role="switch" checked><span class="trk" aria-hidden="true"></span><span>Show<br>Terrain</span></label>
+  <div class="libbar">
+    <div class="meter" id="meter" aria-live="polite"><span class="ring" id="ring"></span><span id="meterT"></span></div>
+    <a class="libbtn" href="library.html">My Fact Library <b id="libN">0</b></a>
+  </div>
+</div>
+
+<main class="wrap" id="main" tabindex="-1">
+  <div>
+    <div class="mapbox">
+      <div class="tip" id="tip" role="status"></div>
+      <div class="toast" id="toast" role="status" aria-live="polite"></div>
+      <div class="pointer" id="pointer" role="status" aria-live="polite"></div>
+      <svg id="map" viewBox="0 0 1000 700" role="group" aria-label="Map of the continent. Use the arrow keys to move between countries and Enter to choose one."></svg>
+      <div class="zctl" role="group" aria-label="Map zoom"><button type="button" id="zin" aria-label="Zoom in" title="Zoom in (plus key)">+</button><button type="button" id="zout" aria-label="Zoom out" title="Zoom out (minus key)" disabled>&minus;</button><button type="button" id="zreset" aria-label="Show the whole map" title="Show the whole map (0 key)" disabled>&#x21F1;</button></div>
+      <div id="gkb" tabindex="0" role="application" aria-label="Globe. Arrow keys turn the globe, plus and minus zoom, and Enter chooses the place under the center mark." hidden></div><span class="visually-hidden" id="gSR" aria-live="polite"></span>
+      <div class="zhint" aria-hidden="true">Drag to move &middot; scroll to zoom</div>
+    </div>
+    <div class="legend" id="legend"></div>
+  </div>
+  <div class="side">
+    <aside class="panel" id="panel" aria-live="polite"></aside>
+    <figure class="zoombox" id="zoom" hidden><svg id="zsvg" viewBox="0 0 10 10" role="img" aria-label="A close-up of the country's shape"></svg></figure>
+  </div>
+</main>
+
+<section id="srcLink">
+  <div class="wrap">
+    <div class="srctext"><h2>Where do these facts come from?</h2>
+    <p>Every fact in this game comes from a listed source. Open the full list to see them.</p></div>
+    <a class="btn srcbtn" href="sources.html">See all sources <span aria-hidden="true">&rarr;</span></a>
+  </div>
+</section>
+
+<script src="data.js?v=20261218-1"></script>
+<script>
+{
+// ---------- Map ----------
+const NS="http://www.w3.org/2000/svg";
+const svg=document.getElementById("map");
+const $=id=>document.getElementById(id);
+const fmt=n=>n.toLocaleString("en-US");
+const byName={};C.forEach(c=>byName[c.name]=c);
+const CONTS=["World","Africa","Asia","Europe","North America","Oceania","South America"];
+const slug=c=>c.toLowerCase().replace(/ /g,"-");
+const SUBCLS=["s0","s1","s2","s3","s4","s5"];
+const DOT_AREA=130,LABEL_AREA=650;   // map-pixel areas: smaller gets a dot / no check mark inside
+
+const LISTCODE={};C.forEach(c=>LISTCODE[c.name]=c.code);
+let terrOn=false;const isTerr=s=>!!s.terr&&!s.kind;   // Hawaii is a state, so it stays when territories are off
+let cont="",M=null,LIST=[],EL={},PATH={},POLE={},DOTC={},AREA={},SUBIDX={},labG=null,landG=null,dotG=null,ready=false;
+const hit=svg.createSVGPoint();
+function inC(n,x,y){const d=DOTC[n];if(d){const dx=x-d[0],dy=y-d[1];return dx*dx+dy*dy<=d[2]*d[2]}hit.x=x;hit.y=y;return PATH[n].isPointInFill(hit)}
+
+function loadMap(c){return new Promise((ok,bad)=>{
+ if(window.MAPS&&MAPS[c])return ok(MAPS[c]);
+ const s=document.createElement("script");s.src="maps/"+slug(c)+".js?v=20261218-1";s.onload=()=>ok(MAPS[c]);s.onerror=bad;document.head.appendChild(s)})}
+
+function buildMap(c){
+ cont=c;M=MAPS[c];
+ const inView=x=>c==="World"||x.cont===c,grp=x=>c==="World"?x.cont:x.sub;
+ LIST=C.filter(x=>inView(x)&&(terrOn||!isTerr(x))).sort((a,b)=>a.name.localeCompare(b.name));
+ const subs=[...new Set(LIST.map(grp))];SUBIDX={};subs.forEach((s,i)=>SUBIDX[s]=i);
+ if($("zoom"))$("zoom").hidden=true;svg.innerHTML="";EL={};PATH={};POLE={};DOTC={};AREA={};
+ fitBase();
+ svg.setAttribute("aria-label",`Map of ${c==="World"?"the world":c}. Use the arrow keys to move between countries and Enter to choose one. Plus and minus zoom the map.`);
+ const defs=document.createElementNS(NS,"defs");
+ defs.innerHTML='<pattern id="hatch" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="10" height="10" fill="#e11d48"/><rect width="4" height="10" fill="#ffffffcc"/></pattern><pattern id="hatchLast" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="10" height="10" fill="#ffc93c"/><rect width="4" height="10" fill="#1B2440"/></pattern>';
+ svg.appendChild(defs);
+ const ctx=document.createElementNS(NS,"path");ctx.setAttribute("class","ctx");ctx.setAttribute("d",M.context);svg.appendChild(ctx);
+ // Biggest first, so small countries are drawn on top of their neighbors.
+ // Territories that are switched off are drawn as plain gray land.
+ C.filter(x=>inView(x)&&!terrOn&&isTerr(x)&&M.countries[x.code]).forEach(x=>{const q=document.createElementNS(NS,"path");q.setAttribute("class","ctx");q.setAttribute("d",M.countries[x.code].d);svg.appendChild(q)});
+ const I=null;
+ landG=document.createElementNS(NS,"g");dotG=document.createElementNS(NS,"g");svg.appendChild(landG);svg.appendChild(dotG);
+ const order=LIST.slice().sort((a,b)=>M.countries[b.code].area-M.countries[a.code].area);
+ order.forEach(x=>{
+  const m=M.countries[x.code],g=document.createElementNS(NS,"g");
+  g.setAttribute("class","cn "+SUBCLS[SUBIDX[grp(x)]%SUBCLS.length]);g.dataset.name=x.name;g.setAttribute("role","button");g.setAttribute("aria-label",x.name);g.setAttribute("tabindex","-1");
+  const p=document.createElementNS(NS,"path");p.setAttribute("d",m.d);g.appendChild(p);PATH[x.name]=p;AREA[x.name]=m.area;
+  if(m.area<DOT_AREA){
+   // Tiny places keep their real shape (drawn a little bolder); a larger invisible circle makes them easy to hit, and they grow on hover.
+   g.classList.add("tiny");const r=10;DOTC[x.name]=[m.c[0],m.c[1],r];
+   const h=document.createElementNS(NS,"circle");h.setAttribute("class","hit");h.setAttribute("cx",m.c[0]);h.setAttribute("cy",m.c[1]);h.setAttribute("r",r);g.appendChild(h);
+  }
+  (m.area<DOT_AREA?dotG:landG).appendChild(g);EL[x.name]=g;
+  g.addEventListener("mouseenter",()=>{raise(x.name);peek(x.name)});
+  g.addEventListener("mouseleave",()=>peek(null));
+  g.addEventListener("focus",()=>peek(x.name));g.addEventListener("blur",()=>peek(null));
+ });
+ labG=document.createElementNS(NS,"g");svg.appendChild(labG);
+ EL[LIST[0].name].setAttribute("tabindex","0");
+ LIST.forEach(x=>{POLE[x.name]=DOTC[x.name]?[DOTC[x.name][0],DOTC[x.name][1]]:pole(x.name)});
+ // legend
+ const lg=subs.length>1?subs.map((s,i)=>`<span><i class="${SUBCLS[i%SUBCLS.length]}"></i>${esc(s)}</span>`).join(""):"";
+ $("legend").innerHTML=lg+`<span><i class="lastkey"></i>Last One Missed</span>`;
+ if(GL.on)gRebuild();
+}
+// Pole of inaccessibility: the spot inside a country farthest from its border and from the edge of the view,
+// used for the check mark and for aiming the arrow.
+function pole(n){
+ const el=PATH[n],b=el.getBBox(),len=el.getTotalLength(),N=Math.min(360,Math.max(90,Math.round(len/3))),bp=[];
+ for(let i=0;i<N;i++){const q=el.getPointAtLength(len*i/N);bp.push(q.x,q.y)}
+ const R=M.countries[LISTCODE[n]].v||[0,0,M.w,M.h];
+ for(let t=R[0];t<=R[0]+R[2];t+=15){bp.push(t,R[1],t,R[1]+R[3])}for(let t=R[1];t<=R[1]+R[3];t+=15){bp.push(R[0],t,R[0]+R[2],t)}
+ const x0=Math.max(b.x,R[0]),y0=Math.max(b.y,R[1]),x1=Math.min(b.x+b.width,R[0]+R[2]),y1=Math.min(b.y+b.height,R[1]+R[3]);
+ let best=[(x0+x1)/2,(y0+y1)/2],bd=-1;
+ const scan=(ax,ay,bx,by,st)=>{for(let x=ax;x<=bx;x+=st)for(let y=ay;y<=by;y+=st){if(!inC(n,x,y))continue;let d=1e18;for(let k=0;k<bp.length;k+=2){const dx=bp[k]-x,dy=bp[k+1]-y,e=dx*dx+dy*dy;if(e<d)d=e}if(d>bd){bd=d;best=[x,y]}}};
+ const st=Math.max(x1-x0,y1-y0)/30||1;scan(x0,y0,x1,y1,st);
+ const c=best;scan(c[0]-st,c[1]-st,c[0]+st,c[1]+st,st/6);return best;
+}
+// Close-up of a small place's shape, beside the question: shown while pointing at it, and held for the country being asked about.
+let peeked=null;
+function held(){
+ if(mode==="explore")return LIST.find(s=>EL[s.name]&&EL[s.name].classList.contains("sel"));
+ if(mode==="spell"&&cur&&!answered)return cur;
+ return null}
+function peek(n){peeked=n;showZoom()}
+function showZoom(){
+ const z=$("zoom");if(!z)return;
+ const asking=mode!=="explore"&&cur&&!answered&&!done;   // close-ups only while a question is being answered, never on a fact card
+ const nm=asking?(peeked||(held()||{}).name):null;
+ if(!nm||!PATH[nm]){z.hidden=true;return}
+ z.hidden=false;   // it has to be visible to measure the shape
+ const g=EL[nm],zs=$("zsvg");
+ zs.innerHTML=`<g class="${g.getAttribute("class").replace(/\btiny\b/,"")}"><path d="${M.countries[LISTCODE[nm]].z||PATH[nm].getAttribute("d")}"/></g>`;
+ const b=zs.querySelector("path").getBBox(),w=Math.max(b.width,0.5),h=Math.max(b.height,0.5),box=3.1;   // box: width:height of the preview
+ if(GL.terr){const im=document.createElementNS(NS,"image");im.setAttribute("href","zr/"+slug(cont)+"/"+LISTCODE[nm]+".webp?v=20261218-1");im.setAttribute("x",b.x);im.setAttribute("y",b.y);im.setAttribute("width",b.width);im.setAttribute("height",b.height);im.setAttribute("preserveAspectRatio","none");im.setAttribute("class","zterr");im.addEventListener("error",()=>im.remove());zs.appendChild(im)}   // shaded relief, lined up with the outline (built by build_zoom_relief.py)
+ const vw=Math.max(w*1.35,h*1.35*box),vh=vw/box,cx=b.x+b.width/2,cy=b.y+b.height/2;
+ zs.setAttribute("viewBox",`${cx-vw/2} ${cy-vh/2} ${vw} ${vh}`);
+ const BG=["#1B2440","#3b1d5a","#0b4a4f","#2f3b12"];let hsh=0;for(const ch of nm)hsh=(hsh*31+ch.charCodeAt(0))>>>0;
+ z.style.background=BG[hsh%BG.length];
+ z.hidden=false}
+function raise(n){const e=EL[n];if(e&&e!==e.parentNode.lastChild)e.parentNode.appendChild(e)}
+function cls(n,c,on){GL.dirty=true;if(!EL[n])return;EL[n].classList.toggle(c,on);if(on&&(c==="target"||c==="sel"||c==="wrong"||c==="last"))raise(n)}
+function resetMap(){peeked=null;LIST.forEach(s=>["got","miss","last","wrong","target","sel","dim"].forEach(c=>cls(s.name,c,false)));labG.innerHTML="";GL.marks={};GL.dirty=true}
+// Check/cross mark, only where the country is large enough to hold it (the others show it by color).
+function label(n,m){GL.marks[n]=m;GL.dirty=true;if(DOTC[n]||AREA[n]<LABEL_AREA)return;const t=document.createElementNS(NS,"text");t.setAttribute("class","lab");t.setAttribute("x",POLE[n][0]);t.setAttribute("y",POLE[n][1]);t.textContent=m;labG.appendChild(t)}
+const tip=$("tip");let tipT;
+function say(t){if(LIMIT_ON){const f=$("fb");if(f){f.className="fb no";f.textContent=t}return}tip.textContent=t;tip.classList.add("on");clearTimeout(tipT);tipT=setTimeout(()=>tip.classList.remove("on"),1600)}
+// ---------- Drag and zoom: grab the map to move it; scroll, pinch, or use the buttons to zoom ----------
+const MAXZ=12,mapbox=document.querySelector(".mapbox");
+let VB={x:0,y:0,w:1000,h:700},BASE={x:0,y:0,w:1000,h:700},suppress=false;
+// The view always fills the whole card: where the card is wider than the map, the map is centered and the sea continues to the edges.
+function fitBase(){
+ if(!M)return;mapbox.style.maxWidth="";if(GL.on){svg.setAttribute("viewBox",`0 0 ${M.w} ${M.h}`);BASE={x:0,y:0,w:M.w,h:M.h};VB={x:0,y:0,w:M.w,h:M.h};return}svg.setAttribute("viewBox",`0 0 ${M.w} ${M.h}`);
+ const mar=M.w/M.h;let r=svg.getBoundingClientRect();
+ // On a tall map the height is the limit and the card would be wider than the map: narrow the card so the map reaches all four borders.
+ if(r.width&&r.height&&r.width/r.height>mar+.002){mapbox.style.maxWidth=Math.ceil(r.height*mar+(mapbox.offsetWidth-r.width))+"px";r=svg.getBoundingClientRect()}
+ const ar=r.width&&r.height?r.width/r.height:mar;
+ let w=M.w,h=M.h;if(ar>mar)w=M.h*ar;else h=M.w/ar;
+ BASE={x:(M.w-w)/2,y:(M.h-h)/2,w,h};setVB(BASE.x,BASE.y,BASE.w)}
+let rzT;addEventListener("resize",()=>{clearTimeout(rzT);rzT=setTimeout(()=>{if(!M)return;const z=BASE.w/VB.w;if(z>1.01){const cx=VB.x+VB.w/2,cy=VB.y+VB.h/2;fitBase();setVB(cx-VB.w*(BASE.w/(BASE.w*z))/2,cy-VB.h/z/2,BASE.w/z)}else fitBase()},150)});
+function applyVB(){if(GL.on)return;
+ svg.setAttribute("viewBox",`${VB.x} ${VB.y} ${VB.w} ${VB.h}`);
+ const z=M?BASE.w/VB.w:1;svg.style.setProperty("--z",z);
+ const zi=$("zin"),zo=$("zout"),zr=$("zreset");if(zi){zi.disabled=z>=MAXZ-.01;zo.disabled=zr.disabled=z<=1.01}
+ mapbox.classList.toggle("zoomed",z>1.01)}
+function setVB(x,y,w){
+ if(!M)return;w=Math.min(BASE.w,Math.max(BASE.w/MAXZ,w));const h=w*BASE.h/BASE.w;
+ VB={x:Math.min(BASE.x+BASE.w-w,Math.max(BASE.x,x)),y:Math.min(BASE.y+BASE.h-h,Math.max(BASE.y,y)),w,h};applyVB()}
+function zoomAt(f,px,py){const w=VB.w/f,k=w/VB.w;setVB(px-(px-VB.x)*k,py-(py-VB.y)*k,w)}
+function toMap(cx,cy){const r=svg.getBoundingClientRect();return[VB.x+(cx-r.left)/r.width*VB.w,VB.y+(cy-r.top)/r.height*VB.h]}
+// If a place is outside the part of the map on screen, slide the view to it (zoom stays the same).
+function showMe(n){const p=POLE[n];if(!p||!M)return;const mx=VB.w*.08,my=VB.h*.08;
+ if(p[0]<VB.x+mx||p[0]>VB.x+VB.w-mx||p[1]<VB.y+my||p[1]>VB.y+VB.h-my)setVB(p[0]-VB.w/2,p[1]-VB.h/2,VB.w)}
+const ptrs=new Map();let drag=null,pinch=null;
+svg.addEventListener("wheel",e=>{e.preventDefault();const[px,py]=toMap(e.clientX,e.clientY);zoomAt(Math.exp(-e.deltaY*(e.deltaMode?.05:.0015)),px,py)},{passive:false});
+svg.addEventListener("pointerdown",e=>{
+ if(e.pointerType==="mouse"&&e.button!==0)return;
+ ptrs.set(e.pointerId,[e.clientX,e.clientY]);
+ if(ptrs.size===1)drag={x:e.clientX,y:e.clientY,vx:VB.x,vy:VB.y,on:false};
+ else if(ptrs.size===2){const[a,b]=[...ptrs.values()];pinch={d:Math.hypot(a[0]-b[0],a[1]-b[1])||1,w:VB.w};drag=null;suppress=true}});
+svg.addEventListener("pointermove",e=>{
+ if(!ptrs.has(e.pointerId))return;ptrs.set(e.pointerId,[e.clientX,e.clientY]);
+ if(pinch&&ptrs.size>=2){const[a,b]=[...ptrs.values()],d=Math.hypot(a[0]-b[0],a[1]-b[1])||1,[px,py]=toMap((a[0]+b[0])/2,(a[1]+b[1])/2);zoomAt(VB.w/(pinch.w*pinch.d/d),px,py);return}
+ if(!drag)return;const dx=e.clientX-drag.x,dy=e.clientY-drag.y;
+ if(!drag.on){if(Math.hypot(dx,dy)<6||VB.w>=BASE.w-.01)return;drag.on=true;try{svg.setPointerCapture(e.pointerId)}catch(_){}svg.classList.add("panning");peek(null)}
+ const r=svg.getBoundingClientRect(),k=VB.w/r.width;setVB(drag.vx-dx*k,drag.vy-dy*k,VB.w)});
+const endPtr=e=>{
+ if(!ptrs.has(e.pointerId))return;ptrs.delete(e.pointerId);
+ if(drag&&drag.on){suppress=true;setTimeout(()=>suppress=false,60)}
+ if(ptrs.size<2&&pinch){pinch=null;setTimeout(()=>suppress=false,60)}
+ if(!ptrs.size)drag=null;svg.classList.remove("panning")};
+svg.addEventListener("pointerup",endPtr);svg.addEventListener("pointercancel",endPtr);
+const zoomMid=f=>zoomAt(f,VB.x+VB.w/2,VB.y+VB.h/2);
+$("zin").addEventListener("click",()=>GL.on?gZoom(1.5):zoomMid(1.6));$("zout").addEventListener("click",()=>GL.on?gZoom(1/1.5):zoomMid(1/1.6));$("zreset").addEventListener("click",()=>GL.on?gHome():M&&setVB(BASE.x,BASE.y,BASE.w));
+svg.addEventListener("click",e=>{if(suppress)return;const g=e.target.closest("[data-name]");if(g)clickC(g.dataset.name)});
+// Keyboard: one tab stop on the map; arrows move to the nearest country in that direction.
+svg.addEventListener("focusin",e=>{const n=e.target.dataset&&e.target.dataset.name;if(!n||!EL[n]||e.target!==EL[n])return;LIST.forEach(s=>EL[s.name].setAttribute("tabindex",s.name===n?"0":"-1"));showMe(n)});
+svg.addEventListener("keydown",e=>{
+ if(e.key==="+"||e.key==="="){e.preventDefault();zoomMid(1.6);return}if(e.key==="-"||e.key==="_"){e.preventDefault();zoomMid(1/1.6);return}if(e.key==="0"){e.preventDefault();setVB(BASE.x,BASE.y,BASE.w);return}
+ const n=e.target.dataset&&e.target.dataset.name;if(!n||e.target!==EL[n])return;
+ if(e.key==="Enter"||e.key===" "){e.preventDefault();clickC(n);return}
+ const D={ArrowRight:[1,0],ArrowLeft:[-1,0],ArrowDown:[0,1],ArrowUp:[0,-1]}[e.key];if(!D)return;
+ e.preventDefault();let best=null,bs=1e9;
+ LIST.forEach(s=>{if(s.name===n)return;const dx=POLE[s.name][0]-POLE[n][0],dy=POLE[s.name][1]-POLE[n][1];const along=dx*D[0]+dy*D[1],perp=Math.abs(dx*D[1]-dy*D[0]);if(along<=0||perp>along*2)return;const sc=along+perp*1.5;if(sc<bs){bs=sc;best=s.name}});
+ if(best){raise(best);EL[best].focus()}
+});
+
+// ---------- Game state ----------
+const panel=$("panel");
+let mode="find",queue=[],cur=null,idx=0,tries=0,score=0,done=false,missed=[],answered=false,clue="";
+// Header boxes: Score, Rounds Finished, and Best Round (rotates through the best score for each mode). Nothing here goes down after a miss.
+const PB_KEY="wcc-bestround",RF_KEY="wcc-rounds",MODES={find:"Find It",spell:"Spell It",clue:"Clue Hunt"},PBM=["find","spell","clue"];
+let PB={find:0,spell:0,clue:0},rounds=0,pbShow="find",pbT;
+try{Object.assign(PB,JSON.parse(localStorage.getItem(PB_KEY))||{});rounds=+localStorage.getItem(RF_KEY)||0}catch(e){}
+function board(){$("sScore").textContent=score;$("sRounds").textContent=rounds;
+ document.querySelectorAll(".pbi").forEach(e=>{e.querySelector("b").textContent=PB[e.dataset.m]});
+ $("pbSR").textContent="Best round scores. "+PBM.map(m=>MODES[m]+" "+PB[m]).join(", ")+". Press to show the next mode."}
+const reduceM=window.matchMedia("(prefers-reduced-motion: reduce)");
+let pbLast=0;
+// The Best box stacks all three labels in one spot (so it is always as wide as the widest) and rotates the next one in from the top.
+function pbGo(m){if(m===pbShow)return;const old=document.querySelector('.pbi[data-m="'+pbShow+'"]'),nw=document.querySelector('.pbi[data-m="'+m+'"]');
+ old.classList.remove("on");old.classList.add("out");
+ nw.style.transition="none";nw.classList.remove("out");void nw.offsetWidth;nw.style.transition="";nw.classList.add("on");pbShow=m;pbLast=Date.now()}
+function pbNext(){pbGo(PBM[(PBM.indexOf(pbShow)+1)%PBM.length])}
+function pbStart(){clearInterval(pbT);if(!reduceM.matches)pbT=setInterval(pbNext,10000)}
+function pbSet(m){if(MODES[m]){pbGo(m);pbStart()}}
+$("pbBox").addEventListener("click",()=>{if(Date.now()-pbLast<1000)return;pbNext();pbStart()});
+function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+function newRound(){
+ if(!ready)return;
+ resetMap();done=false;missed=[];idx=0;score=0;board();
+ queue=shuffle(LIST.slice()).slice(0,cont==="World"?25:LIST.length);   // a whole-world round is 25 places
+ if(mode==="explore"){explore(null);return}
+ ask();
+}
+async function setCont(c){
+ ready=false;panel.innerHTML=`<h2>Loading the map&hellip;</h2>`;
+ try{await loadMap(c)}catch(e){panel.innerHTML=`<h2>Could not load the map</h2><p class="prompt">Check your connection and choose the continent again.</p>`;return}
+ buildMap(c);ready=true;newRound();
+}
+function win(){board();progress(true)}
+// ---------- Unlocks ----------
+// Milestones: a growing number of right answers (any mode; see unlockNeed in data.js), 10 spelled right in a row, and a perfect round of 10 or more.
+const SPELL_RUN=10;
+let LIB=libLoad(),pending=[];
+function lockedFacts(){return FACTS.filter(f=>!isOpen(f,LIB))}
+function meter(){
+ const left=lockedFacts().length;
+ $("libN").textContent=LIB.got.length;
+ if(!left){$("meterT").textContent="Every fact unlocked!";$("meter").title="Every fact unlocked!";$("ring").dataset.n="\u2713";$("ring").style.setProperty("--p",100);return}
+ const N=unlockNeed(LIB),need=Math.max(1,N-LIB.toward);
+ $("meterT").innerHTML=`<b>${need}</b> more right to unlock a fact`;$("ring").dataset.n=need;$("meter").title=$("meterT").textContent;
+ $("ring").style.setProperty("--p",Math.min(LIB.toward/N*100,100));
+}
+// Pick a random locked fact, usually (70%) about a country the student just practiced.
+function pickFact(){
+ const locked=lockedFacts();if(!locked.length)return null;
+ const near=locked.filter(f=>LIB.seen.includes(f.cc));
+ const from=near.length&&Math.random()<.7?near:locked;
+ return from[Math.floor(Math.random()*from.length)];
+}
+function grant(why){const f=pickFact();if(!f)return;LIB.got.push(f.id);pending.push({f,why})}
+function progress(ok){
+ if(ok&&cur){
+  LIB.seen=[cur.code,...LIB.seen.filter(n=>n!==cur.code)].slice(0,12);
+  const N=unlockNeed(LIB);if(++LIB.toward>=N){LIB.toward=0;grant(`You got ${N} answers right.`)}
+  if(mode==="spell"&&++LIB.spellRun>=SPELL_RUN){LIB.spellRun=0;grant(`Bonus! You spelled ${SPELL_RUN} countries right in a row.`)}
+  const m=$("meter");m.classList.remove("bump");void m.offsetWidth;m.classList.add("bump");
+ }else if(mode==="spell")LIB.spellRun=0;
+ libSave(LIB);meter();
+}
+let lastFocus=null;
+function showUnlock(){
+ if(document.querySelector(".unlock")||!pending.length)return;
+ const {f,why}=pending.shift(),s=C.find(x=>x.code===f.cc);
+ lastFocus=document.activeElement;
+ const d=document.createElement("div");d.className="unlock";d.setAttribute("role","dialog");d.setAttribute("aria-modal","true");d.setAttribute("aria-labelledby","ulT");
+ d.innerHTML=`<div class="ucard"><div class="rays"></div><h2 id="ulT">New Fact: ${esc(s.name)}</h2>
+ <span class="ureg" style="background:var(--band)">${esc(s.cont)}</span>
+ <p class="utext">${esc(f.text)}</p><p class="uwhy">${esc(why)} It's now in your Fact Library (${LIB.got.length} found).</p>
+ <div class="row"><button class="btn" type="button" data-close>Keep Playing</button><a class="btn alt" href="library.html#${f.id}">See My Library</a></div></div>`;
+ document.body.appendChild(d);confetti();
+ const close=()=>{d.remove();document.removeEventListener("keydown",key);if(lastFocus&&lastFocus.isConnected)lastFocus.focus({preventScroll:true});setTimeout(showUnlock,250)};
+ const key=e=>{if(e.key==="Escape")close();if(e.key==="Tab"){const b=[...d.querySelectorAll("button,a")];const i=b.indexOf(document.activeElement);if(e.shiftKey&&i<=0){e.preventDefault();b[b.length-1].focus()}else if(!e.shiftKey&&i===b.length-1){e.preventDefault();b[0].focus()}}};
+ d.querySelector("[data-close]").addEventListener("click",close);
+ d.addEventListener("click",e=>{if(e.target===d)close()});
+ document.addEventListener("keydown",key);
+ d.querySelector("[data-close]").focus({preventScroll:true});
+}
+function confetti(){
+ const c=document.createElement("div");c.className="confetti";
+ const cols=["#ff5a4e","#ffc93c","#0d5fb8","#16a34a","#9fd3ff","#ff9f7a"];
+ c.innerHTML=Array.from({length:70},()=>`<i style="left:${Math.random()*100}%;background:${cols[Math.floor(Math.random()*cols.length)]};animation-delay:${Math.random()*.8}s;animation-duration:${2+Math.random()*1.5}s"></i>`).join("");
+ document.body.appendChild(c);setTimeout(()=>c.remove(),4200);
+}
+// Each time a card opens it shows a random handful of the country's unlocked facts.
+const hasFacts=s=>FACTS.some(f=>f.cc===s.code);
+function openFacts(s){return FACTS.filter(f=>f.cc===s.code&&isOpen(f,LIB))}
+function factList(s,n){const f=shuffle(openFacts(s)).slice(0,n);return `<ul class="facts">${f.map(x=>`<li>${esc(x.text)}</li>`).join("")}</ul>`}
+function lockedNote(s){const k=FACTS.filter(f=>f.cc===s.code&&!isOpen(f,LIB)).length;
+ return k?`<p class="locked-note"><svg class="lockico" viewBox="0 0 16 18" width="16" height="18" aria-hidden="true" focusable="false"><path d="M4.5 8V5.5a3.5 3.5 0 0 1 7 0V8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><rect x="1.5" y="8" width="13" height="9" rx="2.5" fill="currentColor"/><circle cx="8" cy="12.3" r="1.4" fill="#fff"/></svg>${k} more ${k===1?"fact":"facts"} about ${esc(s.name)} still locked. Keep playing to unlock them.</p>`:`<p class="locked-note">You have unlocked every ${esc(s.name)} fact!</p>`}
+function cardFacts(s,full){
+ if(!hasFacts(s))return `<p class="locked-note">Facts about ${esc(s.name)} are coming soon.</p>`;
+ return `<strong>Facts</strong>${factList(s,full?3:2)}${lockedNote(s)}${full&&openFacts(s).length>3?`<button class="btn ghost more-facts" type="button" data-c="${esc(s.code)}">Show Different Facts</button>`:""}`
+}
+const sqmi=km=>{const v=km*0.386102;return v<10?v.toFixed(1):Math.round(v).toLocaleString("en-US")};
+const none='<span class="na">Not listed</span>';
+// 3 significant figures: $3.38 trillion, $24.6 billion, $443 billion
+const usd=v=>{const t=v>=1e12?[v/1e12,"trillion"]:v>=1e9?[v/1e9,"billion"]:[v/1e6,"million"],n=t[0];return "$"+(n>=100?Math.round(n):n>=10?n.toFixed(1):n.toFixed(2))+" "+t[1]};
+function cardTop(s){
+ const area=s.km?`${sqmi(s.km)} sq mi`:null;
+ // Government and Independence show a short version (three lines at most); the full Factbook entry is a footnote.
+ const notes=[];
+ const fnote=(full,label)=>{if(!full)return "";const n=notes.length+1;
+  notes.push(full.length>220
+   ?`<details class="note"><summary><sup>${n}</sup> <b>${label}</b></summary>${esc(full)}</details>`
+   :`<p class="note"><sup>${n}</sup> <b>${label}:</b> ${esc(full)}</p>`);
+  return `<sup class="fnb" aria-label="See note ${n}">${n}</sup>`};
+ const govMark=s.govX?(()=>{const n=notes.length+1;
+  const body=(s.govF?`<p>${esc(s.govF)}</p>`:"")+s.govX.map(x=>`<p><b>${esc(x[0])}:</b> ${esc(x[1])}</p>`).join("");
+  notes.push(`<details class="note"><summary><sup>${n}</sup> <b>Government</b></summary>${body}</details>`);
+  return `<sup class="fnb" aria-label="See note ${n}">${n}</sup>`})():fnote(s.govF,"Government"),indMark=s.terr?"":fnote(s.indF,"Independence");
+ const tag=s.kind||"Territory";
+ const last=s.terr?`<div class="chip"><small>${s.kind?"State of":"Territory of"}</small><b>${esc(s.terr.charAt(0).toUpperCase()+s.terr.slice(1))}</b></div>`:`<div class="chip"><small>Independence${indMark}</small><b class="lim">${s.ind?esc(s.ind):none}</b></div>`;
+ return `<h3>${esc(s.name)}${s.terr?`<small>${tag}</small>`:""}</h3>
+ <div class="chips">
+  <div class="chip"><small>Capital</small><b>${s.cap?esc(s.cap):none}</b></div>
+  <div class="chip"><small>Biggest City</small><b>${s.big?esc(s.big):none}</b></div>
+  <div class="chip"><small>Population${s.py?` (${s.py})`:""}</small><b>${s.pop?fmt(s.pop):none}</b></div>
+  <div class="chip"><small>Area</small><b>${area?esc(area):none}</b></div>
+  <div class="chip"><small>Currency</small><b>${s.cur?esc(s.cur):none}</b></div>
+  <div class="chip"><small>GDP${s.gy?` (${s.gy})`:""}</small><b>${s.gdp?usd(s.gdp):none}</b></div>
+  ${s.kind?"":`<div class="chip"><small>Government${govMark}</small><b class="lim">${s.gov?esc(s.gov):none}</b></div>`}
+  ${last}
+ </div>${notes.join("")}
+ <div class="more">Source: CIA World Factbook, World Bank, IMF, GeoNames, UN, and ISO &middot; <a href="sources.html">All sources</a></div>`
+}
+function card(s,full){return `<div class="fact">${cardTop(s)}${full?cardFacts(s,true):""}</div>`}
+function head(title){return `<h2>${title}</h2><div class="prog"><i style="width:${idx/queue.length*100}%"></i></div><div class="tries">Question ${Math.min(idx+1,queue.length)} of ${queue.length}</div>`}
+function makeClue(s){
+ const opts=[];
+ if(s.cap)opts.push(`Its capital is <b>${esc(s.cap)}</b>.`,`Its capital is <b>${esc(s.cap)}</b>.`);
+ if(s.pop)opts.push(`About <b>${s.pop>=1e6?(s.pop/1e6).toFixed(1)+" million":fmt(s.pop)}</b> people live there.`);
+ if(s.km)opts.push(`Its area is about <b>${sqmi(s.km)} sq mi</b>.`);
+ if(s.ind&&/\d{3,4}/.test(s.ind))opts.push(`Independence: <b>${esc(s.ind)}</b>.`);
+ const re=new RegExp([s.name,...(s.alts||[])].map(x=>x.replace(/[.*+?^${}()|[\]\\]/g,"\\$&").replace(/ /g,"\\s")).join("|"),"gi");
+ return opts[Math.floor(Math.random()*opts.length)].replace(re,"_____");
+}
+function ask(){
+ if(idx>=queue.length){finish();return}
+ try{gRelease()}catch(e){}
+ cur=queue[idx];tries=0;answered=false;showZoom();
+ if(mode==="find"){
+  panel.innerHTML=head("Find It")+`<p class="prompt">Find this country on the map:</p><span class="big">${esc(cur.name)}</span><div class="fb" id="fb"></div><div id="after"></div>`;
+ }else if(mode==="clue"){
+  clue=makeClue(cur);
+  panel.innerHTML=head("Clue Hunt")+`<p class="prompt">Which country is it? Choose it on the map.</p><div class="clue">${clue}</div><div class="fb" id="fb"></div><div id="after"></div>`;
+ }else if(mode==="spell"){
+  cls(cur.name,"target",true);
+  panel.innerHTML=head("Spell It")+`<p class="prompt">Type the name of the country marked in purple.</p>  <form class="spell" id="spellF" autocomplete="off"><label for="ans" class="tries" style="flex-basis:100%">Country name</label><input id="ans" spellcheck="false" autocapitalize="words" autocorrect="off"><button class="btn">Check</button></form>
+  <div class="tiles" id="tiles"></div><div class="fb" id="fb"></div><div id="after"></div>`;
+  $("spellF").addEventListener("submit",checkSpell);
+  setTimeout(()=>$("ans")&&$("ans").focus({preventScroll:true}),30);
+ }
+}
+// Spelling check ignores capitals, accents, hyphens, apostrophes, and a leading "the".
+const norm=t=>t.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[-\u2013\u2014]/g," ").replace(/[^a-z ]/g,"").replace(/^the /,"").replace(/\s+/g," ").trim();
+function tiles(guess){
+ // Wordle-style: green = right letter, right spot; yellow = in the name, wrong spot; grey = not in the name. Only the latest guess is shown.
+ const g=norm(guess),A=[cur.name,...(cur.alts||[])].map(norm);
+ const gl=[...g].filter(c=>c!==" ");
+ const score=a=>{const al=[...a].filter(c=>c!==" "),st=gl.map(()=>"n"),left={};
+  al.forEach((c,i)=>{if(gl[i]===c)st[i]="y";else left[c]=(left[c]||0)+1});
+  gl.forEach((c,i)=>{if(st[i]!=="y"&&left[c]>0){st[i]="m";left[c]--}});
+  return {st,n:al.length,greens:st.filter(x=>x==="y").length}};
+ const best=A.map((a,idx)=>({...score(a),idx})).sort((x,y)=>y.greens-x.greens)[0];
+ // One tile per letter of the real name (grey blanks where the guess was shorter); letters past the end of the name are faded.
+ const ans=A[best.idx],al=[...ans],gaps=new Set();let q=0;al.forEach(c=>{if(c===" ")gaps.add(q);else q++});
+ const t=[];
+ for(let i=0;i<Math.max(gl.length,best.n);i++){
+  if(gaps.has(i))t.push(`<span class="sp"></span>`);
+  if(i>=gl.length)t.push(`<span class="q" aria-hidden="true"></span>`);
+  else{const s=best.st[i],extra=i>=best.n;
+   t.push(`<span class="${s}${extra?" x":""}" aria-label="${esc(gl[i])}, ${extra?"extra letter, past the end of the name":s==="y"?"right spot":s==="m"?"in the name, wrong spot":"not in the name"}">${esc(gl[i])}</span>`)}
+ }
+ $("tiles").innerHTML=t.join("")+`<div class="tries" style="flex-basis:100%">Green: right letter, right spot. Yellow: in the name, but in a different spot. Grey: not in the name. Empty boxes are letters you are missing; faded letters are extra. The name has ${best.n} letters.</div>`;
+}
+function checkSpell(e){
+ e.preventDefault();if(answered)return;
+ const v=$("ans").value;if(!v.trim())return;
+ if([cur.name,...(cur.alts||[])].some(x=>norm(x)===norm(v))){
+  const pts=Math.max(10-tries*3,2);score+=pts;win();
+  correct(`Yes! ${cur.name} is spelled right. +${pts}`);
+ }else{
+  tries++;tiles(v);
+  if(tries>=3){reveal(`The correct spelling is ${cur.name}.`)}
+  else $("fb").className="fb no",$("fb").textContent=`Not quite. Check the colors. ${3-tries} ${3-tries===1?"try":"tries"} left.`;
+ }
+}
+let ptrT;
+function pointAt(name,label,sr){if(LIMIT_ON){flash("bad");if(GL.on)gPoint(name,label,sr,true);return}
+ if(GL.on){gPoint(name,label,sr);return}
+ const p=$("pointer"),box=document.querySelector(".mapbox");
+ if(!PATH[name]){toast(sr,"no",2800);return}
+ showMe(name);
+ const br=box.getBoundingClientRect(),m=PATH[name].getScreenCTM(),sc=m.a;
+ // Aim at the country's best interior point, then walk straight up and straight down to its border.
+ const [px,py]=POLE[name],stp=1/sc,d=DOTC[name];
+ const edge=dir=>{if(d)return d[1]+dir*d[2];let y=py,n=0;while(inC(name,px,y+dir*stp*2)&&n++<1500&&y>-50&&y<M.h+50&&(!M.countries[LISTCODE[name]].v||(y>M.countries[LISTCODE[name]].v[1]&&y<M.countries[LISTCODE[name]].v[1]+M.countries[LISTCODE[name]].v[3])))y+=dir*stp*2;return y};
+ const yTop=edge(-1),yBot=edge(1),LEN=70/sc;
+ // Count how much of another country the arrow would lie over, so it comes in from the side with open sea or land.
+ const clutter=(y0,dir)=>{let c=0;for(let i=1;i<=14;i++){const y=y0+dir*LEN*i/14;if(LIST.some(t=>t.name!==name&&inC(t.name,px,y)))c++}return c};
+ const cTop=clutter(yTop,-1),cBot=clutter(yBot,1);
+ const roomT=yTop*m.d+m.f-br.top,roomB=br.height-(yBot*m.d+m.f-br.top);
+ const up=roomT>=95&&roomB>=95?cBot<cTop:roomT<95;
+ const gap=3/sc,ty=up?yBot+gap:yTop-gap;
+ const tp=[px*m.a+ty*m.c+m.e-br.left,px*m.b+ty*m.d+m.f-br.top];
+ p.classList.remove("show","up");if(up)p.classList.add("up");
+ p.innerHTML=`<span class="bub">${esc(label)}<span class="visually-hidden"> ${esc(sr)}</span></span><svg width="38" height="30" viewBox="0 0 38 30" aria-hidden="true"><path d="M4 3 L19 27 L34 3 Z" fill="#be123c" stroke="#1B2440" stroke-width="3" stroke-linejoin="round"/></svg>`;
+ p.style.left=tp[0]+"px";p.style.top=tp[1]+"px";p.style.setProperty("--bx",(Math.max(80,Math.min(br.width-80,tp[0]))-tp[0])+"px");
+ p.style.setProperty("--td","2800ms");void p.offsetWidth;p.classList.add("show");
+ clearTimeout(ptrT);ptrT=setTimeout(()=>p.classList.remove("show"),2800);
+}
+let toastT;
+function toast(msg,kind,ms){if(LIMIT_ON){flash(kind==="no"?"bad":"good");const f=$("fb");if(f){f.className="fb "+(kind==="no"?"no":"ok");f.textContent=msg}return}ms=ms||1900;const t=$("toast");t.classList.remove("show","no");if(kind)t.classList.add(kind);t.style.setProperty("--td",ms+"ms");t.textContent=msg;void t.offsetWidth;t.classList.add("show");clearTimeout(toastT);toastT=setTimeout(()=>t.classList.remove("show"),ms)}
+function correct(msg){
+ answered=true;cls(cur.name,"target",false);cls(cur.name,"got",true);label(cur.name,"\u2713");
+ toast(msg);after();
+}
+function reveal(msg,point){
+ answered=true;board();missed.push(cur);progress(false);
+ LIST.forEach(t=>cls(t.name,"last",false));cls(cur.name,"target",false);cls(cur.name,"miss",true);cls(cur.name,"last",true);label(cur.name,"\u2717");
+ if(point){clearTimeout(toastT);$("toast").classList.remove("show");pointAt(cur.name,"It's here!",msg)}else toast(msg,"no",2800);after();
+}
+// After an answer: the country's fact card, and a button for the next question.
+function after(){
+ const fb=$("fb"),last=idx+1>=queue.length;
+ peeked=null;showZoom();
+ const facts=hasFacts(cur);
+ const ct=cardTop(cur),hm=ct.match(/^<h3>[\s\S]*?<\/h3>/),nm=hm?hm[0]:`<h3>${esc(cur.name)}</h3>`,rest=hm?ct.slice(hm[0].length):ct;   // the name moves up next to the button
+ panel.innerHTML=`<div class="factbar">${nm}${facts?`<button class="btn" id="seeFacts" type="button">Facts &rarr;</button>`:`<button class="btn" id="next" type="button">${last?"See Results":"Next Country"} &rarr;</button>`}</div>`+fb.outerHTML+`<div class="fact">${rest}</div>`;
+ if(facts){$("seeFacts").addEventListener("click",showFacts);$("seeFacts").focus({preventScroll:true})}
+ else{$("next").addEventListener("click",()=>{idx++;ask()});$("next").focus({preventScroll:true})}
+ if(pending.length&&!LIMIT_ON)setTimeout(showUnlock,700);
+}
+// Step 2: a second card with the country's facts, then on to the next question.
+function showFacts(){
+ const last=idx+1>=queue.length;
+ panel.innerHTML=`<div class="factbar"><h3>${esc(cur.name)}</h3><button class="btn" id="next" type="button">${last?"See Results":"Next Country"} &rarr;</button></div><div class="fact">${cardFacts(cur,false)}</div>`;
+ $("next").addEventListener("click",()=>{idx++;ask()});$("next").focus({preventScroll:true});
+}
+function clickC(n){
+ if(mode==="explore"){explore(n);return}
+ if(mode==="spell"||!cur||answered||done)return;
+ if(n===cur.name){const pts=[10,6,3][tries];score+=pts;win();correct(`Correct! That's ${n}. +${pts}`)}
+ else{
+  tries++;cls(n,"wrong",true);setTimeout(()=>cls(n,"wrong",false),900);
+  if(tries>=3)reveal(`${cur.name} is here on the map.`,true);
+  else toast(`That's ${n}. ${3-tries} ${3-tries===1?"try":"tries"} left.`,"no",2200)
+ }
+}
+function finish(){
+ done=true;cur=null;
+ let newPB=false;rounds++;if(MODES[mode]){newPB=PB[mode]>0&&score>PB[mode];if(score>PB[mode])PB[mode]=score;pbGo(mode)}
+ try{localStorage.setItem(PB_KEY,JSON.stringify(PB));localStorage.setItem(RF_KEY,rounds)}catch(e){}board();showZoom();
+ const total=queue.length,right=total-missed.length;
+ if(!missed.length&&total>=10){grant(`Bonus! A perfect round of ${total}.`);libSave(LIB);meter()}
+ panel.innerHTML=`<h2>Round Complete!</h2><div class="prog"><i style="width:100%"></i></div>
+ <span class="big">${right} of ${total}</span><p class="prompt">You scored <b>${score}</b> points.${newPB?" That is your best round in this mode!":""}</p>
+ ${missed.length?`<p><b>Study these:</b> click one to see its fact card.</p><ul class="misslist">${missed.map(s=>`<li><button data-s="${esc(s.name)}">${esc(s.name)}</button></li>`).join("")}</ul><div id="mc"></div>`:`<p class="prompt">A perfect round. Amazing work!</p>`}
+ <div class="row"><button class="btn" id="again">Play Again</button></div>`;
+ panel.querySelectorAll("[data-s]").forEach(b=>b.addEventListener("click",()=>{$("mc").innerHTML=card(byName[b.dataset.s],true)}));
+ $("again").addEventListener("click",newRound);
+ if(pending.length)setTimeout(showUnlock,900);else if(right/total>=.7)confetti();
+}
+// Explore has two pages, like the other games: the standard facts first, then the country's facts.
+function explore(n,page){
+ LIST.forEach(s=>cls(s.name,"sel",false));
+ if(!n){showZoom();panel.innerHTML=`<h2>Explore</h2><p class="prompt">Choose any country on the map to open its fact card.</p><div class="clue">Try a country you know first, then one you have never heard of.</div>`;return}
+ cls(n,"sel",true);const s=byName[n];
+ if(page===2){
+  panel.innerHTML=`<div class="factbar"><h2 style="margin:0">Explore</h2><button class="btn" id="expBack" type="button">&larr; Back</button></div><div class="fact"><h3>${esc(s.name)}</h3>${cardFacts(s,true)}</div>`;
+  $("expBack").addEventListener("click",()=>explore(n,1));$("expBack").focus({preventScroll:true})}
+ else{
+  const f=hasFacts(s);
+  panel.innerHTML=`<div class="factbar"><h2 style="margin:0">Explore</h2>${f?`<button class="btn" id="expFacts" type="button">Facts &rarr;</button>`:""}</div>`+card(s,false);
+  if(f&&page===1)$("expFacts").focus({preventScroll:true});
+  if(f)$("expFacts").addEventListener("click",()=>explore(n,2))}
+ showZoom();
+}
+panel.addEventListener("click",e=>{const b=e.target.closest(".more-facts");if(!b)return;const s=C.find(x=>x.code===b.dataset.c);b.closest(".fact").querySelector(".facts").outerHTML=factList(s,3)});
+document.querySelectorAll("nav.modes button").forEach(b=>b.addEventListener("click",()=>{
+ mode=b.dataset.mode;pbSet(mode);document.querySelectorAll("nav.modes button").forEach(x=>x.setAttribute("aria-pressed",x===b));
+ $("newRound").textContent=mode==="explore"?"Reset Map":"New Round";
+ newRound();
+}));
+$("newRound").addEventListener("click",newRound);
+$("terrT").addEventListener("change",()=>{terrOn=$("terrT").checked;if(ready&&cont){buildMap(cont);newRound()}});
+$("continent").addEventListener("change",()=>setCont($("continent").value));
+// "Limit Popups": no message boxes or arrows over the map. The result shows in the panel and the map background flashes green or red.
+// Unlock pop-ups wait until the round ends.
+let LIMIT_ON=false;try{LIMIT_ON=localStorage.getItem("wcc-limit")==="1"}catch(e){}
+let flT;function flash(k){if(GL.on)gFlash(k);const m=document.querySelector(".mapbox");m.classList.remove("fl-good","fl-bad");m.classList.add("fl-"+k);clearTimeout(flT);flT=setTimeout(()=>m.classList.remove("fl-"+k),750)}
+$("limitT").checked=LIMIT_ON;
+$("limitT").addEventListener("change",()=>{LIMIT_ON=$("limitT").checked;try{localStorage.setItem("wcc-limit",LIMIT_ON?"1":"0")}catch(e){}});
+// ---------- Globe: turn it, zoom in until it fills the page behind the cards, and find places on it ----------
+// The usual map is still built (hidden) because it holds each place's state (got, miss, target...); the globe draws from it.
+const GL={on:false,lon:10,lat:20,z:1,cx:0,cy:0,R0:200,hover:null,kb:false,fine:false,loading:false,flash:null,dirty:true,base:{},marks:{},anim:null,data:null,bbC:{},bbF:{},riC:{},riF:{},cap:1.6,cont:null,good:"#0f7a3a",sea:"#d7efff",ink:"#1B2440",card:"#fff",terr:true};
+try{GL.terr=localStorage.getItem("wcc-terrain")!=="0"}catch(e){}
+const D2R=Math.PI/180,MAXGZ=40;
+// Three canvases: #globe is the flat drawing of the map (shown only if the browser has no WebGL 2); #gwebgl lights it with terrain, ocean depth and a ball shape; #gtop holds the outlines, markers and labels on top.
+const gcv=document.createElement("canvas");gcv.id="globe";gcv.setAttribute("aria-hidden","true");document.body.appendChild(gcv);
+const gctx=gcv.getContext("2d");
+const gwv=document.createElement("canvas");gwv.id="gwebgl";gwv.setAttribute("aria-hidden","true");document.body.appendChild(gwv);
+const gtv=document.createElement("canvas");gtv.id="gtop";gtv.setAttribute("aria-hidden","true");document.body.appendChild(gtv);
+const gtctx=gtv.getContext("2d");
+const CONTV={"World":[10,20,90],"Africa":[17,1,45],"Asia":[86,24,56],"Europe":[14,53,32],"North America":[-98,40,48],"Oceania":[158,-16,52],"South America":[-60,-20,40]};
+const gR=()=>GL.R0*GL.z;
+function loadScript(src){return new Promise((ok,bad)=>{const s=document.createElement("script");s.src=src;s.onload=ok;s.onerror=bad;document.head.appendChild(s)})}
+const gBox=r=>{let a=1e9,b=1e9,c=-1e9,d=-1e9;for(let i=0;i<r.length;i+=2){const x=r[i],y=r[i+1];if(x<a)a=x;if(x>c)c=x;if(y<b)b=y;if(y>d)d=y}return[a,b,c,d]};
+const gAng=(l1,p1,l2,p2)=>{const a=p1*D2R,b=p2*D2R;return Math.acos(Math.max(-1,Math.min(1,Math.sin(a)*Math.sin(b)+Math.cos(a)*Math.cos(b)*Math.cos((l1-l2)*D2R))))};
+// A small cap that holds a whole piece (its middle point and how far it reaches), so pieces that cannot be on screen are skipped.
+const gCap=b=>{const cl=(b[0]+b[2])/2,cp=(b[1]+b[3])/2;let r=0;for(const q of[[b[0],b[1]],[b[2],b[1]],[b[0],b[3]],[b[2],b[3]],[cl,b[1]],[cl,b[3]],[b[0],cp],[b[2],cp]])r=Math.max(r,gAng(cl,cp,q[0],q[1]));return[cl,cp,r]};
+function gIndex(fine){const bb=fine?GL.bbF:GL.bbC,ri=fine?GL.riF:GL.riC;
+ for(const [code,e] of Object.entries(GL.data.c)){const rs=fine?(window.GLOBE_FINE[code]||e.r):e.r;bb[code]=rs.map(gBox);ri[code]=bb[code].map(gCap)}}
+async function gLoadData(){
+ if(GL.data)return;await loadScript("globe/coarse.js?v=20261218-1");GL.data=window.GLOBE;gIndex(false)}
+function gLoadFine(){if(GL.fine||GL.loading)return;GL.loading=true;loadScript("globe/fine.js?v=20261218-1").then(()=>{gIndex(true);GL.fine=true;GL.dirty=true}).catch(()=>{GL.loading=false})}
+// A marker dot is only shown while the place is too small on screen to see its own shape.
+function gDot(code){const e=GL.data.c[code];if(!e.t)return false;let x0=1e9,y0=1e9,x1=-1e9,y1=-1e9;for(const b of GL.bbC[code]){if(b[0]<x0)x0=b[0];if(b[1]<y0)y0=b[1];if(b[2]>x1)x1=b[2];if(b[3]>y1)y1=b[3]}
+ return Math.max(x1-x0,y1-y0)*D2R*gR()<16}
+// Detailed outlines only once zoomed in; the plainer ones are plenty (and much faster) for the whole-world view.
+const gMoving=()=>!!(GL.tgt||GL.anim||(gDrag&&gDrag.on));
+const gUseFine=()=>GL.fine&&GL.z>5&&!gMoving();
+const gRings=code=>gUseFine()?(window.GLOBE_FINE[code]||GL.data.c[code].r):GL.data.c[code].r;
+const gBB=code=>(gUseFine()?GL.bbF:GL.bbC)[code];
+const gRI=code=>(gUseFine()?GL.riF:GL.riC)[code];
+// How far from the middle of the view anything on screen can be, as an angle on the globe.
+function gCapAngle(){const W=innerWidth,H=innerHeight,R=gR(),d=Math.max(Math.hypot(GL.cx,GL.cy),Math.hypot(W-GL.cx,GL.cy),Math.hypot(GL.cx,H-GL.cy),Math.hypot(W-GL.cx,H-GL.cy));return d>=R?1.6:Math.asin(d/R)+.03}
+// Adds a place's pieces to the current path, skipping pieces that are off screen or on the far side.
+function gPath(ctx,code){const rs=gRings(code),ri=gRI(code),L=GL.lon,P=GL.lat,cap=GL.cap;let any=false;
+ for(let i=0;i<rs.length;i++){const q=ri[i];if(gAng(L,P,q[0],q[1])-q[2]>=cap)continue;if(gRing(ctx,rs[i]))any=true}return any}
+function gProj(lon,lat){const R=gR(),l=(lon-GL.lon)*D2R,p=lat*D2R,p0=GL.lat*D2R,cp=Math.cos(p),sp=Math.sin(p),c0=Math.cos(p0),s0=Math.sin(p0),cl=Math.cos(l);return[GL.cx+R*cp*Math.sin(l),GL.cy-R*(c0*sp-s0*cp*cl),s0*sp+c0*cp*cl]}
+function gInv(px,py){const R=gR(),x=px-GL.cx,y=GL.cy-py,rho=Math.hypot(x,y);if(rho>R)return null;if(rho<1e-6)return[GL.lon,GL.lat];
+ const c=Math.asin(rho/R),p0=GL.lat*D2R,lat=Math.asin(Math.cos(c)*Math.sin(p0)+y*Math.sin(c)*Math.cos(p0)/rho),lon=GL.lon+Math.atan2(x*Math.sin(c),rho*Math.cos(p0)*Math.cos(c)-y*Math.sin(p0)*Math.sin(c))/D2R;
+ return[((lon+540)%360)-180,lat/D2R]}
+// Adds one outline to the current path. Points on the far side are slid out to the edge of the globe, so shapes that cross the horizon still fill neatly.
+const gBuf=[];
+function gRing(ctx,ring){
+ const R=gR(),p0=GL.lat*D2R,c0=Math.cos(p0),s0=Math.sin(p0),cx=GL.cx,cy=GL.cy,L0=GL.lon;let any=false,n=0;
+ for(let i=0;i<ring.length;i+=2){const l=(ring[i]-L0)*D2R,p=ring[i+1]*D2R,cp=Math.cos(p),sp=Math.sin(p),cl=Math.cos(l);
+  let x=R*cp*Math.sin(l),y=R*(c0*sp-s0*cp*cl);
+  if(s0*sp+c0*cp*cl<0){const h=Math.hypot(x,y)||1;x=x/h*R;y=y/h*R}else any=true;
+  gBuf[n++]=cx+x;gBuf[n++]=cy-y}
+ if(!any)return false;
+ ctx.moveTo(gBuf[0],gBuf[1]);for(let i=2;i<n;i+=2)ctx.lineTo(gBuf[i],gBuf[i+1]);ctx.closePath();return true}
+function gFill(n){const c=EL[n]&&EL[n].classList;if(!c)return"#d9d4c8";
+ if(c.contains("wrong"))return"#334155";if(c.contains("target")||c.contains("sel"))return"#8b2cf5";
+ if(c.contains("miss"))return c.contains("last")?"#ffc93c":"#e11d48";if(c.contains("got"))return GL.good;return GL.base[n]||"#9bd"}
+// The key sits at the bottom of the window: the map area takes whatever room is left between the controls and the key.
+function gFit(){const mb=mapbox,lg=$("legend");if(!GL.on||!mb||!lg)return;
+ if(innerWidth<=900){mb.style.height="";return}
+ const top=mb.getBoundingClientRect().top+scrollY;
+ mb.style.height=Math.max(320,Math.round(innerHeight-top-lg.offsetHeight-12))+"px";GL.dirty=true}
+addEventListener("resize",()=>gFit());if(document.fonts&&document.fonts.ready)document.fonts.ready.then(()=>gFit());
+function gCenter(){const b=mapbox.getBoundingClientRect();GL.cx=b.left+b.width/2;GL.cy=b.top+b.height/2;GL.R0=Math.max(60,Math.min(b.width,b.height)/2-4)}
+// ---- the lighting pass (WebGL 2): terrain shading on land, ocean depth, and a ball shape, applied to the flat drawing of the map ----
+const GS={ok:false,gl:null,u:{},t:[],w:0,h:0,ready:0};
+const GVS=`#version 300 es
+void main(){vec2 v=vec2((gl_VertexID<<1)&2,gl_VertexID&2);gl_Position=vec4(v*2.-1.,0.,1.);}`;
+const GFS=`#version 300 es
+precision highp float;
+uniform vec2 uC;uniform float uR,uLon0,uLat0,uW,uH,uTerr;uniform vec3 uSea;
+uniform sampler2D uMap,uRelief,uDepth;
+out vec4 o;
+const float PI=3.14159265;
+void main(){
+ vec2 p=(gl_FragCoord.xy-uC)/uR;float rho=length(p),rr=min(rho,.9999);
+ vec4 m=texture(uMap,vec2(gl_FragCoord.x/uW,1.-gl_FragCoord.y/uH));
+ float a=m.a;vec3 land=m.rgb/max(a,.001),sea=uSea;
+ if(uTerr>.5){
+  float c=asin(rr),sc=sin(c),cc=cos(c),sl0=sin(uLat0),cl0=cos(uLat0);
+  float lat=asin(clamp(cc*sl0+p.y/max(rho,1e-5)*sc*cl0,-1.,1.));
+  float dl=atan(p.x*sc,rr*cl0*cc-p.y*sl0*sc);
+  vec2 uv=vec2((uLon0+dl)/(2.*PI)+.5,.5-lat/PI);
+  vec2 gx=clamp(dFdx(uv),-vec2(.02),vec2(.02)),gy=clamp(dFdy(uv),-vec2(.02),vec2(.02));
+  float rel=textureGrad(uRelief,uv,gx,gy).r,dep=textureGrad(uDepth,uv,gx,gy).r;
+  float s=clamp((rel-.8)*2.4,-1.,1.);
+  land*=1.+(s<0.?s*.62:s*.26)*.6;
+  sea=mix(uSea*vec3(.66,.8,.93),uSea,smoothstep(0.,1.,clamp((dep-.27)/.2,0.,1.)));
+ }
+ vec3 col=mix(sea,land,a);
+ col=mix(col,vec3(1.),.13*(1.-smoothstep(.1,.9,length(p-vec2(-.35,.4)))));
+ col=mix(col,vec3(.106,.141,.251),.2*smoothstep(.6,1.,rho));
+ float edge=rho>1.?0.:smoothstep(1.,1.-2.2/uR,rho);
+ o=vec4(col*edge,edge);
+}`;
+const gHex=h=>{const m=/^#?([0-9a-f]{6})/i.exec(h||"");const n=m?parseInt(m[1],16):0xd7efff;return[(n>>16&255)/255,(n>>8&255)/255,(n&255)/255]};
+function gsTex(unit,url){const g=GS.gl,im=new Image();im.onload=()=>{if(!GS.ok)return;
+ g.activeTexture(g.TEXTURE0+unit);g.bindTexture(g.TEXTURE_2D,GS.t[unit]);g.pixelStorei(g.UNPACK_ALIGNMENT,1);g.pixelStorei(g.UNPACK_PREMULTIPLY_ALPHA_WEBGL,false);
+ g.texImage2D(g.TEXTURE_2D,0,g.R8,g.RED,g.UNSIGNED_BYTE,im);if(g.getError())g.texImage2D(g.TEXTURE_2D,0,g.RGBA,g.RGBA,g.UNSIGNED_BYTE,im);
+ g.generateMipmap(g.TEXTURE_2D);GS.ready++;GL.dirty=true};im.src=url}
+function gsInit(){
+ try{
+  const g=gwv.getContext("webgl2",{antialias:false,alpha:true,premultipliedAlpha:true,powerPreference:"high-performance"});
+  if(!g)return false;
+  const sh=(t,src)=>{const x=g.createShader(t);g.shaderSource(x,src);g.compileShader(x);if(!g.getShaderParameter(x,g.COMPILE_STATUS))throw new Error(g.getShaderInfoLog(x));return x};
+  const pr=g.createProgram();g.attachShader(pr,sh(g.VERTEX_SHADER,GVS));g.attachShader(pr,sh(g.FRAGMENT_SHADER,GFS));g.linkProgram(pr);
+  if(!g.getProgramParameter(pr,g.LINK_STATUS))throw new Error(g.getProgramInfoLog(pr));
+  g.useProgram(pr);g.bindVertexArray(g.createVertexArray());
+  GS.gl=g;GS.u={};for(const n of["uC","uR","uLon0","uLat0","uW","uH","uTerr","uSea","uMap","uRelief","uDepth"])GS.u[n]=g.getUniformLocation(pr,n);
+  const an=g.getExtension("EXT_texture_filter_anisotropic");
+  const mk=(unit,mip)=>{const t=g.createTexture();g.activeTexture(g.TEXTURE0+unit);g.bindTexture(g.TEXTURE_2D,t);
+   g.texParameteri(g.TEXTURE_2D,g.TEXTURE_WRAP_S,mip?g.REPEAT:g.CLAMP_TO_EDGE);g.texParameteri(g.TEXTURE_2D,g.TEXTURE_WRAP_T,g.CLAMP_TO_EDGE);
+   g.texParameteri(g.TEXTURE_2D,g.TEXTURE_MIN_FILTER,mip?g.LINEAR_MIPMAP_LINEAR:g.LINEAR);g.texParameteri(g.TEXTURE_2D,g.TEXTURE_MAG_FILTER,g.LINEAR);
+   if(mip&&an)g.texParameterf(g.TEXTURE_2D,an.TEXTURE_MAX_ANISOTROPY_EXT,Math.min(8,g.getParameter(an.MAX_TEXTURE_MAX_ANISOTROPY_EXT)));return t};
+  GS.t=[mk(0,false),mk(1,true),mk(2,true)];
+  g.uniform1i(GS.u.uMap,0);g.uniform1i(GS.u.uRelief,1);g.uniform1i(GS.u.uDepth,2);
+  GS.w=GS.h=0;GS.ready=0;GS.ok=true;
+  gsTex(1,"globe/relief.jpg?v=20261218-1");gsTex(2,"globe/depth.jpg?v=20261218-1");
+  return true}
+ catch(e){GS.ok=false;return false}}
+gwv.addEventListener("webglcontextlost",e=>{e.preventDefault();GS.ok=false;document.body.classList.remove("gl-ok");GL.dirty=true});
+gwv.addEventListener("webglcontextrestored",()=>{if(gsInit())document.body.classList.add("gl-ok");GL.dirty=true});
+function gsRender(pw,ph){const g=GS.gl,u=GS.u;
+ g.viewport(0,0,pw,ph);g.clearColor(0,0,0,0);g.clear(g.COLOR_BUFFER_BIT);
+ g.activeTexture(g.TEXTURE0);g.bindTexture(g.TEXTURE_2D,GS.t[0]);g.pixelStorei(g.UNPACK_PREMULTIPLY_ALPHA_WEBGL,true);
+ if(GS.w!==gcv.width||GS.h!==gcv.height){g.texImage2D(g.TEXTURE_2D,0,g.RGBA,g.RGBA,g.UNSIGNED_BYTE,gcv);GS.w=gcv.width;GS.h=gcv.height}else g.texSubImage2D(g.TEXTURE_2D,0,0,0,g.RGBA,g.UNSIGNED_BYTE,gcv);
+ const d=pw/innerWidth,sc=gHex(GL.flash||GL.sea);
+ g.uniform2f(u.uC,GL.cx*d,ph-GL.cy*d);g.uniform1f(u.uR,gR()*d);g.uniform1f(u.uLon0,GL.lon*D2R);g.uniform1f(u.uLat0,GL.lat*D2R);g.uniform1f(u.uW,pw);g.uniform1f(u.uH,ph);
+ g.uniform1f(u.uTerr,GL.terr&&GS.ready>=2?1:0);g.uniform3f(u.uSea,sc[0],sc[1],sc[2]);
+ g.drawArrays(g.TRIANGLES,0,3)}
+// ---- drawing ----
+// Outlines, markers and labels go on top, so the terrain shading never tints them.
+function gOverlay(oc,hi,R,zz,W,H){
+ oc.save();oc.beginPath();oc.arc(GL.cx,GL.cy,R,0,6.2832);oc.clip();oc.lineJoin="round";
+ for(const [code] of hi){oc.beginPath();gPath(oc,code);oc.strokeStyle=GL.ink;oc.lineWidth=2.4;oc.stroke()}
+ // markers for tiny places and check marks
+ for(const s of LIST){const code=LISTCODE[s.name],e=GL.data.c[code];if(!e)continue;const p=gProj(e.a[0],e.a[1]);if(p[2]<.04)continue;
+  if(p[0]<-40||p[0]>W+40||p[1]<-40||p[1]>H+40)continue;
+  if(gDot(code)){const c=EL[s.name].classList,hot=c.contains("target")||c.contains("sel")||GL.hover===s.name;
+   oc.beginPath();oc.arc(p[0],p[1],hot?8:6,0,6.2832);oc.fillStyle=gFill(s.name);oc.fill();oc.strokeStyle=hot||c.contains("last")?GL.ink:"#fff";oc.lineWidth=hot?2.4:1.6;oc.stroke()}
+  const m=GL.marks[s.name];if(m&&!gDot(code)&&R>110&&p[2]>.3){oc.font='800 '+Math.round(Math.min(30,16+zz*2))+'px "Atkinson Hyperlegible",sans-serif';oc.textAlign="center";oc.textBaseline="middle";oc.lineWidth=3;oc.strokeStyle="#0008";oc.fillStyle="#fff";oc.strokeText(m,p[0],p[1]);oc.fillText(m,p[0],p[1])}}
+ if(GL.kb){oc.strokeStyle=GL.ink;oc.lineWidth=3;oc.beginPath();oc.arc(GL.cx,GL.cy,14,0,6.2832);oc.moveTo(GL.cx-22,GL.cy);oc.lineTo(GL.cx-8,GL.cy);oc.moveTo(GL.cx+8,GL.cy);oc.lineTo(GL.cx+22,GL.cy);oc.moveTo(GL.cx,GL.cy-22);oc.lineTo(GL.cx,GL.cy-8);oc.moveTo(GL.cx,GL.cy+8);oc.lineTo(GL.cx,GL.cy+22);oc.stroke()}
+ oc.restore();
+ if(R<Math.hypot(W,H)){oc.beginPath();oc.arc(GL.cx,GL.cy,R,0,6.2832);oc.strokeStyle=GL.ink;oc.lineWidth=2;oc.stroke()}
+}
+function gDraw(){
+ const dpr=Math.min(2,window.devicePixelRatio||1),W=innerWidth,H=innerHeight,pw=Math.round(W*dpr),ph=Math.round(H*dpr);
+ // While moving, the flat map is drawn a little smaller and the graphics card smooths it up; it sharpens again when the globe stops.
+ const q=GS.ok&&gMoving()?(dpr>1?1/dpr:1)*GL.mq:1,mw=Math.round(pw*q),mh=Math.round(ph*q);
+ for(const c of GS.ok?[gwv,gtv]:[])if(c.width!==pw||c.height!==ph){c.width=pw;c.height=ph;c.style.width=W+"px";c.style.height=H+"px"}
+ if(gcv.width!==mw||gcv.height!==mh){gcv.width=mw;gcv.height=mh;gcv.style.width=W+"px";gcv.style.height=H+"px"}
+ const ctx=gctx;ctx.setTransform(dpr*q,0,0,dpr*q,0,0);ctx.clearRect(0,0,W,H);
+ const oc=GS.ok?gtctx:ctx;if(GS.ok){oc.setTransform(dpr,0,0,dpr,0,0);oc.clearRect(0,0,W,H)}
+ if(!GL.data||!GL.byCode)return;gCenter();const R=gR(),zz=GL.z;GL.cap=gCapAngle();
+ if(zz>3.5)gLoadFine();
+ ctx.save();ctx.beginPath();ctx.arc(GL.cx,GL.cy,R,0,6.2832);if(!GS.ok){ctx.fillStyle=GL.flash||GL.sea;ctx.fill()}ctx.clip();
+ ctx.lineJoin="round";
+ // land that is not a place in the game
+ ctx.fillStyle="#d9d4c8";ctx.beginPath();for(const r of GL.data.x)gRing(ctx,r);ctx.fill();
+ const inList=GL.inList,hi=[];
+ for(const code in GL.data.c){
+  const s=GL.byCode[code],n=s&&s.name,on=!!(n&&inList.has(n));
+  ctx.beginPath();if(!gPath(ctx,code))continue;
+  ctx.fillStyle=on?gFill(n):"#d9d4c8";ctx.fill();if(on||!(GS.ok&&gMoving())){ctx.strokeStyle=on?"#ffffffe6":"#ffffffb0";ctx.lineWidth=on?1.1:.8;ctx.stroke()}
+  if(on){const c=EL[n].classList;if(c.contains("target")||c.contains("sel")||c.contains("wrong")||c.contains("last")||GL.hover===n)hi.push([code,n])}
+ }
+ if(!GS.ok){ // no WebGL 2: the ball shape is a soft gradient, light from the upper left
+  const g=ctx.createRadialGradient(GL.cx-R*.35,GL.cy-R*.4,R*.1,GL.cx,GL.cy,R);g.addColorStop(0,"#ffffff22");g.addColorStop(.6,"#00000000");g.addColorStop(1,"#1b244033");
+  ctx.fillStyle=g;ctx.beginPath();ctx.arc(GL.cx,GL.cy,R,0,6.2832);ctx.fill()}
+ ctx.restore();
+ gOverlay(oc,hi,R,zz,W,H);
+ if(GS.ok)gsRender(pw,ph);
+}
+// The view eases toward where the student's hand (or wheel) is asking it to go, and glides on after a flick.
+const gTarget=()=>GL.tgt||(GL.tgt={lon:GL.lon,lat:GL.lat,z:GL.z});
+function gStep(now){const t=GL.tgt;if(!t){GL.st=0;return false}
+ const dt=Math.min(64,Math.max(1,now-(GL.st||now-16)));GL.st=now;
+ if(GL.vel){t.lon+=GL.vel.l*dt;t.lat=Math.max(-89,Math.min(89,t.lat+GL.vel.p*dt));const d=Math.exp(-dt/320);GL.vel.l*=d;GL.vel.p*=d;if(Math.hypot(GL.vel.l,GL.vel.p)<.003)GL.vel=null}
+ const a=1-Math.exp(-dt/(reduceMotion?18:60));
+ GL.lon+=(t.lon-GL.lon)*a;GL.lat+=(t.lat-GL.lat)*a;GL.z*=Math.exp(Math.log(t.z/GL.z)*a);
+ if(!GL.vel&&!(gDrag&&gDrag.on)&&Math.abs(t.lon-GL.lon)<.003&&Math.abs(t.lat-GL.lat)<.003&&Math.abs(Math.log(t.z/GL.z))<.001){GL.lon=t.lon;GL.lat=t.lat;GL.z=t.z;GL.tgt=null;GL.st=0;GL.dirty=true}
+ gUi();return true}
+// While the globe is moving, the flat map is drawn at a fraction of full sharpness. The fraction adapts: if frames take longer than about
+// 20 ms it drops (down to 40%), and when there is room it climbs back, so a slow computer trades sharpness for smoothness.
+GL.mq=.75;GL.lt=0;GL.ema=16;
+function gLoop(now){if(!GL.on)return;now=now||performance.now();const sm=gStep(now);
+ if(GL.dirty||GL.anim||sm){GL.dirty=false;
+  if(gMoving()&&GL.lt&&now-GL.lt<120){GL.ema+=(now-GL.lt-GL.ema)*.25;if(GL.ema>20&&GL.mq>.41)GL.mq=Math.max(.4,GL.mq-.08);else if(GL.ema<13&&GL.mq<1)GL.mq=Math.min(1,GL.mq+.03)}
+  GL.lt=now;gDraw()}else GL.lt=0;
+ requestAnimationFrame(gLoop)}
+setInterval(()=>{if(GL.on)GL.dirty=true},2500);addEventListener("resize",()=>GL.dirty=true);addEventListener("scroll",()=>GL.dirty=true,true);
+// ---- moving the view ----
+const reduceMotion=matchMedia("(prefers-reduced-motion: reduce)").matches;
+function gGo(lon,lat,z,ms,done){
+ GL.tgt=null;GL.vel=null;z=Math.max(1,Math.min(MAXGZ,z));
+ if(reduceMotion||!ms){GL.lon=lon;GL.lat=lat;GL.z=z;GL.dirty=true;GL.anim=null;done&&done();return}
+ let dl=((lon-GL.lon+540)%360)-180;const a={t0:performance.now(),l0:GL.lon,p0:GL.lat,z0:GL.z,dl,dp:lat-GL.lat,lz0:Math.log(GL.z),dz:Math.log(z)-Math.log(GL.z)};
+ const step=t=>{if(GL.anim!==a)return;const k=Math.max(0,Math.min(1,(t-a.t0)/ms)),e=k<.5?2*k*k:1-Math.pow(-2*k+2,2)/2;
+  GL.lon=a.l0+a.dl*e;GL.lat=a.p0+a.dp*e;GL.z=Math.exp(a.lz0+a.dz*e);GL.dirty=true;
+  if(k<1)requestAnimationFrame(step);else{GL.anim=null;done&&done()}};
+ GL.anim=a;requestAnimationFrame(step)}
+function gHome(){const v=CONTV[cont]||CONTV.World;gGo(v[0],v[1],1/Math.sin(Math.min(v[2],89)*D2R),700)}
+function gZoom(f){GL.anim=null;GL.rz=false;const t=gTarget();t.z=Math.max(1,Math.min(MAXGZ,t.z*f));GL.dirty=true;gUi()}
+function gUi(){const zi=$("zin"),zo=$("zout"),zr=$("zreset");if(!GL.on||!zi)return;const zt=GL.tgt?GL.tgt.z:GL.z;zi.disabled=zt>=MAXGZ-.01;zo.disabled=zt<=1.01;zr.disabled=false}
+// ---- finding the place under a point ----
+function gInside(lon,lat,r){let ins=false;for(let i=0,j=r.length-2;i<r.length;j=i,i+=2){const xi=r[i],yi=r[i+1],xj=r[j],yj=r[j+1];if((yi>lat)!==(yj>lat)&&lon<(xj-xi)*(lat-yi)/(yj-yi)+xi)ins=!ins}return ins}
+function gHit(px,py){
+ const p0=gInv(px,py);if(!p0)return null;
+ let best=null,bd=14;
+ for(const s of LIST){const code=LISTCODE[s.name],e=GL.data.c[code];if(!e||!gDot(code))continue;const p=gProj(e.a[0],e.a[1]);if(p[2]<.04)continue;const d=Math.hypot(p[0]-px,p[1]-py);if(d<bd){bd=d;best=s.name}}
+ if(best)return best;
+ for(const s of LIST){const code=LISTCODE[s.name],rs=gRings(code),bb=gBB(code);
+  for(let i=0;i<rs.length;i++){const b=bb[i];if(p0[0]<b[0]||p0[0]>b[2]||p0[1]<b[1]||p0[1]>b[3])continue;if(gInside(p0[0],p0[1],rs[i]))return s.name}}
+ return null}
+// ---- mouse, touch, keyboard ----
+const gPtr=new Map();let gDrag=null,gPinch=null,gSup=false;
+const gBg=el=>!el.closest(".panel,.opts,.zctl,.site-header,.game-top,footer,#srcLink,.legend,.unlock,.toast,#gkb,button,a,select,input,label,aside,.zoombox,.side");
+document.addEventListener("pointerdown",e=>{if(!GL.on||!gBg(e.target)||(e.pointerType==="mouse"&&e.button!==0))return;
+ if(e.pointerType==="mouse")e.preventDefault();   // no text selection while grabbing the globe
+ gPtr.set(e.pointerId,[e.clientX,e.clientY]);GL.tgt=null;GL.vel=null;
+ if(gPtr.size===1)gDrag={x:e.clientX,y:e.clientY,l:GL.lon,p:GL.lat,on:false,id:e.pointerId,s:[]};
+ else if(gPtr.size===2){const[a,b]=[...gPtr.values()];gPinch={d:Math.hypot(a[0]-b[0],a[1]-b[1])||1,z:GL.z};gDrag=null;gSup=true}
+ GL.anim=null;GL.rz=false});
+document.addEventListener("pointermove",e=>{if(!GL.on)return;
+ if(!gPtr.has(e.pointerId)){if(e.pointerType==="mouse"&&gBg(e.target)){const tn=performance.now();if(tn-(GL.hvT||0)<50)return;GL.hvT=tn;const n=GL.data?gHit(e.clientX,e.clientY):null;if(n!==GL.hover){GL.hover=n;peek(n);GL.dirty=true}}else if(GL.hover){GL.hover=null;peek(null);GL.dirty=true}return}
+ gPtr.set(e.pointerId,[e.clientX,e.clientY]);
+ if(gPinch&&gPtr.size>=2){const[a,b]=[...gPtr.values()];GL.tgt=null;GL.z=Math.max(1,Math.min(MAXGZ,gPinch.z*(Math.hypot(a[0]-b[0],a[1]-b[1])||1)/gPinch.d));GL.dirty=true;gUi();return}
+ if(!gDrag)return;const dx=e.clientX-gDrag.x,dy=e.clientY-gDrag.y;
+ if(!gDrag.on){if(Math.hypot(dx,dy)<6)return;gDrag.on=true;document.body.classList.add("gpan");try{getSelection().removeAllRanges()}catch(_){};peek(null);GL.hover=null}
+ // The globe follows the pointer exactly (no easing); a zoom that was still easing in is finished first.
+ if(GL.tgt){GL.z=GL.tgt.z;GL.tgt=null}GL.vel=null;
+ const k=1/gR()/D2R;GL.lon=gDrag.l-dx*k;GL.lat=Math.max(-89,Math.min(89,gDrag.p+dy*k));GL.dirty=true});
+const gEnd=e=>{if(!gPtr.has(e.pointerId))return;gPtr.delete(e.pointerId);
+ if(gDrag&&gDrag.on){gSup=true;setTimeout(()=>gSup=false,60);
+  gDrag.on=false}
+ else if(gDrag&&e.type==="pointerup"&&!gSup){const n=gHit(e.clientX,e.clientY);if(n)clickC(n)}
+ if(gPtr.size<2&&gPinch){gPinch=null;setTimeout(()=>gSup=false,60)}
+ if(!gPtr.size)gDrag=null;document.body.classList.remove("gpan")};
+document.addEventListener("pointerup",gEnd);document.addEventListener("pointercancel",gEnd);
+document.addEventListener("wheel",e=>{if(!GL.on||!gBg(e.target))return;e.preventDefault();gZoom(Math.exp(-e.deltaY*(e.deltaMode?.05:.0015)))},{passive:false});
+const gkb=$("gkb");
+gkb.addEventListener("focus",()=>{GL.kb=true;GL.dirty=true;gSay()});gkb.addEventListener("blur",()=>{GL.kb=false;GL.dirty=true});
+function gSay(){const n=gHit(GL.cx,GL.cy);$("gSR").textContent=n?n:"Open sea, or land that is not part of this round."}
+gkb.addEventListener("keydown",e=>{
+ const st=14/Math.pow(GL.z,.8);let h=true;GL.anim=null;GL.rz=false;GL.tgt=null;GL.vel=null;
+ if(e.key==="ArrowLeft")GL.lon-=st;else if(e.key==="ArrowRight")GL.lon+=st;else if(e.key==="ArrowUp")GL.lat=Math.min(89,GL.lat+st);else if(e.key==="ArrowDown")GL.lat=Math.max(-89,GL.lat-st);
+ else if(e.key==="+"||e.key==="=")gZoom(1.4);else if(e.key==="-"||e.key==="_")gZoom(1/1.4);else if(e.key==="0")gHome();
+ else if(e.key==="Enter"||e.key===" "){const n=gHit(GL.cx,GL.cy);if(n)clickC(n)}else h=false;
+ if(h){e.preventDefault();GL.dirty=true;if(e.key.startsWith("Arrow")||e.key==="0")setTimeout(gSay,50)}});
+// ---- the "It's here!" arrow and the green/red flash ----
+// How far to zoom in on a place: enough that it is easy to see, never a huge jump.
+function gRevealZ(name){
+ const code=LISTCODE[name],e=GL.data.c[code],ri=GL.riC[code]||[];let r=0;for(const q of ri)r=Math.max(r,q[2]);
+ const b=mapbox.getBoundingClientRect(),want=.4*Math.min(b.width,b.height),need=r>0?want/(2*Math.sin(Math.min(r,1.4))*GL.R0):6;
+ return Math.min(e.t?12:8,Math.max(need,GL.z*1.25,1.5))}
+// Zoom in a bit on a place and point an arrow at it. quiet = Limit Popups: zoom only, no arrow.
+function gPoint(name,label,sr,quiet){
+ const e=GL.data.c[LISTCODE[name]];if(!e){if(!quiet)toast(sr,"no",2800);return}
+ $("gSR").textContent=sr;
+ const show=()=>{if(quiet)return;const p=gProj(e.a[0],e.a[1]),br=mapbox.getBoundingClientRect(),el=$("pointer");
+  el.classList.remove("show","up");
+  el.innerHTML=`<span class="bub">${esc(label)}<span class="visually-hidden"> ${esc(sr)}</span></span><svg width="38" height="30" viewBox="0 0 38 30" aria-hidden="true"><path d="M4 3 L19 27 L34 3 Z" fill="#be123c" stroke="#1B2440" stroke-width="3" stroke-linejoin="round"/></svg>`;
+  el.style.left=(p[0]-br.left)+"px";el.style.top=(p[1]-br.top-(gDot(LISTCODE[name])?9:2))+"px";el.style.setProperty("--bx","0px");el.style.setProperty("--td","2800ms");void el.offsetWidth;el.classList.add("show");
+  clearTimeout(ptrT);ptrT=setTimeout(()=>el.classList.remove("show"),2800)};
+ gGo(e.a[0],e.a[1],gRevealZ(name),650,show);GL.rz=true}
+// The next question starts from the usual view again, unless the student has moved the globe themselves.
+function gRelease(){if(GL.rz){GL.rz=false;if(GL.on)gHome()}}
+let gFl;function gFlash(k){GL.flash=k==="good"?"#bff0cf":"#ffc9d4";GL.dirty=true;clearTimeout(gFl);gFl=setTimeout(()=>{GL.flash=null;GL.dirty=true},750)}
+// ---- switching between the flat map and the globe ----
+function gRebuild(){
+ GL.byCode={};C.forEach(s=>GL.byCode[s.code]=s);GL.inList=new Set(LIST.map(s=>s.name));GL.base={};GL.marks={};
+ LIST.forEach(s=>{const p=EL[s.name]&&EL[s.name].querySelector("path");if(p)GL.base[s.name]=getComputedStyle(p).fill});
+ const cs=getComputedStyle(document.documentElement);GL.good=cs.getPropertyValue("--good").trim()||GL.good;GL.sea=cs.getPropertyValue("--sea").trim()||GL.sea;GL.ink=cs.getPropertyValue("--ink").trim()||GL.ink;
+ if(GL.cont!==cont){GL.cont=cont;gHome()}gFit();GL.dirty=true;gUi()}
+async function setGlobe(on,save){
+ if(on){try{await gLoadData()}catch(e){return}
+  if(!GS.gl)gsInit();document.body.classList.toggle("gl-ok",GS.ok);
+  const tl=$("terrainT");if(tl)tl.closest("label").style.display=GS.ok?"":"none"}
+ GL.on=on;document.body.classList.toggle("globe-on",on);$("gkb").hidden=!on;
+  const hint=document.querySelector(".zhint");if(hint)hint.textContent=on?"Drag to turn · scroll to zoom":"Drag to move · scroll to zoom";
+ if(on){GL.cont=null;if(ready&&cont)gRebuild();requestAnimationFrame(gLoop)}else{gctx.clearRect(0,0,gcv.width,gcv.height);if(M)applyVB();$("zin")&&($("zout").disabled=$("zreset").disabled=true)}
+ if(!on&&M)fitBase()}
+{const t=$("terrainT");t.checked=GL.terr;t.addEventListener("change",()=>{GL.terr=t.checked;try{localStorage.setItem("wcc-terrain",GL.terr?"1":"0")}catch(e){}GL.dirty=true})}
+setGlobe(true,false);
+
+pbStart();board();meter();setCont($("continent").value);
+}
+</script>
+</body>
+</html>

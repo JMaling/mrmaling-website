@@ -1,0 +1,740 @@
+[
+ {
+  "state": "Michigan",
+  "facts": [
+   {
+    "text": "Michigan is made of two peninsulas, joined by the 5-mile-long Mackinac Bridge.",
+    "category": "geography",
+    "publisher": "National Park Service",
+    "title": "North Country: Trail to Great Adventures (U.S. National Park Service)",
+    "url": "https://www.nps.gov/articles/north-country-trail-to-great-adventures.htm",
+    "quote": "Michigan's 5-mile-long Mackinac Bridge, spanning the waters between its two peninsulas",
+    "origin": "existing"
+   },
+   {
+    "text": "Michigan touches four of the five Great Lakes and has 3,288 miles of freshwater shoreline, the longest of any state.",
+    "category": "geography",
+    "publisher": "U.S. Geological Survey",
+    "title": "Peak streamflow trends in Michigan and their relation to changes in climate, water years 1921–2020",
+    "url": "https://pubs.usgs.gov/publication/sir20235064D/full",
+    "quote": "Flanked by four of the five Great Lakes, Michigan boasts 3,288 miles of freshwater shoreline, which is the longest in the United States",
+    "origin": "existing"
+   },
+   {
+    "text": "The name \"Michigan\" comes from an Ojibwe word meaning large, or great, water or lake.",
+    "category": "culture",
+    "publisher": "U.S. Geological Survey",
+    "title": "Michigan and Landsat",
+    "url": "https://pubs.usgs.gov/publication/fs20213047",
+    "quote": "The name “Michigan” comes from an Ojibwe word meaning large, or great, water or lake.",
+    "origin": "new"
+   },
+   {
+    "text": "Inventors such as Henry Ford, R.E. Olds, David Buick and Walter P. Chrysler made the Detroit area a center for building cars.",
+    "category": "history",
+    "publisher": "National Park Service",
+    "title": "MotorCities National Heritage Area (U.S. National Park Service)",
+    "url": "https://www.nps.gov/places/motorcities-national-heritage-area.htm",
+    "quote": "Local entrepreneurs and inventors, such as R.E. Olds, Henry Ford, David Buick, Walter P. Chrysler, and Henry Leland, invented techniques and methods for making automobiles.",
+    "origin": "existing"
+   },
+   {
+    "text": "The tallest dune at Sleeping Bear Dunes, the Lake Michigan Overlook, rises about 450 feet above the lakeshore.",
+    "category": "nature",
+    "publisher": "National Park Service",
+    "title": "Frequently Asked Questions - Sleeping Bear Dunes National Lakeshore (U.S. National Park Service)",
+    "url": "https://www.nps.gov/slbe/faqs.htm",
+    "quote": "The tallest dune in the park is the Lake Michigan Overlook , which is approximately 450 feet above the lakeshore.",
+    "origin": "existing"
+   },
+   {
+    "text": "Wolves reached Isle Royale by crossing ice from Canada in the late 1940s. Scientists have studied its wolves and moose every year since 1958.",
+    "category": "science",
+    "publisher": "National Park Service",
+    "title": "Wolves - an Ecological Study - Isle Royale National Park (U.S. National Park Service)",
+    "url": "https://www.nps.gov/isro/learn/nature/ecological-studies-of-wolves-on-isle-royale.htm",
+    "quote": "wolves followed decades later after traveling over the ice from Ontario, Canada in the late 1940s. Annual monitoring of wolves and moose began in 1958",
+    "origin": "existing"
+   },
+   {
+    "text": "The colors on the Pictured Rocks cliffs come from minerals: red and orange from iron, green and blue from copper.",
+    "category": "science",
+    "publisher": "National Park Service",
+    "title": "Frequently Asked Questions - Pictured Rocks National Lakeshore (U.S. National Park Service)",
+    "url": "https://www.nps.gov/piro/faqs.htm",
+    "quote": "Mineral seepage creates the cliffs' vibrant colors, which are best seen from the water. Red and orange are iron, green and blue are copper, black is manganese, and white is limonite.",
+    "origin": "new"
+   },
+   {
+    "text": "Counting its share of the Great Lakes, Michigan covers 96,714 square miles, and 40,175 of those square miles are water.",
+    "category": "geography",
+    "publisher": "U.S. Census Bureau",
+    "title": "State Area Measurements and Internal Point Coordinates",
+    "url": "https://www.census.gov/geographies/reference-files/2010/geo/state-area.html",
+    "quote": "Michigan 96,714 250,487 56,539 146,435 40,175 104,052",
+    "origin": "new"
+   },
+   {
+    "text": "In 2025, about 10.1 million people lived in Michigan, the 10th-most of any state.",
+    "category": "people",
+    "publisher": "USAFacts",
+    "title": "How many people live in Michigan? | USAFacts",
+    "url": "https://usafacts.org/data/topics/people-society/population-and-demographics/our-changing-population/state/michigan/",
+    "data_from": "U.S. Census Bureau",
+    "quote": "In 2025, there were 10.1 million people living in Michigan. That makes Michigan the 10th-most populous state",
+    "origin": "new"
+   },
+   {
+    "text": "In 2025, manufacturing was Michigan's biggest industry, producing goods and services worth about $100 billion.",
+    "category": "economy",
+    "publisher": "USAFacts",
+    "title": "What is the gross domestic product (GDP) in Michigan? | USAFacts",
+    "url": "https://usafacts.org/topics/economy/state/michigan/",
+    "data_from": "U.S. Bureau of Economic Analysis",
+    "quote": "The manufacturing industry contributed the most to Michigan’s GDP in 2025, generating a value of $100.1 billion.",
+    "origin": "new"
+   }
+  ],
+  "dropped": [
+   {
+    "text": "Michigan has the longest freshwater shoreline of any state.",
+    "reason": "Confirmed by USGS, but merged into the fact about touching four Great Lakes (same source sentence) to avoid a near-duplicate."
+   }
+  ]
+ },
+ {
+  "state": "Wisconsin",
+  "facts": [
+   {
+    "text": "Wisconsin ranks first in the nation for cheese, and also first for cranberries and snap beans.",
+    "category": "economy",
+    "publisher": "U.S. Geological Survey",
+    "title": "Wisconsin and Landsat",
+    "url": "https://pubs.usgs.gov/publication/fs20223055",
+    "quote": "Wisconsin ranks second in the Nation for milk production, but it ranks first for cheese, cranberries, snap beans, and milk goats.",
+    "origin": "existing"
+   },
+   {
+    "text": "Wisconsin has about 15,000 lakes. Glaciers that melted about 10,000 years ago left one of the densest clusters of lakes in the world in the north.",
+    "category": "geography",
+    "publisher": "U.S. Geological Survey",
+    "title": "Why Study Lakes? An Overview of USGS Lake Studies in Wisconsin",
+    "url": "https://pubs.usgs.gov/fs/fs06303/",
+    "quote": "Wisconsin's 15,000 lakes are prominent features in its landscape and an important public resource. In the northern part of the State, the recent glaciation (ending about 10,000 years ago) created one of the densest clusters of lakes",
+    "origin": "existing"
+   },
+   {
+    "text": "Apostle Islands National Lakeshore has 21 islands in Lake Superior and is known for its sea caves.",
+    "category": "nature",
+    "publisher": "National Park Service",
+    "title": "Apostle Islands National Lakeshore (U.S. National Park Service)",
+    "url": "https://www.nps.gov/apis/index.htm",
+    "quote": "features 21 stunning islands, a scenic 12-mile shoreline along Lake Superior, and is located within the ancestral homeland of the Ojibwe people. Established in 1970, the park showcases picturesque sea caves",
+    "origin": "existing"
+   },
+   {
+    "text": "The Apostle Islands have the largest collection of lighthouses in the National Park System.",
+    "category": "history",
+    "publisher": "National Park Service",
+    "title": "Apostle Islands National Lakeshore (U.S. National Park Service)",
+    "url": "https://www.nps.gov/apis/index.htm",
+    "quote": "the largest collection of lighthouses in the National Park system",
+    "origin": "new"
+   },
+   {
+    "text": "Margarethe Meyer Schurz opened the first kindergarten in the United States, a play-based program in her home in Watertown, Wisconsin.",
+    "category": "people",
+    "publisher": "National Park Service",
+    "title": "National Register of Historic Places Registration Form: Roosevelt School",
+    "url": "https://www.nps.gov/subjects/nationalregister/upload/100000924_Roosevelt-School.pdf",
+    "quote": "born Margarethe Meyer Schurz (1833-1876) opened the United States' first kindergarten, or \"child's garden,\" program in her home in Watertown, Wisconsin",
+    "origin": "existing"
+   },
+   {
+    "text": "The Ice Age National Scenic Trail runs about 1,200 miles and follows the edge of the last great glacier in North America.",
+    "category": "geography",
+    "publisher": "National Park Service",
+    "title": "Frequently Asked Questions - Ice Age National Scenic Trail (U.S. National Park Service)",
+    "url": "https://www.nps.gov/iatr/faqs.htm",
+    "quote": "Located entirely in Wisconsin, the route of the Trail generally follows the edges of the last continental glacier in North America",
+    "origin": "new"
+   },
+   {
+    "text": "Wisconsin's coldest temperature on record, -55 °F, was measured in Couderay on February 4, 1996.",
+    "category": "science",
+    "publisher": "National Weather Service",
+    "title": "20 Year Anniversary of Minnesota and Wisconsin Record Cold Day",
+    "url": "https://www.weather.gov/dlh/1996Cold",
+    "quote": "On February 4th the town of Couderay, WI saw the temperature plunge to -55 °F. This broke previously existing all time Wisconsin record low",
+    "origin": "new"
+   },
+   {
+    "text": "Wisconsin has more than 17 million acres of forest, much of it regrown after heavy timber cutting in the 1800s and early 1900s.",
+    "category": "nature",
+    "publisher": "U.S. Geological Survey",
+    "title": "Wisconsin and Landsat",
+    "url": "https://pubs.usgs.gov/publication/fs20223055",
+    "quote": "Wisconsin contains more than 17 million acres of hardwood and coniferous forest, much of it on land reforested since the large-scale timber cutting of the 1800s and early 1900s.",
+    "origin": "new"
+   },
+   {
+    "text": "In 2025, about 5.97 million people lived in Wisconsin.",
+    "category": "people",
+    "publisher": "USAFacts",
+    "title": "How many people live in Wisconsin? | USAFacts",
+    "url": "https://usafacts.org/data/topics/people-society/population-and-demographics/our-changing-population/state/wisconsin/",
+    "data_from": "U.S. Census Bureau",
+    "quote": "In 2025, there were 5.97 million people living in Wisconsin.",
+    "origin": "new"
+   },
+   {
+    "text": "In 2025, manufacturing was Wisconsin's biggest industry, producing goods and services worth about $56 billion.",
+    "category": "economy",
+    "publisher": "USAFacts",
+    "title": "What is the gross domestic product (GDP) in Wisconsin? | USAFacts",
+    "url": "https://usafacts.org/topics/economy/state/wisconsin/",
+    "data_from": "U.S. Bureau of Economic Analysis",
+    "quote": "The manufacturing industry contributed the most to Wisconsin’s GDP in 2025, generating a value of $56.1 billion.",
+    "origin": "new"
+   }
+  ],
+  "dropped": [
+   {
+    "text": "The nickname \"Badger State\" comes from 1800s lead miners who dug homes into hillsides, like badgers.",
+    "reason": "Could not confirm on an openable source: the Library of Congress pages that state it are blocked by a bot check, and no NPS or USGS page explaining the nickname was found."
+   }
+  ]
+ },
+ {
+  "state": "Minnesota",
+  "facts": [
+   {
+    "text": "The Mississippi River begins at Lake Itasca in Minnesota and flows about 2,350 miles across the country.",
+    "category": "geography",
+    "publisher": "National Park Service",
+    "title": "Mississippi River Facts - Mississippi National River & Recreation Area (U.S. National Park Service)",
+    "url": "https://www.nps.gov/miss/riverfacts.htm",
+    "quote": "flowing 2,350 miles from its source at Lake Itasca through the center of the continental United States",
+    "origin": "existing"
+   },
+   {
+    "text": "Minnesota is called the \"Land of 10,000 Lakes,\" and scientists have used satellite images to measure the water clarity of more than 10,000 of them.",
+    "category": "science",
+    "publisher": "U.S. Geological Survey",
+    "title": "Minnesota and Landsat",
+    "url": "https://pubs.usgs.gov/publication/fs20203059/full",
+    "quote": "Using Landsat, researchers at the University of Minnesota were able to classify the water clarity of more than 10,000 lakes in the State.",
+    "origin": "new"
+   },
+   {
+    "text": "Voyageurs National Park is named for the voyageurs, travelers who paddled these waterways more than 250 years ago. \"Voyageur\" is French for traveler.",
+    "category": "history",
+    "publisher": "National Park Service",
+    "title": "History & Culture - Voyageurs National Park (U.S. National Park Service)",
+    "url": "https://www.nps.gov/voya/learn/historyculture/index.htm",
+    "quote": "The voyageur - a French word meaning traveler - the namesake of Voyageurs National Park - began journeying through these interconnected waterways over 250 years ago",
+    "origin": "existing"
+   },
+   {
+    "text": "The widest part of the Mississippi River is at Lake Winnibigoshish in northern Minnesota, where it is more than 11 miles across.",
+    "category": "geography",
+    "publisher": "National Park Service",
+    "title": "Mississippi River Facts - Mississippi National River & Recreation Area (U.S. National Park Service)",
+    "url": "https://www.nps.gov/miss/riverfacts.htm",
+    "quote": "The widest part of the Mississippi can be found at Lake Winnibigoshish near Bena, MN, where it is wider than 11 miles.",
+    "origin": "new"
+   },
+   {
+    "text": "Minnesota's coldest temperature on record, -60 °F, was measured in the town of Tower in February 1996.",
+    "category": "science",
+    "publisher": "National Weather Service",
+    "title": "20 Year Anniversary of Minnesota and Wisconsin Record Cold Day",
+    "url": "https://www.weather.gov/dlh/1996Cold",
+    "quote": "The temperature at the town of Tower, MN plummeted to -60 °F",
+    "origin": "new"
+   },
+   {
+    "text": "For over 3,000 years, Indigenous people have quarried red stone at Pipestone National Monument to make pipes used in prayer and ceremony.",
+    "category": "culture",
+    "publisher": "National Park Service",
+    "title": "Pipestone National Monument (U.S. National Park Service)",
+    "url": "https://www.nps.gov/pipe/index.htm",
+    "quote": "For over 3,000 years, Indigenous people have quarried the red stone at this site to make pipes used in prayer and ceremony",
+    "origin": "new"
+   },
+   {
+    "text": "Grand Portage National Monument tells how the Grand Portage Anishinaabe and the North West Company worked as partners in the fur trade.",
+    "category": "history",
+    "publisher": "National Park Service",
+    "title": "Grand Portage National Monument (U.S. National Park Service)",
+    "url": "https://www.nps.gov/grpo/index.htm",
+    "quote": "Explore the partnership between the Grand Portage Anishinaabe and the North West Company during the North American fur trade.",
+    "origin": "new"
+   },
+   {
+    "text": "In 2025, about 5.83 million people lived in Minnesota.",
+    "category": "people",
+    "publisher": "USAFacts",
+    "title": "How many people live in Minnesota? | USAFacts",
+    "url": "https://usafacts.org/data/topics/people-society/population-and-demographics/our-changing-population/state/minnesota/",
+    "data_from": "U.S. Census Bureau",
+    "quote": "In 2025, there were 5.83 million people living in Minnesota.",
+    "origin": "new"
+   },
+   {
+    "text": "In 2024, Minneapolis was Minnesota's largest city, with about 428,600 residents.",
+    "category": "people",
+    "publisher": "USAFacts",
+    "title": "How many people live in Minnesota? | USAFacts",
+    "url": "https://usafacts.org/data/topics/people-society/population-and-demographics/our-changing-population/state/minnesota/",
+    "data_from": "U.S. Census Bureau",
+    "quote": "The largest city in Minnesota is Minneapolis with about 428,600 residents in 2024.",
+    "origin": "new"
+   },
+   {
+    "text": "In 2025, professional and business services were the biggest part of Minnesota's economy, worth about $61 billion.",
+    "category": "economy",
+    "publisher": "USAFacts",
+    "title": "What is the gross domestic product (GDP) in Minnesota? | USAFacts",
+    "url": "https://usafacts.org/topics/economy/state/minnesota/",
+    "data_from": "U.S. Bureau of Economic Analysis",
+    "quote": "The professional and business services industry contributed the most to Minnesota’s GDP in 2025, generating a value of $61.4 billion.",
+    "origin": "new"
+   }
+  ],
+  "dropped": [
+   {
+    "text": "Minnesota calls itself the \"Land of 10,000 Lakes,\" but it actually has more than 11,000.",
+    "reason": "The \"more than 11,000\" count was not found on any openable source (the USGS Landsat fact sheet now only says \"Land of 10,000 Lakes\"); replaced with a USGS-verified fact about the nickname."
+   },
+   {
+    "text": "Duluth, on Lake Superior, is the farthest-west port that ships can reach from the Atlantic Ocean through the Great Lakes.",
+    "reason": "Only found on the port authority, tourism and news sites, not on any allowed government source."
+   }
+  ]
+ },
+ {
+  "state": "Iowa",
+  "facts": [
+   {
+    "text": "Iowa leads the United States in growing corn and raising hogs, and the hogs eat much of the corn grown there.",
+    "category": "economy",
+    "publisher": "U.S. Geological Survey",
+    "title": "Iowa and Landsat",
+    "url": "https://pubs.usgs.gov/publication/fs20223061/full",
+    "quote": "Iowa consistently leads the United States in corn production and in the production of hogs, which in turn consume a sizable share of the corn grown there.",
+    "origin": "existing"
+   },
+   {
+    "text": "Iowa is bordered by the Mississippi River on the east and by the Missouri and Big Sioux Rivers on the west.",
+    "category": "geography",
+    "publisher": "U.S. Geological Survey",
+    "title": "Drainage Areas of Iowa Streams",
+    "url": "https://pubs.usgs.gov/unnumbered/70174078/DAIowaStreams1957.pdf",
+    "quote": "bounded on the east by the Mississippi River and on the west by the Missouri and Big Sioux Rivers",
+    "origin": "existing"
+   },
+   {
+    "text": "Herbert Hoover was born in West Branch, Iowa. He was orphaned at age nine and later spent a long career in public service, including as president.",
+    "category": "people",
+    "publisher": "National Park Service",
+    "title": "Herbert Hoover National Historic Site (U.S. National Park Service)",
+    "url": "https://www.nps.gov/heho/index.htm",
+    "quote": "Orphaned at age nine, Herbert Hoover left West Branch never to live here again. In later years, he returned to his humble birthplace to celebrate his long career of public service.",
+    "origin": "existing"
+   },
+   {
+    "text": "Effigy Mounds National Monument protects more than 200 American Indian mounds along the Upper Mississippi River.",
+    "category": "history",
+    "publisher": "National Park Service",
+    "title": "Effigy Mounds National Monument (U.S. National Park Service)",
+    "url": "https://www.nps.gov/efmo/index.htm",
+    "quote": "The 200 plus American Indian mounds are located in one of the most picturesque sections of the Upper Mississippi River Valley.",
+    "origin": "existing"
+   },
+   {
+    "text": "In 1839, Iowa and Missouri argued over their border in the \"Honey War.\" Both sides went home without firing a shot.",
+    "category": "history",
+    "publisher": "National Park Service",
+    "title": "The Honey War (U.S. National Park Service)",
+    "url": "https://www.nps.gov/places/the-honey-war.htm",
+    "quote": "both sides demobilized and withdrew without firing a shot.",
+    "origin": "new"
+   },
+   {
+    "text": "In 2020, Iowa made nearly 4.5 billion gallons of ethanol fuel from corn, more than any other state.",
+    "category": "science",
+    "publisher": "U.S. Geological Survey",
+    "title": "Iowa and Landsat",
+    "url": "https://pubs.usgs.gov/publication/fs20223061/full",
+    "quote": "Corn also drives Iowa’s ethanol industry, which put nearly 4.5 billion gallons of fuel into the supply chain in 2020—more than any other State",
+    "origin": "new"
+   },
+   {
+    "text": "On August 10, 2020, a derecho, a long line of powerful storms, crossed Iowa with winds estimated as high as 140 mph near Cedar Rapids.",
+    "category": "science",
+    "publisher": "National Weather Service",
+    "title": "Midwest Derecho - August 10, 2020",
+    "url": "https://www.weather.gov/dvn/summary_081020",
+    "quote": "Maximum estimated winds were around 140 mph , which caused extensive damage to an apartment complex in southwest Cedar Rapids, IA.",
+    "origin": "new"
+   },
+   {
+    "text": "In 2025, about 3.24 million people lived in Iowa.",
+    "category": "people",
+    "publisher": "USAFacts",
+    "title": "How many people live in Iowa? | USAFacts",
+    "url": "https://usafacts.org/data/topics/people-society/population-and-demographics/our-changing-population/state/iowa/",
+    "data_from": "U.S. Census Bureau",
+    "quote": "In 2025, there were 3.24 million people living in Iowa.",
+    "origin": "new"
+   },
+   {
+    "text": "In 2024, Des Moines was Iowa's largest city, with about 213,100 residents.",
+    "category": "people",
+    "publisher": "USAFacts",
+    "title": "How many people live in Iowa? | USAFacts",
+    "url": "https://usafacts.org/data/topics/people-society/population-and-demographics/our-changing-population/state/iowa/",
+    "data_from": "U.S. Census Bureau",
+    "quote": "The largest city in Iowa is Des Moines with about 213,100 residents in 2024.",
+    "origin": "new"
+   },
+   {
+    "text": "In 2025, manufacturing was Iowa's biggest industry, producing goods and services worth about $35 billion.",
+    "category": "economy",
+    "publisher": "USAFacts",
+    "title": "What is the gross domestic product (GDP) in Iowa? | USAFacts",
+    "url": "https://usafacts.org/topics/economy/state/iowa/",
+    "data_from": "U.S. Bureau of Economic Analysis",
+    "quote": "The manufacturing industry contributed the most to Iowa’s GDP in 2025, generating a value of $34.9 billion.",
+    "origin": "new"
+   }
+  ],
+  "dropped": []
+ },
+ {
+  "state": "Missouri",
+  "facts": [
+   {
+    "text": "The Gateway Arch in St. Louis is 630 feet tall, and it is also 630 feet wide from leg to leg at the ground.",
+    "category": "culture",
+    "publisher": "National Park Service",
+    "title": "Frequently Asked Questions - Gateway Arch National Park (U.S. National Park Service)",
+    "url": "https://www.nps.gov/jeff/faqs.htm",
+    "quote": "The Arch is 630 feet (192 meters) tall; 630 feet is also the distance from leg to leg at ground level.",
+    "origin": "existing"
+   },
+   {
+    "text": "In 1843, a wagon train of nearly 1,000 people gathered at Independence, Missouri, to travel west to Oregon.",
+    "category": "history",
+    "publisher": "National Park Service",
+    "title": "History & Culture - Oregon National Historic Trail (U.S. National Park Service)",
+    "url": "https://www.nps.gov/oreg/learn/historyculture/index.htm",
+    "quote": "In the spring of 1843, a wagon train of nearly 1,000 people organized at Independence, Missouri with plans to reach Oregon Country.",
+    "origin": "existing"
+   },
+   {
+    "text": "After nearly eight years as president, Harry S Truman went home in 1953 to his house in Independence, Missouri.",
+    "category": "people",
+    "publisher": "National Park Service",
+    "title": "History & Culture - Harry S Truman National Historic Site (U.S. National Park Service)",
+    "url": "https://www.nps.gov/hstr/learn/historyculture/index.htm",
+    "quote": "After serving nearly eight years as President, Truman went home in 1953. For Harry and Bess, the love of his life, home meant 219 North Delaware Street in Independence",
+    "origin": "existing"
+   },
+   {
+    "text": "Dred and Harriet Scott sued for their freedom from slavery in the Old Courthouse in St. Louis, now part of Gateway Arch National Park.",
+    "category": "history",
+    "publisher": "National Park Service",
+    "title": "Gateway Arch National Park (U.S. National Park Service)",
+    "url": "https://www.nps.gov/jeff/index.htm",
+    "quote": "Dred and Harriet Scott, who sued for their freedom in the Old Courthouse.",
+    "origin": "new"
+   },
+   {
+    "text": "As a boy on a Missouri farm, George Washington Carver was known as the \"Plant Doctor.\" He grew up to be a famous agricultural scientist.",
+    "category": "people",
+    "publisher": "National Park Service",
+    "title": "George Washington Carver National Monument (U.S. National Park Service)",
+    "url": "https://www.nps.gov/gwca/index.htm",
+    "quote": "The young child known as the \"Plant Doctor\" tended his secret garden while observing the day-to-day operations of a 19th century farm.",
+    "origin": "new"
+   },
+   {
+    "text": "Ozark National Scenic Riverways was the first national park area created to protect a river system.",
+    "category": "nature",
+    "publisher": "National Park Service",
+    "title": "Ozark National Scenic Riverways (U.S. National Park Service)",
+    "url": "https://www.nps.gov/ozar/index.htm",
+    "quote": "Ozark National Scenic Riverways is the first national park area to protect a river system.",
+    "origin": "new"
+   },
+   {
+    "text": "In 2020, the center of the U.S. population was near Hartville, Missouri, a town of 594 people.",
+    "category": "geography",
+    "publisher": "U.S. Census Bureau",
+    "title": "Centers of Population",
+    "url": "https://www.census.gov/geographies/reference-files/time-series/geo/centers-population.html",
+    "quote": "Hartville, Missouri, the nearest incorporated municipality to the 2020 center of population, is a town of 594 people in Wright County, Missouri.",
+    "origin": "new"
+   },
+   {
+    "text": "In 1811 and 1812, a series of major earthquakes shook the New Madrid region along the Mississippi River.",
+    "category": "science",
+    "publisher": "U.S. Geological Survey",
+    "title": "Earthquake Hazard in the New Madrid Seismic Zone Remains a Concern (USGS Fact Sheet 2009-3071)",
+    "url": "https://pubs.usgs.gov/fs/2009/3071/pdf/FS09-3071.pdf",
+    "quote": "There are historical accounts of major earthquakes in the New Madrid region during 1811–12.",
+    "origin": "new"
+   },
+   {
+    "text": "In 2025, about 6.27 million people lived in Missouri.",
+    "category": "people",
+    "publisher": "USAFacts",
+    "title": "How many people live in Missouri? | USAFacts",
+    "url": "https://usafacts.org/data/topics/people-society/population-and-demographics/our-changing-population/state/missouri/",
+    "data_from": "U.S. Census Bureau",
+    "quote": "In 2025, there were 6.27 million people living in Missouri.",
+    "origin": "new"
+   },
+   {
+    "text": "In 2025, professional and business services were the biggest part of Missouri's economy, worth about $52 billion.",
+    "category": "economy",
+    "publisher": "USAFacts",
+    "title": "What is the gross domestic product (GDP) in Missouri? | USAFacts",
+    "url": "https://usafacts.org/topics/economy/state/missouri/",
+    "data_from": "U.S. Bureau of Economic Analysis",
+    "quote": "The professional and business services industry contributed the most to Missouri’s GDP in 2025, generating a value of $51.6 billion.",
+    "origin": "new"
+   }
+  ],
+  "dropped": [
+   {
+    "text": "Author Mark Twain grew up in Hannibal, Missouri, on the Mississippi River.",
+    "reason": "Could not reach a supporting page on an allowed site (Library of Congress pages are blocked by a bot check; no NPS page found)."
+   },
+   {
+    "text": "Missouri borders eight other states, tied with Tennessee for the most.",
+    "reason": "No supporting page found on any allowed government source."
+   }
+  ]
+ },
+ {
+  "state": "Kansas",
+  "facts": [
+   {
+    "text": "Kansas sits at the geographic center of the 48 connected U.S. states.",
+    "category": "geography",
+    "publisher": "U.S. Geological Survey",
+    "title": "Kansas and Landsat",
+    "url": "https://pubs.usgs.gov/publication/fs20223057/full",
+    "quote": "the State at the geographic center of the conterminous United States contains much more than fields and pastures",
+    "origin": "existing"
+   },
+   {
+    "text": "Kansas is one of the country's top producers of wheat, grain sorghum and cattle, and 87 percent of its land is used for farming.",
+    "category": "economy",
+    "publisher": "U.S. Geological Survey",
+    "title": "Kansas and Landsat",
+    "url": "https://pubs.usgs.gov/publication/fs20223057/full",
+    "quote": "87 percent of Kansas land is devoted to it ( Kansas Department of Agriculture, 2016a ). As a key contributor to the State’s economy, agriculture makes Kansas one of the top producers of wheat, grain sorghum, and cattle",
+    "origin": "existing"
+   },
+   {
+    "text": "In 1954, in Brown v. Board of Education of Topeka, the U.S. Supreme Court ruled that segregating public schools by race was unconstitutional.",
+    "category": "government",
+    "publisher": "National Archives",
+    "title": "Brown v. Board of Education (1954) | National Archives",
+    "url": "https://www.archives.gov/milestone-documents/brown-v-board-of-education",
+    "quote": "State-sanctioned segregation of public schools was a violation of the 14th amendment and was therefore unconstitutional.",
+    "origin": "existing"
+   },
+   {
+    "text": "The Brown v. Board case began when 13 parents in Topeka tried to enroll their children in white schools and were refused.",
+    "category": "history",
+    "publisher": "National Park Service",
+    "title": "History & Culture - Brown v. Board of Education National Historical Park (U.S. National Park Service)",
+    "url": "https://www.nps.gov/brvb/learn/historyculture/index.htm",
+    "quote": "Started by the NAACP, 13 parents in Topeka, KS. enrolled their children in white schools but were refused.",
+    "origin": "new"
+   },
+   {
+    "text": "Tallgrass prairie once covered 170 million acres of North America. Less than 4% is left, mostly in the Kansas Flint Hills.",
+    "category": "nature",
+    "publisher": "National Park Service",
+    "title": "Tallgrass Prairie National Preserve (U.S. National Park Service)",
+    "url": "https://www.nps.gov/tapr/index.htm",
+    "quote": "Tallgrass prairie once covered 170 million acres of North America, but within a generation most of it had been transformed into farms, cities, and towns. Today less than 4% remains intact, mostly in the Kansas Flint Hills.",
+    "origin": "new"
+   },
+   {
+    "text": "Nicodemus, founded by formerly enslaved African Americans from Kentucky, is the oldest remaining Black settlement west of the Mississippi River.",
+    "category": "history",
+    "publisher": "National Park Service",
+    "title": "Nicodemus National Historic Site (U.S. National Park Service)",
+    "url": "https://www.nps.gov/nico/index.htm",
+    "quote": "It is the oldest remaining Black settlement west of the Mississippi River.",
+    "origin": "new"
+   },
+   {
+    "text": "In 1905, two University of Kansas professors discovered helium in natural gas from a Kansas well.",
+    "category": "science",
+    "publisher": "U.S. Geological Survey",
+    "title": "Kansas and Landsat",
+    "url": "https://pubs.usgs.gov/publication/fs20223057/full",
+    "quote": "After two University of Kansas professors discovered helium in a sample from one natural gas well in 1905, Kansas became a substantial supplier.",
+    "origin": "new"
+   },
+   {
+    "text": "Cheyenne Bottoms, a 41,000-acre marsh, is the largest marsh in the interior United States and a stop for endangered whooping cranes.",
+    "category": "nature",
+    "publisher": "U.S. Geological Survey",
+    "title": "Kansas and Landsat",
+    "url": "https://pubs.usgs.gov/publication/fs20223057/full",
+    "quote": "Cheyenne Bottoms—the largest marsh in the interior United States at 41,000 acres—welcomes migrating birds, including the endangered Grus americana (Linnaeus, 1758; whooping crane)",
+    "origin": "new"
+   },
+   {
+    "text": "In 2025, about 2.98 million people lived in Kansas.",
+    "category": "people",
+    "publisher": "USAFacts",
+    "title": "How many people live in Kansas? | USAFacts",
+    "url": "https://usafacts.org/data/topics/people-society/population-and-demographics/our-changing-population/state/kansas/",
+    "data_from": "U.S. Census Bureau",
+    "quote": "In 2025, there were 2.98 million people living in Kansas.",
+    "origin": "new"
+   },
+   {
+    "text": "In 2025, manufacturing was Kansas's biggest industry, producing goods and services worth about $30 billion.",
+    "category": "economy",
+    "publisher": "USAFacts",
+    "title": "What is the gross domestic product (GDP) in Kansas? | USAFacts",
+    "url": "https://usafacts.org/topics/economy/state/kansas/",
+    "data_from": "U.S. Bureau of Economic Analysis",
+    "quote": "The manufacturing industry contributed the most to Kansas’s GDP in 2025, generating a value of $29.7 billion.",
+    "origin": "new"
+   }
+  ],
+  "dropped": [
+   {
+    "text": "Amelia Earhart, the pilot who flew solo across the Atlantic, was born in Atchison, Kansas, in 1897.",
+    "reason": "No supporting page found on an allowed site (Britannica and Library of Congress cannot be opened here)."
+   },
+   {
+    "text": "President Dwight D. Eisenhower grew up in Abilene, Kansas.",
+    "reason": "No supporting page found on an allowed site (the Eisenhower Library site is not on the allowed list)."
+   }
+  ]
+ },
+ {
+  "state": "Nebraska",
+  "facts": [
+   {
+    "text": "Scotts Bluff towers about 800 feet above the North Platte River and was a landmark for travelers on the Oregon, California and Mormon Trails.",
+    "category": "history",
+    "publisher": "National Park Service",
+    "title": "Scotts Bluff National Monument (U.S. National Park Service)",
+    "url": "https://www.nps.gov/scbl/index.htm",
+    "quote": "Towering 800 feet above the North Platte River, Scotts Bluff has served as a landmark for peoples from Native Americans to emigrants on the Oregon, California and Mormon Trails to modern travelers.",
+    "origin": "existing"
+   },
+   {
+    "text": "Homestead National Historical Park tells the story of the Homestead Act of 1862, which led settlers to claim over 10 percent of the United States.",
+    "category": "history",
+    "publisher": "National Park Service",
+    "title": "History and Culture - Homestead National Historical Park (U.S. National Park Service)",
+    "url": "https://www.nps.gov/home/learn/historyculture/index.htm",
+    "quote": "Over 10 percent of the United States, or 270 million acres, was homesteaded!",
+    "origin": "new"
+   },
+   {
+    "text": "Chimney Rock was a major landmark for pioneers traveling west on the Great Platte River Road.",
+    "category": "history",
+    "publisher": "National Park Service",
+    "title": "Places - Scotts Bluff National Monument (U.S. National Park Service)",
+    "url": "https://www.nps.gov/scbl/learn/historyculture/places.htm",
+    "quote": "Chimney Rock was a major landmark for emigrants traveling west on the Great Platte River Road.",
+    "origin": "existing"
+   },
+   {
+    "text": "The grass-covered dunes of the Sand Hills stretch across the north-central quarter of Nebraska and are a National Natural Landmark.",
+    "category": "nature",
+    "publisher": "U.S. Geological Survey",
+    "title": "Nebraska and Landsat",
+    "url": "https://pubs.usgs.gov/publication/fs20223056/full",
+    "quote": "The grasses and dunes of the Nebraska Sand Hills that stretch across the north-central quarter of the State are a National Natural Landmark.",
+    "origin": "existing"
+   },
+   {
+    "text": "At Agate Fossil Beds, scientists in the early 1900s found full skeletons of extinct mammals that had been known only from fragments.",
+    "category": "science",
+    "publisher": "National Park Service",
+    "title": "Agate Fossil Beds National Monument (U.S. National Park Service)",
+    "url": "https://www.nps.gov/agfo/index.htm",
+    "quote": "In the early 1900s, paleontologists unearthed the Age of Mammals when they found full skeletons of extinct Miocene mammals in the hills of Nebraska -- species previously only known through fragments.",
+    "origin": "new"
+   },
+   {
+    "text": "In 2020, Nebraska led the nation in irrigated farmland, with more than 9.3 million acres.",
+    "category": "economy",
+    "publisher": "U.S. Geological Survey",
+    "title": "Nebraska and Landsat",
+    "url": "https://pubs.usgs.gov/publication/fs20223056/full",
+    "quote": "Nebraska leads the Nation in irrigated agriculture acres with more than 9.3 million acres in 2020",
+    "origin": "new"
+   },
+   {
+    "text": "Most of Nebraska's irrigation water comes from the Ogallala aquifer, a huge underground water supply whose largest stores are under Nebraska.",
+    "category": "geography",
+    "publisher": "U.S. Geological Survey",
+    "title": "Nebraska and Landsat",
+    "url": "https://pubs.usgs.gov/publication/fs20223056/full",
+    "quote": "Most of the water comes from the Ogallala aquifer, a massive but shrinking reservoir that runs across 174,000 miles of the Great Plains from Texas to South Dakota. The aquifer’s largest water stores are in Nebraska.",
+    "origin": "new"
+   },
+   {
+    "text": "Nebraska covers 77,348 square miles, and only 524 square miles of that is water.",
+    "category": "geography",
+    "publisher": "U.S. Census Bureau",
+    "title": "State Area Measurements and Internal Point Coordinates",
+    "url": "https://www.census.gov/geographies/reference-files/2010/geo/state-area.html",
+    "quote": "Nebraska 77,348 200,330 76,824 198,974 524 1,356",
+    "origin": "new"
+   },
+   {
+    "text": "In 2025, about 2.02 million people lived in Nebraska.",
+    "category": "people",
+    "publisher": "USAFacts",
+    "title": "How many people live in Nebraska? | USAFacts",
+    "url": "https://usafacts.org/data/topics/people-society/population-and-demographics/our-changing-population/state/nebraska/",
+    "data_from": "U.S. Census Bureau",
+    "quote": "In 2025, there were 2.02 million people living in Nebraska.",
+    "origin": "new"
+   },
+   {
+    "text": "In 2025, finance and insurance was the biggest part of Nebraska's economy, worth about $20 billion.",
+    "category": "economy",
+    "publisher": "USAFacts",
+    "title": "What is the gross domestic product (GDP) in Nebraska? | USAFacts",
+    "url": "https://usafacts.org/topics/economy/state/nebraska/",
+    "data_from": "U.S. Bureau of Economic Analysis",
+    "quote": "The finance and insurance industry contributed the most to Nebraska’s GDP in 2025, generating a value of $20 billion.",
+    "origin": "new"
+   }
+  ],
+  "dropped": [
+   {
+    "text": "Nebraska is the only state with a one-house (unicameral) legislature.",
+    "reason": "No supporting page found on an allowed site (Britannica cannot be opened; web search budget ran out before another source was found)."
+   },
+   {
+    "text": "Arbor Day, a holiday for planting trees, began in Nebraska in 1872.",
+    "reason": "No supporting page found on an allowed site."
+   },
+   {
+    "text": "Nebraska's Sandhills are the largest area of grass-covered sand dunes in the Western Hemisphere.",
+    "reason": "The \"largest in the Western Hemisphere\" claim was not confirmed; replaced by a USGS-verified Sand Hills fact (National Natural Landmark)."
+   }
+  ]
+ }
+]

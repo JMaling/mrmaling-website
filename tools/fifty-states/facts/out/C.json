@@ -1,0 +1,732 @@
+[
+ {
+  "state": "South Carolina",
+  "facts": [
+   {
+    "text": "The Civil War began on April 12, 1861, when Confederate forces fired on the U.S. Army troops inside Fort Sumter in Charleston Harbor.",
+    "category": "history",
+    "publisher": "National Park Service",
+    "title": "Fort Sumter and Fort Moultrie National Historical Park (U.S. National Park Service)",
+    "url": "https://www.nps.gov/fosu/index.htm",
+    "quote": "The Confederacy fired on the US garrison of Fort Sumter on April 12, 1861 opening the Civil War, which redefined American freedom.",
+    "origin": "existing"
+   },
+   {
+    "text": "English settlers founded Charles Town in 1670 across the Ashley River from where the city of Charleston stands today.",
+    "category": "history",
+    "publisher": "National Park Service",
+    "title": "Charleston Community History (U.S. National Park Service)",
+    "url": "https://www.nps.gov/articles/charleston-community-history.htm",
+    "quote": "The community named for the King Charles I was established by English settlers in 1670 across the Ashley River from the city's current location.",
+    "origin": "existing"
+   },
+   {
+    "text": "The Gullah Geechee people of the coast and Sea Islands kept many African traditions alive and created Gullah, a language spoken nowhere else in the world.",
+    "category": "culture",
+    "publisher": "National Park Service",
+    "title": "Gullah Geechee Cultural Heritage Corridor (U.S. National Park Service)",
+    "url": "https://www.nps.gov/guge/index.htm",
+    "quote": "They also created a new language, Gullah, a creole language spoken nowhere else in the world.",
+    "origin": "existing"
+   },
+   {
+    "text": "Congaree National Park protects the largest old-growth bottomland hardwood forest left in the southeastern United States.",
+    "category": "nature",
+    "publisher": "National Park Service",
+    "title": "Congaree National Park (U.S. National Park Service)",
+    "url": "https://www.nps.gov/cong/index.htm",
+    "quote": "Congaree National Park, the largest intact expanse of old growth bottomland hardwood forest remaining in the southeastern United States.",
+    "origin": "existing"
+   },
+   {
+    "text": "On December 20, 1860, this became the first state to secede, or break away, from the United States.",
+    "category": "government",
+    "publisher": "National Park Service",
+    "title": "South Carolina Secession (U.S. National Park Service)",
+    "url": "https://www.nps.gov/articles/000/south-carolina-secession.htm",
+    "quote": "South Carolina became the first state to secede from the federal Union on December 20, 1860.",
+    "origin": "existing"
+   },
+   {
+    "text": "Educator Mary McLeod Bethune was born in Mayesville in 1875, the 15th of 17 children.",
+    "category": "people",
+    "publisher": "National Park Service",
+    "title": "Mary McLeod Bethune - Mary McLeod Bethune Council House National Historic Site (U.S. National Park Service)",
+    "url": "https://www.nps.gov/mamc/learn/historyculture/mary-mcleod-bethune.htm",
+    "quote": "Born Mary Jane McLeod on July 10, 1875 in Mayesville, South Carolina, the fifteenth of seventeen children",
+    "origin": "new"
+   },
+   {
+    "text": "In 1886, a large earthquake struck near Charleston. It is the most important earthquake in the history of the southeastern United States.",
+    "category": "science",
+    "publisher": "U.S. Geological Survey",
+    "title": "Studies related to the Charleston, South Carolina, earthquake of 1886: A preliminary report",
+    "url": "https://pubs.usgs.gov/publication/pp1028",
+    "quote": "The seismic history of the southeastern United States is dominated by the 1886 earthquake near Charleston, S.C.",
+    "origin": "new"
+   },
+   {
+    "text": "Even though Georgia is called the \"Peach State,\" this state usually grows more peaches than any state except California.",
+    "category": "economy",
+    "publisher": "USDA National Agricultural Statistics Service",
+    "title": "South Carolina - About Us | National Agricultural Statistics Service",
+    "url": "https://www.nass.usda.gov/Statistics_by_State/South_Carolina/About_Us/index.php",
+    "quote": "Although Georgia is referred to as the \"Peach State,\" South Carolina generally ranks second only to California in national peach production - with Georgia following at #3.",
+    "origin": "new"
+   },
+   {
+    "text": "In 2025, about 5.57 million people lived in the state, about 4.2 times as many as in 1900.",
+    "category": "people",
+    "publisher": "USAFacts",
+    "title": "How many people live in South Carolina? | USAFacts",
+    "url": "https://usafacts.org/answers/how-many-people-live-in-the-us/state/south-carolina/",
+    "data_from": "U.S. Census Bureau",
+    "quote": "About 5.57 million people lived in South Carolina in 2025. That's about 4.2 times more than in 1900.",
+    "origin": "new"
+   },
+   {
+    "text": "In 2024, Charleston was the state's largest city, with about 157,700 residents.",
+    "category": "geography",
+    "publisher": "USAFacts",
+    "title": "How many people live in South Carolina? | USAFacts",
+    "url": "https://usafacts.org/answers/how-many-people-live-in-the-us/state/south-carolina/",
+    "data_from": "U.S. Census Bureau",
+    "quote": "The largest city in South Carolina is Charleston with about 157,700 residents in 2024.",
+    "origin": "new"
+   }
+  ],
+  "dropped": []
+ },
+ {
+  "state": "Georgia",
+  "facts": [
+   {
+    "text": "Dr. Martin Luther King Jr. was born on January 15, 1929, in a house on Auburn Avenue in Atlanta. He was first named Michael and was later renamed Martin.",
+    "category": "people",
+    "publisher": "National Park Service",
+    "title": "Birth Home - Martin Luther King, Jr. National Historical Park (U.S. National Park Service)",
+    "url": "https://www.nps.gov/malu/planyourvisit/birth-home.htm",
+    "quote": "Michael Luther King Junior was born here on Tuesday January 15th, 1929, at 12 noon he would later be renamed Martin Luther King Junior.",
+    "origin": "existing"
+   },
+   {
+    "text": "Georgia was the last of England's American colonies, and Savannah, founded in 1733, was its first town.",
+    "category": "history",
+    "publisher": "National Park Service",
+    "title": "Savannah, Georgia: The Lasting Legacy of Colonial City Planning (Teaching with Historic Places) (U.S. National Park Service)",
+    "url": "https://www.nps.gov/articles/savannah-georgia-the-lasting-legacy-of-colonial-city-planning-teaching-with-historic-places.htm",
+    "quote": "Today's state of Georgia was the last American colony established by the English crown, and the city of Savannah was its first town.",
+    "origin": "existing"
+   },
+   {
+    "text": "Jimmy Carter, the 39th president, grew up in the small farm town of Plains, where farming, church, and school helped shape his character.",
+    "category": "government",
+    "publisher": "National Park Service",
+    "title": "Jimmy Carter National Historical Park (U.S. National Park Service)",
+    "url": "https://www.nps.gov/jica/index.htm",
+    "quote": "The rural southern culture of Plains, Georgia revolves around farming, church, and school, which had a large influence in molding the character and shaping the political policies of the 39th President of the United States.",
+    "origin": "existing"
+   },
+   {
+    "text": "In 2023, the state ranked first in the nation for growing peanuts and pecans, producing about 3.13 billion pounds of peanuts.",
+    "category": "economy",
+    "publisher": "USDA National Agricultural Statistics Service",
+    "title": "Georgia Agricultural Facts (October 2024)",
+    "url": "https://www.nass.usda.gov/sites/default/files/Statistics_by_State/Georgia/Publications/More_Features/GAAgFacts2024.pdf",
+    "quote": "Peanuts 1 3.13 billion lbs Pecans 1 108 million lbs",
+    "origin": "existing"
+   },
+   {
+    "text": "The state has about 57,513 square miles of land, more land area than any other state east of the Mississippi River.",
+    "category": "geography",
+    "publisher": "U.S. Census Bureau",
+    "title": "State Area Measurements and Internal Point Coordinates",
+    "url": "https://www.census.gov/geographies/reference-files/2010/geo/state-area.html",
+    "quote": "Georgia 59,425 153,910 57,513",
+    "origin": "existing"
+   },
+   {
+    "text": "In 2025, about 11.3 million people lived in the state, making it the eighth-most populous state.",
+    "category": "people",
+    "publisher": "USAFacts",
+    "title": "How many people live in Georgia? | USAFacts",
+    "url": "https://usafacts.org/answers/how-many-people-live-in-the-us/state/georgia/",
+    "data_from": "U.S. Census Bureau",
+    "quote": "In 2025, there were 11.3 million people living in Georgia. That makes Georgia the eighth-most populous state, home to 3.3% of people living in the US.",
+    "origin": "new"
+   },
+   {
+    "text": "In 2024, Atlanta was the state's largest city, with about 520,100 residents.",
+    "category": "geography",
+    "publisher": "USAFacts",
+    "title": "How many people live in Georgia? | USAFacts",
+    "url": "https://usafacts.org/answers/how-many-people-live-in-the-us/state/georgia/",
+    "data_from": "U.S. Census Bureau",
+    "quote": "The largest city in Georgia is Atlanta with about 520,100 residents in 2024.",
+    "origin": "new"
+   },
+   {
+    "text": "Ocmulgee Mounds was the site of the largest archaeology dig in American history, where over 800 workers found 3 million artifacts.",
+    "category": "culture",
+    "publisher": "National Park Service",
+    "title": "Ocmulgee Mounds National Historical Park (U.S. National Park Service)",
+    "url": "https://www.nps.gov/ocmu/index.htm",
+    "quote": "Ocmulgee Mounds had the largest archaeology dig in American history with over 800 men working and discovering 3 million artifacts",
+    "origin": "new"
+   },
+   {
+    "text": "Cumberland Island is the state's largest and southernmost barrier island, with wild forests, undeveloped beaches, and wide marshes.",
+    "category": "nature",
+    "publisher": "National Park Service",
+    "title": "Cumberland Island National Seashore (U.S. National Park Service)",
+    "url": "https://www.nps.gov/cuis/index.htm",
+    "quote": "St Marys is the gateway to Cumberland Island, Georgia's largest and southernmost barrier island. Here pristine maritime forests, undeveloped beaches and wide marshes whisper the stories of both man and nature.",
+    "origin": "new"
+   },
+   {
+    "text": "During the Civil War, the U.S. Army used new rifled cannons to force Fort Pulaski to surrender, proving that old brick forts could not stop new weapons.",
+    "category": "science",
+    "publisher": "National Park Service",
+    "title": "Fort Pulaski National Monument (U.S. National Park Service)",
+    "url": "https://www.nps.gov/fopu/index.htm",
+    "quote": "during the Civil War, new technology proved its superiority over these forts. Using rifled cannons, the U.S. Army compelled the Confederate garrison inside Fort Pulaski to surrender.",
+    "origin": "new"
+   }
+  ],
+  "dropped": []
+ },
+ {
+  "state": "Florida",
+  "facts": [
+   {
+    "text": "Everglades National Park in south Florida protects the largest subtropical wilderness in North America.",
+    "category": "nature",
+    "publisher": "National Park Service",
+    "title": "Everglades National Park: World Heritage Site (U.S. National Park Service)",
+    "url": "https://www.nps.gov/articles/000/everglades-national-park-south-florida.htm",
+    "quote": "The largest subtropical wilderness in North America is located in south Florida within Everglades National Park",
+    "origin": "existing"
+   },
+   {
+    "text": "St. Augustine, founded by Spain in 1565, is the oldest continuously occupied European settlement in the continental United States.",
+    "category": "history",
+    "publisher": "National Park Service",
+    "title": "St. Augustine Town Plan Historic District, St. Augustine, Florida (U.S. National Park Service)",
+    "url": "https://www.nps.gov/places/st-augustine-town-plan-historic-district-st-augustine-florida.htm",
+    "quote": "The city is the oldest continuously occupied European settlement in the continental United States.",
+    "origin": "existing"
+   },
+   {
+    "text": "The state's highest point, Britton Hill, is only 345 feet above sea level, the lowest high point of any state.",
+    "category": "geography",
+    "publisher": "U.S. Geological Survey",
+    "title": "Elevations and Distances in the United States",
+    "url": "https://pubs.usgs.gov/gip/Elevations-Distances/elvadist.html",
+    "quote": "Florida Britton Hill Walton 345 Atlantic Ocean - - Sea level",
+    "origin": "existing"
+   },
+   {
+    "text": "Apollo 11, the first mission to land people on the Moon, launched on July 16, 1969, from Kennedy Space Center.",
+    "category": "science",
+    "publisher": "National Park Service",
+    "title": "Man in Space National Historic Landmarks (U.S. National Park Service)",
+    "url": "https://www.nps.gov/articles/nasa-nhls.htm",
+    "quote": "A view of Saturn V rocket launching Apollo 11 on July 16, 1969, from Pad A, Launch Complex 39, Kennedy Space Center.",
+    "origin": "existing"
+   },
+   {
+    "text": "Dry Tortugas National Park, almost 70 miles west of Key West, is mostly open water with seven small islands.",
+    "category": "geography",
+    "publisher": "National Park Service",
+    "title": "Dry Tortugas National Park (U.S. National Park Service)",
+    "url": "https://www.nps.gov/drto/index.htm",
+    "quote": "Almost 70 miles (113 km) west of Key West lies the remote Dry Tortugas National Park. This 100-square mile park is mostly open water with seven small islands.",
+    "origin": "existing"
+   },
+   {
+    "text": "Thanks to the warm ocean around it, Key West has no record of ever having frost, ice, sleet, or snow.",
+    "category": "science",
+    "publisher": "National Weather Service",
+    "title": "Florida Keys Climate Data",
+    "url": "https://www.weather.gov/key/climate",
+    "quote": "There is still no record of frost, ice, sleet, or snow in Key West, but ice has been reported in the Upper Keys.",
+    "origin": "new"
+   },
+   {
+    "text": "In 2025, about 23.5 million people lived in the state, making it the third-most populous state.",
+    "category": "people",
+    "publisher": "USAFacts",
+    "title": "How many people live in Florida? | USAFacts",
+    "url": "https://usafacts.org/answers/how-many-people-live-in-the-us/state/florida/",
+    "data_from": "U.S. Census Bureau",
+    "quote": "In 2025, there were 23.5 million people living in Florida. That makes Florida the third-most populous state, home to 6.9% of people living in the US.",
+    "origin": "new"
+   },
+   {
+    "text": "In 2024, the state's largest city was Jacksonville, not Miami, with about 1.01 million residents.",
+    "category": "geography",
+    "publisher": "USAFacts",
+    "title": "How many people live in Florida? | USAFacts",
+    "url": "https://usafacts.org/answers/how-many-people-live-in-the-us/state/florida/",
+    "data_from": "U.S. Census Bureau",
+    "quote": "The largest city in Florida is Jacksonville with about 1.01 million residents in 2024.",
+    "origin": "new"
+   },
+   {
+    "text": "Educator Mary McLeod Bethune started a school for African American girls in Daytona Beach that is known today as Bethune-Cookman University.",
+    "category": "people",
+    "publisher": "National Park Service",
+    "title": "Mary McLeod Bethune - Mary McLeod Bethune Council House National Historic Site (U.S. National Park Service)",
+    "url": "https://www.nps.gov/mamc/learn/historyculture/mary-mcleod-bethune.htm",
+    "quote": "establishing a school for African American girls, known today as Bethune-Cookman University in Daytona Beach, Florida",
+    "origin": "new"
+   },
+   {
+    "text": "In 2025, the state's economy produced about $1.39 trillion worth of goods and services, adjusted for inflation.",
+    "category": "economy",
+    "publisher": "USAFacts",
+    "title": "What is the gross domestic product (GDP) in Florida? | USAFacts",
+    "url": "https://usafacts.org/answers/what-is-the-gross-domestic-product-gdp/state/florida/",
+    "data_from": "U.S. Bureau of Economic Analysis",
+    "quote": "The gross domestic product (GDP) was $1.39T in 2025.",
+    "origin": "new"
+   }
+  ],
+  "dropped": [
+   {
+    "text": "Key West is the southernmost city in the 48 contiguous states.",
+    "reason": "Not confirmed on a reachable allowed page. The USGS Elevations and Distances booklet lists Key West only as an extreme point by latitude, and the Library of Congress page that states it blocks automated readers. Replaced with a National Weather Service fact about Key West's climate."
+   }
+  ]
+ },
+ {
+  "state": "Alabama",
+  "facts": [
+   {
+    "text": "Rosa Parks refused to give up her bus seat in Montgomery, and her arrest on December 1, 1955, launched the Montgomery Bus Boycott.",
+    "category": "history",
+    "publisher": "National Park Service",
+    "title": "Rosa Parks (U.S. National Park Service)",
+    "url": "https://www.nps.gov/people/rosa-parks.htm",
+    "quote": "Parks' arrest on December 1, 1955 launched the Montgomery Bus Boycott by 17,000 black citizens.",
+    "origin": "existing"
+   },
+   {
+    "text": "NASA's Marshall Space Flight Center in Huntsville provided the Saturn rockets that carried Americans to the Moon and the Lunar Roving Vehicle astronauts drove there.",
+    "category": "science",
+    "publisher": "NASA",
+    "title": "Marshall Space Flight Center History - NASA",
+    "url": "https://www.nasa.gov/marshall/marshall-space-flight-center-history/",
+    "quote": "NASA Marshall’s legacy in rocket engineering includes providing the Saturn rockets that powered Americans to the moon and the Lunar Roving Vehicle that aided exploration of the moon",
+    "origin": "existing"
+   },
+   {
+    "text": "The 1965 Selma to Montgomery marches for voting rights helped lead to the passage of the Voting Rights Act of 1965.",
+    "category": "government",
+    "publisher": "National Park Service",
+    "title": "Selma To Montgomery National Historic Trail (U.S. National Park Service)",
+    "url": "https://www.nps.gov/semo/index.htm",
+    "quote": "Learn about the history, places, and stories that influenced the marches, and ultimately, the passage of the Voting Rights Act of 1965.",
+    "origin": "existing"
+   },
+   {
+    "text": "In February 1861, the Confederate Congress met in Montgomery, which was chosen as the Confederacy's capital because of its central location.",
+    "category": "history",
+    "publisher": "National Park Service",
+    "title": "February 1861 - Appomattox Court House National Historical Park (U.S. National Park Service)",
+    "url": "https://www.nps.gov/apco/february-1861.htm",
+    "quote": "On the 4 th , the Confederate Congress met in Montgomery, Alabama. This city was chosen as the Capital of the Confederacy because of its central location.",
+    "origin": "existing"
+   },
+   {
+    "text": "The Tuskegee Airmen, America's first African American military pilots, began their flight training at Moton Field in Tuskegee.",
+    "category": "people",
+    "publisher": "National Park Service",
+    "title": "Tuskegee Airmen National Historic Site (U.S. National Park Service)",
+    "url": "https://www.nps.gov/tuai/index.htm",
+    "quote": "Their flying adventure started at Moton Field, in Tuskegee, Alabama, where the Army Air Corps conducted a military test to determine if African Americans could be trained to fly combat aircraft.",
+    "origin": "new"
+   },
+   {
+    "text": "Scientist George Washington Carver taught at Tuskegee Institute starting in 1896 and became famous for his farming ideas, especially with peanuts.",
+    "category": "science",
+    "publisher": "National Park Service",
+    "title": "Tuskegee Institute National Historic Site (U.S. National Park Service)",
+    "url": "https://www.nps.gov/tuin/index.htm",
+    "quote": "He recruited the best and the brightest to come and teach here including George Washington Carver who arrived in 1896. Carver’s innovations in agriculture, especially with peanuts, expanded Tuskegee’s standing throughout the country.",
+    "origin": "new"
+   },
+   {
+    "text": "At Russell Cave, archeologists found artifacts showing that people used the same cave for about 12,000 years.",
+    "category": "history",
+    "publisher": "National Park Service",
+    "title": "Russell Cave National Monument (U.S. National Park Service)",
+    "url": "https://www.nps.gov/ruca/index.htm",
+    "quote": "In the 1950s, archeologists uncovered a large quantity of artifacts representing 12,000 years of use in a single place.",
+    "origin": "new"
+   },
+   {
+    "text": "Cheaha Mountain, at 2,407 feet, is the highest point in the state.",
+    "category": "geography",
+    "publisher": "U.S. Geological Survey",
+    "title": "Elevations and Distances in the United States",
+    "url": "https://pubs.usgs.gov/gip/Elevations-Distances/elvadist.html",
+    "quote": "Alabama Cheaha Mountain Cleburne 2,407",
+    "origin": "new"
+   },
+   {
+    "text": "In 2024, the state's largest city was Huntsville, with about 230,400 residents.",
+    "category": "geography",
+    "publisher": "USAFacts",
+    "title": "How many people live in Alabama? | USAFacts",
+    "url": "https://usafacts.org/answers/how-many-people-live-in-the-us/state/alabama/",
+    "data_from": "U.S. Census Bureau",
+    "quote": "The largest city in Alabama is Huntsville with about 230,400 residents in 2024.",
+    "origin": "new"
+   },
+   {
+    "text": "In 2025, manufacturing added more to the state's economy than any other industry, about $43.5 billion.",
+    "category": "economy",
+    "publisher": "USAFacts",
+    "title": "What is the gross domestic product (GDP) in Alabama? | USAFacts",
+    "url": "https://usafacts.org/answers/what-is-the-gross-domestic-product-gdp/state/alabama/",
+    "data_from": "U.S. Bureau of Economic Analysis",
+    "quote": "The manufacturing industry contributed the most to Alabama’s GDP in 2025, generating a value of $43.5 billion.",
+    "origin": "new"
+   }
+  ],
+  "dropped": [
+   {
+    "text": "Mobile, on Mobile Bay, is Alabama's only seaport.",
+    "reason": "Not confirmed: no allowed source (NPS, Census, Archives) says Mobile is the state's only seaport."
+   }
+  ]
+ },
+ {
+  "state": "Mississippi",
+  "facts": [
+   {
+    "text": "The Mississippi Delta is known as the land where the blues began and where rock 'n' roll was created.",
+    "category": "culture",
+    "publisher": "National Park Service",
+    "title": "Mississippi Delta National Heritage Area (U.S. National Park Service)",
+    "url": "https://www.nps.gov/places/mississippi-delta-national-heritage-area.htm",
+    "quote": "The Mississippi Delta National Heritage Area (MDNHA) is the land where the Blues began, where rock 'n' roll was created and where Gospel remains a vibrant art.",
+    "origin": "existing"
+   },
+   {
+    "text": "When Vicksburg surrendered on July 4, 1863, and Port Hudson fell days later, the Union gained full control of the Mississippi River.",
+    "category": "history",
+    "publisher": "National Park Service",
+    "title": "Troops in the Campaign, Siege, and Defense of Vicksburg - Vicksburg National Military Park (U.S. National Park Service)",
+    "url": "https://www.nps.gov/vick/learn/historyculture/copy-of-troops-in-the-campaign-siege-and-defense-of-vicksburg.htm",
+    "quote": "Its surrender on July 4, 1863, coupled with the fall of Port Hudson, Louisiana, on July 9, divided the South, and gave the North undisputed control of the Mississippi River.",
+    "origin": "existing"
+   },
+   {
+    "text": "The Old Natchez Trace was the main road through the Old Southwest, connecting Natchez to Nashville through Chickasaw and Choctaw lands.",
+    "category": "history",
+    "publisher": "National Park Service",
+    "title": "Natchez Trace Parkway (U.S. National Park Service)",
+    "url": "https://www.nps.gov/natr/index.htm",
+    "quote": "The Old Trace was the main road through the Old Southwest, connecting Natchez to Nashville by going through Chickasaw and Choctaw lands.",
+    "origin": "existing"
+   },
+   {
+    "text": "Famous author William Faulkner was born in the state and set his novels there.",
+    "category": "people",
+    "publisher": "National Park Service",
+    "title": "History and Culture of the Mississippi Delta Region - Lower Mississippi Delta Region (U.S. National Park Service)",
+    "url": "https://www.nps.gov/locations/lowermsdeltaregion/history-and-culture-of-the-mississippi-delta-region.htm",
+    "quote": "Other Delta-based or inspired authors include Mississippian natives William Faulkner, who used the Delta as the setting for his intricate novels",
+    "origin": "existing"
+   },
+   {
+    "text": "Civil rights leader Medgar Evers was killed in 1963, and his death helped lead to the Civil Rights Act of 1964.",
+    "category": "government",
+    "publisher": "National Park Service",
+    "title": "Medgar and Myrlie Evers Home National Monument (U.S. National Park Service)",
+    "url": "https://www.nps.gov/memy/index.htm",
+    "quote": "was the first murder of a nationally significant leader of the American Civil Rights Movement, and it became a catalyst for passage of the Civil Rights Act of 1964.",
+    "origin": "new"
+   },
+   {
+    "text": "NASA's Stennis Space Center is America's largest rocket engine test site.",
+    "category": "science",
+    "publisher": "NASA",
+    "title": "Stennis Space Center - NASA",
+    "url": "https://www.nasa.gov/stennis/",
+    "quote": "NASA’s Stennis Space Center in south Mississippi operates as the agency’s primary, and America’s largest, rocket propulsion test site",
+    "origin": "new"
+   },
+   {
+    "text": "The state's highest point, Woodall Mountain, is only 806 feet above sea level.",
+    "category": "geography",
+    "publisher": "U.S. Geological Survey",
+    "title": "Elevations and Distances in the United States",
+    "url": "https://pubs.usgs.gov/gip/Elevations-Distances/elvadist.html",
+    "quote": "Mississippi Woodall Mountain Tishomingo 806",
+    "origin": "new"
+   },
+   {
+    "text": "In Natchez, the diary of William Johnson, a free man of color, gives a detailed look at daily life in the South before the Civil War.",
+    "category": "people",
+    "publisher": "National Park Service",
+    "title": "Natchez National Historical Park (U.S. National Park Service)",
+    "url": "https://www.nps.gov/natc/index.htm",
+    "quote": "The William Johnson House provides a window into the life of a free man of color whose published diary and personal papers provide a detailed account of daily life in the antebellum south.",
+    "origin": "new"
+   },
+   {
+    "text": "In 2025, about 2.95 million people lived in the state.",
+    "category": "people",
+    "publisher": "USAFacts",
+    "title": "How many people live in Mississippi? | USAFacts",
+    "url": "https://usafacts.org/answers/how-many-people-live-in-the-us/state/mississippi/",
+    "data_from": "U.S. Census Bureau",
+    "quote": "About 2.95 million people lived in Mississippi in 2025.",
+    "origin": "new"
+   },
+   {
+    "text": "In 2025, manufacturing added more to the state's economy than any other industry, about $20.2 billion.",
+    "category": "economy",
+    "publisher": "USAFacts",
+    "title": "What is the gross domestic product (GDP) in Mississippi? | USAFacts",
+    "url": "https://usafacts.org/answers/what-is-the-gross-domestic-product-gdp/state/mississippi/",
+    "data_from": "U.S. Bureau of Economic Analysis",
+    "quote": "The manufacturing industry contributed the most to Mississippi’s GDP in 2025, generating a value of $20.2 billion.",
+    "origin": "new"
+   }
+  ],
+  "dropped": [
+   {
+    "text": "The state is named for the Mississippi River, which forms most of its western border.",
+    "reason": "Not confirmed: no allowed page found stating the naming or the border claim."
+   },
+   {
+    "text": "Elvis Presley was born in Tupelo, Mississippi, in 1935.",
+    "reason": "Not confirmed: the birthplace is a city-run museum, not an NPS site, and no allowed government page stating it was found. (An NPS page about Elvis recording in Memphis is used for Tennessee.)"
+   }
+  ]
+ },
+ {
+  "state": "Tennessee",
+  "facts": [
+   {
+    "text": "Great Smoky Mountains National Park, shared with North Carolina, is called America's most visited national park by the National Park Service.",
+    "category": "geography",
+    "publisher": "National Park Service",
+    "title": "Great Smoky Mountains National Park (U.S. National Park Service)",
+    "url": "https://www.nps.gov/grsm/index.htm",
+    "quote": "the quality of its remnants of Southern Appalachian mountain culture, this is America's most visited national park.",
+    "origin": "existing"
+   },
+   {
+    "text": "In Memphis, Elvis Presley recorded at Sun Records and helped bring blues-based music to the whole country in the mid-1950s.",
+    "category": "culture",
+    "publisher": "National Park Service",
+    "title": "History and Culture of the Mississippi Delta Region - Lower Mississippi Delta Region (U.S. National Park Service)",
+    "url": "https://www.nps.gov/locations/lowermsdeltaregion/history-and-culture-of-the-mississippi-delta-region.htm",
+    "quote": "Elvis Presley, who came to musical maturity at Sun records in Memphis, took variants of blues music mainstream in the mid-1950s.",
+    "origin": "existing"
+   },
+   {
+    "text": "At the Civil War Battle of Shiloh, there were 23,746 casualties, more than in all of America's earlier wars combined.",
+    "category": "history",
+    "publisher": "National Park Service",
+    "title": "Shiloh National Military Park (U.S. National Park Service)",
+    "url": "https://www.nps.gov/shil/index.htm",
+    "quote": "Nearly 110,000 American troops clashed in a bloody contest that resulted in 23,746 casualties; more casualties than in all of America's previous wars combined.",
+    "origin": "existing"
+   },
+   {
+    "text": "The Elkmont area of the Great Smoky Mountains is home to a large population of synchronous fireflies, which flash their lights together.",
+    "category": "nature",
+    "publisher": "National Park Service",
+    "title": "Synchronous Fireflies - Great Smoky Mountains National Park (U.S. National Park Service)",
+    "url": "https://www.nps.gov/grsm/learn/nature/fireflies.htm",
+    "quote": "The Elkmont area in Great Smoky Mountains National Park is home to a large population of synchronous fireflies.",
+    "origin": "new"
+   },
+   {
+    "text": "Clingmans Dome, at 6,643 feet, is the highest point in the state.",
+    "category": "geography",
+    "publisher": "U.S. Geological Survey",
+    "title": "Elevations and Distances in the United States",
+    "url": "https://pubs.usgs.gov/gip/Elevations-Distances/elvadist.html",
+    "quote": "Tennessee Clingmans Dome Sevier 6,643",
+    "origin": "new"
+   },
+   {
+    "text": "The Tennessee Walking Horse is one of only two horse breeds named for a state, and it is the state's most common breed.",
+    "category": "culture",
+    "publisher": "USDA National Agricultural Statistics Service",
+    "title": "Tennessee - About Us | National Agricultural Statistics Service",
+    "url": "https://www.nass.usda.gov/Statistics_by_State/Tennessee/About_Us/index.php",
+    "quote": "The Tennessee Walking Horse is one of only two breeds of equine to be named for a State and, in numbers, is our leading breed.",
+    "origin": "new"
+   },
+   {
+    "text": "President Andrew Johnson, whose home in Greeneville is now a national historic site, was the first president who had never been a military hero or studied law.",
+    "category": "government",
+    "publisher": "National Park Service",
+    "title": "History & Culture - Andrew Johnson National Historic Site (U.S. National Park Service)",
+    "url": "https://www.nps.gov/anjo/learn/historyculture/index.htm",
+    "quote": "Born into poverty in 1808, Andrew Johnson was the first President of the United States who had neither been a military hero nor studied law.",
+    "origin": "new"
+   },
+   {
+    "text": "In 2025, about 7.32 million people lived in the state, about 3.6 times as many as in 1900.",
+    "category": "people",
+    "publisher": "USAFacts",
+    "title": "How many people live in Tennessee? | USAFacts",
+    "url": "https://usafacts.org/answers/how-many-people-live-in-the-us/state/tennessee/",
+    "data_from": "U.S. Census Bureau",
+    "quote": "About 7.32 million people lived in Tennessee in 2025. That's about 3.6 times more than in 1900.",
+    "origin": "new"
+   },
+   {
+    "text": "In 2024, the state's largest city was Nashville, with about 705,000 residents.",
+    "category": "geography",
+    "publisher": "USAFacts",
+    "title": "How many people live in Tennessee? | USAFacts",
+    "url": "https://usafacts.org/answers/how-many-people-live-in-the-us/state/tennessee/",
+    "data_from": "U.S. Census Bureau",
+    "quote": "The largest city in Tennessee is Nashville-Davidson with about 705,000 residents in 2024.",
+    "origin": "new"
+   },
+   {
+    "text": "In 2025, the state's economy produced about $449.4 billion worth of goods and services, adjusted for inflation.",
+    "category": "economy",
+    "publisher": "USAFacts",
+    "title": "What is the gross domestic product (GDP) in Tennessee? | USAFacts",
+    "url": "https://usafacts.org/answers/what-is-the-gross-domestic-product-gdp/state/tennessee/",
+    "data_from": "U.S. Bureau of Economic Analysis",
+    "quote": "The gross domestic product (GDP) was $449.4 billion in 2025.",
+    "origin": "new"
+   }
+  ],
+  "dropped": [
+   {
+    "text": "Nashville is called \"Music City\" and is the center of country music.",
+    "reason": "Not confirmed: no allowed page found that supports it."
+   },
+   {
+    "text": "In 1866, Tennessee became the first Confederate state to be readmitted to the Union.",
+    "reason": "Not confirmed: the Andrew Johnson NHS pages checked do not state it, and no other allowed page was found."
+   }
+  ]
+ },
+ {
+  "state": "Kentucky",
+  "facts": [
+   {
+    "text": "Mammoth Cave is the world's longest known cave system, with more than 400 miles of passages.",
+    "category": "nature",
+    "publisher": "National Park Service",
+    "title": "Mammoth Cave National Park (U.S. National Park Service)",
+    "url": "https://www.nps.gov/maca/index.htm",
+    "quote": "The network of cave passages in the Mammoth Cave system stretches over 400 miles.",
+    "origin": "existing"
+   },
+   {
+    "text": "Abraham Lincoln was born in a one-room log cabin on his father's Sinking Spring Farm on February 12, 1809.",
+    "category": "people",
+    "publisher": "National Park Service",
+    "title": "History & Culture - Abraham Lincoln Birthplace National Historical Park (U.S. National Park Service)",
+    "url": "https://www.nps.gov/abli/learn/historyculture/index.htm",
+    "quote": "Born in a one-room log cabin on his father's Sinking Spring Farm on Sunday, February 12, 1809",
+    "origin": "existing"
+   },
+   {
+    "text": "Cumberland Gap was the first great gateway to the west, where about 300,000 people crossed the Appalachian Mountains to settle new lands.",
+    "category": "history",
+    "publisher": "National Park Service",
+    "title": "Cumberland Gap National Historical Park (U.S. National Park Service)",
+    "url": "https://www.nps.gov/cuga/index.htm",
+    "quote": "Cumberland Gap was the first great gateway to the west. Come follow the path of bison, Native Americans, longhunters, and pioneers. Walk where 300,000 people crossed the Appalachians to settle America.",
+    "origin": "existing"
+   },
+   {
+    "text": "During the Civil War, Camp Nelson became a huge training center for United States Colored Troops and a refuge for their families.",
+    "category": "history",
+    "publisher": "National Park Service",
+    "title": "Camp Nelson National Monument (U.S. National Park Service)",
+    "url": "https://www.nps.gov/cane/index.htm",
+    "quote": "Over the next 3 years, the site evolved into a massive recruitment and training center for United States Colored Troops and a refugee camp for their families.",
+    "origin": "new"
+   },
+   {
+    "text": "Black Mountain, at 4,145 feet, is the highest point in the state.",
+    "category": "geography",
+    "publisher": "U.S. Geological Survey",
+    "title": "Elevations and Distances in the United States",
+    "url": "https://pubs.usgs.gov/gip/Elevations-Distances/elvadist.html",
+    "quote": "Kentucky Black Mountain Harlan 4,145",
+    "origin": "new"
+   },
+   {
+    "text": "The state covers about 40,408 square miles, and about 921 square miles of that is water, such as lakes and rivers.",
+    "category": "geography",
+    "publisher": "U.S. Census Bureau",
+    "title": "State Area Measurements and Internal Point Coordinates",
+    "url": "https://www.census.gov/geographies/reference-files/2010/geo/state-area.html",
+    "quote": "Kentucky 40,408 104,656 39,486 102,269 921",
+    "origin": "new"
+   },
+   {
+    "text": "Big South Fork National River and Recreation Area protects 125,000 acres of the Cumberland Plateau and the free-flowing Big South Fork of the Cumberland River.",
+    "category": "nature",
+    "publisher": "National Park Service",
+    "title": "Big South Fork National River & Recreation Area (U.S. National Park Service)",
+    "url": "https://www.nps.gov/biso/index.htm",
+    "quote": "Encompassing 125,000 acres of the Cumberland Plateau, Big South Fork National River and Recreation Area protects the free-flowing Big South Fork of the Cumberland River and its tributaries.",
+    "origin": "new"
+   },
+   {
+    "text": "In 2025, about 4.61 million people lived in the state.",
+    "category": "people",
+    "publisher": "USAFacts",
+    "title": "How many people live in Kentucky? | USAFacts",
+    "url": "https://usafacts.org/answers/how-many-people-live-in-the-us/state/kentucky/",
+    "data_from": "U.S. Census Bureau",
+    "quote": "About 4.61 million people lived in Kentucky in 2025.",
+    "origin": "new"
+   },
+   {
+    "text": "In 2024, the state's largest city was Louisville, with about 640,800 residents.",
+    "category": "geography",
+    "publisher": "USAFacts",
+    "title": "How many people live in Kentucky? | USAFacts",
+    "url": "https://usafacts.org/answers/how-many-people-live-in-the-us/state/kentucky/",
+    "data_from": "U.S. Census Bureau",
+    "quote": "The largest city in Kentucky is Louisville/Jefferson County with about 640,800 residents in 2024.",
+    "origin": "new"
+   },
+   {
+    "text": "In 2025, manufacturing added more to the state's economy than any other industry, about $41.3 billion.",
+    "category": "economy",
+    "publisher": "USAFacts",
+    "title": "What is the gross domestic product (GDP) in Kentucky? | USAFacts",
+    "url": "https://usafacts.org/answers/what-is-the-gross-domestic-product-gdp/state/kentucky/",
+    "data_from": "U.S. Bureau of Economic Analysis",
+    "quote": "The manufacturing industry contributed the most to Kentucky’s GDP in 2025, generating a value of $41.3 billion.",
+    "origin": "new"
+   }
+  ],
+  "dropped": [
+   {
+    "text": "The Kentucky Derby horse race has been run in Louisville every year since 1875.",
+    "reason": "Not confirmed: no allowed page found (Britannica-only claim)."
+   },
+   {
+    "text": "Fort Knox stores a large part of the U.S. government's gold.",
+    "reason": "Not confirmed: the U.S. Mint and Treasury sites are not on the allowed list, and no allowed page was found."
+   },
+   {
+    "text": "The nickname \"Bluegrass State\" comes from a grass whose flowers look bluish in spring.",
+    "reason": "Not confirmed on an allowed page, and it is mostly about the state's nickname, which gives the state away as a clue."
+   }
+  ]
+ }
+]

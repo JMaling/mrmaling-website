@@ -9,7 +9,7 @@
 <link rel="preload" href="/assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/css/fonts.css?v=20261216-2">
 <link rel="stylesheet" href="/assets/css/tokens.css?v=20261216-6">
-<link rel="stylesheet" href="/assets/css/site.css?v=20261216-2">
+<link rel="stylesheet" href="/assets/css/site.css?v=20261218-1">
 <style>
 :root{color-scheme:light;
 --bg:#EAF3FF;
@@ -19,7 +19,7 @@
 --line:#D9D2BF;
 --sea:#d7efff;
 --band:#0d5fb8;--band2:#ff5a4e;--sun:#ffc93c;
---ne:#ff9f7a;--mw:#ffd65c;--so:#8fdc9b;--we:#9fd3ff;
+--ne:#ff9f7a;--mw:#ffd65c;--so:#8fdc9b;--we:#9fd3ff;--te:#f7b2d9;
 --coral-text:#b8281d;--good:#0f7a3a;--good-text:#0f7a3a;--bad:#e11d48;--bad-text:#be123c}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:20px}
@@ -108,7 +108,7 @@ form.spell input:focus{border-color:var(--band)}
 .chips{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin:12px 0}
 .chip{background:var(--bg);border-radius:12px;padding:8px 12px;border:2px solid var(--line)}
 .chip small{display:block;font-size:16px;color:var(--soft)}
-.chip b{font-size:19px}
+.chip b{font-size:19px;display:block;line-height:1.25}
 .fact ul{padding-left:1.1em;margin:8px 0}
 .fact li{margin:8px 0}
 .fact li::marker{color:var(--band2)}
@@ -260,13 +260,14 @@ body>.wrap,body>main{width:100%}
 <main id="main" tabindex="-1"><section id="sources" class="wrap">
   <h2>How the footnotes work</h2>
   <p>Each fact on a state's card has a small blue number. That number matches a source in the list below. Populations are 2020 Census counts. Elevations are the figures in the USGS table; some peaks have since been re-measured by a few feet.</p>
+  <p>The shaded terrain on the map comes from the Natural Earth "Shaded Relief" raster (public domain, naturalearthdata.com), redrawn to fit the map. It is only decoration and can be turned off with the Show Terrain switch.</p>
   <ol id="srcList"></ol>
   <p><a class="btn" href="index.html">Back to the game</a></p>
 </section></main>
-<script src="data.js?v=20261216-9"></script>
+<script src="data.js?v=20261218-1"></script>
 <script>
 {
-document.getElementById("srcList").innerHTML=SRC.map((s,i)=>`<li id="src-${i+1}">${esc(s.t)} <a href="${s.u}" target="_blank" rel="noopener">${esc(s.u)}</a></li>`).join("");
+document.getElementById("srcList").innerHTML=SRC.map((s,i)=>`<li id="src-${i+1}">${esc(s.t)} <a href="${s.u}" target="_blank" rel="noopener">${esc(s.u)}</a>${s.w?`<br>Wikipedia: ${s.w.map(w=>`<a href="${w[1]}" target="_blank" rel="noopener">${esc(w[0])}</a>`).join(", ")}`:""}</li>`).join("");
 if(location.hash){const el=document.getElementById(location.hash.slice(1));if(el)el.scrollIntoView()}
 }
 </script>

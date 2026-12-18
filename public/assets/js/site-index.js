@@ -17,6 +17,16 @@ window.SITE_INDEX = [
   "u": "/resources/fifty-states/sources.html"
  },
  {
+  "t": "World Countries Challenge",
+  "w": "Games",
+  "u": "/resources/world-countries/index.html"
+ },
+ {
+  "t": "World Countries: Sources",
+  "w": "Games",
+  "u": "/resources/world-countries/sources.html"
+ },
+ {
   "t": "Live Tree or Die Debate Resources",
   "w": "Class assignments",
   "u": "/resources/live-tree-or-die/index.html"

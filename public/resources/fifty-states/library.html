@@ -9,7 +9,7 @@
 <link rel="preload" href="/assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/css/fonts.css?v=20261216-2">
 <link rel="stylesheet" href="/assets/css/tokens.css?v=20261216-6">
-<link rel="stylesheet" href="/assets/css/site.css?v=20261216-2">
+<link rel="stylesheet" href="/assets/css/site.css?v=20261218-1">
 <style>
 :root{color-scheme:light;
 --bg:#EAF3FF;
@@ -19,7 +19,7 @@
 --line:#D9D2BF;
 --sea:#d7efff;
 --band:#0d5fb8;--band2:#ff5a4e;--sun:#ffc93c;
---ne:#ff9f7a;--mw:#ffd65c;--so:#8fdc9b;--we:#9fd3ff;
+--ne:#ff9f7a;--mw:#ffd65c;--so:#8fdc9b;--we:#9fd3ff;--te:#f7b2d9;
 --coral-text:#b8281d;--good:#0f7a3a;--good-text:#0f7a3a;--bad:#e11d48;--bad-text:#be123c}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:20px}
@@ -108,7 +108,7 @@ form.spell input:focus{border-color:var(--band)}
 .chips{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin:12px 0}
 .chip{background:var(--bg);border-radius:12px;padding:8px 12px;border:2px solid var(--line)}
 .chip small{display:block;font-size:16px;color:var(--soft)}
-.chip b{font-size:19px}
+.chip b{font-size:19px;display:block;line-height:1.25}
 .fact ul{padding-left:1.1em;margin:8px 0}
 .fact li{margin:8px 0}
 .fact li::marker{color:var(--band2)}
@@ -248,7 +248,7 @@ a.libbtn b{background:#14213d;color:var(--sun);border-radius:99px;padding:0 9px;
 .stgroup h2{font-size:34px;display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center}
 .stgroup h2 small{font-family:"Atkinson Hyperlegible",sans-serif;font-size:17px;color:var(--soft);font-weight:400}
 .pill{font-family:"Atkinson Hyperlegible",sans-serif;font-size:16px;font-weight:700;border-radius:99px;padding:2px 12px;color:#14213d}
-.r-Northeast{--rc:var(--ne)}.r-Midwest{--rc:var(--mw)}.r-South{--rc:var(--so)}.r-West{--rc:var(--we)}
+.r-Northeast{--rc:var(--ne)}.r-Midwest{--rc:var(--mw)}.r-South{--rc:var(--so)}.r-West{--rc:var(--we)}.r-Territories{--rc:var(--te)}
 .cards{list-style:none;padding:0;margin:12px 0 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
 .fc{background:var(--card);border:2px solid var(--ink);border-radius:14px;padding:14px 16px 12px;display:flex;flex-direction:column;gap:8px}
 .fc p{margin:0}
@@ -309,23 +309,25 @@ body>.wrap,body>main{width:100%}
     <button class="btn ghost" id="reset" type="button">Start my library over</button>
   </div>
 </main>
-<script src="data.js?v=20261216-9"></script>
+<script src="data.js?v=20261218-1"></script>
 <script>
 {
 const $=id=>document.getElementById(id);
 const fn=(k,st)=>{const key=k==="b"?"b:"+st.name:k;const n=NUM[key];return `<sup><a href="sources.html#src-${n}" aria-label="Source ${n}">${n}</a></sup>`};
 const L=libLoad();
-const lockable=FACTS.filter(f=>!f.free).length,free=FACTS.length-lockable;
+const showT=terrShown(L),inL=f=>showT||f.reg!=="Territories";
+const lockable=FACTS.filter(f=>!f.free&&inL(f)).length,free=FACTS.filter(f=>f.free&&inL(f)).length;
 $("foundN").textContent=`${L.got.length} of ${lockable} facts unlocked`;
 $("foundBar").style.width=(L.got.length/lockable*100)+"%";
-$("foundT").textContent=`Plus ${free} free facts that everyone can read. Every 10 right answers in the game unlocks a new one.`;
-$("fState").innerHTML+=S.map(s=>`<option>${esc(s.name)}</option>`).join("");
+$("foundT").textContent=`Plus ${free} free facts that everyone can read. Early facts take only a few right answers to unlock, and later ones take more (up to 50). Right now the next fact takes ${unlockNeed(L)} right answers.`;
+$("fState").innerHTML+=S.filter(s=>showT||!s.terr).map(s=>`<option>${esc(s.name)}</option>`).join("");
+if(showT)$("fReg").innerHTML+="<option>Territories</option>";
 const newest=new Set(L.got.slice(-3));
 function render(){
  const q=$("q").value.trim().toLowerCase(),st=$("fState").value,rg=$("fReg").value,show=$("fShow").value;
  let shown=0,out="";
  S.forEach(s=>{
-  if(st&&s.name!==st||rg&&s.reg!==rg)return;
+  if(s.terr&&!showT||st&&s.name!==st||rg&&s.reg!==rg)return;
   const nameHit=q&&s.name.toLowerCase().includes(q);
   const items=FACTS.filter(f=>f.st===s.name).filter(f=>{
    const open=isOpen(f,L);
