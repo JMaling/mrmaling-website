@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <title>Mr. Maling&#x27;s Website</title>
 <meta name="description" content="Class games and grammar reference posters for Mr. Maling&#x27;s students.">
 <link rel="preload" href="/assets/fonts/atkinson-hyperlegible-400-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -10,15 +11,15 @@
 <link rel="preload" href="/assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/css/fonts.css?v=20261216-2">
 <link rel="stylesheet" href="/assets/css/tokens.css?v=20261216-6">
-<link rel="stylesheet" href="/assets/css/site.css?v=20261218-1">
+<link rel="stylesheet" href="/assets/css/site.css?v=20261219-3">
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
 <header class="site-header">
  <div class="wrap">
   <a class="brand disp" href="/"><span class="mk">Mr. Maling's Website</span></a>
-  <nav class="site-nav" aria-label="Main"><a href="/#games">Games</a><a href="/#reference">Reference</a></nav>
-  <form class="site-search" role="search" action="/search/" method="get"><label class="visually-hidden" for="q">Search posters and topics</label><input id="q" name="q" type="search" placeholder="Search posters and topics" autocomplete="off"><button type="submit">Search</button></form>
+  <nav class="site-nav" aria-label="Main"><a href="/#games">Games</a><a href="/#reference">Reference</a><a href="/#assignments">Assignments</a></nav>
+  <form class="site-search" role="search" aria-label="Site search" action="/search/" method="get"><label class="visually-hidden" for="q">Search posters and topics</label><input id="q" name="q" type="search" placeholder="Search posters and topics" autocomplete="off"><button type="submit">Search</button></form>
  </div>
 </header>
 <main id="main">
@@ -26,13 +27,13 @@
   <h1 class="visually-hidden">Mr. Maling's Website</h1>
   <div class="sec-h" id="games"><h2>Games</h2><p>Practice and play. Facts unlock as you go.</p></div>
   <section class="games on-ink" aria-labelledby="games-h">
-   <div><h3 id="games-h" class="disp" style="font-size:clamp(28px,3vw,36px);margin-bottom:6px">Fifty States Challenge</h3>
+   <div><h3 id="games-h" class="disp game-title">Fifty States Challenge</h3>
    <p>Find each state on the map, spell it right, and unlock new facts as you play.</p></div>
    <a class="btn btn-light" href="/resources/fifty-states/index.html">Play the game <span class="arrow" aria-hidden="true">&rarr;</span></a>
   </section>
-  <section class="games on-ink" aria-labelledby="games-h2" style="margin-top:18px">
-   <div><h3 id="games-h2" class="disp" style="font-size:clamp(28px,3vw,36px);margin-bottom:6px">World Countries Challenge</h3>
-   <p>Pick a continent, then find each country on the map, spell it right, and read its facts.</p></div>
+  <section class="games games-next on-ink" aria-labelledby="games-h2">
+   <div><h3 id="games-h2" class="disp game-title">World Countries Challenge</h3>
+   <p>Find each country on the map, spell it right, and read its facts.</p></div>
    <a class="btn btn-light" href="/resources/world-countries/index.html">Play the game <span class="arrow" aria-hidden="true">&rarr;</span></a>
   </section>
   <div class="sec-h" id="reference"><h2>Reference resources</h2><p>Grammar posters and documents to use now and keep after you graduate. Posters are coming soon.</p></div>
@@ -43,9 +44,10 @@
    <section class="card c-purple" style="--i:3" aria-labelledby="h-3"><h3 id="h-3"><a href="/reference/usage-and-capitals/"><span class="badge b-u" aria-hidden="true">U</span>Usage &amp; Capitals</a></h3><ul class="topics"><li><a href="/reference/usage-and-capitals/#there-their-they-re"><span class="mk">There / their / they&#x27;re</span></a></li><li><a href="/reference/usage-and-capitals/#its-it-s"><span class="mk">Its / it&#x27;s</span></a></li><li><a href="/reference/usage-and-capitals/#capital-letters"><span class="mk">Capital letters</span></a></li><li><a href="/reference/usage-and-capitals/#subject-verb-agreement"><span class="mk">Subject-verb agreement</span></a></li><li><a href="/reference/usage-and-capitals/#verb-tense"><span class="mk">Verb tense</span></a></li></ul></section>
    <section class="card c-orange" style="--i:4" aria-labelledby="h-4"><h3 id="h-4"><a href="/reference/writing/"><span class="badge b-w" aria-hidden="true">W</span>Writing</a></h3><ul class="topics"><li><a href="/reference/writing/#cer-claim"><span class="mk">CER: Claim</span></a></li><li><a href="/reference/writing/#cer-evidence"><span class="mk">CER: Evidence</span></a></li><li><a href="/reference/writing/#cer-reasoning"><span class="mk">CER: Reasoning</span></a></li></ul></section>
   </div>
-  <section class="assign" aria-labelledby="assign-h"><h2 id="assign-h">Class assignments</h2><a href="/resources/live-tree-or-die/index.html">Live Tree or Die Debate Resources <span class="arrow" aria-hidden="true">&rarr;</span></a></section>
+  <section class="assign" id="assignments" aria-labelledby="assign-h"><h2 id="assign-h">Class assignments</h2><a href="/resources/live-tree-or-die/index.html">Live Tree or Die Debate Resources <span class="arrow" aria-hidden="true">&rarr;</span></a></section>
  </div>
 </main>
 <footer class="site-footer"><div class="wrap">This site has no accounts and does not collect information about you.</div></footer>
+<script src="/assets/js/no-orphans.js" defer></script>
 </body>
 </html>
