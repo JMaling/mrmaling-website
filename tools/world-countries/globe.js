@@ -55,8 +55,10 @@ function gFill(n){const c=EL[n]&&EL[n].classList;if(!c)return"#d9d4c8";
 // The key sits at the bottom of the window: the map area takes whatever room is left between the controls and the key.
 function gFit(){const mb=mapbox,lg=$("legend");if(!GL.on||!mb||!lg)return;
  if(innerWidth<=900){mb.style.height="";return}
- const top=mb.getBoundingClientRect().top+scrollY;
- mb.style.height=Math.max(320,Math.round(innerHeight-top-lg.offsetHeight-12))+"px";GL.dirty=true}
+ // The page opens scrolled past the site header, so size the globe for that view; the key is pinned to the bottom of the screen.
+ const sh=document.querySelector(".site-header"),lead=sh?sh.offsetHeight:0,bar=lg.closest(".legend-bar")||lg;
+ const top=mb.getBoundingClientRect().top+scrollY-lead;
+ mb.style.height=Math.max(320,Math.round(innerHeight-top-bar.offsetHeight-8))+"px";GL.dirty=true}
 addEventListener("resize",()=>gFit());if(document.fonts&&document.fonts.ready)document.fonts.ready.then(()=>gFit());
 function gCenter(){const b=mapbox.getBoundingClientRect();GL.cx=b.left+b.width/2;GL.cy=b.top+b.height/2;GL.R0=Math.max(60,Math.min(b.width,b.height)/2-4)}
 // ---- the lighting pass (WebGL 2): terrain shading on land, ocean depth, and a ball shape, applied to the flat drawing of the map ----
@@ -143,7 +145,7 @@ function gOverlay(oc,hi,R,zz,W,H){
 function gDraw(){
  const dpr=Math.min(2,window.devicePixelRatio||1),W=innerWidth,H=innerHeight,pw=Math.round(W*dpr),ph=Math.round(H*dpr);
  // While moving, the flat map is drawn a little smaller and the graphics card smooths it up; it sharpens again when the globe stops.
- const q=GS.ok&&gMoving()?(dpr>1?1/dpr:1)*GL.mq:1,mw=Math.round(pw*q),mh=Math.round(ph*q);
+ const q=GS.ok&&gMoving()?GL.mq:1,mw=Math.round(pw*q),mh=Math.round(ph*q);
  for(const c of GS.ok?[gwv,gtv]:[])if(c.width!==pw||c.height!==ph){c.width=pw;c.height=ph;c.style.width=W+"px";c.style.height=H+"px"}
  if(gcv.width!==mw||gcv.height!==mh){gcv.width=mw;gcv.height=mh;gcv.style.width=W+"px";gcv.style.height=H+"px"}
  const ctx=gctx;ctx.setTransform(dpr*q,0,0,dpr*q,0,0);ctx.clearRect(0,0,W,H);
@@ -179,7 +181,7 @@ function gStep(now){const t=GL.tgt;if(!t){GL.st=0;return false}
  gUi();return true}
 // While the globe is moving, the flat map is drawn at a fraction of full sharpness. The fraction adapts: if frames take longer than about
 // 20 ms it drops (down to 40%), and when there is room it climbs back, so a slow computer trades sharpness for smoothness.
-GL.mq=.75;GL.lt=0;GL.ema=16;
+GL.mq=1;GL.lt=0;GL.ema=16;
 function gLoop(now){if(!GL.on)return;now=now||performance.now();const sm=gStep(now);
  if(GL.dirty||GL.anim||sm){GL.dirty=false;
   if(gMoving()&&GL.lt&&now-GL.lt<120){GL.ema+=(now-GL.lt-GL.ema)*.25;if(GL.ema>20&&GL.mq>.41)GL.mq=Math.max(.4,GL.mq-.08);else if(GL.ema<13&&GL.mq<1)GL.mq=Math.min(1,GL.mq+.03)}
@@ -262,6 +264,11 @@ function gPoint(name,label,sr,quiet){
  gGo(e.a[0],e.a[1],gRevealZ(name),650,show);GL.rz=true}
 // The next question starts from the usual view again, unless the student has moved the globe themselves.
 function gRelease(){if(GL.rz){GL.rz=false;if(GL.on)gHome()}}
+// Spell It: turn the globe toward the marked country and zoom in a little, so it is easy to spot. The next question releases it (gRelease).
+function gNudge(name){
+ if(!GL.on||!GL.data)return;const e=GL.data.c[LISTCODE[name]];if(!e)return;
+ const v=CONTV[cont]||CONTV.World,homeZ=1/Math.sin(Math.min(v[2],89)*D2R);
+ gGo(e.a[0],e.a[1],Math.min(MAXGZ,Math.max(homeZ*1.35,1.3)),700);GL.rz=true}
 let gFl;function gFlash(k){GL.flash=k==="good"?"#bff0cf":"#ffc9d4";GL.dirty=true;clearTimeout(gFl);gFl=setTimeout(()=>{GL.flash=null;GL.dirty=true},750)}
 // ---- switching between the flat map and the globe ----
 function gRebuild(){
@@ -272,10 +279,8 @@ function gRebuild(){
 async function setGlobe(on,save){
  if(on){try{await gLoadData()}catch(e){return}
   if(!GS.gl)gsInit();document.body.classList.toggle("gl-ok",GS.ok);
-  const tl=$("terrainT");if(tl)tl.closest("label").style.display=GS.ok?"":"none"}
+}
  GL.on=on;document.body.classList.toggle("globe-on",on);$("gkb").hidden=!on;
-  const hint=document.querySelector(".zhint");if(hint)hint.textContent=on?"Drag to turn · scroll to zoom":"Drag to move · scroll to zoom";
  if(on){GL.cont=null;if(ready&&cont)gRebuild();requestAnimationFrame(gLoop)}else{gctx.clearRect(0,0,gcv.width,gcv.height);if(M)applyVB();$("zin")&&($("zout").disabled=$("zreset").disabled=true)}
  if(!on&&M)fitBase()}
-{const t=$("terrainT");t.checked=GL.terr;t.addEventListener("change",()=>{GL.terr=t.checked;try{localStorage.setItem("wcc-terrain",GL.terr?"1":"0")}catch(e){}GL.dirty=true})}
 setGlobe(true,false);

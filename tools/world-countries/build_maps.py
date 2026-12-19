@@ -136,6 +136,71 @@ def fit(proj, lon, lat, codes, width):
     sc = width / (x1 - x0)
     return (x0, y0, sc, (y1 - y0) * sc)
 
+# ---- Close-up outlines ----
+# Each close-up is drawn on its own: only the main landmass (overseas pieces and far-off islands are left out), in an equal-area conic
+# projection fitted to that country, so its shape and proportions are true. build_zoom_relief.py uses ZC (zoomproj.json 'countries')
+# to line the shaded relief up with these outlines.
+GAP_KM = 300           # pieces closer than this to the main landmass belong to it (Corsica, Sicily, Japan's islands); farther ones do not
+ZC = {}; ZC_CACHE = {}
+def _wrap(l, ref):
+    while l - ref > 180: l -= 360
+    while l - ref < -180: l += 360
+    return l
+def _kmgap(pa, pb):
+    best = 1e18
+    for lo, la in pa:
+        for lo2, la2 in pb:
+            dx = (lo - _wrap(lo2, lo)) * math.cos(math.radians((la + la2) / 2)) * 111.2; dy = (la - la2) * 111.2
+            d = dx * dx + dy * dy
+            if d < best: best = d
+    return math.sqrt(best)
+def _sample(r, n):
+    st = max(1, len(r) // n); return r[::st]
+def main_landmass(rings):
+    ref = sum(p[0] for p in max(rings, key=lambda r: len(r))) / max(len(max(rings, key=lambda r: len(r))), 1)
+    rr = [[(_wrap(lo, ref), la) for lo, la in r] for r in rings]
+    ar = lambda r: area(r) * math.cos(math.radians(sum(p[1] for p in r) / len(r)))
+    order = sorted(range(len(rr)), key=lambda i: -ar(rr[i]))
+    left = set(order); clusters = []
+    while left:
+        seed = next(i for i in order if i in left); left.discard(seed)
+        members = [seed]; pts = _sample(rr[seed], 80); grown = True
+        while grown:
+            grown = False
+            for i in [j for j in order if j in left]:
+                r = rr[i]; lo0 = min(p[0] for p in r); lo1 = max(p[0] for p in r); la0 = min(p[1] for p in r); la1 = max(p[1] for p in r)
+                # quick reject: bounding box of the piece farther than GAP_KM from every sampled point
+                near = [p for p in pts if lo0 - 12 <= p[0] <= lo1 + 12 and la0 - 8 <= p[1] <= la1 + 8]
+                if near and _kmgap(_sample(r, 24), near[::max(1, len(near) // 400)]) <= GAP_KM:
+                    left.discard(i); members.append(i); pts += _sample(r, 40); grown = True
+        clusters.append(members)
+    best = max(clusters, key=lambda m: sum(ar(rr[i]) for i in m))
+    return [rr[i] for i in best]
+def closeup(k):
+    if k in ZC_CACHE: return ZC_CACHE[k]
+    out = None
+    if k in fine:
+        rings = main_landmass(fine[k])
+        las = [p[1] for r in rings for p in r]; los = [p[0] for r in rings for p in r]
+        la0, la1 = min(las), max(las); lo_mid = (min(los) + max(los)) / 2
+        f1 = la0 + (la1 - la0) / 6; f2 = la1 - (la1 - la0) / 6
+        while abs(math.sin(math.radians(f1)) + math.sin(math.radians(f2))) / 2 < 0.05: f2 += 1   # keep it a true cone near the equator
+        p = (round(lo_mid, 3), round((la0 + la1) / 2, 3), round(f1, 3), round(f2, 3))
+        proj = albers(p)
+        pr = [[proj(lo, la) for lo, la in r] for r in rings]
+        xs = [q[0] for r in pr for q in r]; ys = [q[1] for r in pr for q in r]
+        x0, y0 = min(xs), min(ys); ext = max(max(xs) - x0, max(ys) - y0)
+        if ext > 0:
+            sc = 400 / ext
+            pts = [[((x - x0) * sc, (y - y0) * sc) for x, y in r] for r in pr]
+            W2 = max(q[0] for r in pts for q in r); H2 = max(q[1] for r in pts for q in r)
+            vw = max(W2 * 1.35, H2 * 1.35 * 3.1); tol = max(0.005, 0.25 * (vw / 3.1) / 150)   # about a quarter of a screen pixel in the close-up
+            z = ''.join('M' + 'L'.join(f'{x:.2f},{y:.2f}' for x, y in dp(r, tol)) + 'Z' for r in pts)
+            ZC[k] = dict(kind='albers', p=list(p), x0=x0, y0=y0, sc=sc)
+            out = dict(z=z)
+    ZC_CACHE[k] = out
+    return out
+
 def shapes(proj, fitres, offset, rect, codes, cull=40):
     """Project every feature. Returns (countries for `codes`, context path, land rings for placing markers)."""
     x0, y0, sc, _ = fitres; ox, oy = offset
@@ -178,20 +243,10 @@ def shapes(proj, fitres, offset, rect, codes, cull=40):
             if big[0] >= e['big']: e['big'] = big[0]; e['c'] = [round(cx, 1), round(cy, 1)]
         else:
             context.append(d)
-    # Outline for the close-up box, drawn from the detailed coastline, with every piece in its true position.
+    # Outline for the close-up box: the country's own main landmass, in its own projection (see closeup()).
     for k, e in countries.items():
-        if k not in fine: continue
-        rings = []
-        for ring in fine[k]:
-            pts = [T(lo, la) for lo, la in ring]
-            bx0 = min(p[0] for p in pts); bx1 = max(p[0] for p in pts); by0 = min(p[1] for p in pts); by1 = max(p[1] for p in pts)
-            if bx1 < rx - cull or bx0 > rx + rw + cull or by1 < ry - cull or by0 > ry + rh + cull: continue
-            rings.append(dict(pts=pts, box=[bx0, by0, bx1, by1], a=area(pts)))
-        if not rings: continue
-        offs = [(0, 0)] * len(rings)
-        W2 = max(r['box'][2] for r in rings) - min(r['box'][0] for r in rings); H2 = max(r['box'][3] for r in rings) - min(r['box'][1] for r in rings)
-        vw = max(W2 * 1.35, H2 * 1.35 * 3.1); tol = max(0.02, 0.25 * (vw / 3.1) / 150)   # about a quarter of a screen pixel in the close-up
-        e['z'] = ''.join('M' + 'L'.join(f'{x + ox:.2f},{y + oy:.2f}' for x, y in dp(r['pts'], tol)) + 'Z' for r, (ox, oy) in zip(rings, offs))
+        c = closeup(k)
+        if c: e['z'] = c['z']
     return countries, ''.join(context), land
 
 def place_dots(countries, land, bounds):
@@ -252,6 +307,7 @@ for c_ in countries.values(): c_['c'] = [round(c_['c'][0], 1), round(c_['c'][1],
 place_dots(countries, land, (0, W, 0, fr[3]))
 out['World'] = dict(w=round(W), h=round(fr[3]), countries=finish(countries), context=context)
 ZP['World'] = dict(kind='ee', x0=fr[0], y0=fr[1], sc=fr[2])
+ZP['countries'] = ZC
 json.dump(ZP, open(os.path.join(HERE, 'zoomproj.json'), 'w'))
 print('World', round(W), round(fr[3]), len(countries), 'of', len(everyone), sorted(everyone - set(countries)))
 json.dump(out, open(os.path.join(HERE, 'maps.json'), 'w'), separators=(',', ':'))

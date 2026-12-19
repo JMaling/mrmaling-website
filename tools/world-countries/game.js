@@ -11,8 +11,9 @@ const SUBCLS=["s0","s1","s2","s3","s4","s5"];
 const DOT_AREA=130,LABEL_AREA=650;   // map-pixel areas: smaller gets a dot / no check mark inside
 
 const LISTCODE={};C.forEach(c=>LISTCODE[c.name]=c.code);
-let terrOn=false;const isTerr=s=>!!s.terr&&!s.kind;   // Hawaii is a state, so it stays when territories are off
-let cont="",M=null,LIST=[],EL={},PATH={},POLE={},DOTC={},AREA={},SUBIDX={},labG=null,landG=null,dotG=null,ready=false;
+let terrOn=false;try{terrOn=localStorage.getItem("wcc-terr")==="1"}catch(e){}   // set on the Settings page
+const isTerr=s=>!!s.terr&&!s.kind;   // Hawaii is a state, so it stays when territories are off
+let cont="",M=null,LIST=[],EL={},PATH={},POLE=lazyPole(),DOTC={},AREA={},SUBIDX={},labG=null,landG=null,dotG=null,ready=false;
 const hit=svg.createSVGPoint();
 function inC(n,x,y){const d=DOTC[n];if(d){const dx=x-d[0],dy=y-d[1];return dx*dx+dy*dy<=d[2]*d[2]}hit.x=x;hit.y=y;return PATH[n].isPointInFill(hit)}
 
@@ -25,7 +26,7 @@ function buildMap(c){
  const inView=x=>c==="World"||x.cont===c,grp=x=>c==="World"?x.cont:x.sub;
  LIST=C.filter(x=>inView(x)&&(terrOn||!isTerr(x))).sort((a,b)=>a.name.localeCompare(b.name));
  const subs=[...new Set(LIST.map(grp))];SUBIDX={};subs.forEach((s,i)=>SUBIDX[s]=i);
- if($("zoom"))$("zoom").hidden=true;svg.innerHTML="";EL={};PATH={};POLE={};DOTC={};AREA={};
+ if($("zoom"))$("zoom").hidden=true;svg.innerHTML="";EL={};PATH={};POLE=lazyPole();DOTC={};AREA={};
  fitBase();
  svg.setAttribute("aria-label",`Map of ${c==="World"?"the world":c}. Use the arrow keys to move between countries and Enter to choose one. Plus and minus zoom the map.`);
  const defs=document.createElementNS(NS,"defs");
@@ -54,7 +55,6 @@ function buildMap(c){
  });
  labG=document.createElementNS(NS,"g");svg.appendChild(labG);
  EL[LIST[0].name].setAttribute("tabindex","0");
- LIST.forEach(x=>{POLE[x.name]=DOTC[x.name]?[DOTC[x.name][0],DOTC[x.name][1]]:pole(x.name)});
  // legend
  const lg=subs.length>1?subs.map((s,i)=>`<span><i class="${SUBCLS[i%SUBCLS.length]}"></i>${esc(s)}</span>`).join(""):"";
  $("legend").innerHTML=lg+`<span><i class="lastkey"></i>Last One Missed</span>`;
@@ -62,6 +62,8 @@ function buildMap(c){
 }
 // Pole of inaccessibility: the spot inside a country farthest from its border and from the edge of the view,
 // used for the check mark and for aiming the arrow.
+// Label spots are found the first time a country needs one (a label, a hint, an arrow), not for all ~250 at load.
+function lazyPole(){return new Proxy({},{get(t,n){if(typeof n!=="string"||!PATH[n])return t[n];return t[n]||(t[n]=DOTC[n]?[DOTC[n][0],DOTC[n][1]]:pole(n))}})}
 function pole(n){
  const el=PATH[n],b=el.getBBox(),len=el.getTotalLength(),N=Math.min(360,Math.max(90,Math.round(len/3))),bp=[];
  for(let i=0;i<N;i++){const q=el.getPointAtLength(len*i/N);bp.push(q.x,q.y)}
@@ -89,7 +91,7 @@ function showZoom(){
  const g=EL[nm],zs=$("zsvg");
  zs.innerHTML=`<g class="${g.getAttribute("class").replace(/\btiny\b/,"")}"><path d="${M.countries[LISTCODE[nm]].z||PATH[nm].getAttribute("d")}"/></g>`;
  const b=zs.querySelector("path").getBBox(),w=Math.max(b.width,0.5),h=Math.max(b.height,0.5),box=3.1;   // box: width:height of the preview
- if(GL.terr){const im=document.createElementNS(NS,"image");im.setAttribute("href","zr/"+slug(cont)+"/"+LISTCODE[nm]+".webp?v=20261218-1");im.setAttribute("x",b.x);im.setAttribute("y",b.y);im.setAttribute("width",b.width);im.setAttribute("height",b.height);im.setAttribute("preserveAspectRatio","none");im.setAttribute("class","zterr");im.addEventListener("error",()=>im.remove());zs.appendChild(im)}   // shaded relief, lined up with the outline (built by build_zoom_relief.py)
+ if(GL.terr){const im=document.createElementNS(NS,"image");im.setAttribute("href","zr/"+LISTCODE[nm]+".webp?v=20261219-1");im.setAttribute("x",b.x);im.setAttribute("y",b.y);im.setAttribute("width",b.width);im.setAttribute("height",b.height);im.setAttribute("preserveAspectRatio","none");im.setAttribute("class","zterr");im.addEventListener("error",()=>im.remove());zs.appendChild(im)}   // shaded relief, lined up with the outline (built by build_zoom_relief.py)
  const vw=Math.max(w*1.35,h*1.35*box),vh=vw/box,cx=b.x+b.width/2,cy=b.y+b.height/2;
  zs.setAttribute("viewBox",`${cx-vw/2} ${cy-vh/2} ${vw} ${vh}`);
  const BG=["#1B2440","#3b1d5a","#0b4a4f","#2f3b12"];let hsh=0;for(const ch of nm)hsh=(hsh*31+ch.charCodeAt(0))>>>0;
@@ -181,12 +183,21 @@ function pbGo(m){if(m===pbShow)return;const old=document.querySelector('.pbi[dat
 function pbNext(){pbGo(PBM[(PBM.indexOf(pbShow)+1)%PBM.length])}
 function pbStart(){clearInterval(pbT);if(!reduceM.matches)pbT=setInterval(pbNext,10000)}
 function pbSet(m){if(MODES[m]){pbGo(m);pbStart()}}
-$("pbBox").addEventListener("click",()=>{if(Date.now()-pbLast<1000)return;pbNext();pbStart()});
+$("pbBox").addEventListener("click",()=>{if(Date.now()-pbLast<500)return;pbNext();pbStart()});
 function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+// Round size: 5 to 100, or every place in the current view. The choice is remembered on this device.
+const RS_KEY="wcc-roundsize";let RS="25";try{RS=localStorage.getItem(RS_KEY)||"25"}catch(e){}
+function roundOpts(){
+ const sel=$("roundSize"),n=LIST.length,sizes=[5,10,15,25,50,100].filter(k=>k<n);
+ sel.innerHTML=sizes.map(k=>`<option value="${k}">${k}</option>`).join("")+`<option value="all">All ${n}</option>`;
+ sel.value=sizes.map(String).includes(RS)||RS==="all"?RS:(sizes.includes(25)?"25":"all");
+}
+$("roundSize").addEventListener("change",()=>{RS=$("roundSize").value;try{localStorage.setItem(RS_KEY,RS)}catch(e){}newRound()});
 function newRound(){
  if(!ready)return;
  resetMap();done=false;missed=[];idx=0;score=0;board();
- queue=shuffle(LIST.slice()).slice(0,cont==="World"?25:LIST.length);   // a whole-world round is 25 places
+ roundOpts();
+ queue=shuffle(LIST.slice()).slice(0,$("roundSize").value==="all"?LIST.length:+$("roundSize").value);
  if(mode==="explore"){explore(null);return}
  ask();
 }
@@ -273,6 +284,7 @@ function cardTop(s){
    ?`<details class="note"><summary><sup>${n}</sup> <b>${label}</b></summary>${esc(full)}</details>`
    :`<p class="note"><sup>${n}</sup> <b>${label}:</b> ${esc(full)}</p>`);
   return `<sup class="fnb" aria-label="See note ${n}">${n}</sup>`};
+ const capMark=fnote(s.capF,"Capital");
  const govMark=s.govX?(()=>{const n=notes.length+1;
   const body=(s.govF?`<p>${esc(s.govF)}</p>`:"")+s.govX.map(x=>`<p><b>${esc(x[0])}:</b> ${esc(x[1])}</p>`).join("");
   notes.push(`<details class="note"><summary><sup>${n}</sup> <b>Government</b></summary>${body}</details>`);
@@ -281,11 +293,11 @@ function cardTop(s){
  const last=s.terr?`<div class="chip"><small>${s.kind?"State of":"Territory of"}</small><b>${esc(s.terr.charAt(0).toUpperCase()+s.terr.slice(1))}</b></div>`:`<div class="chip"><small>Independence${indMark}</small><b class="lim">${s.ind?esc(s.ind):none}</b></div>`;
  return `<h3>${esc(s.name)}${s.terr?`<small>${tag}</small>`:""}</h3>
  <div class="chips">
-  <div class="chip"><small>Capital</small><b>${s.cap?esc(s.cap):none}</b></div>
-  <div class="chip"><small>Biggest City</small><b>${s.big?esc(s.big):none}</b></div>
+  <div class="chip"><small>Capital${capMark}</small><b class="lim">${s.cap?esc(s.cap):none}</b></div>
+  <div class="chip"><small>Biggest City</small><b class="lim">${s.big?esc(s.big):none}</b></div>
   <div class="chip"><small>Population${s.py?` (${s.py})`:""}</small><b>${s.pop?fmt(s.pop):none}</b></div>
   <div class="chip"><small>Area</small><b>${area?esc(area):none}</b></div>
-  <div class="chip"><small>Currency</small><b>${s.cur?esc(s.cur):none}</b></div>
+  <div class="chip"><small>Currency</small><b class="lim">${s.cur?esc(s.cur):none}</b></div>
   <div class="chip"><small>GDP${s.gy?` (${s.gy})`:""}</small><b>${s.gdp?usd(s.gdp):none}</b></div>
   ${s.kind?"":`<div class="chip"><small>Government${govMark}</small><b class="lim">${s.gov?esc(s.gov):none}</b></div>`}
   ${last}
@@ -306,7 +318,7 @@ function makeClue(s){
 function ask(){
  if(idx>=queue.length){finish();return}
  try{gRelease()}catch(e){}
- cur=queue[idx];tries=0;answered=false;showZoom();
+ cur=queue[idx];tries=0;known=[];answered=false;showZoom();
  if(mode==="find"){
   panel.innerHTML=head("Find It")+`<p class="prompt">Find this country on the map:</p><span class="big">${esc(cur.name)}</span><div class="fb" id="fb"></div><div id="after"></div>`;
  }else if(mode==="clue"){
@@ -314,33 +326,26 @@ function ask(){
   panel.innerHTML=head("Clue Hunt")+`<p class="prompt">Which country is it? Choose it on the map.</p><div class="clue">${clue}</div><div class="fb" id="fb"></div><div id="after"></div>`;
  }else if(mode==="spell"){
   cls(cur.name,"target",true);
+  try{gNudge(cur.name)}catch(e){}
   panel.innerHTML=head("Spell It")+`<p class="prompt">Type the name of the country marked in purple.</p>  <form class="spell" id="spellF" autocomplete="off"><label for="ans" class="tries" style="flex-basis:100%">Country name</label><input id="ans" spellcheck="false" autocapitalize="words" autocorrect="off"><button class="btn">Check</button></form>
   <div class="tiles" id="tiles"></div><div class="fb" id="fb"></div><div id="after"></div>`;
   $("spellF").addEventListener("submit",checkSpell);
   setTimeout(()=>$("ans")&&$("ans").focus({preventScroll:true}),30);
  }
 }
-// Spelling check ignores capitals, accents, hyphens, apostrophes, and a leading "the".
-const norm=t=>t.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[-\u2013\u2014]/g," ").replace(/[^a-z ]/g,"").replace(/^the /,"").replace(/\s+/g," ").trim();
+// Spelling check ignores capitals, accents, hyphens, apostrophes, and a leading "the", and treats St/St./Saint, &/and, and N/S/North/South as the same.
+const norm=t=>t.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/&/g," and ").replace(/[-\u2013\u2014]/g," ").replace(/[^a-z ]/g,"").replace(/\bst\b/g,"saint").replace(/\bn\b/g,"north").replace(/\bs\b/g,"south").replace(/^the /,"").replace(/\s+/g," ").trim();
+let known=[];   // Spell It: the letters guessed in exactly the right spot so far (index = position in the name)
 function tiles(guess){
- // Wordle-style: green = right letter, right spot; yellow = in the name, wrong spot; grey = not in the name. Only the latest guess is shown.
- const g=norm(guess),A=[cur.name,...(cur.alts||[])].map(norm);
- const gl=[...g].filter(c=>c!==" ");
- const score=a=>{const al=[...a].filter(c=>c!==" "),st=gl.map(()=>"n"),left={};
-  al.forEach((c,i)=>{if(gl[i]===c)st[i]="y";else left[c]=(left[c]||0)+1});
-  gl.forEach((c,i)=>{if(st[i]!=="y"&&left[c]>0){st[i]="m";left[c]--}});
-  return {st,n:al.length,greens:st.filter(x=>x==="y").length}};
- const best=A.map((a,idx)=>({...score(a),idx})).sort((x,y)=>y.greens-x.greens)[0];
- // One tile per letter of the real name (grey blanks where the guess was shorter); letters past the end of the name are faded.
- const ans=A[best.idx],al=[...ans],gaps=new Set();let q=0;al.forEach(c=>{if(c===" ")gaps.add(q);else q++});
+ // After a wrong guess: one empty box per letter of the name, filled in for every letter that has been in exactly the right place. No other hints.
+ const al=[...norm(cur.name)].filter(c=>c!==" "),gl=[...norm(guess)].filter(c=>c!==" ");
+ gl.forEach((c,i)=>{if(i<al.length&&al[i]===c)known[i]=c});
+ const gaps=new Set();let q=0;[...norm(cur.name)].forEach(c=>{if(c===" ")gaps.add(q);else q++});
  const t=[];
- for(let i=0;i<Math.max(gl.length,best.n);i++){
-  if(gaps.has(i))t.push(`<span class="sp"></span>`);
-  if(i>=gl.length)t.push(`<span class="q" aria-hidden="true"></span>`);
-  else{const s=best.st[i],extra=i>=best.n;
-   t.push(`<span class="${s}${extra?" x":""}" aria-label="${esc(gl[i])}, ${extra?"extra letter, past the end of the name":s==="y"?"right spot":s==="m"?"in the name, wrong spot":"not in the name"}">${esc(gl[i])}</span>`)}
- }
- $("tiles").innerHTML=t.join("")+`<div class="tries" style="flex-basis:100%">Green: right letter, right spot. Yellow: in the name, but in a different spot. Grey: not in the name. Empty boxes are letters you are missing; faded letters are extra. The name has ${best.n} letters.</div>`;
+ al.forEach((c,i)=>{if(gaps.has(i))t.push(`<span class="sp"></span>`);t.push(known[i]?`<span class="y">${esc(known[i])}</span>`:`<span class="q"></span>`)});
+ const T=$("tiles");T.setAttribute("role","img");
+ T.setAttribute("aria-label",`${al.length} letters. `+al.map((c,i)=>`Letter ${i+1}: ${known[i]||"blank"}`).join(". ")+".");
+ T.innerHTML=t.join("");
 }
 function checkSpell(e){
  e.preventDefault();if(answered)return;
@@ -350,8 +355,8 @@ function checkSpell(e){
   correct(`Yes! ${cur.name} is spelled right. +${pts}`);
  }else{
   tries++;tiles(v);
-  if(tries>=3){reveal(`The correct spelling is ${cur.name}.`)}
-  else $("fb").className="fb no",$("fb").textContent=`Not quite. Check the colors. ${3-tries} ${3-tries===1?"try":"tries"} left.`;
+  if(tries>=3)reveal(`The correct spelling is ${cur.name}.`);
+  else if(LIMIT_ON)flash("bad");else toast("Not quite","no",1500);   // over the globe, like the right-answer pop-up; never in the card
  }
 }
 let ptrT;
@@ -395,7 +400,7 @@ function after(){
  peeked=null;showZoom();
  const facts=hasFacts(cur);
  const ct=cardTop(cur),hm=ct.match(/^<h3>[\s\S]*?<\/h3>/),nm=hm?hm[0]:`<h3>${esc(cur.name)}</h3>`,rest=hm?ct.slice(hm[0].length):ct;   // the name moves up next to the button
- panel.innerHTML=`<div class="factbar">${nm}${facts?`<button class="btn" id="seeFacts" type="button">Facts &rarr;</button>`:`<button class="btn" id="next" type="button">${last?"See Results":"Next Country"} &rarr;</button>`}</div>`+fb.outerHTML+`<div class="fact">${rest}</div>`;
+ panel.innerHTML=`<div class="factbar">${nm}${facts?`<button class="btn" id="seeFacts" type="button">Facts &rarr;</button>`:`<button class="btn" id="next" type="button">${last?"See Results":"Next"} &rarr;</button>`}</div>`+fb.outerHTML+`<div class="fact">${rest}</div>`;
  if(facts){$("seeFacts").addEventListener("click",showFacts);$("seeFacts").focus({preventScroll:true})}
  else{$("next").addEventListener("click",()=>{idx++;ask()});$("next").focus({preventScroll:true})}
  if(pending.length&&!LIMIT_ON)setTimeout(showUnlock,700);
@@ -403,7 +408,7 @@ function after(){
 // Step 2: a second card with the country's facts, then on to the next question.
 function showFacts(){
  const last=idx+1>=queue.length;
- panel.innerHTML=`<div class="factbar"><h3>${esc(cur.name)}</h3><button class="btn" id="next" type="button">${last?"See Results":"Next Country"} &rarr;</button></div><div class="fact">${cardFacts(cur,false)}</div>`;
+ panel.innerHTML=`<div class="factbar"><h3>${esc(cur.name)}</h3><button class="btn" id="next" type="button">${last?"See Results":"Next"} &rarr;</button></div><div class="fact">${cardFacts(cur,false)}</div>`;
  $("next").addEventListener("click",()=>{idx++;ask()});$("next").focus({preventScroll:true});
 }
 function clickC(n){
@@ -413,7 +418,7 @@ function clickC(n){
  else{
   tries++;cls(n,"wrong",true);setTimeout(()=>cls(n,"wrong",false),900);
   if(tries>=3)reveal(`${cur.name} is here on the map.`,true);
-  else toast(`That's ${n}. ${3-tries} ${3-tries===1?"try":"tries"} left.`,"no",2200)
+  else if(LIMIT_ON)flash("bad");else toast(`That's ${n}. ${3-tries} ${3-tries===1?"try":"tries"} left.`,"no",2200)
  }
 }
 function finish(){
@@ -452,14 +457,11 @@ document.querySelectorAll("nav.modes button").forEach(b=>b.addEventListener("cli
  newRound();
 }));
 $("newRound").addEventListener("click",newRound);
-$("terrT").addEventListener("change",()=>{terrOn=$("terrT").checked;if(ready&&cont){buildMap(cont);newRound()}});
 $("continent").addEventListener("change",()=>setCont($("continent").value));
 // "Limit Popups": no message boxes or arrows over the map. The result shows in the panel and the map background flashes green or red.
 // Unlock pop-ups wait until the round ends.
 let LIMIT_ON=false;try{LIMIT_ON=localStorage.getItem("wcc-limit")==="1"}catch(e){}
 let flT;function flash(k){if(GL.on)gFlash(k);const m=document.querySelector(".mapbox");m.classList.remove("fl-good","fl-bad");m.classList.add("fl-"+k);clearTimeout(flT);flT=setTimeout(()=>m.classList.remove("fl-"+k),750)}
-$("limitT").checked=LIMIT_ON;
-$("limitT").addEventListener("change",()=>{LIMIT_ON=$("limitT").checked;try{localStorage.setItem("wcc-limit",LIMIT_ON?"1":"0")}catch(e){}});
 /*GLOBE*/
 pbStart();board();meter();setCont($("continent").value);
 }
