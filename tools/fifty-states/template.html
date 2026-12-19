@@ -231,6 +231,8 @@ a.libbtn b{background:#14213d;color:var(--sun);border-radius:99px;padding:0 9px;
 .opts .btn{justify-content:center}
 .opts select,.opts .meter{box-shadow:0 4px 0 var(--line)}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.confetti{display:none}}
+/* Body text: avoid leaving a single word alone on the last line */
+p,li,dd,figcaption,small,blockquote,.lead,.note,.prompt,.tries,.fb,.more{text-wrap:pretty}
 </style>
 </head>
 <body>
@@ -256,7 +258,7 @@ a.libbtn b{background:#14213d;color:var(--sun);border-radius:99px;padding:0 9px;
   </div>
 </header>
 
-<div class="wrap opts" id="opts">
+<div class="wrap opts" id="opts" role="region" aria-label="Game options">
   <label>Region
     <select id="region">
       <option value="all">All 50 States</option>
@@ -1347,7 +1349,7 @@ function libSave(L){try{localStorage.setItem(LIB_KEY,JSON.stringify(L))}catch(e)
 function isOpen(f,L){return f.free||L.got.includes(f.id)}
 // How many right answers earn the next fact. It starts easy and grows exponentially as the library fills up,
 // reaching 50 for the very last fact.
-const NEED_FIRST=3,NEED_LAST=50;
+const NEED_FIRST=10,NEED_LAST=50;
 function unlockNeed(L){const total=FACTS.filter(f=>!f.free).length,k=Math.min(L.got.length,Math.max(total-1,0));
  return Math.min(NEED_LAST,Math.max(NEED_FIRST,Math.round(NEED_FIRST*Math.pow(NEED_LAST/NEED_FIRST,total>1?k/(total-1):0))))}
 const esc=t=>String(t).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -1493,9 +1495,12 @@ function ask(){
  }
 }
 
-const norm=t=>t.toLowerCase().replace(/[^a-z ]/g,"").replace(/\s+/g," ").trim();
+// Spelling check ignores capitals, accents, periods, hyphens, and treats St/St./Saint and &/and as the same.
+const norm=t=>t.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/&/g," and ").replace(/[-\u2013\u2014]/g," ").replace(/[^a-z ]/g,"").replace(/\bst\b/g,"saint").replace(/\s+/g," ").trim();
+const ALT_NAMES={"District of Columbia":["Washington DC"],"U.S. Virgin Islands":["Virgin Islands"],"Northern Mariana Islands":["Northern Marianas"]};
+const spellOK=(v,n)=>[n,...(ALT_NAMES[n]||[])].some(x=>norm(x)===norm(v));
 function tiles(guess){
- const g=norm(guess),a=cur.name.toLowerCase();
+ const g=norm(guess),a=norm(cur.name);
  let p=0;while(p<g.length&&p<a.length&&g[p]===a[p])p++;
  let s=0;while(s<g.length-p&&s<a.length-p&&g[g.length-1-s]===a[a.length-1-s])s++;
  const t=[...g].map((ch,i)=>ch===" "?`<span class="sp"></span>`:`<span class="${i<p||i>=g.length-s?"y":"n"}">${esc(ch)}</span>`);
@@ -1505,7 +1510,7 @@ function tiles(guess){
 function checkSpell(e){
  e.preventDefault();if(answered)return;
  const v=$("ans").value;if(!v.trim())return;
- if(norm(v)===cur.name.toLowerCase()){
+ if(spellOK(v,cur.name)){
   const pts=Math.max(10-tries*3,2);score+=pts;win();
   correct(`Yes! ${cur.name} is spelled right. +${pts}`);
  }else{
@@ -1533,7 +1538,7 @@ function after(){
 // Step 2: a second card with the state's facts, then on to the next question.
 function showFacts(){
  const last=idx+1>=queue.length;
- panel.innerHTML=`<div class="factbar"><span class="tries">Question ${idx+1} of ${queue.length}</span><button class="btn" id="next" type="button">${last?"See Results":"Next State"} &rarr;</button></div><div class="fact"><h3>${esc(cur.name)}<small>${cur.ab}</small></h3>${cardFacts(cur,false)}</div>`;
+ panel.innerHTML=`<div class="factbar"><span class="tries">Question ${idx+1} of ${queue.length}</span><button class="btn" id="next" type="button">${last?"See Results":"Next"} &rarr;</button></div><div class="fact"><h3>${esc(cur.name)}<small>${cur.ab}</small></h3>${cardFacts(cur,false)}</div>`;
  $("next").addEventListener("click",()=>{idx++;ask()});$("next").focus({preventScroll:true});
 }
 function clickState(n){
@@ -1581,5 +1586,12 @@ $("region").addEventListener("change",newRound);
 board();meter();newRound();
 }
 </script>
+<script>
+// Open on the game's title bar, with the site header just above it (scroll up to see it).
+(function(){var h=document.querySelector('.game-top');if(!h||location.hash)return;var at=-1;
+function go(){var y=Math.round(h.getBoundingClientRect().top+scrollY);if(at<0||scrollY===at){scrollTo(0,y);at=Math.round(scrollY)}}
+go();addEventListener('load',go);})();
+</script>
+<script src="/assets/js/no-orphans.js" defer></script>
 </body>
 </html>

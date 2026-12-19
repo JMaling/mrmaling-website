@@ -10,7 +10,12 @@ const RAW = [
  ["At Russell Cave, archeologists found artifacts showing that people used the same cave for about 12,000 years.", "https://www.nps.gov/ruca/index.htm", "history"],
  ["Cheaha Mountain, at 2,407 feet, is the highest point in the state.", "https://pubs.usgs.gov/gip/Elevations-Distances/elvadist.html", "geography"],
  ["In 2024, the state's largest city was Huntsville, with about 230,400 residents.", "https://usafacts.org/answers/how-many-people-live-in-the-us/state/alabama/", "geography"],
- ["In 2025, manufacturing added more to the state's economy than any other industry, about $43.5 billion.", "https://usafacts.org/answers/what-is-the-gross-domestic-product-gdp/state/alabama/", "economy"]
+ ["In 2025, manufacturing added more to the state's economy than any other industry, about $43.5 billion.", "https://usafacts.org/answers/what-is-the-gross-domestic-product-gdp/state/alabama/", "economy"],
+ ["Mobile's Mardi Gras is often called the first in America. French colonists were holding a celebration there by 1703, more than a century before Alabama became a state.", "https://encyclopediaofalabama.org/article/mobiles-mardi-gras/", "Religions, Cultures & Holidays", "https://www.history.com/articles/first-mardi-gras-mobile-alabama-new-orleans"],
+ ["Helen Keller, born in Tuscumbia in 1880, became the first deafblind person to earn a bachelor's degree when she graduated from Radcliffe College in 1904.", "https://afb.org/about-afb/history/helen-keller/biography-and-chronology/biography", "Inventions & Achievements", "https://www.history.com/this-day-in-history/june-28/helen-keller-graduates-radcliffe-first-deafblind-college-grad"],
+ ["The Mobile-Tensaw River Delta in southern Alabama is the second-largest river delta in the United States, after the Mississippi's. It is a maze of swamps, marshes and river bottomlands.", "https://alabamawildlife.org/physiography/", "Geographic Features", "https://nmmog.org/news/mobile-tensawriverdelta/"],
+ ["The Alabama sturgeon lives only in rivers of the Mobile River Basin and has vanished from at least 85 percent of its old range. It is one of the nation's rarest fish.", "https://www.fws.gov/species/alabama-sturgeon-scaphirhynchus-suttkusi", "Rare Plants & Animals", "https://www.govinfo.gov/content/pkg/FR-2009-06-02/pdf/E9-12517.pdf"],
+ ["Alabama's state bird, the yellowhammer, is the northern flicker, a woodpecker. It is a fairly common bird that stays in the state all year.", "https://encyclopediaofalabama.org/article/northern-flicker/", "Common Plants & Animals", "https://www.outdooralabama.com/woodpeckers/northern-flicker"]
 ]],
 ["Alaska", "AK", "Juneau", 1959, 49, "The Last Frontier", 737270, "Denali", 20310, "West",[
  ["Alaska is the largest state, covering 665,384 square miles, more than twice the area of Texas.", "https://www.census.gov/geographies/reference-files/2010/geo/state-area.html", "geography"],
@@ -22,7 +27,11 @@ const RAW = [
  ["Glacier Bay National Park is the homeland of the Huna and Yakutat Lingít (Tlingit) people.", "https://www.nps.gov/glba/index.htm", "culture"],
  ["Alaska is so big that photo surveys from airplanes cost too much, so Landsat satellites provide the only public, up-to-date pictures of its land.", "https://pubs.usgs.gov/publication/fs20203068/full", "science"],
  ["In 2025, about 737,300 people lived in Alaska, the 48th most of any state.", "https://usafacts.org/data/topics/people-society/population-and-demographics/our-changing-population/state/alaska/", "people"],
- ["In 2025, government was the biggest part of Alaska's economy, followed by mining and oil and gas.", "https://usafacts.org/answers/what-is-the-gross-domestic-product-gdp/state/alaska/", "economy"]
+ ["In 2025, government was the biggest part of Alaska's economy, followed by mining and oil and gas.", "https://usafacts.org/answers/what-is-the-gross-domestic-product-gdp/state/alaska/", "economy"],
+ ["In 1945, Alaska's territorial legislature passed its first anti-discrimination law. A speech by Alaska Native leader Elizabeth Peratrovich helped win the votes.", "https://www.nps.gov/articles/000/dena-history-peratrovich.htm", "Inventions & Achievements", "https://archives.alaska.gov/education/peratrovich.html"],
+ ["In 1912, Novarupta volcano on the Alaska Peninsula had the largest eruption of the 20th century. It buried a river valley in ash, forming the Valley of Ten Thousand Smokes.", "https://www.nps.gov/katm/learn/nature/valley-of-ten-thousand-smokes.htm", "Geographic Features", "https://www.usgs.gov/faqs/what-was-largest-volcanic-eruption-20th-century"],
+ ["Cook Inlet beluga whales in Alaska are endangered. Their numbers fell from about 1,300 whales in the 1970s to a few hundred today.", "https://www.fisheries.noaa.gov/species/beluga-whale", "Rare Plants & Animals", "https://www.mmc.gov/priority-topics/species-of-concern/cook-inlet-beluga-whale/"],
+ ["Moose, the largest members of the deer family, live across much of Alaska, from the Southeast panhandle to the Arctic Slope.", "https://www.adfg.alaska.gov/index.cfm?adfg=moose.main", "Common Plants & Animals", "https://www.nps.gov/dena/learn/nature/moose.htm"]
 ]],
 ["Arizona", "AZ", "Phoenix", 1912, 48, "Grand Canyon State", 7623818, "Humphreys Peak", 12633, "West",[
  ["The Grand Canyon, carved by the Colorado River, is about a mile deep.", "https://www.nps.gov/grca/index.htm", "geography"],
@@ -34,7 +43,8 @@ const RAW = [
  ["In 2024, Phoenix, the state capital, was the largest city, with about 1.67 million residents.", "https://usafacts.org/answers/how-many-people-live-in-the-us/state/arizona/", "geography"],
  ["During World War II, the U.S. Marine Corps enlisted Navajo men as \"code talkers\" to send secret messages in the Navajo language.", "https://www.archives.gov/education/lessons/code-talkers", "history"],
  ["The walls of the Grand Canyon reveal nearly two billion years of Earth's history.", "https://pubs.usgs.gov/publication/fs20213039", "science"],
- ["Arizona became the 48th state on February 14, 1912, which was Valentine's Day.", "https://www.census.gov/geographies/reference-files/2010/geo/state-local-geo-guides-2010/arizona.html", "government"]
+ ["Arizona became the 48th state on February 14, 1912, which was Valentine's Day.", "https://www.census.gov/geographies/reference-files/2010/geo/state-local-geo-guides-2010/arizona.html", "government"],
+ ["In 2023, Arizona ranked first among the states in metal ore exports, selling $2.3 billion of ores abroad.", "https://www.azpm.org/p/azpmnews/2024/4/1/219672-arizona-exports-soar-to-record-2879-billion-defy-national-decline/", "Top Exports", "https://azbigmedia.com/business/arizona-exports-set-new-records/"]
 ]],
 ["Arkansas", "AR", "Little Rock", 1836, 25, "The Natural State", 3114791, "Mount Magazine", 2753, "South",[
  ["Crater of Diamonds State Park is a place where visitors dig for real diamonds. In one count, about 80,000 visitors found a total of 315 carats of diamonds there.", "https://pubs.usgs.gov/gip/gemstones/production.html", "science"],
@@ -46,7 +56,9 @@ const RAW = [
  ["Central Arkansas has produced far more bauxite, the main rock used to make aluminum, than all other U.S. bauxite areas combined.", "https://pubs.usgs.gov/publication/ofr20211073", "economy"],
  ["In 2024, Little Rock was the state's largest city, with about 204,800 residents.", "https://usafacts.org/answers/how-many-people-live-in-the-us/state/arkansas/", "geography"],
  ["In 2025, about 258,400 people age 5 and older in the state spoke a language other than English at home. That's about one in 11 people.", "https://usafacts.org/answers/how-many-people-speak-a-language-other-than-english-at-home/state/arkansas/", "culture"],
- ["The 2020 Census counted 3,011,524 people in the state, 3.3% more than in 2010.", "https://www.census.gov/library/stories/state-by-state/arkansas.html", "people"]
+ ["The 2020 Census counted 3,011,524 people in the state, 3.3% more than in 2010.", "https://www.census.gov/library/stories/state-by-state/arkansas.html", "people"],
+ ["In 2023, aircraft and spacecraft parts were Arkansas's largest export, worth about $858.5 million, or 13 percent of the state's total export value.", "https://www.arkansasedc.com/docs/default-source/data-and-reports/2023-export-report_2024-03.pdf?sfvrsn=fb4e1828_1", "Top Exports", "https://www.arkansasonline.com/news/2024/apr/05/aerospace-industry-tops-list-of-arkansas-exports/"],
+ ["The Ozark hellbender, a large salamander, has been listed as endangered since 2011. It lives only in clear rivers of southern Missouri and northern Arkansas.", "https://www.fws.gov/species/ozark-hellbender-cryptobranchus-alleganiensis-bishopi", "Rare Plants & Animals", "https://mdc.mo.gov/discover-nature/field-guide/ozark-hellbender"]
 ]],
 ["California", "CA", "Sacramento", 1850, 31, "Golden State", 39355309, "Mount Whitney", 14494, "West",[
  ["In 2025, about 39.4 million people lived in California, more than in any other state.", "https://usafacts.org/data/topics/people-society/population-and-demographics/our-changing-population/state/california/", "people"],
@@ -58,7 +70,9 @@ const RAW = [
  ["On July 10, 1913, Death Valley recorded a temperature of 134°F (57°C).", "https://www.weather.gov/media/vef/Rec/PDF/DeathValleyWeatherBrochure.pdf", "science"],
  ["California is the nation's most productive farm state, raising fruits, vegetables, nuts, grains, flowers, dairy and livestock.", "https://pubs.usgs.gov/publication/fs20213034/full", "economy"],
  ["NASA's Jet Propulsion Laboratory in Southern California has sent rovers to Mars and space probes to the farthest parts of our solar system.", "https://www.nasa.gov/jpl/", "science"],
- ["In 2024, Los Angeles was California's largest city, with about 3.88 million residents.", "https://usafacts.org/data/topics/people-society/population-and-demographics/our-changing-population/state/california/", "people"]
+ ["In 2024, Los Angeles was California's largest city, with about 3.88 million residents.", "https://usafacts.org/data/topics/people-society/population-and-demographics/our-changing-population/state/california/", "people"],
+ ["In 2025, computer and electronic products were California's top export, worth about $54.3 billion.", "https://www.bls.gov/mxp/publications/regional-publications/charts/california-top-6-exports.htm", "Top Exports", "https://ustr.gov/map/state-benefits/ca"],
+ ["The California condor nearly went extinct. By 1987 the last wild birds had been captured for a breeding program, and today more than 500 condors live in the wild and in captivity.", "https://www.fws.gov/species/california-condor-gymnogyps-californianus", "Rare Plants & Animals", "https://wildlife.ca.gov/Conservation/Birds/California-Condor"]
 ]],
 ["Colorado", "CO", "Denver", 1876, 38, "Centennial State", 6012561, "Mount Elbert", 14433, "West",[
  ["More than 50 of Colorado's mountain peaks rise at least 14,000 feet above sea level. Hikers call these peaks \"fourteeners\" for short.", "https://pubs.usgs.gov/publication/fs20223004", "geography"],
@@ -70,7 +84,12 @@ const RAW = [
  ["In 2024, Denver was the state's largest city, with about 729,000 residents.", "https://usafacts.org/answers/how-many-people-live-in-the-us/state/colorado/", "geography"],
  ["Colorado joined the Union on August 1, 1876, the year the United States turned 100. That is why it is called the Centennial State.", "https://www.census.gov/library/stories/state-by-state/colorado.html", "government"],
  ["At Florissant Fossil Beds, petrified redwood stumps are up to 14 feet wide, and thousands of fossil insects and plants are preserved.", "https://www.nps.gov/flfo/index.htm", "science"],
- ["Three of the seven longest rivers in the United States start in Colorado's mountains: the Rio Grande, the Colorado, and the Arkansas.", "https://pubs.usgs.gov/publication/fs20223004", "nature"]
+ ["Three of the seven longest rivers in the United States start in Colorado's mountains: the Rio Grande, the Colorado, and the Arkansas.", "https://pubs.usgs.gov/publication/fs20223004", "nature"],
+ ["The Southern Ute Bear Dance is a spring social dance in which women choose their partners. Long ago it began after the first thunder of spring, around mid-March.", "https://www.southernute-nsn.gov/culture/bear-dance/", "Religions, Cultures & Holidays", "https://www.sudrum.com/top-stories/2015/04/17/history-of-the-bear-dance/"],
+ ["On November 7, 1893, Colorado became the first state to give women the right to vote by popular vote, when the men of the state approved it.", "https://mollybrown.org/127-years-and-counting/", "Inventions & Achievements", "https://red.msudenver.edu/2020/colorados-legacy-of-womens-suffrage/"],
+ ["The Painted Wall in Black Canyon of the Gunnison National Park is the tallest cliff in Colorado, about 2,250 feet from river to rim.", "https://www.nps.gov/places/overlook_paintedwall.htm", "Geographic Features", "https://www.usgs.gov/geology-and-ecology-of-national-parks/geology-black-canyon-gunnison-national-park"],
+ ["The greenback cutthroat trout, Colorado's state fish, is a rare, protected fish. It first lived in the South Platte River system, and wildlife workers are returning it to its native streams.", "https://cpw.state.co.us/species/greenback-cutthroat-trout", "Rare Plants & Animals", "https://www.fws.gov/project/greenback-cutthroat-trout-research-and-recovery"],
+ ["Quaking aspen is Colorado's only widespread native deciduous tree. Aspen forests cover about 5 million acres, roughly one-fifth of the state's forested land.", "https://csfs.colostate.edu/forests-trees/forest-types/aspen/", "Common Plants & Animals", "https://conps.org/project/aspen-forest/"]
 ]],
 ["Connecticut", "CT", "Hartford", 1788, 5, "Constitution State", 3688496, "Mount Frissell (south slope)", 2380, "Northeast",[
  ["The Connecticut River, the longest river in New England at 407 miles, flows through the middle of the state into Long Island Sound.", "https://pubs.usgs.gov/publication/fs20223045", "geography"],
@@ -82,7 +101,11 @@ const RAW = [
  ["Africans who took over the ship Amistad were jailed in New Haven. In 1841, the U.S. Supreme Court ruled 7-1 that they had been taken illegally and should go home to Africa.", "https://www.nps.gov/articles/amistad-legal-battle.htm", "history"],
  ["Weir Farm in Wilton and Ridgefield was home to three generations of artists, starting with Impressionist painter Julian Alden Weir in 1882.", "https://www.nps.gov/wefa/index.htm", "culture"],
  ["The New England National Scenic Trail runs 235 miles, from Long Island Sound up to mountain summits in Connecticut and Massachusetts.", "https://www.nps.gov/neen/index.htm", "nature"],
- ["On September 21, 1938, a powerful hurricane hit Long Island and southern Connecticut while racing forward at 47 miles per hour.", "https://www.weather.gov/okx/1938hurricanehome", "science"]
+ ["On September 21, 1938, a powerful hurricane hit Long Island and southern Connecticut while racing forward at 47 miles per hour.", "https://www.weather.gov/okx/1938hurricanehome", "science"],
+ ["Each August the Mohegan Tribe holds its Wigwam Festival, also called the Green Corn Festival. It is a modern form of an ancient thanksgiving for the corn harvest.", "https://connecticuthistory.org/living-rituals-mohegan-wigwam-festival/", "Religions, Cultures & Holidays", "https://www.wshu.org/connecticut-news/2023-08-15/mohegan-wigwam-festival-returns-to-connecticut"],
+ ["The world's first commercial telephone exchange opened in New Haven on January 28, 1878. A few weeks later, its owner published the first telephone directory, a list of 50 names.", "https://www.nps.gov/subjects/nationalhistoriclandmarks/site-of-the-first-telephone-exchange.htm", "Inventions & Achievements", "https://library.uconn.edu/location/asc/about/25-for-25-celebrating-twenty-five-years-of-collecting/the-worlds-first-telephone-directory/"],
+ ["The bog turtle, about 3 to 3.5 inches long, is Connecticut's rarest turtle. It lives only in lime-rich wetlands in the western part of the state.", "https://portal.ct.gov/deep/wildlife/fact-sheets/bog-turtle", "Rare Plants & Animals", "https://www.fws.gov/species/bog-turtle-glyptemys-muhlenbergii"],
+ ["Mountain laurel, Connecticut's state flower, is a native shrub with white and pink blossoms that bloom in late spring and early summer.", "https://portal.ct.gov/About/State-Symbols/The-State-Flower", "Common Plants & Animals", "https://www.bbg.org/article/mountain_laurel"]
 ]],
 ["Delaware", "DE", "Dover", 1787, 1, "The First State", 1059952, "Ebright Azimuth", 448, "South",[
  ["Delaware was the first state to ratify the U.S. Constitution, on December 7, 1787, by a unanimous vote of 30 to 0.", "https://www.archives.gov/education/lessons/constitution-day/ratification.html", "government"],
@@ -94,7 +117,9 @@ const RAW = [
  ["In 2024, the largest city was Wilmington, with about 73,200 residents.", "https://usafacts.org/answers/how-many-people-live-in-the-us/state/delaware/", "people"],
  ["In 2025, finance and insurance added more to the state's economy than any other industry, about $20 billion.", "https://usafacts.org/answers/what-is-the-gross-domestic-product-gdp/state/delaware/", "economy"],
  ["The state's highest point is not a mountain peak. It is a spot on Ebright Road, at the Pennsylvania state line, just 448 feet above sea level.", "https://pubs.usgs.gov/gip/Elevations-Distances/elvadist.html", "geography"],
- ["The geographic center of the state is in Kent County, 11 miles south of Dover.", "https://pubs.usgs.gov/gip/Elevations-Distances/elvadist.html", "geography"]
+ ["The geographic center of the state is in Kent County, 11 miles south of Dover.", "https://pubs.usgs.gov/gip/Elevations-Distances/elvadist.html", "geography"],
+ ["The rufa red knot, a federally threatened shorebird, stops in Delaware Bay each spring. Once nearly 100,000 birds visited, but only about 40,000 came in 2019.", "https://dnrec.delaware.gov/fish-wildlife/conservation/shorebirds/", "Rare Plants & Animals", "https://www.fws.gov/species/red-knot-calidris-canutus-rufa"],
+ ["Each May and June, horseshoe crabs crawl onto Delaware Bay's sandy beaches to spawn. The bay supports the largest spawning population of these ancient animals in the world.", "https://www.asmfc.org/species/horseshoe-crab", "Common Plants & Animals", "https://www.fws.gov/species/atlantic-horseshoe-crab-limulus-polyphemus"]
 ]],
 ["Florida", "FL", "Tallahassee", 1845, 27, "Sunshine State", 23462518, "Britton Hill", 345, "South",[
  ["Everglades National Park in south Florida protects the largest subtropical wilderness in North America.", "https://www.nps.gov/articles/000/everglades-national-park-south-florida.htm", "nature"],
@@ -106,7 +131,9 @@ const RAW = [
  ["In 2025, about 23.5 million people lived in the state, making it the third-most populous state.", "https://usafacts.org/answers/how-many-people-live-in-the-us/state/florida/", "people"],
  ["In 2024, the state's largest city was Jacksonville, not Miami, with about 1.01 million residents.", "https://usafacts.org/answers/how-many-people-live-in-the-us/state/florida/", "geography"],
  ["Educator Mary McLeod Bethune started a school for African American girls in Daytona Beach that is known today as Bethune-Cookman University.", "https://www.nps.gov/mamc/learn/historyculture/mary-mcleod-bethune.htm", "people"],
- ["In 2025, the state's economy produced about $1.39 trillion worth of goods and services, adjusted for inflation.", "https://usafacts.org/answers/what-is-the-gross-domestic-product-gdp/state/florida/", "economy"]
+ ["In 2025, the state's economy produced about $1.39 trillion worth of goods and services, adjusted for inflation.", "https://usafacts.org/answers/what-is-the-gross-domestic-product-gdp/state/florida/", "economy"],
+ ["The Florida panther is a federally endangered big cat that lives mostly in southern Florida. Its range is now less than 5 percent of its original range.", "https://myfwc.com/wildlifehabitats/profiles/mammals/land/florida-panther/", "Rare Plants & Animals", "https://www.nps.gov/ever/learn/nature/floridapanther.htm"],
+ ["American alligators prefer fresh water lakes, slow rivers and wetlands. The \"gator holes\" they dig keep water through the dry season and shelter other wildlife.", "https://myfwc.com/wildlifehabitats/profiles/reptiles/alligator/", "Common Plants & Animals", "https://www.nps.gov/ever/learn/nature/alligator.htm"]
 ]],
 ["Georgia", "GA", "Atlanta", 1788, 4, "Peach State", 11302748, "Brasstown Bald", 4784, "South",[
  ["Dr. Martin Luther King Jr. was born on January 15, 1929, in a house on Auburn Avenue in Atlanta. He was first named Michael and was later renamed Martin.", "https://www.nps.gov/malu/planyourvisit/birth-home.htm", "people"],
@@ -118,7 +145,10 @@ const RAW = [
  ["In 2024, Atlanta was the state's largest city, with about 520,100 residents.", "https://usafacts.org/answers/how-many-people-live-in-the-us/state/georgia/", "geography"],
  ["Ocmulgee Mounds was the site of the largest archaeology dig in American history, where over 800 workers found 3 million artifacts.", "https://www.nps.gov/ocmu/index.htm", "culture"],
  ["Cumberland Island is the state's largest and southernmost barrier island, with wild forests, undeveloped beaches, and wide marshes.", "https://www.nps.gov/cuis/index.htm", "nature"],
- ["During the Civil War, the U.S. Army used new rifled cannons to force Fort Pulaski to surrender, proving that old brick forts could not stop new weapons.", "https://www.nps.gov/fopu/index.htm", "science"]
+ ["During the Civil War, the U.S. Army used new rifled cannons to force Fort Pulaski to surrender, proving that old brick forts could not stop new weapons.", "https://www.nps.gov/fopu/index.htm", "science"],
+ ["On Georgia's Sea Islands, Gullah Geechee people kept African traditions alive. They also created Gullah, a creole language spoken nowhere else in the world.", "https://www.nps.gov/guge/index.htm", "Religions, Cultures & Holidays", "https://www.georgiaencyclopedia.org/articles/arts-culture/geechee-and-gullah-culture/"],
+ ["Juliette Gordon Low started the Girl Scouts of the USA in her hometown of Savannah in 1912.", "http://www.girlscouts.org/en/discover/about-us/history.html", "Inventions & Achievements", "https://www.georgiaencyclopedia.org/articles/arts-culture/juliette-gordon-low-1860-1927/"],
+ ["The Okefenokee Swamp covers more than 700 square miles of Georgia and Florida. Its refuge, about 407,000 acres, is the largest national wildlife refuge east of the Mississippi River.", "https://www.georgiaencyclopedia.org/articles/geography-environment/okefenokee-swamp/", "Geographic Features", "https://www.fws.gov/refuge/okefenokee"]
 ]],
 ["Hawaii", "HI", "Honolulu", 1959, 50, "Aloha State", 1432820, "Mauna Kea", 13796, "West",[
  ["Hawaii is a chain of islands made by undersea volcanoes. The closest of its eight main islands is 2,000 miles from the U.S. mainland.", "https://pubs.usgs.gov/publication/fs20223024/full", "geography"],
@@ -130,7 +160,13 @@ const RAW = [
  ["Mauna Loa is the largest active volcano in the world.", "https://pubs.usgs.gov/publication/fs20223024/full", "geography"],
  ["Hawaii grows coffee. In the 2022–2023 season, its farms were expected to harvest about 24.8 million pounds of coffee cherries.", "https://www.nass.usda.gov/sites/default/files/Statistics_by_State/Hawaii/Publications/Fruits_and_Nuts/Coffee_Jan23.pdf", "economy"],
  ["In 2025, about 1.43 million people lived in Hawaii, about 1.9 times as many as in 1970.", "https://usafacts.org/data/topics/people-society/population-and-demographics/our-changing-population/state/hawaii/", "people"],
- ["In 2024, about 20.4% of Hawaii residents identified with two or more races, a much bigger share than in the U.S. overall.", "https://usafacts.org/data/topics/people-society/population-and-demographics/our-changing-population/state/hawaii/", "people"]
+ ["In 2024, about 20.4% of Hawaii residents identified with two or more races, a much bigger share than in the U.S. overall.", "https://usafacts.org/data/topics/people-society/population-and-demographics/our-changing-population/state/hawaii/", "people"],
+ ["In 2023, aircraft and parts were Hawaii's top goods export, worth about $205 million.", "https://www.uschamber.com/assets/static/maps/international-trade/HI_Chamber_2024.pdf", "Top Exports", "https://files.hawaii.gov/dbedt/economic/databook/2023-individual/24/240723.pdf"],
+ ["Lei Day, celebrated May 1, honors the custom of giving and receiving lei. Two Honolulu writers had the idea in 1927, and the first Lei Day was held in 1928.", "https://www.honolulu.gov/dpr/wp-content/uploads/sites/34/2023/11/leiday_docs/Brief_History_of_Lei_Day.pdf", "Religions, Cultures & Holidays", "https://www.ksbe.edu/article/the-history-of-may-day-and-lei-day-in-hawaii"],
+ ["The ukulele was developed in Hawaii after three cabinetmakers from the island of Madeira arrived in 1879. They adapted instruments from home into a new, uniquely Hawaiian instrument.", "https://ags.hawaii.gov/archives/archives-month/archives-month-2024/", "Inventions & Achievements", "http://www.museumofmakingmusic.org/ukulele"],
+ ["Mauna Kea on the Big Island rises nearly 33,500 feet from the ocean floor to its summit, with about 19,700 feet of it underwater. Measured from its base, it is taller than Mount Everest.", "https://www.usgs.gov/faqs/how-big-are-hawaiian-volcanoes", "Geographic Features", "https://oceanservice.noaa.gov/facts/highestpoint.html"],
+ ["The nēnē, or Hawaiian goose, is the world's rarest goose and is found only in Hawaii. By the 1950s, only about 30 were left in the wild.", "https://www.nps.gov/havo/learn/nature/endangered_nene.htm", "Rare Plants & Animals", "https://dlnr.hawaii.gov/wildlife/birds/nene/"],
+ ["Ōhiʻa lehua is Hawaii's most common native tree, making up about 80 percent of its native forests. It is often the first tree to grow on new lava flows.", "https://dlnr.hawaii.gov/forestry/plants/ohia-lehua/", "Common Plants & Animals", "https://research.fs.usda.gov/silvics/ohia-lehua"]
 ]],
 ["Idaho", "ID", "Boise", 1890, 43, "Gem State", 2029733, "Borah Peak", 12662, "West",[
  ["In 2021, Idaho grew more potatoes than any other state, about 32% of the nation's crop.", "https://www.nass.usda.gov/sites/default/files/Statistics_by_State/Idaho/Publications/left_nav/Idaho-Facts-and-Figures-2021.pdf", "economy"],
@@ -142,7 +178,12 @@ const RAW = [
  ["During World War II, the U.S. government forced more than 13,000 Japanese Americans to live at the Minidoka camp in the Idaho desert.", "https://www.nps.gov/miin/index.htm", "history"],
  ["Hagerman Fossil Beds holds fossils of ancient animals such as saber-toothed cats, mastodons, ground sloths and early horses.", "https://www.nps.gov/hafo/index.htm", "science"],
  ["In 2025, about 2.03 million people lived in Idaho, about 12.5 times as many as in 1900.", "https://usafacts.org/data/topics/people-society/population-and-demographics/our-changing-population/state/idaho/", "people"],
- ["In 2024, Boise was Idaho's largest city, with about 238,000 residents.", "https://usafacts.org/data/topics/people-society/population-and-demographics/our-changing-population/state/idaho/", "people"]
+ ["In 2024, Boise was Idaho's largest city, with about 238,000 residents.", "https://usafacts.org/data/topics/people-society/population-and-demographics/our-changing-population/state/idaho/", "people"],
+ ["Every five years, Boise hosts Jaialdi, a Basque festival with dancing, music, sports, food and drink. The first Jaialdi was held in 1987.", "https://www.thebasqueblock.com/jaialdi-festival", "Religions, Cultures & Holidays", "https://www.kivitv.com/downtown-boise/jaialdi-2025-basque-culture-takes-center-stage-in-boise-after-decade-long-hiatus"],
+ ["On December 20, 1951, a reactor in the Idaho desert called EBR-I became the first power plant to make usable electricity from nuclear fission. It lit four light bulbs.", "https://www.energy.gov/ne/articles/9-notable-facts-about-worlds-first-nuclear-power-plant-ebr-i", "Inventions & Achievements", "https://www.asme.org/about-asme/engineering-history/landmarks/39-experimental-breeder-reactor-i"],
+ ["Borah Peak in Custer County is Idaho's highest point, rising 12,662 feet above sea level.", "https://www.idaho.gov/about-idaho/facts-symbols/", "Geographic Features", "https://pubs.usgs.gov/gip/Elevations-Distances/elvadist.html"],
+ ["The northern Idaho ground squirrel is a threatened species found only in west-central Idaho. It eats mostly leafy wildflowers and other plants.", "https://animaldiversity.org/accounts/Spermophilus_brunneus/", "Rare Plants & Animals", "https://ecos.fws.gov/docs/tess/species_nonpublish/3923.pdf"],
+ ["Western white pine is Idaho's state tree. It reaches its greatest size and best stands in the Inland Northwest, which includes northern Idaho.", "https://www.idaho.gov/about-idaho/facts-symbols/", "Common Plants & Animals", "https://research.fs.usda.gov/silvics/western-white-pine"]
 ]],
 ["Illinois", "IL", "Springfield", 1818, 21, "Prairie State", 12719141, "Charles Mound", 1235, "Midwest",[
  ["Abraham Lincoln's house in Springfield was the first and only home he ever owned.", "https://www.nps.gov/liho/learn/historyculture/index.htm", "people"],
@@ -154,7 +195,12 @@ const RAW = [
  ["A museum in Chicago's Pullman neighborhood is named for labor leader A. Philip Randolph and explores African American labor history.", "https://www.nps.gov/pull/learn/historyculture/index.htm", "people"],
  ["In 1778, during the American Revolution, George Rogers Clark's army captured British posts at Kaskaskia and Cahokia along the Mississippi River.", "https://www.nps.gov/gero/learn/historyculture/index.htm", "history"],
  ["Cahokia Mounds State Historic Site is on the World Heritage List, along with places like the Statue of Liberty and Everglades National Park.", "https://www.nps.gov/subjects/internationalcooperation/worldheritage.htm", "culture"],
- ["The Northwest Ordinance of 1787 planned a western state bordered by the Mississippi, Ohio and Wabash rivers. Those three rivers still form much of this state's border.", "https://www.archives.gov/milestone-documents/northwest-ordinance", "government"]
+ ["The Northwest Ordinance of 1787 planned a western state bordered by the Mississippi, Ohio and Wabash rivers. Those three rivers still form much of this state's border.", "https://www.archives.gov/milestone-documents/northwest-ordinance", "government"],
+ ["In 2023, chemicals were Illinois's top export industry, worth about $15.7 billion. Medications and antisera were its top chemical exports.", "https://www.siue.edu/business/itc/illinois-trade-economic-impact/InternationalMarketFlyer.pdf", "Top Exports", "https://www.uschamber.com/assets/static/maps/international-trade/IL_Chamber_2024.pdf"],
+ ["On December 2, 1942, Enrico Fermi's team at the University of Chicago created the first self-sustaining nuclear chain reaction, in a squash court under Stagg Field.", "https://news.uchicago.edu/explainer/first-nuclear-reactor-explained", "Inventions & Achievements", "https://www.osti.gov/opennet/manhattan-project-history/Events/1942-1944_pu/cp-1_critical.htm"],
+ ["Illinois's highest point, Charles Mound in Jo Daviess County, is only 1,235 feet above sea level.", "https://www.illinois.gov/about/fun-facts.html", "Geographic Features", "https://pubs.usgs.gov/gip/Elevations-Distances/elvadist.html"],
+ ["The eastern massasauga is a shy, threatened rattlesnake that lives in shallow wetlands, including some in Illinois. People are rarely bitten by it.", "https://www.fws.gov/species/eastern-massasauga-sistrurus-catenatus", "Rare Plants & Animals", "https://animaldiversity.org/accounts/Sistrurus_catenatus/"],
+ ["White oak is Illinois's state tree. Its acorns feed more than 180 kinds of birds and mammals, and the Ohio and central Mississippi valleys are ideal for it.", "https://www.illinois.gov/about/fun-facts.html", "Common Plants & Animals", "https://research.fs.usda.gov/silvics/white-oak"]
 ]],
 ["Indiana", "IN", "Indianapolis", 1816, 19, "Hoosier State", 6973333, "Hoosier Hill", 1257, "Midwest",[
  ["Abraham Lincoln and his family lived in southern Indiana from 1816 to 1830, while he grew from a boy into a young man.", "https://www.nps.gov/libo/learn/historyculture/index.htm", "history"],
@@ -166,7 +212,13 @@ const RAW = [
  ["In 2024, Indianapolis was the state's largest city, with about 891,500 residents.", "https://usafacts.org/answers/how-many-people-live-in-the-us/state/indiana/", "geography"],
  ["From 2000 to 2025, the state's population grew every single year, 25 years in a row.", "https://usafacts.org/answers/is-the-population-growing-or-shrinking/state/indiana/", "people"],
  ["In 2025, after Spanish, the most common languages spoken at home were a group that includes Pennsylvania Dutch and Yiddish, followed by Haitian.", "https://usafacts.org/answers/how-many-people-speak-a-language-other-than-english-at-home/state/indiana/", "culture"],
- ["The 2020 Census counted 6,785,528 people in the state, 4.7% more than in 2010.", "https://www.census.gov/library/stories/state-by-state/indiana.html", "people"]
+ ["The 2020 Census counted 6,785,528 people in the state, 4.7% more than in 2010.", "https://www.census.gov/library/stories/state-by-state/indiana.html", "people"],
+ ["Medicines are a top Indiana export. In 2023, Indiana companies sold about $6.5 billion of medications and $4.4 billion of hormones to other countries.", "https://www.uschamber.com/assets/static/maps/international-trade/IN_Chamber_2024.pdf", "Top Exports", "https://www.incontext.indiana.edu/2025/jan-feb/article2.asp"],
+ ["The first Indianapolis 500 was held on May 30, 1911, before a crowd of up to 85,000. A state marker calls the Speedway the site of the largest one-day sports event anywhere.", "https://www.indianapolismotorspeedway.com/history/first-500", "Religions, Cultures & Holidays", "https://www.in.gov/history/state-historical-markers/find-a-marker/indianapolis-motor-speedway/"],
+ ["On July 4, 1894, Elwood Haynes made the first test run of a car he designed and built in Kokomo. It reached about seven miles per hour.", "https://www.in.gov/history/state-historical-markers/find-a-marker/haynes-horseless-carriage/", "Inventions & Achievements", "https://indianahistory.org/education/education-resources/educator-resources/online-resources/indiana-bicentennial-minute/elwood-haynes/"],
+ ["At the Falls of the Ohio near Jeffersonville, fossil beds about 390 million years old are exposed along the river, among the largest exposed Devonian fossil beds in the world.", "https://www.in.gov/dnr/state-parks/parks-lakes/falls-of-the-ohio-state-park/", "Geographic Features", "https://www.uky.edu/KGS/geoky/fieldtrip/2005%20AIPG%20Guidebooks/FallsofOhio.pdf"],
+ ["The Indiana bat is an endangered species. In winter, large colonies hibernate together in just a few caves, which makes the bats easy to harm.", "https://www.in.gov/dnr/fish-and-wildlife/wildlife-resources/animals/indiana-bat/", "Rare Plants & Animals", "https://www.fws.gov/species/indiana-bat-myotis-sodalis"],
+ ["Wild turkeys now live in all 92 Indiana counties. They like forests mixed with fields, after being brought back to the state by restocking.", "https://www.in.gov/dnr/fish-and-wildlife/wildlife-resources/animals/wild-turkey/", "Common Plants & Animals", "https://nationalzoo.si.edu/animals/wild-turkey"]
 ]],
 ["Iowa", "IA", "Des Moines", 1846, 29, "Hawkeye State", 3238387, "Hawkeye Point", 1670, "Midwest",[
  ["Iowa leads the United States in growing corn and raising hogs, and the hogs eat much of the corn grown there.", "https://pubs.usgs.gov/publication/fs20223061/full", "economy"],
@@ -178,7 +230,10 @@ const RAW = [
  ["On August 10, 2020, a derecho, a long line of powerful storms, crossed Iowa with winds estimated as high as 140 mph near Cedar Rapids.", "https://www.weather.gov/dvn/summary_081020", "science"],
  ["In 2025, about 3.24 million people lived in Iowa.", "https://usafacts.org/data/topics/people-society/population-and-demographics/our-changing-population/state/iowa/", "people"],
  ["In 2024, Des Moines was Iowa's largest city, with about 213,100 residents.", "https://usafacts.org/data/topics/people-society/population-and-demographics/our-changing-population/state/iowa/", "people"],
- ["In 2025, manufacturing was Iowa's biggest industry, producing goods and services worth about $35 billion.", "https://usafacts.org/topics/economy/state/iowa/", "economy"]
+ ["In 2025, manufacturing was Iowa's biggest industry, producing goods and services worth about $35 billion.", "https://usafacts.org/topics/economy/state/iowa/", "economy"],
+ ["In 2023, farm, construction and mining machinery was Iowa's top export category, worth about $3.5 billion. Tractors were its biggest machinery export.", "https://www.legis.iowa.gov/docs/publications/FCTA/1460380.pdf", "Top Exports", "https://www.uschamber.com/assets/static/maps/international-trade/IA_Chamber_2024.pdf"],
+ ["At Iowa State College, professor John Atanasoff and student Clifford Berry began building the Atanasoff-Berry Computer in 1939. Iowa State calls it the world's first electronic digital machine.", "https://www.cs.iastate.edu/history", "Inventions & Achievements", "https://www.legis.iowa.gov/docs/publications/TB/1543896.pdf"],
+ ["The Loess Hills of western Iowa are bluffs of wind-blown silt running about 200 miles along the Missouri River. This landform reaches its fullest development only in western Iowa and China.", "https://pubs.usgs.gov/info/loess/", "Geographic Features", "https://www.iowadnr.gov/places-go/state-forests/loess-hills-state-forest"]
 ]],
 ["Kansas", "KS", "Topeka", 1861, 34, "Sunflower State", 2977220, "Mount Sunflower", 4039, "Midwest",[
  ["Kansas sits at the geographic center of the 48 connected U.S. states.", "https://pubs.usgs.gov/publication/fs20223057/full", "geography"],
@@ -190,7 +245,12 @@ const RAW = [
  ["In 1905, two University of Kansas professors discovered helium in natural gas from a Kansas well.", "https://pubs.usgs.gov/publication/fs20223057/full", "science"],
  ["Cheyenne Bottoms, a 41,000-acre marsh, is the largest marsh in the interior United States and a stop for endangered whooping cranes.", "https://pubs.usgs.gov/publication/fs20223057/full", "nature"],
  ["In 2025, about 2.98 million people lived in Kansas.", "https://usafacts.org/data/topics/people-society/population-and-demographics/our-changing-population/state/kansas/", "people"],
- ["In 2025, manufacturing was Kansas's biggest industry, producing goods and services worth about $30 billion.", "https://usafacts.org/topics/economy/state/kansas/", "economy"]
+ ["In 2025, manufacturing was Kansas's biggest industry, producing goods and services worth about $30 billion.", "https://usafacts.org/topics/economy/state/kansas/", "economy"],
+ ["In 2023, aircraft and aircraft parts were Kansas's largest export category, worth more than $2 billion.", "https://www.kansascommerce.gov/international/kansas-international-trade-summary/", "Top Exports", "https://www.uschamber.com/assets/static/maps/international-trade/KS_Chamber_2024.pdf"],
+ ["Many Kansans believe German Mennonite settlers from Russia brought Turkey Red wheat in 1874. Today, many Kansas wheat varieties can be traced back to it.", "https://www.kansashistory.gov/kansapedia/turkey-red-wheat/16789", "Religions, Cultures & Holidays", "https://kswheat.com/turkey-red"],
+ ["Atchison native Amelia Earhart became the first woman to fly solo across the Atlantic Ocean, in May 1932.", "https://www.nps.gov/articles/amelia-earhart-birthplace.htm", "Inventions & Achievements", "https://www.kansashistory.gov/kansapedia/amelia-earhart/1204123"],
+ ["The Topeka shiner, a minnow no longer than about 3 inches, was listed as endangered in 1998 and now lives in less than 10 percent of its original range.", "https://www.fws.gov/species/topeka-shiner-notropis-topeka", "Rare Plants & Animals", "https://www.govinfo.gov/content/pkg/FR-1998-12-15/html/98-33100.htm"],
+ ["The western meadowlark, a characteristic bird of the grasslands, became the Kansas state bird in 1925 when schoolchildren voted for it.", "https://www.kansashistory.gov/kansapedia/western-meadowlark/17241", "Common Plants & Animals", "https://gpnc.org/fauna/birds/western-meadowlark/"]
 ]],
 ["Kentucky", "KY", "Frankfort", 1792, 15, "Bluegrass State", 4606864, "Black Mountain", 4139, "South",[
  ["Mammoth Cave is the world's longest known cave system, with more than 400 miles of passages.", "https://www.nps.gov/maca/index.htm", "nature"],
@@ -202,7 +262,12 @@ const RAW = [
  ["Big South Fork National River and Recreation Area protects 125,000 acres of the Cumberland Plateau and the free-flowing Big South Fork of the Cumberland River.", "https://www.nps.gov/biso/index.htm", "nature"],
  ["In 2025, about 4.61 million people lived in the state.", "https://usafacts.org/answers/how-many-people-live-in-the-us/state/kentucky/", "people"],
  ["In 2024, the state's largest city was Louisville, with about 640,800 residents.", "https://usafacts.org/answers/how-many-people-live-in-the-us/state/kentucky/", "geography"],
- ["In 2025, manufacturing added more to the state's economy than any other industry, about $41.3 billion.", "https://usafacts.org/answers/what-is-the-gross-domestic-product-gdp/state/kentucky/", "economy"]
+ ["In 2025, manufacturing added more to the state's economy than any other industry, about $41.3 billion.", "https://usafacts.org/answers/what-is-the-gross-domestic-product-gdp/state/kentucky/", "economy"],
+ ["In 2023, aircraft and aircraft parts were Kentucky's top export, with more than $13 billion shipped to other countries.", "https://newkentuckyhome.ky.gov/Newsroom/NewsPage/20240229_KYExports", "Top Exports", "https://www.uschamber.com/assets/static/maps/international-trade/KY_Chamber_2024.pdf"],
+ ["Garrett Morgan, who grew up in Paris, Kentucky, patented a traffic signal in 1923 with a middle caution step that stopped traffic in all directions.", "https://www.uspto.gov/learning-and-resources/journeys-innovation/historical-stories/courage-and-caution", "Inventions & Achievements", "https://www.invent.org/inductees/garrett-morgan"],
+ ["Natural Bridge, a sandstone arch that took millions of years to form, sits near the Red River Gorge, a Geological Area known for sandstone arches and towering cliffs.", "https://www.fs.usda.gov/r08/danielboone/recreation/red-river-gorge", "Geographic Features", "https://www.naturalbridgestatepark.com/"],
+ ["The Kentucky arrow darter, a small, colorful fish, is listed as threatened and now survives in only 47 streams in the upper Kentucky River basin.", "https://www.fws.gov/press-release/2016-10/service-finalizes-listing-kentucky-arrow-darter", "Rare Plants & Animals", "https://www.govinfo.gov/content/pkg/FR-2016-10-05/html/2016-23545.htm"],
+ ["The northern cardinal, Kentucky's state bird, lives there all year and often visits backyard feeders.", "https://www.audubon.org/field-guide/bird/northern-cardinal", "Common Plants & Animals", "https://www.kentuckyliving.com/explore/great-outdoors/kentuckys-colorful-state-bird"]
 ]],
 ["Louisiana", "LA", "Baton Rouge", 1812, 18, "Pelican State", 4618189, "Driskill Mountain", 535, "South",[
  ["New Orleans is known as the birthplace of jazz, and many of the places where early jazz was played still stand.", "https://www.nps.gov/jazz/planyourvisit/basicinfo.htm", "culture"],
@@ -214,7 +279,11 @@ const RAW = [
  ["A 2011 U.S. Geological Survey report found that the state's coastal wetlands support the largest commercial fishery in the lower 48 states.", "https://pubs.usgs.gov/publication/sim3164", "economy"],
  ["Barataria Preserve, part of Jean Lafitte National Historical Park, protects swamps, marshes and bayous full of alligators and birds just 17 miles from New Orleans.", "https://www.nps.gov/jela/index.htm", "nature"],
  ["In 2025, Spanish was the most common language other than English spoken in homes, followed by French, including Cajun French.", "https://usafacts.org/answers/how-many-people-speak-a-language-other-than-english-at-home/state/louisiana/", "culture"],
- ["In 2024, New Orleans was the state's largest city, with about 362,700 residents.", "https://usafacts.org/answers/how-many-people-live-in-the-us/state/louisiana/", "geography"]
+ ["In 2024, New Orleans was the state's largest city, with about 362,700 residents.", "https://usafacts.org/answers/how-many-people-live-in-the-us/state/louisiana/", "geography"],
+ ["Petroleum and coal products are Louisiana's biggest manufactured export, worth about $22.6 billion in 2025 and about $22.9 billion in 2023.", "https://ustr.gov/map/state-benefits/la", "Top Exports", "https://www.uschamber.com/assets/static/maps/international-trade/LA_Chamber_2024.pdf"],
+ ["New Orleans-born Norbert Rillieux invented the multiple-effect evaporator, a sugar-refining process that became the basis of modern industrial evaporation.", "https://www.invent.org/inductees/norbert-rillieux", "Inventions & Achievements", "https://64parishes.org/entry/norbert-rillieux"],
+ ["The Louisiana pinesnake is one of the rarest snakes in the country. It spends most of its time underground and lives only in Louisiana and Texas.", "https://www.fws.gov/species/louisiana-pine-snake-pituophis-ruthveni", "Rare Plants & Animals", "https://www.fs.usda.gov/about-agency/features/slithering-toward-restoration"],
+ ["Louisiana named the brown pelican its state bird in 1966, after the species had vanished from the state in 1963. Today an estimated 100,000 or more live there.", "https://64parishes.org/entry/brown-pelican", "Common Plants & Animals", "https://www.legis.la.gov/legis/Law.aspx?d=103552"]
 ]],
 ["Maine", "ME", "Augusta", 1820, 23, "Pine Tree State", 1414874, "Mount Katahdin", 5267, "Northeast",[
  ["From October 7 to March 6, Cadillac Mountain in Acadia National Park is the first place in the country where you can see the sunrise.", "https://www.nps.gov/acad/planyourvisit/cadillac-mountain.htm", "geography"],
@@ -226,7 +295,8 @@ const RAW = [
  ["In 2022, Maine farms produced 77.5 million pounds of wild blueberries.", "https://www.nass.usda.gov/sites/default/files/Statistics_by_State/New_England_includes/Publications/Current_News_Release/2023/May2023-Maine-Wild-Blueberries.pdf", "economy"],
  ["In 2025, about 1.41 million people lived in Maine.", "https://usafacts.org/data/topics/people-society/population-and-demographics/our-changing-population/state/maine/", "economy"],
  ["In 2025, French was the most common language other than English spoken in Maine homes.", "https://usafacts.org/answers/how-many-people-speak-a-language-other-than-english-at-home/state/maine/", "culture"],
- ["Census Bureau geographers call Maine the most sparsely populated state east of the Mississippi River.", "https://www.census.gov/geographies/reference-files/2010/geo/state-local-geo-guides-2010/maine.html", "geography"]
+ ["Census Bureau geographers call Maine the most sparsely populated state east of the Mississippi River.", "https://www.census.gov/geographies/reference-files/2010/geo/state-local-geo-guides-2010/maine.html", "geography"],
+ ["The only wild Atlantic salmon left in the United States live in central and eastern Maine rivers, and the Gulf of Maine population is listed as endangered.", "https://www.fisheries.noaa.gov/species/atlantic-salmon-protected", "Rare Plants & Animals", "https://www.fws.gov/species/atlantic-salmon-salmo-salar"]
 ]],
 ["Maryland", "MD", "Annapolis", 1788, 7, "Old Line State", 6265347, "Backbone Mountain", 3360, "South",[
  ["The defense of Fort McHenry during the Battle of Baltimore in 1814 inspired Francis Scott Key to write the words of the national anthem.", "https://www.nps.gov/fomc/index.htm", "history"],
@@ -238,7 +308,8 @@ const RAW = [
  ["In 2025, government added more to the state's economy than any other industry, about $85.8 billion.", "https://usafacts.org/answers/what-is-the-gross-domestic-product-gdp/state/maryland/", "economy"],
  ["Wild horses live on Assateague Island, where they can often be found grazing in salt marshes.", "https://www.nps.gov/asis/index.htm", "nature"],
  ["The state's highest point is Hoye Crest, in Garrett County, at 3,360 feet.", "https://pubs.usgs.gov/gip/Elevations-Distances/elvadist.html", "geography"],
- ["Clara Barton dedicated her life to helping others in times of need. Her home in Glen Echo is now a national historic site.", "https://www.nps.gov/clba/index.htm", "people"]
+ ["Clara Barton dedicated her life to helping others in times of need. Her home in Glen Echo is now a national historic site.", "https://www.nps.gov/clba/index.htm", "people"],
+ ["Transportation equipment is Maryland's biggest manufactured export, worth $3.5 billion in 2025. In 2023, it included $2.3 billion of aircraft and parts and $1.3 billion of passenger vehicles.", "https://ustr.gov/map/state-benefits/md", "Top Exports", "https://www.uschamber.com/assets/static/maps/international-trade/MD_Chamber_2024.pdf"]
 ]],
 ["Massachusetts", "MA", "Boston", 1788, 6, "Bay State", 7154084, "Mount Greylock", 3487, "Northeast",[
  ["The first battles of the American Revolution were fought on April 19, 1775, at Lexington and Concord.", "https://www.nps.gov/mima/learn/historyculture/april-19-1775.htm", "history"],
@@ -250,7 +321,13 @@ const RAW = [
  ["When Massachusetts debated the U.S. Constitution in 1788, a promise to recommend a bill of rights helped break the deadlock and win approval.", "https://www.archives.gov/education/lessons/constitution-day/ratification.html", "government"],
  ["Massachusetts cranberry growers were expected to harvest 2.20 million barrels of cranberries in 2024.", "https://www.nass.usda.gov/sites/default/files/Statistics_by_State/New_England_includes/Publications/Current_News_Release/2024/Aug2024-MA-Cranberry-Forecast.pdf", "economy"],
  ["In 2025, about 7.15 million people lived in Massachusetts.", "https://usafacts.org/data/topics/people-society/population-and-demographics/our-changing-population/state/massachusetts/", "economy"],
- ["In 2025, about 1 in 4 Massachusetts residents age 5 and older spoke a language other than English at home, most often Spanish.", "https://usafacts.org/answers/how-many-people-speak-a-language-other-than-english-at-home/state/massachusetts/", "culture"]
+ ["In 2025, about 1 in 4 Massachusetts residents age 5 and older spoke a language other than English at home, most often Spanish.", "https://usafacts.org/answers/how-many-people-speak-a-language-other-than-english-at-home/state/massachusetts/", "culture"],
+ ["Chemicals were Massachusetts' top goods export in 2023 and again in 2025, when they brought in $8.1 billion.", "https://www.uschamber.com/assets/static/maps/international-trade/MA_Chamber_2024.pdf", "Top Exports", "https://ustr.gov/map/state-benefits/ma"],
+ ["The Wampanoag, whose name means \"people of the first light,\" have lived in what is now southeastern Massachusetts for thousands of years and still live there today.", "https://www.pilgrimhall.org/learn-2/the-wampanoag-people-indigenous-histories/", "Religions, Cultures & Holidays", "https://mashpeewampanoagtribe-nsn.gov/"],
+ ["On March 10, 1876, Alexander Graham Bell spoke into his telephone in a Boston lab, and his assistant Thomas Watson heard him from another room.", "https://www.wbur.org/news/2026/03/10/first-telephone-call-150-years", "Inventions & Achievements", "https://www.wgbh.org/news/national/2016-03-11/the-worlds-first-phone-call-happened-in-boston"],
+ ["Mount Greylock is the highest mountain in Massachusetts, rising about 3,490 feet above sea level.", "https://www.massaudubon.org/our-work/birds-wildlife/bird-conservation-research/massachusetts-important-bird-areas/iba-sites/mt.-greylock", "Geographic Features", "https://www.nps.gov/places/mount-greylock-summit-historic-district.htm"],
+ ["North Atlantic right whales are one of the world's most endangered large whales, with only about 380 left, and many feed in Cape Cod Bay.", "https://www.fisheries.noaa.gov/species/north-atlantic-right-whale", "Rare Plants & Animals", "https://coastalstudies.org/news/33-right-whales-sighted-in-cape-cod-bay/"],
+ ["The black-capped chickadee, the state bird, is found all over Massachusetts wherever there are a few trees. It is a widespread, common bird that eats insects, seeds and berries.", "https://www.massaudubon.org/nature-wildlife/birds/black-capped-chickadees", "Common Plants & Animals", "https://www.audubon.org/field-guide/bird/black-capped-chickadee"]
 ]],
 ["Michigan", "MI", "Lansing", 1837, 26, "Great Lakes State", 10127884, "Mount Arvon", 1979, "Midwest",[
  ["Michigan is made of two peninsulas, joined by the 5-mile-long Mackinac Bridge.", "https://www.nps.gov/articles/north-country-trail-to-great-adventures.htm", "geography"],
@@ -262,7 +339,12 @@ const RAW = [
  ["The colors on the Pictured Rocks cliffs come from minerals: red and orange from iron, green and blue from copper.", "https://www.nps.gov/piro/faqs.htm", "science"],
  ["Counting its share of the Great Lakes, Michigan covers 96,714 square miles, and 40,175 of those square miles are water.", "https://www.census.gov/geographies/reference-files/2010/geo/state-area.html", "geography"],
  ["In 2025, about 10.1 million people lived in Michigan, the 10th-most of any state.", "https://usafacts.org/data/topics/people-society/population-and-demographics/our-changing-population/state/michigan/", "people"],
- ["In 2025, manufacturing was Michigan's biggest industry, producing goods and services worth about $100 billion.", "https://usafacts.org/topics/economy/state/michigan/", "economy"]
+ ["In 2025, manufacturing was Michigan's biggest industry, producing goods and services worth about $100 billion.", "https://usafacts.org/topics/economy/state/michigan/", "economy"],
+ ["Transportation equipment was Michigan's top export in 2023 and 2025. In 2023, that included $16.1 billion in motor vehicles and $10.1 billion in vehicle parts.", "https://www.uschamber.com/assets/static/maps/international-trade/MI_Chamber_2024.pdf", "Top Exports", "https://ustr.gov/map/state-benefits/mi"],
+ ["In 1894, the Kellogg brothers of Battle Creek made an accidental discovery that led to corn flakes, the start of the ready-to-eat cereal industry.", "https://lemelson.mit.edu/resources/will-kellogg", "Inventions & Achievements", "https://www.ebsco.com/research-starters/history/kelloggs-corn-flakes-launch-dry-cereal-industry/"],
+ ["Lake Superior, which borders Michigan's Upper Peninsula, is the deepest Great Lake. Its deepest spot is 1,332 feet down.", "https://www.epa.gov/greatlakes/lake-superior", "Geographic Features", "https://www.nps.gov/piro/learn/nature/lake-superior.htm"],
+ ["Kirtland's warblers nest on the ground only in young jack pine forests, mostly in Michigan. Their numbers fell to just 167 pairs in 1974 and again in 1987.", "https://www.fws.gov/story/michigan-birding-hotspot-part-endangered-species-success-story", "Rare Plants & Animals", "https://www.audubon.org/news/the-kirtlands-warbler-has-recovered-hard-work-saving-it-will-never-stop"],
+ ["The eastern white pine became Michigan's state tree in 1955 after schoolchildren in Saginaw wrote to a lawmaker. Its logs made Michigan the top lumber state from 1860 to 1910.", "https://michiganology.org/stories/michigans-white-pine-era/", "Common Plants & Animals", "https://www.michiganpublic.org/environment-science/2020-12-10/pining-for-a-history-lesson-how-and-why-the-white-pine-became-michigans-official-state-tree"]
 ]],
 ["Minnesota", "MN", "Saint Paul", 1858, 32, "North Star State", 5830405, "Eagle Mountain", 2301, "Midwest",[
  ["The Mississippi River begins at Lake Itasca in Minnesota and flows about 2,350 miles across the country.", "https://www.nps.gov/miss/riverfacts.htm", "geography"],
@@ -274,7 +356,11 @@ const RAW = [
  ["Grand Portage National Monument tells how the Grand Portage Anishinaabe and the North West Company worked as partners in the fur trade.", "https://www.nps.gov/grpo/index.htm", "history"],
  ["In 2025, about 5.83 million people lived in Minnesota.", "https://usafacts.org/data/topics/people-society/population-and-demographics/our-changing-population/state/minnesota/", "people"],
  ["In 2024, Minneapolis was Minnesota's largest city, with about 428,600 residents.", "https://usafacts.org/data/topics/people-society/population-and-demographics/our-changing-population/state/minnesota/", "people"],
- ["In 2025, professional and business services were the biggest part of Minnesota's economy, worth about $61 billion.", "https://usafacts.org/topics/economy/state/minnesota/", "economy"]
+ ["In 2025, professional and business services were the biggest part of Minnesota's economy, worth about $61 billion.", "https://usafacts.org/topics/economy/state/minnesota/", "economy"],
+ ["Computer and electronic products, such as semiconductors, were Minnesota's top factory export in 2023 and 2025, worth about $4.4 billion each year.", "https://www.uschamber.com/assets/static/maps/international-trade/MN_Chamber_2024.pdf", "Top Exports", "https://ustr.gov/map/state-benefits/mn"],
+ ["Hmong refugees from Laos began arriving in Minnesota in 1975, and the Twin Cities now has the largest urban Hmong population in the country.", "https://www.mnhs.org/hmong", "Religions, Cultures & Holidays", "https://sahanjournal.com/news-partners/minnesota-how-did-hmong-people-become-largest-asian-group-in-minnesota-curious-minnesota/"],
+ ["In 1978, Minnesota's gray wolves were listed as threatened while wolves elsewhere in the lower 48 were endangered, because northeast Minnesota still sheltered the last wild wolves.", "https://www.fws.gov/species/gray-wolf-canis-lupus", "Rare Plants & Animals", "https://www.dnr.state.mn.us/wolves/index.html"],
+ ["The common loon, Minnesota's state bird, lives on lakes in central and northeastern Minnesota. Its solid bones help it dive deep to catch fish.", "https://www.dnr.state.mn.us/birds/commonloon.html", "Common Plants & Animals", "https://www.nps.gov/voya/learn/nature/common-loon.htm"]
 ]],
 ["Mississippi", "MS", "Jackson", 1817, 20, "Magnolia State", 2954160, "Woodall Mountain", 806, "South",[
  ["The Mississippi Delta is known as the land where the blues began and where rock 'n' roll was created.", "https://www.nps.gov/places/mississippi-delta-national-heritage-area.htm", "culture"],
@@ -286,7 +372,8 @@ const RAW = [
  ["The state's highest point, Woodall Mountain, is only 806 feet above sea level.", "https://pubs.usgs.gov/gip/Elevations-Distances/elvadist.html", "geography"],
  ["In Natchez, the diary of William Johnson, a free man of color, gives a detailed look at daily life in the South before the Civil War.", "https://www.nps.gov/natc/index.htm", "people"],
  ["In 2025, about 2.95 million people lived in the state.", "https://usafacts.org/answers/how-many-people-live-in-the-us/state/mississippi/", "people"],
- ["In 2025, manufacturing added more to the state's economy than any other industry, about $20.2 billion.", "https://usafacts.org/answers/what-is-the-gross-domestic-product-gdp/state/mississippi/", "economy"]
+ ["In 2025, manufacturing added more to the state's economy than any other industry, about $20.2 billion.", "https://usafacts.org/answers/what-is-the-gross-domestic-product-gdp/state/mississippi/", "economy"],
+ ["Petroleum and coal products, such as refined fuels, were Mississippi's top export in 2023 and again in 2025, when they brought in about $4.2 billion.", "https://www.uschamber.com/assets/static/maps/international-trade/MS_Chamber_2024.pdf", "Top Exports", "https://ustr.gov/map/state-benefits/ms"]
 ]],
 ["Missouri", "MO", "Jefferson City", 1821, 24, "Show-Me State", 6270541, "Taum Sauk Mountain", 1772, "Midwest",[
  ["The Gateway Arch in St. Louis is 630 feet tall, and it is also 630 feet wide from leg to leg at the ground.", "https://www.nps.gov/jeff/faqs.htm", "culture"],
@@ -298,7 +385,11 @@ const RAW = [
  ["In 2020, the center of the U.S. population was near Hartville, Missouri, a town of 594 people.", "https://www.census.gov/geographies/reference-files/time-series/geo/centers-population.html", "geography"],
  ["In 1811 and 1812, a series of major earthquakes shook the New Madrid region along the Mississippi River.", "https://pubs.usgs.gov/fs/2009/3071/pdf/FS09-3071.pdf", "science"],
  ["In 2025, about 6.27 million people lived in Missouri.", "https://usafacts.org/data/topics/people-society/population-and-demographics/our-changing-population/state/missouri/", "people"],
- ["In 2025, professional and business services were the biggest part of Missouri's economy, worth about $52 billion.", "https://usafacts.org/topics/economy/state/missouri/", "economy"]
+ ["In 2025, professional and business services were the biggest part of Missouri's economy, worth about $52 billion.", "https://usafacts.org/topics/economy/state/missouri/", "economy"],
+ ["Transportation equipment was Missouri's top export in 2023 and again in 2025. In 2023, trucks alone made up $3.2 billion of it.", "https://www.uschamber.com/assets/static/maps/international-trade/MO_Chamber_2024.pdf", "Top Exports", "https://ustr.gov/map/state-benefits/mo"],
+ ["Missouri has more than 7,000 caves, which is why it is known as \"the Cave State.\"", "https://mdc.mo.gov/discover-nature/habitats/caves-karst", "Geographic Features", "https://dnr.mo.gov/land-geology/geology/karst-missouri/caves"],
+ ["The Ozark hellbender is a giant salamander that grows up to 2 feet long. It is endangered and lives only in cool, clear Ozark streams of Missouri and Arkansas.", "https://www.fws.gov/species/ozark-hellbender-cryptobranchus-alleganiensis-bishopi", "Rare Plants & Animals", "https://mdc.mo.gov/discover-nature/field-guide/hellbender"],
+ ["Missouri's state bird, the eastern bluebird, eats wild fruits and insects. It nests in cavities such as old woodpecker holes and birdhouses.", "https://mdc.mo.gov/discover-nature/field-guide/eastern-bluebird", "Common Plants & Animals", "https://www.audubon.org/field-guide/bird/eastern-bluebird"]
 ]],
 ["Montana", "MT", "Helena", 1889, 41, "Treasure State", 1144694, "Granite Peak", 12799, "West",[
  ["Glacier National Park has more than 700 miles of trails, plus glaciers, alpine meadows, and the famous Going-to-the-Sun Road.", "https://www.nps.gov/glac/index.htm", "nature"],
@@ -310,7 +401,12 @@ const RAW = [
  ["In 2025, about 1.14 million people lived in Montana, about 4.7 times as many as in 1900.", "https://usafacts.org/answers/how-many-people-live-in-the-us/state/montana/", "people"],
  ["In 2024, Billings was the state's largest city, with about 121,500 residents.", "https://usafacts.org/answers/how-many-people-live-in-the-us/state/montana/", "geography"],
  ["A 2024 USDA report counted about 57.6 million acres of farms and ranches in Montana, second only to Texas.", "https://www.nass.usda.gov/sites/default/files/Statistics_by_State/Montana/Publications/Annual_Statistical_Bulletin/2024/Montana-Annual-Bulletin-2024.pdf", "economy"],
- ["Montana became a state on November 8, 1889. It was the 41st state.", "https://www.census.gov/geographies/reference-files/2010/geo/state-local-geo-guides-2010/montana.html", "government"]
+ ["Montana became a state on November 8, 1889. It was the 41st state.", "https://www.census.gov/geographies/reference-files/2010/geo/state-local-geo-guides-2010/montana.html", "government"],
+ ["Each August, the Crow Tribe's Crow Fair turns Crow Agency, Montana, into the \"Tipi Capital of the World,\" with over 1,000 tipis.", "https://museumoftherockies.org/online-learning/crow-fair", "Religions, Cultures & Holidays", "https://www.visitcrowcountry.com/crow-fair/"],
+ ["In 1916, Jeannette Rankin of Montana became the first woman elected to the U.S. Congress.", "https://history.house.gov/People/Listing/R/RANKIN,-Jeannette-(R000055)/", "Inventions & Achievements", "https://www.nps.gov/people/jeannette-rankin.htm"],
+ ["Flathead Lake in northwestern Montana is the largest natural freshwater lake in the western United States outside Alaska, about 27 miles long.", "https://flbs.umt.edu/flathead-lake/flathead-lake-facts/", "Geographic Features", "https://fwp.mt.gov/stateparks/flathead-lake"],
+ ["Grizzly bears in the lower 48 states have been protected as a threatened species since 1975, and about 1,100 live in Montana's Northern Continental Divide area.", "https://fwp.mt.gov/conservation/wildlife-management/grizzly-bears", "Rare Plants & Animals", "https://www.fws.gov/species/grizzly-bear-ursus-arctos-horribilis"],
+ ["Montana school children chose the western meadowlark as the state bird in 1930, and it is still common in the state's grasslands and pastures.", "https://mhs.mt.gov/Research/Compass/Facts", "Common Plants & Animals", "https://fieldguide.mt.gov/speciesDetail.aspx?elcode=ABPBXB2030"]
 ]],
 ["Nebraska", "NE", "Lincoln", 1867, 37, "Cornhusker State", 2018006, "Panorama Point", 5424, "Midwest",[
  ["Scotts Bluff towers about 800 feet above the North Platte River and was a landmark for travelers on the Oregon, California and Mormon Trails.", "https://www.nps.gov/scbl/index.htm", "history"],
@@ -322,7 +418,10 @@ const RAW = [
  ["Most of Nebraska's irrigation water comes from the Ogallala aquifer, a huge underground water supply whose largest stores are under Nebraska.", "https://pubs.usgs.gov/publication/fs20223056/full", "geography"],
  ["Nebraska covers 77,348 square miles, and only 524 square miles of that is water.", "https://www.census.gov/geographies/reference-files/2010/geo/state-area.html", "geography"],
  ["In 2025, about 2.02 million people lived in Nebraska.", "https://usafacts.org/data/topics/people-society/population-and-demographics/our-changing-population/state/nebraska/", "people"],
- ["In 2025, finance and insurance was the biggest part of Nebraska's economy, worth about $20 billion.", "https://usafacts.org/topics/economy/state/nebraska/", "economy"]
+ ["In 2025, finance and insurance was the biggest part of Nebraska's economy, worth about $20 billion.", "https://usafacts.org/topics/economy/state/nebraska/", "economy"],
+ ["In 2024, Nebraska led the country in beef exports, selling about $1.67 billion of beef to other countries.", "https://www.nefb.org/news/nebraska-ag-exports-exceeded-8-billion-in-2024", "Top Exports", "https://ustr.gov/map/state-benefits/ne"],
+ ["Arbor Day, the tree-planting holiday, started in Nebraska, where the first one was held on April 10, 1872.", "https://www.arborday.org/celebrate/history", "Religions, Cultures & Holidays", "https://nfs.unl.edu/"],
+ ["Each spring, huge flocks of sandhill cranes stop along Nebraska's Platte River to rest and feed before flying farther north.", "https://cranetrust.org/sandhill-cranes/", "Common Plants & Animals", "https://www.audubon.org/rowe"]
 ]],
 ["Nevada", "NV", "Carson City", 1864, 36, "Silver State", 3282188, "Boundary Peak", 13140, "West",[
  ["Nevada is the driest state in the country, and much of it is covered by desert.", "https://pubs.usgs.gov/publication/fs20223026/full", "geography"],
@@ -334,7 +433,10 @@ const RAW = [
  ["Nevada is one of the most mountainous states, and it shares Lake Tahoe, the second-deepest lake in the country, with California.", "https://pubs.usgs.gov/publication/fs20223026/full", "geography"],
  ["Sagebrush, the state flower, is a tough shrub that feeds and shelters hundreds of kinds of wildlife in the Great Basin.", "https://pubs.usgs.gov/publication/fs20223026/full", "nature"],
  ["Lehman Caves in Great Basin National Park is the longest cave system in the state, and tours have explored it since 1885.", "https://www.nps.gov/grba/planyourvisit/lehman-caves-tours.htm", "science"],
- ["Mining and farming once powered Nevada's economy, but tourism, much of it in Las Vegas and Reno, later took the lead.", "https://pubs.usgs.gov/publication/fs20223026/full", "economy"]
+ ["Mining and farming once powered Nevada's economy, but tourism, much of it in Las Vegas and Reno, later took the lead.", "https://pubs.usgs.gov/publication/fs20223026/full", "economy"],
+ ["Red Rock Canyon, about 17 miles west of the Las Vegas Strip, is known for its red and cream-colored sandstone cliffs.", "https://www.blm.gov/visit/red-rock-canyon-national-conservation-area", "Geographic Features", "https://www.redrockcanyonlv.org/"],
+ ["The endangered Devils Hole pupfish lives naturally in just one place, a deep limestone cave called Devils Hole in Nevada.", "https://www.fws.gov/species/devils-hole-pupfish-cyprinodon-diabolis", "Rare Plants & Animals", "https://www.nps.gov/deva/learn/nature/devils-hole.htm"],
+ ["The desert bighorn sheep, Nevada's state animal, prefers the rough, rocky mountains of southern Nevada.", "https://www.ndow.org/species/desert-bighorn-sheep/", "Common Plants & Animals", "https://www.leg.state.nv.us/nrs/nrs-235.html"]
 ]],
 ["New Hampshire", "NH", "Concord", 1788, 9, "Granite State", 1415342, "Mount Washington", 6288, "Northeast",[
  ["Mount Washington, at 6,288 feet, is the highest point in New Hampshire.", "https://pubs.usgs.gov/gip/Elevations-Distances/elvadist.html", "geography"],
@@ -358,7 +460,9 @@ const RAW = [
  ["In 1792, Paterson was founded around the Great Falls of the Passaic River as America's first planned industrial city.", "https://www.nps.gov/pagr/index.htm", "economy"],
  ["Delaware Water Gap National Recreation Area protects 40 miles of the Delaware River, the longest free-flowing river east of the Mississippi.", "https://www.nps.gov/dewa/index.htm", "nature"],
  ["In 2025, about 9.55 million people lived in New Jersey.", "https://usafacts.org/data/topics/people-society/population-and-demographics/our-changing-population/state/new-jersey/", "economy"],
- ["In 2025, about 1 in 3 New Jersey residents age 5 and older spoke a language other than English at home, most often Spanish.", "https://usafacts.org/answers/how-many-people-speak-a-language-other-than-english-at-home/state/new-jersey/", "culture"]
+ ["In 2025, about 1 in 3 New Jersey residents age 5 and older spoke a language other than English at home, most often Spanish.", "https://usafacts.org/answers/how-many-people-speak-a-language-other-than-english-at-home/state/new-jersey/", "culture"],
+ ["In 2025, chemicals were New Jersey's largest manufacturing export, worth $11.4 billion.", "https://ustr.gov/map/state-benefits/nj", "Top Exports", "https://www.bls.gov/mxp/publications/regional-publications/charts/new-york-top-6-exports.htm"],
+ ["New Jersey's Pinelands National Reserve covers more than a million acres of forests, farms, rivers and wetlands.", "https://www.nps.gov/pine/index.htm", "Geographic Features", "https://www.nj.gov/pinelands/"]
 ]],
 ["New Mexico", "NM", "Santa Fe", 1912, 47, "Land of Enchantment", 2125498, "Wheeler Peak", 13161, "West",[
  ["At White Sands National Park, wave-like dunes of gypsum sand cover 275 square miles, the world's largest gypsum dunefield.", "https://www.nps.gov/whsa/index.htm", "nature"],
@@ -370,7 +474,10 @@ const RAW = [
  ["In 2024, Albuquerque was the state's largest city, with about 560,300 residents.", "https://usafacts.org/answers/how-many-people-live-in-the-us/state/new-mexico/", "geography"],
  ["In 2025, New Mexico ranked in the top two states in the nation for growing both chile peppers and pecans.", "https://www.nass.usda.gov/sites/default/files/Statistics_by_State/New_Mexico/Publications/Annual_Statistical_Bulletin/2025/2025-NM-Ag-Statistics.pdf", "economy"],
  ["About 400,000 Brazilian free-tailed bats live in Carlsbad Cavern.", "https://www.nps.gov/cave/learn/news/interesting-facts-about-carlsbad-caverns.htm", "nature"],
- ["New Mexico became the 47th state on January 6, 1912.", "https://www.census.gov/geographies/reference-files/2010/geo/state-local-geo-guides-2010/new-mexico.html", "government"]
+ ["New Mexico became the 47th state on January 6, 1912.", "https://www.census.gov/geographies/reference-files/2010/geo/state-local-geo-guides-2010/new-mexico.html", "government"],
+ ["In 1930, rocket pioneer Robert Goddard moved to Roswell, where Guggenheim funding paid for new and larger facilities to test his rockets.", "https://www.nasa.gov/history/95-years-ago-goddards-first-liquid-fueled-rocket/", "Inventions & Achievements", "https://airandspace.si.edu/collection-objects/rocket-engine-liquid-fuel-r-goddard/nasm_A19590070000"],
+ ["Near Taos, the Rio Grande cuts an 800-foot-deep gorge through layers of volcanic basalt and ash on the edge of the Taos Plateau.", "https://www.fws.gov/rivers/river/rio-grande-new-mexico", "Geographic Features", "https://www.blm.gov/visit/rgdnnm"],
+ ["Gila trout live in headwater mountain streams of the Gila River Basin in New Mexico and Arizona. Once endangered, they were moved to threatened status in 2006.", "https://www.fws.gov/project/non-natives-removal-gila-trout-recovery", "Rare Plants & Animals", "https://wildlife.dgf.nm.gov/fishing/native-new-mexico-fish/gila-trout-recovery-angling/"]
 ]],
 ["New York", "NY", "Albany", 1788, 11, "Empire State", 20002427, "Mount Marcy", 5344, "Northeast",[
  ["The Statue of Liberty, a gift of friendship from the people of France, was dedicated on October 28, 1886.", "https://www.nps.gov/stli/index.htm", "history"],
@@ -382,7 +489,10 @@ const RAW = [
  ["Niagara Falls lies in the oldest state park in the United States.", "https://www.nps.gov/places/niagara-falls-national-heritage-area.htm", "nature"],
  ["The first Women's Rights Convention was held in Seneca Falls on July 19-20, 1848. The town is now home to Women's Rights National Historical Park.", "https://www.nps.gov/wori/index.htm", "history"],
  ["Mount Marcy, in Essex County, is the state's highest point at 5,344 feet.", "https://pubs.usgs.gov/gip/Elevations-Distances/elvadist.html", "geography"],
- ["In 2022, New York produced more yogurt than any other state, with California second.", "https://www.nass.usda.gov/sites/default/files/Statistics_by_State/Regional_Office/Northeastern/includes/Publications/Rankings/2022%20Northeast%20States%20Ranking.pdf", "economy"]
+ ["In 2022, New York produced more yogurt than any other state, with California second.", "https://www.nass.usda.gov/sites/default/files/Statistics_by_State/Regional_Office/Northeastern/includes/Publications/Rankings/2022%20Northeast%20States%20Ranking.pdf", "economy"],
+ ["The Haudenosaunee Confederacy joined six Native American nations, including the Mohawk, Oneida, Onondaga, Cayuga and Seneca, under the Great Law of Peace.", "https://americanindian.si.edu/sites/1/files/pdf/education/HaudenosauneeGuide.pdf", "Religions, Cultures & Holidays", "https://history.nycourts.gov/great-law-of-peace-shape-ny-american-democracy/"],
+ ["In 1888, George Eastman of Rochester launched the Kodak, the first successful roll-film hand camera. It came loaded with film for 100 pictures.", "https://www.eastman.org/camera-obscura-revolutionary-kodak", "Inventions & Achievements", "https://www.kodak.com/en/company/page/george-eastman-history/"],
+ ["The endangered Karner blue butterfly lives in New York's Hudson Valley sand belt. Its caterpillars can eat only one plant, wild blue lupine.", "https://dec.ny.gov/nature/animals-fish-plants/karner-blue-butterfly", "Rare Plants & Animals", "https://www.fws.gov/species/karner-blue-butterfly-lycaeides-melissa-samuelis"]
 ]],
 ["North Carolina", "NC", "Raleigh", 1789, 12, "Tar Heel State", 11197968, "Mount Mitchell", 6684, "South",[
  ["Wilbur and Orville Wright made the first successful airplane flights near Kitty Hawk on December 17, 1903.", "https://www.nps.gov/wrbr/index.htm", "science"],
@@ -394,7 +504,9 @@ const RAW = [
  ["In 2024, the largest city was Charlotte, with about 943,500 residents.", "https://usafacts.org/answers/how-many-people-live-in-the-us/state/north-carolina/", "people"],
  ["The Great Smoky Mountains get their name from mists that often rise like smoke from the mountains.", "https://www.nps.gov/grsm/index.htm", "nature"],
  ["The Blue Ridge Parkway winds for 469 miles, protecting many kinds of plants and animals.", "https://www.nps.gov/blri/index.htm", "geography"],
- ["Carl Sandburg's family lived in the Carolina mountains with 12,000 books and a herd of dairy goats.", "https://www.nps.gov/carl/index.htm", "culture"]
+ ["Carl Sandburg's family lived in the Carolina mountains with 12,000 books and a herd of dairy goats.", "https://www.nps.gov/carl/index.htm", "culture"],
+ ["The Lumbee Tribe, with more than 55,000 members, is one of the largest American Indian tribes east of the Mississippi River. Most live in Robeson, Hoke, Cumberland and Scotland counties.", "https://www.doa.nc.gov/divisions/american-indian-affairs/tribes", "Religions, Cultures & Holidays", "https://www.dncr.nc.gov/blog/2024/01/03/lumbee-tribe-i-96"],
+ ["Venus flytraps grow wild only in coastal wetlands of southeast North Carolina and northeast South Carolina. In 2018, scientists ranked the plant as imperiled.", "https://blog.ncagr.gov/2023/11/08/venus-flytraps-homegrown-north-carolina-wonders/", "Rare Plants & Animals", "https://saveplants.org/plant-profile/1419/Dionaea-muscipula/Venus-Flytrap/"]
 ]],
 ["North Dakota", "ND", "Bismarck", 1889, 39, "Peace Garden State", 799358, "White Butte", 3506, "Midwest",[
  ["Theodore Roosevelt first came to the Dakota Badlands in 1883 to hunt bison and soon started raising cattle there. Theodore Roosevelt National Park is named for him.", "https://www.nps.gov/thro/learn/historyculture/theodore-roosevelt-the-rancher.htm", "people"],
@@ -406,7 +518,8 @@ const RAW = [
  ["In 2024, Fargo was the state's largest city, with about 136,300 residents.", "https://usafacts.org/answers/how-many-people-live-in-the-us/state/north-dakota/", "geography"],
  ["North Dakota joined the Union on November 2, 1889, the same day as its southern neighbor.", "https://www.census.gov/library/stories/state-by-state/north-dakota.html", "government"],
  ["For hundreds of years, the earthlodge villages along the Knife River were a major Native American trade center, long before fur traders arrived.", "https://www.nps.gov/knri/index.htm", "history"],
- ["The Prairie Pothole wetlands in the eastern part of the state are home to more than half of North America's migratory birds.", "https://pubs.usgs.gov/publication/fs20223053", "nature"]
+ ["The Prairie Pothole wetlands in the eastern part of the state are home to more than half of North America's migratory birds.", "https://pubs.usgs.gov/publication/fs20223053", "nature"],
+ ["In 2023 and 2024, soybeans and wheat were North Dakota's top farm exports. Each was worth about $1 billion or more per year.", "https://ustr.gov/map/state-benefits/nd", "Top Exports", "https://www.ndda.nd.gov/sites/www/files/documents/files/2025%20ND%20Ag%20brochure.pdf"]
 ]],
 ["Ohio", "OH", "Columbus", 1803, 17, "Buckeye State", 11900510, "Campbell Hill", 1549, "Midwest",[
  ["In Dayton, Wilbur and Orville Wright ran a printing business and a bicycle business before they solved the mystery of flight.", "https://www.nps.gov/daav/learn/historyculture/places.htm", "history"],
@@ -430,7 +543,12 @@ const RAW = [
  ["In 1902, the federal government bought 33 mineral springs near Sulphur from the Choctaw and Chickasaw nations. Today they are part of Chickasaw National Recreation Area.", "https://www.nps.gov/chic/learn/historyculture/pnp-1900s.htm", "nature"],
  ["Gordon Cooper, one of NASA's first seven astronauts, was born in Shawnee in 1927.", "https://www.nasa.gov/history/mercury-seven-astronaut-biographies/", "science"],
  ["In 2025, the most common languages spoken at home other than English were Spanish, Vietnamese and Native languages of North America.", "https://usafacts.org/answers/how-many-people-speak-a-language-other-than-english-at-home/state/oklahoma/", "culture"],
- ["In 2025, about 4.12 million people lived in the state, about 5.2 times as many as in 1900.", "https://usafacts.org/answers/how-many-people-live-in-the-us/state/oklahoma/", "people"]
+ ["In 2025, about 4.12 million people lived in the state, about 5.2 times as many as in 1900.", "https://usafacts.org/answers/how-many-people-live-in-the-us/state/oklahoma/", "people"],
+ ["In 2024, transportation equipment made up about one-third of Oklahoma's exports, and aerospace products and parts drove much of the recent growth.", "https://www.kansascityfed.org/oklahomacity/oklahoma-economist/oklahomas-trade-landscape-broadly-insulated-yet-exposed-in-key-sectors/", "Top Exports", "https://ustr.gov/map/state-benefits/ok"],
+ ["Every Labor Day weekend, the Cherokee National Holiday in Tahlequah celebrates the signing of the 1839 Cherokee Nation Constitution. It has been held yearly since 1953.", "https://www.cherokee.gov/about-the-nation/cherokee-national-holiday/", "Religions, Cultures & Holidays", "https://www.cherokeephoenix.org/news/74th-annual-cherokee-national-holiday-returns-labor-day-weekend/article_09443778-4950-48cb-9ee4-2d741f84a14e.html"],
+ ["At the Great Salt Plains, salty groundwater meets the mineral gypsum and grows hourglass-shaped selenite crystals. Visitors can dig for them from April 1 through October 15.", "https://www.okhistory.org/publications/enc/entry?entry=GR016", "Geographic Features", "https://www.fws.gov/refuge/salt-plains"],
+ ["The American burying beetle, North America's largest carrion beetle at one to two inches long, is still federally threatened. In 1989 it was known in only two places, Oklahoma and Rhode Island.", "https://www.wildlifedepartment.com/wildlife/field-guide/invertebrates/american-burying-beetle", "Rare Plants & Animals", "https://www.fws.gov/press-release/2020-09/partnership-driven-efforts-lead-downlisting-american-burying-beetle-0"],
+ ["The scissor-tailed flycatcher, Oklahoma's state bird, has a forked tail up to nine inches long. It eats mostly insects, and grasshoppers can be over half its diet.", "https://www.wildlifedepartment.com/wildlife/field-guide/birds/scissor-tailed-flycatcher", "Common Plants & Animals", "https://www.okhistory.org/publications/enc/entry?entry=SC007"]
 ]],
 ["Oregon", "OR", "Salem", 1859, 33, "Beaver State", 4273586, "Mount Hood", 11239, "West",[
  ["In the 1800s, settlers walked the roughly 2,000-mile Oregon Trail to reach the fertile, rainy Willamette Valley.", "https://www.nps.gov/articles/000/first-year-in-oregon-1840-1869-a-narrative-history.htm", "history"],
@@ -442,7 +560,10 @@ const RAW = [
  ["In 2022, Oregon ranked first in the nation for Christmas trees, growing about one-third of the U.S. crop.", "https://www.nass.usda.gov/sites/default/files/Statistics_by_State/Oregon/Publications/facts_and_figures/ORAgFactsFigures2022.pdf", "economy"],
  ["Fossils at John Day Fossil Beds show that dog-sized, three-toed horses and rhino-like animals once lived in a warm forest there.", "https://www.nps.gov/joda/index.htm", "science"],
  ["Over a very long time, acidic water seeping into marble rock carved the twisting passages of Oregon Caves National Monument.", "https://www.nps.gov/orca/index.htm", "nature"],
- ["In 2025, about 4.27 million people lived in Oregon, about 10 times as many as in 1900.", "https://usafacts.org/data/topics/people-society/population-and-demographics/our-changing-population/state/oregon/", "people"]
+ ["In 2025, about 4.27 million people lived in Oregon, about 10 times as many as in 1900.", "https://usafacts.org/data/topics/people-society/population-and-demographics/our-changing-population/state/oregon/", "people"],
+ ["In 2025, computer and electronic products, mostly tied to the semiconductor industry, were Oregon's largest export category, worth $11.4 billion.", "https://ustr.gov/map/state-benefits/or", "Top Exports", "https://www.oregon.gov/biz/programs/export/trade/pages/default.aspx"],
+ ["In 1971, Oregon passed the first bottle bill in the United States, which put a five-cent deposit on bottles and cans to cut down on litter.", "https://www.oregon.gov/deq/recycling/pages/bottle-bill.aspx", "Inventions & Achievements", "https://sos.oregon.gov/archives/records/pages/bottle-bill.aspx"],
+ ["The Oregon spotted frog is a threatened species that may be gone from up to 90 percent of its historic range. In Oregon it lives only west of the Cascade crest.", "https://www.govinfo.gov/content/pkg/FR-2014-08-29/html/2014-20059.htm", "Rare Plants & Animals", "https://www.fws.gov/press-release/2016-05/service-designates-critical-habitat-oregon-spotted-frog-washington-and-oregon"]
 ]],
 ["Pennsylvania", "PA", "Harrisburg", 1787, 2, "Keystone State", 13059432, "Mount Davis", 3213, "Northeast",[
  ["Both the Declaration of Independence and the U.S. Constitution were debated and signed inside Independence Hall in Philadelphia.", "https://www.nps.gov/inde/index.htm", "history"],
@@ -454,7 +575,11 @@ const RAW = [
  ["In 2024, Philadelphia was the state's largest city, with about 1.57 million residents.", "https://usafacts.org/answers/how-many-people-live-in-the-us/state/pennsylvania/", "people"],
  ["In 2022, Pennsylvania grew more mushrooms than any other state.", "https://www.nass.usda.gov/sites/default/files/Statistics_by_State/Regional_Office/Northeastern/includes/Publications/Rankings/2022%20Northeast%20States%20Ranking.pdf", "economy"],
  ["Surveyors Charles Mason and Jeremiah Dixon set stones marked P on one side and M on the other to map the border with Maryland. It became the famous Mason-Dixon line.", "https://www.nps.gov/people/william-penn.htm", "geography"],
- ["The state's highest point is Mount Davis, in Somerset County, at 3,213 feet.", "https://pubs.usgs.gov/gip/Elevations-Distances/elvadist.html", "geography"]
+ ["The state's highest point is Mount Davis, in Somerset County, at 3,213 feet.", "https://pubs.usgs.gov/gip/Elevations-Distances/elvadist.html", "geography"],
+ ["Chemicals have long been Pennsylvania's biggest export. In 2025 they were worth $13.3 billion, and in 2024 medicines and pharmaceuticals alone brought in $8.1 billion.", "https://ustr.gov/map/state-benefits/pa", "Top Exports", "https://www.clevelandfed.org/publications/cleveland-fed-district-data-brief/2026/cfddb-20260217-pennsylvanias-international-trade-relationships"],
+ ["Groundhog Day in Punxsutawney traces back to 1887, when members of a local club first went to Gobbler's Knob to ask a groundhog about the weather.", "https://blogs.loc.gov/folklife/2022/02/groundhog-day-ancient-origins-of-a-modern-celebration/", "Religions, Cultures & Holidays", "https://www.hagley.org/research/news/hagley-vault/first-observance-groundhog-day-punxsatawney-pennsylvania"],
+ ["In August 1859, Edwin Drake's well near Titusville struck oil at 69.5 feet and launched the modern petroleum industry. It is known as the first successful commercial oil well.", "https://www.pa.gov/agencies/phmc/historic-sites-and-museums/pahistory2go/drake-well-museum", "Inventions & Achievements", "https://aoghs.org/petroleum-pioneers/american-oil-history/"],
+ ["The eastern hellbender, Pennsylvania's state amphibian, is North America's largest salamander at up to 29 inches. Only 371 of its 626 known populations remain.", "https://www.fws.gov/press-release/2024-12/proposal-list-eastern-hellbender-endangered", "Rare Plants & Animals", "https://www.pa.gov/agencies/fishandboat/conservation/species-management/reptiles-and-amphibians/salamanders"]
 ]],
 ["Rhode Island", "RI", "Providence", 1790, 13, "Ocean State", 1114521, "Jerimoth Hill", 812, "Northeast",[
  ["Rhode Island is the smallest of the 50 states in land area.", "https://www.census.gov/geographies/reference-files/2010/geo/state-local-geo-guides-2010/rhode-island.html", "geography"],
@@ -478,7 +603,8 @@ const RAW = [
  ["In 1886, a large earthquake struck near Charleston. It is the most important earthquake in the history of the southeastern United States.", "https://pubs.usgs.gov/publication/pp1028", "science"],
  ["Even though Georgia is called the \"Peach State,\" this state usually grows more peaches than any state except California.", "https://www.nass.usda.gov/Statistics_by_State/South_Carolina/About_Us/index.php", "economy"],
  ["In 2025, about 5.57 million people lived in the state, about 4.2 times as many as in 1900.", "https://usafacts.org/answers/how-many-people-live-in-the-us/state/south-carolina/", "people"],
- ["In 2024, Charleston was the state's largest city, with about 157,700 residents.", "https://usafacts.org/answers/how-many-people-live-in-the-us/state/south-carolina/", "geography"]
+ ["In 2024, Charleston was the state's largest city, with about 157,700 residents.", "https://usafacts.org/answers/how-many-people-live-in-the-us/state/south-carolina/", "geography"],
+ ["Loggerhead sea turtles, a threatened species, nest on South Carolina beaches. Most Northwest Atlantic loggerheads nest along the coasts of Florida, South Carolina, Georgia and North Carolina.", "https://www.fisheries.noaa.gov/species/loggerhead-turtle", "Rare Plants & Animals", "https://www.fws.gov/species/loggerhead-sea-turtle-caretta-caretta"]
 ]],
 ["South Dakota", "SD", "Pierre", 1889, 40, "Mount Rushmore State", 935094, "Black Elk Peak", 7242, "Midwest",[
  ["Mount Rushmore shows the faces of four presidents: George Washington, Thomas Jefferson, Theodore Roosevelt, and Abraham Lincoln.", "https://www.nps.gov/moru/index.htm", "culture"],
@@ -490,7 +616,10 @@ const RAW = [
  ["In 2025, about 935,100 people lived in South Dakota, about 2.3 times as many as in 1900.", "https://usafacts.org/answers/how-many-people-live-in-the-us/state/south-dakota/", "people"],
  ["In 2024, Sioux Falls was the state's largest city, with about 209,300 residents.", "https://usafacts.org/answers/how-many-people-live-in-the-us/state/south-dakota/", "geography"],
  ["Satellite images from the Landsat program are stored at a U.S. Geological Survey science center just outside Sioux Falls.", "https://pubs.usgs.gov/publication/fs20213035", "science"],
- ["South Dakota became the 40th state on November 2, 1889.", "https://www.census.gov/geographies/reference-files/2010/geo/state-local-geo-guides-2010/south-dakota.html", "government"]
+ ["South Dakota became the 40th state on November 2, 1889.", "https://www.census.gov/geographies/reference-files/2010/geo/state-local-geo-guides-2010/south-dakota.html", "government"],
+ ["Ernest Lawrence, born in Canton in 1901, invented the cyclotron, a machine that speeds up tiny particles. He won the 1939 Nobel Prize in Physics for it.", "https://www.nps.gov/people/manhattan-project-scientists-ernest-orlando-lawrence.htm", "Inventions & Achievements", "https://blogs.loc.gov/inside_adams/2018/03/nobel-physicist-ernest-o-lawrence-a-small-town-cyclotrons-and-the-birth-of-big-science/"],
+ ["Black-footed ferrets, once presumed extinct, live again in Badlands National Park, where 147 were released from 1996 to 1999.", "https://www.nps.gov/articles/000/black-footed-ferret-badl.htm", "Rare Plants & Animals", "https://www.fws.gov/species/black-footed-ferret-mustela-nigripes"],
+ ["Prairie dogs are a keystone species at Badlands National Park, and an estimated 170 other species depend on prairie dog colonies.", "https://www.usgs.gov/geology-and-ecology-of-national-parks/ecology-badlands-national-park", "Common Plants & Animals", "https://www.nps.gov/articles/000/prairie-dogs.htm"]
 ]],
 ["Tennessee", "TN", "Nashville", 1796, 16, "Volunteer State", 7315076, "Clingmans Dome", 6643, "South",[
  ["Great Smoky Mountains National Park, shared with North Carolina, is called America's most visited national park by the National Park Service.", "https://www.nps.gov/grsm/index.htm", "geography"],
@@ -502,7 +631,13 @@ const RAW = [
  ["President Andrew Johnson, whose home in Greeneville is now a national historic site, was the first president who had never been a military hero or studied law.", "https://www.nps.gov/anjo/learn/historyculture/index.htm", "government"],
  ["In 2025, about 7.32 million people lived in the state, about 3.6 times as many as in 1900.", "https://usafacts.org/answers/how-many-people-live-in-the-us/state/tennessee/", "people"],
  ["In 2024, the state's largest city was Nashville, with about 705,000 residents.", "https://usafacts.org/answers/how-many-people-live-in-the-us/state/tennessee/", "geography"],
- ["In 2025, the state's economy produced about $449.4 billion worth of goods and services, adjusted for inflation.", "https://usafacts.org/answers/what-is-the-gross-domestic-product-gdp/state/tennessee/", "economy"]
+ ["In 2025, the state's economy produced about $449.4 billion worth of goods and services, adjusted for inflation.", "https://usafacts.org/answers/what-is-the-gross-domestic-product-gdp/state/tennessee/", "economy"],
+ ["Computers and electronic products, led by personal computers and phones, are Tennessee's top export: about $7.5 billion in 2023, ahead of transportation equipment at $6.1 billion.", "https://www.uschamber.com/assets/static/maps/international-trade/TN_Chamber_2024.pdf", "Top Exports", "https://ustr.gov/map/state-benefits/tn"],
+ ["Chota, on the Little Tennessee River, was regarded as the capital of the Cherokee nation until 1788. In 1979 the Tellico Reservoir project covered its central part with fill.", "https://tennesseeencyclopedia.net/entries/chota/", "Religions, Cultures & Holidays", "https://tn250.com/sites-locations/locations/chota"],
+ ["Wilma Rudolph, born in Clarksville, won three gold medals at the 1960 Olympics in Rome. She was the first American woman to do that at one Games.", "https://usopm.org/wilma-rudolph/", "Inventions & Achievements", "https://www.teamusa.com/hall-of-fame/hall-of-fame-members/wilma-rudolph"],
+ ["Reelfoot Lake in Tennessee formed after the February 7, 1812, earthquake, when the ground sank, the Reelfoot River was dammed, and water filled the low area.", "https://www.usgs.gov/programs/earthquake-hazards/science/summary-1811-1812-new-madrid-earthquakes-sequence", "Geographic Features", "https://science.nasa.gov/earth/earth-observatory/a-lake-born-out-of-an-earthquake-152214"],
+ ["The Tennessee purple coneflower grows wild only in the cedar glades of Tennessee's Central Basin. It was one of the first plants listed as endangered.", "https://utgardens.tennessee.edu/july-2016-plant-of-the-month-tennessee-purple-coneflower/", "Rare Plants & Animals", "https://www.nps.gov/stri/learn/nature/cedarglades.htm"],
+ ["The tulip poplar, Tennessee's state tree, is a native tree that can grow more than 150 feet tall. In forest stands it is one of the tallest trees.", "https://utgardens.tennessee.edu/tulip-poplar-a-tree-for-almost-any-garden/", "Common Plants & Animals", "https://research.fs.usda.gov/feis/species-reviews/lirtul"]
 ]],
 ["Texas", "TX", "Austin", 1845, 28, "Lone Star State", 31709821, "Guadalupe Peak", 8749, "South",[
  ["In 1836, during the Texas Revolution, a Mexican army of about 5,000 soldiers under Santa Anna surrounded the Alamo in San Antonio for 13 days.", "https://www.nps.gov/subjects/travelspanishmissions/mission-san-antonio-de-valero-the-alamo.htm", "history"],
@@ -514,7 +649,9 @@ const RAW = [
  ["More Kemp's ridley sea turtles, the world's most endangered sea turtle, nest at Padre Island National Seashore than anywhere else in the United States.", "https://www.nps.gov/pais/learn/nature/kridley.htm", "nature"],
  ["In 2025, about one in three people age 5 and older spoke a language other than English at home, most often Spanish.", "https://usafacts.org/answers/how-many-people-speak-a-language-other-than-english-at-home/state/texas/", "culture"],
  ["In 2025, the state's economy produced about $2.28 trillion worth of goods and services.", "https://usafacts.org/answers/what-is-the-gross-domestic-product-gdp/state/texas/", "economy"],
- ["The 2020 Census counted 29,145,505 people, making it the second-most populous state after California. That was nearly 4 million more people than in 2010.", "https://www.census.gov/library/stories/state-by-state/texas.html", "people"]
+ ["The 2020 Census counted 29,145,505 people, making it the second-most populous state after California. That was nearly 4 million more people than in 2010.", "https://www.census.gov/library/stories/state-by-state/texas.html", "people"],
+ ["Petroleum and coal products are among Texas's top exports: about $70 billion in 2023 and $68.5 billion in 2025.", "https://www.uschamber.com/assets/static/maps/international-trade/TX_Chamber_2024.pdf", "Top Exports", "https://ustr.gov/map/state-benefits/tx"],
+ ["Whooping cranes, one of the rarest birds in North America, spend the winter at Aransas National Wildlife Refuge on the Texas coast.", "https://tpwd.texas.gov/huntwild/wild/species/whooper/", "Rare Plants & Animals", "https://www.fws.gov/species/whooping-crane-grus-americana"]
 ]],
 ["Utah", "UT", "Salt Lake City", 1896, 45, "Beehive State", 3538904, "Kings Peak", 13528, "West",[
  ["The first railroad across the country was completed at Promontory Summit on May 10, 1869. The spot is now Golden Spike National Historical Park.", "https://www.nps.gov/gosp/learn/historyculture/the-last-spike-history-at-a-glance.htm", "history"],
@@ -526,7 +663,9 @@ const RAW = [
  ["The Southern Paiute people called the canyon in Zion National Park \"Mukuntuweap,\" which means \"straight canyon.\"", "https://www.nps.gov/zion/learn/historyculture/index.htm", "culture"],
  ["In 2023, Utah ranked second in the nation in growing tart cherries.", "https://www.nass.usda.gov/sites/default/files/Statistics_by_State/Utah/Publications/UT-AG-Profile-2024.pdf", "economy"],
  ["In 2025, about 3.54 million people lived in Utah, about 12.8 times as many as in 1900.", "https://usafacts.org/data/topics/people-society/population-and-demographics/our-changing-population/state/utah/", "people"],
- ["In 2024, 26.7% of Utah residents were under 18, a bigger share of kids than the 21.6% for the whole country.", "https://usafacts.org/data/topics/people-society/population-and-demographics/our-changing-population/state/utah/", "people"]
+ ["In 2024, 26.7% of Utah residents were under 18, a bigger share of kids than the 21.6% for the whole country.", "https://usafacts.org/data/topics/people-society/population-and-demographics/our-changing-population/state/utah/", "people"],
+ ["In 2023, primary metals, mostly gold, were Utah's top export category at about $7.2 billion, and they still ranked first in 2025.", "https://www.uschamber.com/assets/static/maps/international-trade/UT_Chamber_2024.pdf", "Top Exports", "https://ustr.gov/map/state-benefits/ut"],
+ ["The Colorado pikeminnow, a river fish that may once have grown up to 6 feet long, has been protected under the Endangered Species Act since 1973. Dinosaur National Monument preserves spawning bars for it.", "https://www.fws.gov/species/colorado-pikeminnow-ptychocheilus-lucius", "Rare Plants & Animals", "https://www.nps.gov/dino/learn/nature/fish.htm"]
 ]],
 ["Vermont", "VT", "Montpelier", 1791, 14, "Green Mountain State", 644663, "Mount Mansfield", 4393, "Northeast",[
  ["In 2023, Vermont was the top maple syrup producing state in the nation.", "https://www.nass.usda.gov/sites/default/files/Statistics_by_State/New_England_includes/Publications/Current_News_Release/2023/Vermont-2023-Maple-Production.pdf", "economy"],
@@ -538,7 +677,8 @@ const RAW = [
  ["Vermont has three “gores” and one “grant,” pieces of land that have no local government of their own.", "https://www.census.gov/geographies/reference-files/2010/geo/state-local-geo-guides-2010/vermont.html", "government"],
  ["In 2025, about 644,700 people lived in Vermont.", "https://usafacts.org/data/topics/people-society/population-and-demographics/our-changing-population/state/vermont/", "economy"],
  ["In 2024, Burlington was Vermont's largest city, with about 44,400 residents.", "https://usafacts.org/data/topics/people-society/population-and-demographics/our-changing-population/state/vermont/", "geography"],
- ["In the 2024–25 school year, Vermont had the lowest student-teacher ratio of any state, with about 10 public school students for every teacher.", "https://usafacts.org/answers/what-is-the-student-teacher-ratio-of-public-schools/state/vermont/", "economy"]
+ ["In the 2024–25 school year, Vermont had the lowest student-teacher ratio of any state, with about 10 public school students for every teacher.", "https://usafacts.org/answers/what-is-the-student-teacher-ratio-of-public-schools/state/vermont/", "economy"],
+ ["In 2023, computer and electronic products, mostly semiconductors, were Vermont's top export sector at about $746 million. They were still the top category in 2025 at $626 million.", "https://www.uschamber.com/assets/static/maps/international-trade/VT_Chamber_2024.pdf", "Top Exports", "https://ustr.gov/map/state-benefits/vt"]
 ]],
 ["Virginia", "VA", "Richmond", 1788, 10, "Old Dominion", 8880107, "Mount Rogers", 5729, "South",[
  ["Jamestown, settled in 1607, is where successful English colonization of North America began.", "https://www.nps.gov/jame/index.htm", "history"],
@@ -550,7 +690,13 @@ const RAW = [
  ["Founding Father James Madison was born in 1751 at Port Conway, while his mother was visiting her parents.", "https://www.archives.gov/founding-docs/founding-fathers-virginia", "people"],
  ["In 2025, about 8.88 million people lived in Virginia, making it the 12th-most populous state.", "https://usafacts.org/answers/how-many-people-live-in-the-us/state/virginia/", "people"],
  ["In 2025, professional and business services added more to the state's economy than any other industry, about $142.6 billion.", "https://usafacts.org/answers/what-is-the-gross-domestic-product-gdp/state/virginia/", "economy"],
- ["The state's highest point is Mount Rogers, at 5,729 feet.", "https://pubs.usgs.gov/gip/Elevations-Distances/elvadist.html", "geography"]
+ ["The state's highest point is Mount Rogers, at 5,729 feet.", "https://pubs.usgs.gov/gip/Elevations-Distances/elvadist.html", "geography"],
+ ["In 2023, soybeans were the top agricultural export from Virginia's farms.", "https://www.vdacs.virginia.gov/markets-and-finance-agriculture-facts-and-figures.shtml", "Top Exports", "https://www.uschamber.com/assets/static/maps/international-trade/VA_Chamber_2024.pdf"],
+ ["Since the 1920s, Chincoteague's volunteer fire company has held an annual Pony Penning, auctioning foals from the wild Assateague herd to raise money.", "https://www.fws.gov/media/assateague-island-pony-swim", "Religions, Cultures & Holidays", "https://www.cvfc3.com/content/swimhistory/"],
+ ["In July 1831, Cyrus McCormick successfully demonstrated his mechanical reaper, which he developed on his family's Walnut Grove farm in Rockbridge County.", "https://www.dhr.virginia.gov/historic-registers/081-0073/", "Inventions & Achievements", "https://www.invent.org/inductees/cyrus-mccormick"],
+ ["The Great Dismal Swamp refuge covers nearly 113,000 acres of forested wetlands, the largest leftover piece of a swamp that once covered over a million acres.", "https://www.fws.gov/refuge/great-dismal-swamp", "Geographic Features", "https://dwr.virginia.gov/vbwt/sites/great-dismal-swamp-national-wildlife-refuge/"],
+ ["The endangered Shenandoah salamander lives only on a few mountaintops in Shenandoah National Park and is one of the rarest salamanders in North America.", "https://www.nps.gov/shen/learn/nature/shenandoah_salamander.htm", "Rare Plants & Animals", "https://nationalzoo.si.edu/animals/shenandoah-salamander"],
+ ["Flowering dogwood, Virginia's state tree, is a small understory tree that grows in the shade of taller forest trees.", "https://www.dof.virginia.gov/flower-power/", "Common Plants & Animals", "https://research.fs.usda.gov/silvics/flowering-dogwood"]
 ]],
 ["Washington", "WA", "Olympia", 1889, 42, "Evergreen State", 8001020, "Mount Rainier", 14411, "West",[
  ["Mount St. Helens erupted on May 18, 1980. It was the most economically destructive volcanic event in U.S. history.", "https://pubs.usgs.gov/gip/103/", "science"],
@@ -562,7 +708,13 @@ const RAW = [
  ["Grand Coulee Dam, in the Columbia River basin, produces more hydroelectric power than any other dam in the nation.", "https://pubs.usgs.gov/publication/fs20223021/full", "economy"],
  ["In 1859, the United States and Great Britain nearly went to war over San Juan Island, and the crisis started with the death of a pig.", "https://www.nps.gov/sajh/index.htm", "history"],
  ["In 2025, about 8 million people lived in Washington, about 15 times as many as in 1900.", "https://usafacts.org/data/topics/people-society/population-and-demographics/our-changing-population/state/washington-state/", "people"],
- ["In 2025, the information industry was the biggest part of Washington's economy, worth $159.7 billion.", "https://usafacts.org/answers/what-is-the-gross-domestic-product-gdp/state/washington-state/", "economy"]
+ ["In 2025, the information industry was the biggest part of Washington's economy, worth $159.7 billion.", "https://usafacts.org/answers/what-is-the-gross-domestic-product-gdp/state/washington-state/", "economy"],
+ ["In 2023, aircraft and aircraft parts were Washington's top export.", "https://wsdot.wa.gov/about/data/gray-notebook/gnbhome/economicvitality/freight/default.htm", "Top Exports", "https://www.uschamber.com/assets/static/maps/international-trade/WA_Chamber_2024.pdf"],
+ ["Makah basket making on the Olympic Peninsula is a tradition passed down through generations.", "https://www.nps.gov/olym/learn/historyculture/index.htm", "Religions, Cultures & Holidays", "https://makahmuseum.com/"],
+ ["B Reactor at Hanford, along the Columbia River, was the world's first full-scale plutonium-producing nuclear reactor.", "https://www.nps.gov/mapr/index.htm", "Inventions & Achievements", "https://www.hanford.gov/page.cfm/BReactor"],
+ ["Mount Rainier is a heavily glaciated active volcano that rises 14,410 feet above sea level.", "https://www.nps.gov/mora/index.htm", "Geographic Features", "https://www.usgs.gov/volcanoes/mount-rainier"],
+ ["The Columbia Basin pygmy rabbit, the smallest rabbit in North America, is endangered and known from only two small areas of Washington.", "https://wdfw.wa.gov/species-habitats/species/brachylagus-idahoensis", "Rare Plants & Animals", "https://www.fws.gov/species/pygmy-rabbit-brachylagus-idahoensis"],
+ ["Roosevelt elk, the largest kind of elk in North America, roam the Olympic Peninsula, home to the largest number of them anywhere.", "https://www.nps.gov/olym/learn/nature/roosevelt-elk.htm", "Common Plants & Animals", "https://wdfw.wa.gov/species-habitats/species/cervus-elaphus"]
 ]],
 ["West Virginia", "WV", "Charleston", 1863, 35, "Mountain State", 1766147, "Spruce Knob", 4863, "South",[
  ["On June 20, 1863, during the Civil War, President Lincoln proclaimed that West Virginia was officially a state.", "https://www.archives.gov/legislative/features/west-virginia", "history"],
@@ -598,7 +750,8 @@ const RAW = [
  ["In 2024, Cheyenne was the state's largest city, with about 65,700 residents.", "https://usafacts.org/answers/how-many-people-live-in-the-us/state/wyoming/", "geography"],
  ["Yellowstone is one of the world's largest active volcanic systems, and scientists watch it closely at the Yellowstone Volcano Observatory.", "https://pubs.usgs.gov/publication/fs20053024", "science"],
  ["Fossil Butte holds some of the best-preserved fossils in the world, from an ancient lake where stingrays swam and turtles basked in the sun.", "https://www.nps.gov/fobu/index.htm", "nature"],
- ["Wyoming joined the Union on July 10, 1890, as the 44th state.", "https://www.census.gov/geographies/reference-files/2010/geo/state-local-geo-guides-2010/wyoming.html", "government"]
+ ["Wyoming joined the Union on July 10, 1890, as the 44th state.", "https://www.census.gov/geographies/reference-files/2010/geo/state-local-geo-guides-2010/wyoming.html", "government"],
+ ["Endangered black-footed ferrets, which eat mostly prairie dogs, were thought nearly gone until a small group was found near Meeteetse, Wyoming, in 1981.", "https://www.fws.gov/species/black-footed-ferret-mustela-nigripes", "Rare Plants & Animals", "https://nationalzoo.si.edu/animals/black-footed-ferret"]
 ]],
 ["Puerto Rico", "PR", "San Juan", 1898, null, "", 2984841, "Cerro de Punta", 4390, "Territories", [["Spanish and English are both official languages in Puerto Rico.", "t:Puerto Rico", "culture"], ["Cerro de Punta is the highest point in Puerto Rico. It is about 4,390 feet tall.", "t:Puerto Rico", "geography"], ["La Fortaleza and the San Juan National Historic Site in Puerto Rico is a World Heritage Site.", "t:Puerto Rico", "history"], ["Puerto Rico became a US territory in 1898, after the Spanish-American War.", "t:Puerto Rico", "history"]], 2025],
 ["U.S. Virgin Islands", "VI", "Charlotte Amalie", 1917, null, "", 103792, "Crown Mountain", 1555, "Territories", [["The three main islands of the U.S. Virgin Islands are Saint Thomas, Saint Croix, and Saint John.", "t:U.S. Virgin Islands", "geography"], ["The United States bought the Danish Virgin Islands from Denmark in 1917.", "t:U.S. Virgin Islands", "history"]], 2025],
@@ -1015,7 +1168,305 @@ const FSRC = {
 "https://usafacts.org/answers/how-many-people-live-in-the-us/state/wyoming/": "USAFacts. \"How many people live in Wyoming?\" Data from the U.S. Census Bureau.",
 "https://pubs.usgs.gov/publication/fs20053024": "U.S. Geological Survey. \"Steam explosions, earthquakes, and volcanic eruptions -- what's in Yellowstone's future? (Fact Sheet 2005-3024).\"",
 "https://www.nps.gov/fobu/index.htm": "National Park Service. \"Fossil Butte National Monument.\"",
-"https://www.census.gov/geographies/reference-files/2010/geo/state-local-geo-guides-2010/wyoming.html": "U.S. Census Bureau. \"Wyoming (Guide to 2010 State and Local Census Geography).\""
+"https://www.census.gov/geographies/reference-files/2010/geo/state-local-geo-guides-2010/wyoming.html": "U.S. Census Bureau. \"Wyoming (Guide to 2010 State and Local Census Geography).\"",
+"https://encyclopediaofalabama.org/article/mobiles-mardi-gras/": "Encyclopedia of Alabama. \"Mobile's Mardi Gras.\"",
+"https://www.history.com/articles/first-mardi-gras-mobile-alabama-new-orleans": "HISTORY. \"First Mardi Gras: Not in New Orleans?\"",
+"https://afb.org/about-afb/history/helen-keller/biography-and-chronology/biography": "American Foundation for the Blind. \"Helen Keller Biography.\"",
+"https://www.history.com/this-day-in-history/june-28/helen-keller-graduates-radcliffe-first-deafblind-college-grad": "HISTORY. \"Helen Keller graduates from Radcliffe, first DeafBlind person to earn a B.A.\"",
+"https://alabamawildlife.org/physiography/": "Alabama Wildlife Federation. \"Physiography.\"",
+"https://nmmog.org/news/mobile-tensawriverdelta/": "National Maritime Museum of the Gulf Coast. \"Biodiversity and Ecosystem of the Mobile-Tensaw River Delta.\"",
+"https://www.fws.gov/species/alabama-sturgeon-scaphirhynchus-suttkusi": "U.S. Fish & Wildlife Service. \"Alabama Sturgeon (Scaphirhynchus suttkusi).\"",
+"https://www.govinfo.gov/content/pkg/FR-2009-06-02/pdf/E9-12517.pdf": "Federal Register (U.S. Government Publishing Office). \"Designation of Critical Habitat for Alabama Sturgeon, 2009.\"",
+"https://encyclopediaofalabama.org/article/northern-flicker/": "Encyclopedia of Alabama. \"Northern Flicker.\"",
+"https://www.outdooralabama.com/woodpeckers/northern-flicker": "Outdoor Alabama (Alabama Department of Conservation and Natural Resources). \"Northern Flicker.\"",
+"https://www.nps.gov/articles/000/dena-history-peratrovich.htm": "National Park Service. \"The 19th Amendment, Elizabeth Peratrovich, and the Ongoing Fight for Equal Rights.\"",
+"https://archives.alaska.gov/education/peratrovich.html": "Alaska State Archives. \"Anti-discrimination Act of 1945.\"",
+"https://www.nps.gov/katm/learn/nature/valley-of-ten-thousand-smokes.htm": "National Park Service. \"Valley of Ten Thousand Smokes and the 1912 Novarupta-Katmai Eruption.\"",
+"https://www.usgs.gov/faqs/what-was-largest-volcanic-eruption-20th-century": "U.S. Geological Survey. \"What was the largest volcanic eruption in the 20th century?\"",
+"https://www.fisheries.noaa.gov/species/beluga-whale": "NOAA Fisheries. \"Beluga Whale.\"",
+"https://www.mmc.gov/priority-topics/species-of-concern/cook-inlet-beluga-whale/": "Marine Mammal Commission. \"Cook Inlet Beluga Whale.\"",
+"https://www.adfg.alaska.gov/index.cfm?adfg=moose.main": "Alaska Department of Fish and Game. \"Moose Species Profile.\"",
+"https://www.nps.gov/dena/learn/nature/moose.htm": "National Park Service. \"Moose - Denali National Park & Preserve.\"",
+"https://www.azpm.org/p/azpmnews/2024/4/1/219672-arizona-exports-soar-to-record-2879-billion-defy-national-decline/": "Arizona Public Media. \"Arizona exports soar to record $28.79 billion, defy national decline.\"",
+"https://azbigmedia.com/business/arizona-exports-set-new-records/": "AZ Big Media. \"Arizona exports set new records in 2023.\"",
+"https://www.arkansasedc.com/docs/default-source/data-and-reports/2023-export-report_2024-03.pdf?sfvrsn=fb4e1828_1": "Arkansas Economic Development Commission. \"2023 Arkansas Export Statistics.\"",
+"https://www.arkansasonline.com/news/2024/apr/05/aerospace-industry-tops-list-of-arkansas-exports/": "Arkansas Democrat-Gazette. \"Aerospace industry tops list of Arkansas exports in 2023.\"",
+"https://www.fws.gov/species/ozark-hellbender-cryptobranchus-alleganiensis-bishopi": "U.S. Fish & Wildlife Service. \"Ozark Hellbender.\"",
+"https://mdc.mo.gov/discover-nature/field-guide/ozark-hellbender": "Missouri Department of Conservation. \"Ozark Hellbender.\"",
+"https://www.bls.gov/mxp/publications/regional-publications/charts/california-top-6-exports.htm": "U.S. Bureau of Labor Statistics (Census Bureau data). \"Top Six California Exports by Trade Dollar Value, 2025.\"",
+"https://ustr.gov/map/state-benefits/ca": "Office of the U.S. Trade Representative. \"California.\"",
+"https://www.fws.gov/species/california-condor-gymnogyps-californianus": "U.S. Fish & Wildlife Service. \"California Condor (Gymnogyps californianus).\"",
+"https://wildlife.ca.gov/Conservation/Birds/California-Condor": "California Department of Fish and Wildlife. \"California Condor.\"",
+"https://www.southernute-nsn.gov/culture/bear-dance/": "Southern Ute Indian Tribe. \"Bear Dance.\"",
+"https://www.sudrum.com/top-stories/2015/04/17/history-of-the-bear-dance/": "The Southern Ute Drum. \"History of the Bear Dance.\"",
+"https://mollybrown.org/127-years-and-counting/": "Molly Brown House Museum. \"127 Years and Counting.\"",
+"https://red.msudenver.edu/2020/colorados-legacy-of-womens-suffrage/": "Metropolitan State University of Denver. \"Colorado's legacy of women's suffrage.\"",
+"https://www.nps.gov/places/overlook_paintedwall.htm": "National Park Service. \"Painted Wall Overlook.\"",
+"https://www.usgs.gov/geology-and-ecology-of-national-parks/geology-black-canyon-gunnison-national-park": "U.S. Geological Survey. \"Geology of Black Canyon of the Gunnison National Park.\"",
+"https://cpw.state.co.us/species/greenback-cutthroat-trout": "Colorado Parks and Wildlife. \"Greenback Cutthroat Trout.\"",
+"https://www.fws.gov/project/greenback-cutthroat-trout-research-and-recovery": "U.S. Fish & Wildlife Service. \"Greenback Cutthroat Trout Research and Recovery.\"",
+"https://csfs.colostate.edu/forests-trees/forest-types/aspen/": "Colorado State Forest Service. \"Hardwood | Primarily Aspen.\"",
+"https://conps.org/project/aspen-forest/": "Colorado Native Plant Society. \"Aspen Forest.\"",
+"https://connecticuthistory.org/living-rituals-mohegan-wigwam-festival/": "CTHumanities, Connecticut History. \"Living Rituals: Mohegan Wigwam Festival.\"",
+"https://www.wshu.org/connecticut-news/2023-08-15/mohegan-wigwam-festival-returns-to-connecticut": "WSHU Public Radio. \"Mohegan Wigwam Festival returns to Connecticut.\"",
+"https://www.nps.gov/subjects/nationalhistoriclandmarks/site-of-the-first-telephone-exchange.htm": "National Park Service. \"Site of the First Telephone Exchange.\"",
+"https://library.uconn.edu/location/asc/about/25-for-25-celebrating-twenty-five-years-of-collecting/the-worlds-first-telephone-directory/": "UConn Library. \"The World's First Telephone Directory.\"",
+"https://portal.ct.gov/deep/wildlife/fact-sheets/bog-turtle": "Connecticut DEEP. \"Bog Turtle.\"",
+"https://www.fws.gov/species/bog-turtle-glyptemys-muhlenbergii": "U.S. Fish & Wildlife Service. \"Bog Turtle (Glyptemys muhlenbergii).\"",
+"https://portal.ct.gov/About/State-Symbols/The-State-Flower": "State of Connecticut. \"The State Flower.\"",
+"https://www.bbg.org/article/mountain_laurel": "Brooklyn Botanic Garden. \"Mountain Laurel.\"",
+"https://dnrec.delaware.gov/fish-wildlife/conservation/shorebirds/": "Delaware DNREC. \"Shorebirds.\"",
+"https://www.fws.gov/species/red-knot-calidris-canutus-rufa": "U.S. Fish & Wildlife Service. \"Red Knot (Calidris canutus rufa).\"",
+"https://www.asmfc.org/species/horseshoe-crab": "Atlantic States Marine Fisheries Commission. \"Horseshoe Crab.\"",
+"https://www.fws.gov/species/atlantic-horseshoe-crab-limulus-polyphemus": "U.S. Fish & Wildlife Service. \"Atlantic Horseshoe Crab (Limulus polyphemus).\"",
+"https://myfwc.com/wildlifehabitats/profiles/mammals/land/florida-panther/": "Florida Fish and Wildlife Conservation Commission. \"Florida Panther.\"",
+"https://www.nps.gov/ever/learn/nature/floridapanther.htm": "National Park Service. \"Florida Panther, Everglades National Park.\"",
+"https://myfwc.com/wildlifehabitats/profiles/reptiles/alligator/": "Florida Fish and Wildlife Conservation Commission. \"American Alligator.\"",
+"https://www.nps.gov/ever/learn/nature/alligator.htm": "National Park Service. \"Alligator, Everglades National Park.\"",
+"https://www.georgiaencyclopedia.org/articles/arts-culture/geechee-and-gullah-culture/": "New Georgia Encyclopedia. \"Geechee and Gullah Culture.\"",
+"http://www.girlscouts.org/en/discover/about-us/history.html": "Girl Scouts of the USA. \"Our History.\"",
+"https://www.georgiaencyclopedia.org/articles/arts-culture/juliette-gordon-low-1860-1927/": "New Georgia Encyclopedia. \"Juliette Gordon Low (1860-1927).\"",
+"https://www.georgiaencyclopedia.org/articles/geography-environment/okefenokee-swamp/": "New Georgia Encyclopedia. \"Okefenokee Swamp.\"",
+"https://www.fws.gov/refuge/okefenokee": "U.S. Fish & Wildlife Service. \"Okefenokee National Wildlife Refuge.\"",
+"https://www.uschamber.com/assets/static/maps/international-trade/HI_Chamber_2024.pdf": "U.S. Chamber of Commerce. \"Trade Means Growth for Hawaii.\"",
+"https://files.hawaii.gov/dbedt/economic/databook/2023-individual/24/240723.pdf": "State of Hawaii DBEDT (data from U.S. Census Bureau). \"State of Hawaii Data Book 2023, Table 24.07: Commodity Exports, Total and to Top 25 Foreign Countries.\"",
+"https://www.honolulu.gov/dpr/wp-content/uploads/sites/34/2023/11/leiday_docs/Brief_History_of_Lei_Day.pdf": "City and County of Honolulu, Department of Parks and Recreation. \"A History of Lei Day.\"",
+"https://www.ksbe.edu/article/the-history-of-may-day-and-lei-day-in-hawaii": "Kamehameha Schools. \"The history of May Day and Lei Day in Hawaiʻi.\"",
+"https://ags.hawaii.gov/archives/archives-month/archives-month-2024/": "Hawaii State Department of Accounting and General Services, State Archives. \"Archives Month 2024.\"",
+"http://www.museumofmakingmusic.org/ukulele": "Museum of Making Music. \"Ukulele.\"",
+"https://www.usgs.gov/faqs/how-big-are-hawaiian-volcanoes": "U.S. Geological Survey. \"How big are the Hawaiian volcanoes?\"",
+"https://oceanservice.noaa.gov/facts/highestpoint.html": "NOAA National Ocean Service. \"What is the highest point on Earth as measured from Earth's center?\"",
+"https://www.nps.gov/havo/learn/nature/endangered_nene.htm": "National Park Service, Hawaiʻi Volcanoes National Park. \"Nēnē (Hawaiian goose).\"",
+"https://dlnr.hawaii.gov/wildlife/birds/nene/": "Hawaii Department of Land and Natural Resources, Division of Forestry and Wildlife. \"Nēnē.\"",
+"https://dlnr.hawaii.gov/forestry/plants/ohia-lehua/": "Hawaii Department of Land and Natural Resources, Division of Forestry and Wildlife. \"ʻŌhiʻa lehua.\"",
+"https://research.fs.usda.gov/silvics/ohia-lehua": "USDA Forest Service. \"'Ohi'a lehua, Silvics of North America.\"",
+"https://www.thebasqueblock.com/jaialdi-festival": "Basque Museum & Cultural Center (The Basque Block). \"Jaialdi Festival.\"",
+"https://www.kivitv.com/downtown-boise/jaialdi-2025-basque-culture-takes-center-stage-in-boise-after-decade-long-hiatus": "KIVI-TV (Boise). \"Jaialdi 2025 Event Guide: Basque culture takes center stage in Boise after decade-long hiatus.\"",
+"https://www.energy.gov/ne/articles/9-notable-facts-about-worlds-first-nuclear-power-plant-ebr-i": "U.S. Department of Energy, Office of Nuclear Energy. \"9 Notable Facts About the World's First Nuclear Power Plant - EBR-I.\"",
+"https://www.asme.org/about-asme/engineering-history/landmarks/39-experimental-breeder-reactor-i": "American Society of Mechanical Engineers. \"Experimental Breeder Reactor I.\"",
+"https://www.idaho.gov/about-idaho/facts-symbols/": "State of Idaho (idaho.gov). \"Idaho Facts & Symbols.\"",
+"https://animaldiversity.org/accounts/Spermophilus_brunneus/": "University of Michigan Museum of Zoology, Animal Diversity Web. \"Spermophilus brunneus (Idaho ground squirrel).\"",
+"https://ecos.fws.gov/docs/tess/species_nonpublish/3923.pdf": "U.S. Fish and Wildlife Service. \"5-Year Review: Northern Idaho Ground Squirrel (Urocitellus brunneus), August 2022.\"",
+"https://research.fs.usda.gov/silvics/western-white-pine": "USDA Forest Service. \"Western White Pine, Silvics of North America.\"",
+"https://www.siue.edu/business/itc/illinois-trade-economic-impact/InternationalMarketFlyer.pdf": "Illinois Department of Commerce and Economic Opportunity (hosted by SIUE). \"Illinois in the International Marketplace.\"",
+"https://www.uschamber.com/assets/static/maps/international-trade/IL_Chamber_2024.pdf": "U.S. Chamber of Commerce. \"Trade Means Growth for Illinois.\"",
+"https://news.uchicago.edu/explainer/first-nuclear-reactor-explained": "University of Chicago News. \"The first nuclear reactor, explained.\"",
+"https://www.osti.gov/opennet/manhattan-project-history/Events/1942-1944_pu/cp-1_critical.htm": "U.S. Department of Energy, Office of Scientific and Technical Information (Manhattan Project history). \"CP-1 Goes Critical, Met Lab, December 2, 1942.\"",
+"https://www.illinois.gov/about/fun-facts.html": "State of Illinois (illinois.gov). \"Fun Facts.\"",
+"https://www.fws.gov/species/eastern-massasauga-sistrurus-catenatus": "U.S. Fish and Wildlife Service. \"Eastern massasauga (Sistrurus catenatus).\"",
+"https://animaldiversity.org/accounts/Sistrurus_catenatus/": "University of Michigan Museum of Zoology, Animal Diversity Web. \"Sistrurus catenatus (Eastern Massasauga).\"",
+"https://research.fs.usda.gov/silvics/white-oak": "USDA Forest Service. \"White Oak, Silvics of North America.\"",
+"https://www.uschamber.com/assets/static/maps/international-trade/IN_Chamber_2024.pdf": "U.S. Chamber of Commerce. \"Trade Means Growth for Indiana.\"",
+"https://www.incontext.indiana.edu/2025/jan-feb/article2.asp": "Indiana University Kelley School of Business, Indiana Business Research Center. \"Indiana goods production and exports (Jan-Feb 2025).\"",
+"https://www.indianapolismotorspeedway.com/history/first-500": "Indianapolis Motor Speedway. \"The First 500.\"",
+"https://www.in.gov/history/state-historical-markers/find-a-marker/indianapolis-motor-speedway/": "Indiana Historical Bureau. \"Indianapolis Motor Speedway (state historical marker).\"",
+"https://www.in.gov/history/state-historical-markers/find-a-marker/haynes-horseless-carriage/": "Indiana Historical Bureau. \"Haynes' Horseless Carriage (state historical marker).\"",
+"https://indianahistory.org/education/education-resources/educator-resources/online-resources/indiana-bicentennial-minute/elwood-haynes/": "Indiana Historical Society. \"Elwood Haynes (Indiana Bicentennial Minute).\"",
+"https://www.in.gov/dnr/state-parks/parks-lakes/falls-of-the-ohio-state-park/": "Indiana Department of Natural Resources. \"Falls of the Ohio State Park.\"",
+"https://www.uky.edu/KGS/geoky/fieldtrip/2005%20AIPG%20Guidebooks/FallsofOhio.pdf": "Kentucky Geological Survey, University of Kentucky. \"Silurian and Devonian Geology and Paleontology at the Falls of the Ohio, Kentucky/Indiana.\"",
+"https://www.in.gov/dnr/fish-and-wildlife/wildlife-resources/animals/indiana-bat/": "Indiana Department of Natural Resources. \"Indiana Bat.\"",
+"https://www.fws.gov/species/indiana-bat-myotis-sodalis": "U.S. Fish and Wildlife Service. \"Indiana bat (Myotis sodalis).\"",
+"https://www.in.gov/dnr/fish-and-wildlife/wildlife-resources/animals/wild-turkey/": "Indiana Department of Natural Resources. \"Wild Turkey.\"",
+"https://nationalzoo.si.edu/animals/wild-turkey": "Smithsonian's National Zoo and Conservation Biology Institute. \"Wild Turkey.\"",
+"https://www.legis.iowa.gov/docs/publications/FCTA/1460380.pdf": "Iowa Legislature, Legislative Services Agency (U.S. Census Bureau data). \"Top Five Iowa Exports, Calendar Year 2023.\"",
+"https://www.uschamber.com/assets/static/maps/international-trade/IA_Chamber_2024.pdf": "U.S. Chamber of Commerce. \"Trade Means Growth for Iowa.\"",
+"https://www.cs.iastate.edu/history": "Iowa State University, Department of Computer Science. \"History.\"",
+"https://www.legis.iowa.gov/docs/publications/TB/1543896.pdf": "Iowa Legislature, Legislative Services Agency. \"Pieces of Iowa's Past: Iowa: Birthplace of the Computer.\"",
+"https://pubs.usgs.gov/info/loess/": "U.S. Geological Survey. \"Geology of the Loess Hills, Iowa.\"",
+"https://www.iowadnr.gov/places-go/state-forests/loess-hills-state-forest": "Iowa Department of Natural Resources. \"Loess Hills State Forest.\"",
+"https://www.kansascommerce.gov/international/kansas-international-trade-summary/": "Kansas Department of Commerce. \"Kansas International Trade Summary.\"",
+"https://www.uschamber.com/assets/static/maps/international-trade/KS_Chamber_2024.pdf": "U.S. Chamber of Commerce. \"Trade Means Growth for Kansas.\"",
+"https://www.kansashistory.gov/kansapedia/turkey-red-wheat/16789": "Kansas Historical Society. \"Turkey Red Wheat - Kansapedia.\"",
+"https://kswheat.com/turkey-red": "Kansas Wheat. \"A Love Letter to Turkey Red.\"",
+"https://www.nps.gov/articles/amelia-earhart-birthplace.htm": "National Park Service. \"Amelia Earhart Birthplace.\"",
+"https://www.kansashistory.gov/kansapedia/amelia-earhart/1204123": "Kansas Historical Society. \"Amelia Earhart - Kansapedia.\"",
+"https://www.fws.gov/species/topeka-shiner-notropis-topeka": "U.S. Fish & Wildlife Service. \"Topeka Shiner (Notropis topeka).\"",
+"https://www.govinfo.gov/content/pkg/FR-1998-12-15/html/98-33100.htm": "Federal Register (U.S. Government Publishing Office). \"Endangered Status for the Topeka Shiner, Federal Register, Dec. 15, 1998.\"",
+"https://www.kansashistory.gov/kansapedia/western-meadowlark/17241": "Kansas Historical Society. \"Western Meadowlark - Kansapedia.\"",
+"https://gpnc.org/fauna/birds/western-meadowlark/": "Great Plains Nature Center. \"Western Meadowlark.\"",
+"https://newkentuckyhome.ky.gov/Newsroom/NewsPage/20240229_KYExports": "Kentucky Cabinet for Economic Development. \"Gov. Beshear: Kentucky Exports Break All-Time Record in 2023.\"",
+"https://www.uschamber.com/assets/static/maps/international-trade/KY_Chamber_2024.pdf": "U.S. Chamber of Commerce. \"Trade Means Growth for Kentucky.\"",
+"https://www.uspto.gov/learning-and-resources/journeys-innovation/historical-stories/courage-and-caution": "U.S. Patent and Trademark Office. \"Of courage and caution.\"",
+"https://www.invent.org/inductees/garrett-morgan": "National Inventors Hall of Fame. \"Garrett Morgan.\"",
+"https://www.fs.usda.gov/r08/danielboone/recreation/red-river-gorge": "USDA Forest Service. \"Daniel Boone National Forest: Red River Gorge.\"",
+"https://www.naturalbridgestatepark.com/": "Kentucky State Parks (Natural Bridge State Resort Park). \"Natural Bridge State Resort Park.\"",
+"https://www.fws.gov/press-release/2016-10/service-finalizes-listing-kentucky-arrow-darter": "U.S. Fish & Wildlife Service. \"Service Finalizes Listing for Kentucky Arrow Darter.\"",
+"https://www.govinfo.gov/content/pkg/FR-2016-10-05/html/2016-23545.htm": "Federal Register (U.S. Government Publishing Office). \"Threatened Species Status for Kentucky Arrow Darter With 4(d) Rule, Oct. 5, 2016.\"",
+"https://www.audubon.org/field-guide/bird/northern-cardinal": "National Audubon Society. \"Northern Cardinal.\"",
+"https://www.kentuckyliving.com/explore/great-outdoors/kentuckys-colorful-state-bird": "Kentucky Living. \"Kentucky's colorful state bird.\"",
+"https://ustr.gov/map/state-benefits/la": "Office of the U.S. Trade Representative. \"Louisiana.\"",
+"https://www.uschamber.com/assets/static/maps/international-trade/LA_Chamber_2024.pdf": "U.S. Chamber of Commerce. \"Trade Means Growth for Louisiana.\"",
+"https://www.invent.org/inductees/norbert-rillieux": "National Inventors Hall of Fame. \"Norbert Rillieux.\"",
+"https://64parishes.org/entry/norbert-rillieux": "64 Parishes (Louisiana Endowment for the Humanities). \"Norbert Rillieux.\"",
+"https://www.fws.gov/species/louisiana-pine-snake-pituophis-ruthveni": "U.S. Fish & Wildlife Service. \"Louisiana Pinesnake (Pituophis ruthveni).\"",
+"https://www.fs.usda.gov/about-agency/features/slithering-toward-restoration": "USDA Forest Service. \"Slithering toward restoration.\"",
+"https://64parishes.org/entry/brown-pelican": "64 Parishes (Louisiana Endowment for the Humanities). \"Brown Pelican.\"",
+"https://www.legis.la.gov/legis/Law.aspx?d=103552": "Louisiana State Legislature. \"RS 49:159 Official State Bird.\"",
+"https://www.fisheries.noaa.gov/species/atlantic-salmon-protected": "NOAA Fisheries. \"Atlantic Salmon (Protected).\"",
+"https://www.fws.gov/species/atlantic-salmon-salmo-salar": "U.S. Fish & Wildlife Service. \"Atlantic Salmon (Salmo salar).\"",
+"https://ustr.gov/map/state-benefits/md": "Office of the U.S. Trade Representative. \"Maryland.\"",
+"https://www.uschamber.com/assets/static/maps/international-trade/MD_Chamber_2024.pdf": "U.S. Chamber of Commerce. \"Trade Means Growth for Maryland.\"",
+"https://www.uschamber.com/assets/static/maps/international-trade/MA_Chamber_2024.pdf": "U.S. Chamber of Commerce. \"Massachusetts international trade fact sheet (2023 data).\"",
+"https://ustr.gov/map/state-benefits/ma": "Office of the U.S. Trade Representative. \"Massachusetts state trade profile.\"",
+"https://www.pilgrimhall.org/learn-2/the-wampanoag-people-indigenous-histories/": "Pilgrim Hall Museum. \"The Wampanoag People: Indigenous Histories.\"",
+"https://mashpeewampanoagtribe-nsn.gov/": "Mashpee Wampanoag Tribe. \"Mashpee Wampanoag Tribe | People of the First Light.\"",
+"https://www.wbur.org/news/2026/03/10/first-telephone-call-150-years": "WBUR. \"Bell's first phone call made history 150 years ago in Boston.\"",
+"https://www.wgbh.org/news/national/2016-03-11/the-worlds-first-phone-call-happened-in-boston": "GBH. \"The World's First Phone Call Happened In Boston.\"",
+"https://www.massaudubon.org/our-work/birds-wildlife/bird-conservation-research/massachusetts-important-bird-areas/iba-sites/mt.-greylock": "Mass Audubon. \"Site Summary: Mt. Greylock.\"",
+"https://www.nps.gov/places/mount-greylock-summit-historic-district.htm": "National Park Service. \"Mount Greylock Summit Historic District.\"",
+"https://www.fisheries.noaa.gov/species/north-atlantic-right-whale": "NOAA Fisheries. \"North Atlantic Right Whale.\"",
+"https://coastalstudies.org/news/33-right-whales-sighted-in-cape-cod-bay/": "Center for Coastal Studies. \"33 Right Whales Sighted in Cape Cod Bay.\"",
+"https://www.massaudubon.org/nature-wildlife/birds/black-capped-chickadees": "Mass Audubon. \"Black-capped Chickadees.\"",
+"https://www.audubon.org/field-guide/bird/black-capped-chickadee": "National Audubon Society. \"Black-capped Chickadee Guide.\"",
+"https://www.uschamber.com/assets/static/maps/international-trade/MI_Chamber_2024.pdf": "U.S. Chamber of Commerce. \"Michigan international trade fact sheet (2023 data).\"",
+"https://ustr.gov/map/state-benefits/mi": "Office of the U.S. Trade Representative. \"Michigan state trade profile.\"",
+"https://lemelson.mit.edu/resources/will-kellogg": "Lemelson-MIT Program. \"Will Kellogg.\"",
+"https://www.ebsco.com/research-starters/history/kelloggs-corn-flakes-launch-dry-cereal-industry/": "EBSCO Research Starters. \"Kellogg's Corn Flakes Launch the Dry Cereal Industry.\"",
+"https://www.epa.gov/greatlakes/lake-superior": "U.S. Environmental Protection Agency. \"Lake Superior.\"",
+"https://www.nps.gov/piro/learn/nature/lake-superior.htm": "National Park Service. \"Lake Superior (Pictured Rocks National Lakeshore).\"",
+"https://www.fws.gov/story/michigan-birding-hotspot-part-endangered-species-success-story": "U.S. Fish & Wildlife Service. \"Michigan birding hotspot is part of an endangered species success story.\"",
+"https://www.audubon.org/news/the-kirtlands-warbler-has-recovered-hard-work-saving-it-will-never-stop": "National Audubon Society. \"The Kirtland's Warbler Has Recovered, But the Hard Work of Saving It Will Never Stop.\"",
+"https://michiganology.org/stories/michigans-white-pine-era/": "Michiganology (Archives of Michigan). \"Michigan's White Pine Era.\"",
+"https://www.michiganpublic.org/environment-science/2020-12-10/pining-for-a-history-lesson-how-and-why-the-white-pine-became-michigans-official-state-tree": "Michigan Public. \"Pining for a history lesson? How and why the White Pine became Michigan's official state tree.\"",
+"https://www.uschamber.com/assets/static/maps/international-trade/MN_Chamber_2024.pdf": "U.S. Chamber of Commerce. \"Minnesota international trade fact sheet (2023 data).\"",
+"https://ustr.gov/map/state-benefits/mn": "Office of the U.S. Trade Representative. \"Minnesota state trade profile.\"",
+"https://www.mnhs.org/hmong": "Minnesota Historical Society. \"Hmong in Minnesota.\"",
+"https://sahanjournal.com/news-partners/minnesota-how-did-hmong-people-become-largest-asian-group-in-minnesota-curious-minnesota/": "Sahan Journal. \"How did Minnesota become a hub for Hmong people?\"",
+"https://www.fws.gov/species/gray-wolf-canis-lupus": "U.S. Fish & Wildlife Service. \"Gray wolf (Canis lupus).\"",
+"https://www.dnr.state.mn.us/wolves/index.html": "Minnesota Department of Natural Resources. \"Wolves in Minnesota.\"",
+"https://www.dnr.state.mn.us/birds/commonloon.html": "Minnesota Department of Natural Resources. \"Common loon.\"",
+"https://www.nps.gov/voya/learn/nature/common-loon.htm": "National Park Service. \"Common Loon (Voyageurs National Park).\"",
+"https://www.uschamber.com/assets/static/maps/international-trade/MS_Chamber_2024.pdf": "U.S. Chamber of Commerce. \"Mississippi international trade fact sheet (2023 data).\"",
+"https://ustr.gov/map/state-benefits/ms": "Office of the U.S. Trade Representative. \"Mississippi state trade profile.\"",
+"https://www.uschamber.com/assets/static/maps/international-trade/MO_Chamber_2024.pdf": "U.S. Chamber of Commerce. \"Missouri international trade fact sheet (2023 data).\"",
+"https://ustr.gov/map/state-benefits/mo": "Office of the U.S. Trade Representative. \"Missouri state trade profile.\"",
+"https://mdc.mo.gov/discover-nature/habitats/caves-karst": "Missouri Department of Conservation. \"Caves and Karst.\"",
+"https://dnr.mo.gov/land-geology/geology/karst-missouri/caves": "Missouri Department of Natural Resources. \"Caves.\"",
+"https://mdc.mo.gov/discover-nature/field-guide/hellbender": "Missouri Department of Conservation. \"Hellbender.\"",
+"https://mdc.mo.gov/discover-nature/field-guide/eastern-bluebird": "Missouri Department of Conservation. \"Eastern Bluebird.\"",
+"https://www.audubon.org/field-guide/bird/eastern-bluebird": "National Audubon Society. \"Eastern Bluebird Guide.\"",
+"https://museumoftherockies.org/online-learning/crow-fair": "Museum of the Rockies (Montana State University). \"Crow Fair.\"",
+"https://www.visitcrowcountry.com/crow-fair/": "Crow Tribe Tourism Office. \"Crow Fair.\"",
+"https://history.house.gov/People/Listing/R/RANKIN,-Jeannette-(R000055)/": "U.S. House of Representatives History, Art & Archives. \"RANKIN, Jeannette.\"",
+"https://www.nps.gov/people/jeannette-rankin.htm": "National Park Service. \"Jeannette Rankin.\"",
+"https://flbs.umt.edu/flathead-lake/flathead-lake-facts/": "Flathead Lake Biological Station, University of Montana. \"Flathead Lake Facts.\"",
+"https://fwp.mt.gov/stateparks/flathead-lake": "Montana Fish, Wildlife & Parks. \"Flathead Lake.\"",
+"https://fwp.mt.gov/conservation/wildlife-management/grizzly-bears": "Montana Fish, Wildlife & Parks. \"Bears In Montana.\"",
+"https://www.fws.gov/species/grizzly-bear-ursus-arctos-horribilis": "U.S. Fish & Wildlife Service. \"Grizzly Bear (Ursus arctos horribilis).\"",
+"https://mhs.mt.gov/Research/Compass/Facts": "Montana Historical Society. \"Compass: Facts.\"",
+"https://fieldguide.mt.gov/speciesDetail.aspx?elcode=ABPBXB2030": "Montana Field Guide (Montana Natural Heritage Program). \"Western Meadowlark.\"",
+"https://www.nefb.org/news/nebraska-ag-exports-exceeded-8-billion-in-2024": "Nebraska Farm Bureau. \"Nebraska Ag Exports Exceeded $8 Billion in 2024.\"",
+"https://ustr.gov/map/state-benefits/ne": "Office of the U.S. Trade Representative. \"Nebraska.\"",
+"https://www.arborday.org/celebrate/history": "Arbor Day Foundation. \"History of Arbor Day.\"",
+"https://nfs.unl.edu/": "Nebraska Forest Service, University of Nebraska-Lincoln. \"Nebraska Forest Service.\"",
+"https://cranetrust.org/sandhill-cranes/": "Crane Trust. \"Sandhill Cranes.\"",
+"https://www.audubon.org/rowe": "National Audubon Society (Rowe Sanctuary). \"Rowe Sanctuary.\"",
+"https://www.blm.gov/visit/red-rock-canyon-national-conservation-area": "Bureau of Land Management. \"Red Rock Canyon National Conservation Area.\"",
+"https://www.redrockcanyonlv.org/": "Red Rock Canyon Interpretive Association. \"Red Rock Canyon.\"",
+"https://www.fws.gov/species/devils-hole-pupfish-cyprinodon-diabolis": "U.S. Fish & Wildlife Service. \"Devils Hole pupfish (Cyprinodon diabolis).\"",
+"https://www.nps.gov/deva/learn/nature/devils-hole.htm": "National Park Service. \"Devils Hole (Death Valley National Park).\"",
+"https://www.ndow.org/species/desert-bighorn-sheep/": "Nevada Department of Wildlife. \"Desert Bighorn Sheep.\"",
+"https://www.leg.state.nv.us/nrs/nrs-235.html": "Nevada Revised Statutes (Nevada Legislature). \"NRS Chapter 235, State Emblems.\"",
+"https://ustr.gov/map/state-benefits/nj": "Office of the U.S. Trade Representative. \"New Jersey.\"",
+"https://www.bls.gov/mxp/publications/regional-publications/charts/new-york-top-6-exports.htm": "U.S. Bureau of Labor Statistics. \"Top Six New York and New Jersey Exports by Trade Dollar Value, 2025.\"",
+"https://www.nps.gov/pine/index.htm": "National Park Service. \"Pinelands National Reserve.\"",
+"https://www.nj.gov/pinelands/": "New Jersey Pinelands Commission. \"Pinelands Commission.\"",
+"https://airandspace.si.edu/collection-objects/rocket-engine-liquid-fuel-r-goddard/nasm_A19590070000": "Smithsonian National Air and Space Museum. \"Rocket Engine, Liquid Fuel, R. Goddard.\"",
+"https://www.fws.gov/rivers/river/rio-grande-new-mexico": "U.S. Fish & Wildlife Service (Rivers.gov). \"Rio Grande, New Mexico.\"",
+"https://www.blm.gov/visit/rgdnnm": "Bureau of Land Management. \"Rio Grande del Norte National Monument.\"",
+"https://www.fws.gov/project/non-natives-removal-gila-trout-recovery": "U.S. Fish & Wildlife Service. \"Non-Natives Removal for Gila Trout Recovery.\"",
+"https://wildlife.dgf.nm.gov/fishing/native-new-mexico-fish/gila-trout-recovery-angling/": "New Mexico Department of Game and Fish. \"Gila Trout Recovery & Angling.\"",
+"https://americanindian.si.edu/sites/1/files/pdf/education/HaudenosauneeGuide.pdf": "Smithsonian National Museum of the American Indian. \"Haudenosaunee Guide for Educators.\"",
+"https://history.nycourts.gov/great-law-of-peace-shape-ny-american-democracy/": "Historical Society of the New York Courts. \"How the Great Law of Peace Helped Shape New York and American Democracy.\"",
+"https://www.eastman.org/camera-obscura-revolutionary-kodak": "George Eastman Museum. \"From the Camera Obscura to the Revolutionary Kodak.\"",
+"https://www.kodak.com/en/company/page/george-eastman-history/": "Kodak. \"George Eastman.\"",
+"https://dec.ny.gov/nature/animals-fish-plants/karner-blue-butterfly": "New York State Department of Environmental Conservation. \"Karner Blue Butterfly.\"",
+"https://www.fws.gov/species/karner-blue-butterfly-lycaeides-melissa-samuelis": "U.S. Fish & Wildlife Service. \"Karner Blue Butterfly (Lycaeides melissa samuelis).\"",
+"https://www.doa.nc.gov/divisions/american-indian-affairs/tribes": "NC Department of Administration, Office of American Indian Affairs. \"NC Tribal Communities.\"",
+"https://www.dncr.nc.gov/blog/2024/01/03/lumbee-tribe-i-96": "NC Department of Natural and Cultural Resources. \"Lumbee Tribe (I-96).\"",
+"https://blog.ncagr.gov/2023/11/08/venus-flytraps-homegrown-north-carolina-wonders/": "NC Department of Agriculture & Consumer Services. \"Venus flytraps: Homegrown North Carolina wonders.\"",
+"https://saveplants.org/plant-profile/1419/Dionaea-muscipula/Venus-Flytrap/": "Center for Plant Conservation. \"Venus' Flytrap (Dionaea muscipula).\"",
+"https://ustr.gov/map/state-benefits/nd": "Office of the U.S. Trade Representative. \"North Dakota - State Benefits of Trade.\"",
+"https://www.ndda.nd.gov/sites/www/files/documents/files/2025%20ND%20Ag%20brochure.pdf": "North Dakota Department of Agriculture (USDA ERS, 2023 data). \"North Dakota Agriculture brochure 2025.\"",
+"https://www.kansascityfed.org/oklahomacity/oklahoma-economist/oklahomas-trade-landscape-broadly-insulated-yet-exposed-in-key-sectors/": "Federal Reserve Bank of Kansas City. \"Oklahoma's Trade Landscape: Broadly Insulated, Yet Exposed in Key Sectors.\"",
+"https://ustr.gov/map/state-benefits/ok": "Office of the U.S. Trade Representative. \"Oklahoma | United States Trade Representative.\"",
+"https://www.cherokee.gov/about-the-nation/cherokee-national-holiday/": "Cherokee Nation. \"Cherokee National Holiday.\"",
+"https://www.cherokeephoenix.org/news/74th-annual-cherokee-national-holiday-returns-labor-day-weekend/article_09443778-4950-48cb-9ee4-2d741f84a14e.html": "Cherokee Phoenix. \"74th annual Cherokee National Holiday returns Labor Day weekend.\"",
+"https://www.okhistory.org/publications/enc/entry?entry=GR016": "Oklahoma Historical Society. \"Great Salt Plains | Encyclopedia of Oklahoma History and Culture.\"",
+"https://www.fws.gov/refuge/salt-plains": "U.S. Fish & Wildlife Service. \"Salt Plains National Wildlife Refuge.\"",
+"https://www.wildlifedepartment.com/wildlife/field-guide/invertebrates/american-burying-beetle": "Oklahoma Department of Wildlife Conservation. \"American Burying Beetle.\"",
+"https://www.fws.gov/press-release/2020-09/partnership-driven-efforts-lead-downlisting-american-burying-beetle-0": "U.S. Fish & Wildlife Service. \"Partnership-Driven Efforts Lead to Downlisting of the American Burying Beetle.\"",
+"https://www.wildlifedepartment.com/wildlife/field-guide/birds/scissor-tailed-flycatcher": "Oklahoma Department of Wildlife Conservation. \"Scissor-tailed Flycatcher.\"",
+"https://www.okhistory.org/publications/enc/entry?entry=SC007": "Oklahoma Historical Society. \"Scissor-tailed Flycatcher | Encyclopedia of Oklahoma History and Culture.\"",
+"https://ustr.gov/map/state-benefits/or": "Office of the U.S. Trade Representative. \"Oregon | United States Trade Representative.\"",
+"https://www.oregon.gov/biz/programs/export/trade/pages/default.aspx": "Business Oregon (State of Oregon). \"Trade in Oregon.\"",
+"https://www.oregon.gov/deq/recycling/pages/bottle-bill.aspx": "Oregon Department of Environmental Quality. \"Oregon's Evolving Bottle Bill.\"",
+"https://sos.oregon.gov/archives/records/pages/bottle-bill.aspx": "Oregon Secretary of State Archives. \"Oregon Bottle Bill Records.\"",
+"https://www.govinfo.gov/content/pkg/FR-2014-08-29/html/2014-20059.htm": "Office of the Federal Register. \"Threatened Status for Oregon Spotted Frog (79 FR 51658).\"",
+"https://www.fws.gov/press-release/2016-05/service-designates-critical-habitat-oregon-spotted-frog-washington-and-oregon": "U.S. Fish & Wildlife Service. \"Service Designates Critical Habitat for Oregon Spotted Frog in Washington and Oregon.\"",
+"https://ustr.gov/map/state-benefits/pa": "Office of the U.S. Trade Representative. \"Pennsylvania | United States Trade Representative.\"",
+"https://www.clevelandfed.org/publications/cleveland-fed-district-data-brief/2026/cfddb-20260217-pennsylvanias-international-trade-relationships": "Federal Reserve Bank of Cleveland. \"Pennsylvania's International Trade Relationships.\"",
+"https://blogs.loc.gov/folklife/2022/02/groundhog-day-ancient-origins-of-a-modern-celebration/": "Library of Congress. \"Groundhog Day: Ancient Origins of a Modern Celebration (Folklife Today).\"",
+"https://www.hagley.org/research/news/hagley-vault/first-observance-groundhog-day-punxsatawney-pennsylvania": "Hagley Museum and Library. \"The first observance of Groundhog Day in Punxsatawney, Pennsylvania.\"",
+"https://www.pa.gov/agencies/phmc/historic-sites-and-museums/pahistory2go/drake-well-museum": "Pennsylvania Historical and Museum Commission. \"Drake Well Museum.\"",
+"https://aoghs.org/petroleum-pioneers/american-oil-history/": "American Oil & Gas Historical Society. \"First American Oil Well.\"",
+"https://www.fws.gov/press-release/2024-12/proposal-list-eastern-hellbender-endangered": "U.S. Fish & Wildlife Service. \"Proposal to list the eastern hellbender as endangered.\"",
+"https://www.pa.gov/agencies/fishandboat/conservation/species-management/reptiles-and-amphibians/salamanders": "Pennsylvania Fish and Boat Commission. \"Salamanders.\"",
+"https://www.fisheries.noaa.gov/species/loggerhead-turtle": "NOAA Fisheries. \"Loggerhead Turtle.\"",
+"https://www.fws.gov/species/loggerhead-sea-turtle-caretta-caretta": "U.S. Fish & Wildlife Service. \"Loggerhead Sea Turtle (Caretta caretta).\"",
+"https://www.nps.gov/people/manhattan-project-scientists-ernest-orlando-lawrence.htm": "National Park Service. \"Manhattan Project Scientists: Ernest Orlando Lawrence.\"",
+"https://blogs.loc.gov/inside_adams/2018/03/nobel-physicist-ernest-o-lawrence-a-small-town-cyclotrons-and-the-birth-of-big-science/": "Library of Congress. \"Nobel Physicist Ernest O. Lawrence: A Small Town, Cyclotrons, and the Birth of Big Science.\"",
+"https://www.nps.gov/articles/000/black-footed-ferret-badl.htm": "National Park Service. \"Black-footed Ferret: Rebounding in the Badlands.\"",
+"https://www.fws.gov/species/black-footed-ferret-mustela-nigripes": "U.S. Fish and Wildlife Service. \"Black-footed ferret.\"",
+"https://www.usgs.gov/geology-and-ecology-of-national-parks/ecology-badlands-national-park": "U.S. Geological Survey. \"Ecology of Badlands National Park.\"",
+"https://www.nps.gov/articles/000/prairie-dogs.htm": "National Park Service. \"Prairie Dogs.\"",
+"https://www.uschamber.com/assets/static/maps/international-trade/TN_Chamber_2024.pdf": "U.S. Chamber of Commerce. \"Trade Means Growth for Tennessee.\"",
+"https://ustr.gov/map/state-benefits/tn": "Office of the U.S. Trade Representative. \"Tennessee | United States Trade Representative.\"",
+"https://tennesseeencyclopedia.net/entries/chota/": "Tennessee Encyclopedia (Tennessee Historical Society). \"Chota.\"",
+"https://tn250.com/sites-locations/locations/chota": "TN250 (Tennessee Historical Commission). \"Chota.\"",
+"https://usopm.org/wilma-rudolph/": "U.S. Olympic & Paralympic Museum. \"Wilma Rudolph - Olympic Sprinter.\"",
+"https://www.teamusa.com/hall-of-fame/hall-of-fame-members/wilma-rudolph": "Team USA. \"Wilma Rudolph - Olympic Track and Field.\"",
+"https://www.usgs.gov/programs/earthquake-hazards/science/summary-1811-1812-new-madrid-earthquakes-sequence": "U.S. Geological Survey. \"Summary of 1811-1812 New Madrid Earthquakes Sequence.\"",
+"https://science.nasa.gov/earth/earth-observatory/a-lake-born-out-of-an-earthquake-152214": "NASA Earth Observatory. \"A Lake Born out of an Earthquake.\"",
+"https://utgardens.tennessee.edu/july-2016-plant-of-the-month-tennessee-purple-coneflower/": "UT Gardens, University of Tennessee. \"July 2016 Plant of the Month: Tennessee Purple Coneflower.\"",
+"https://www.nps.gov/stri/learn/nature/cedarglades.htm": "National Park Service. \"Cedar Glades - Stones River National Battlefield.\"",
+"https://utgardens.tennessee.edu/tulip-poplar-a-tree-for-almost-any-garden/": "UT Gardens, University of Tennessee. \"Tulip Poplar: A Tree for Almost Any Garden.\"",
+"https://research.fs.usda.gov/feis/species-reviews/lirtul": "USDA Forest Service. \"Liriodendron tulipifera, tuliptree (Fire Effects Information System).\"",
+"https://www.uschamber.com/assets/static/maps/international-trade/TX_Chamber_2024.pdf": "U.S. Chamber of Commerce. \"Trade Means Growth for Texas.\"",
+"https://ustr.gov/map/state-benefits/tx": "Office of the U.S. Trade Representative. \"Texas | United States Trade Representative.\"",
+"https://tpwd.texas.gov/huntwild/wild/species/whooper/": "Texas Parks and Wildlife Department. \"Whooping Crane.\"",
+"https://www.fws.gov/species/whooping-crane-grus-americana": "U.S. Fish & Wildlife Service. \"Whooping Crane (Grus americana).\"",
+"https://www.uschamber.com/assets/static/maps/international-trade/UT_Chamber_2024.pdf": "U.S. Chamber of Commerce. \"Trade Means Growth for Utah.\"",
+"https://ustr.gov/map/state-benefits/ut": "Office of the U.S. Trade Representative. \"Utah | United States Trade Representative.\"",
+"https://www.fws.gov/species/colorado-pikeminnow-ptychocheilus-lucius": "U.S. Fish & Wildlife Service. \"Colorado Pikeminnow (Ptychocheilus lucius).\"",
+"https://www.nps.gov/dino/learn/nature/fish.htm": "National Park Service. \"Fish - Dinosaur National Monument.\"",
+"https://www.uschamber.com/assets/static/maps/international-trade/VT_Chamber_2024.pdf": "U.S. Chamber of Commerce. \"Trade Means Growth for Vermont.\"",
+"https://ustr.gov/map/state-benefits/vt": "Office of the U.S. Trade Representative. \"Vermont | United States Trade Representative.\"",
+"https://www.vdacs.virginia.gov/markets-and-finance-agriculture-facts-and-figures.shtml": "Virginia Dept. of Agriculture and Consumer Services. \"Agriculture Facts and Figures.\"",
+"https://www.uschamber.com/assets/static/maps/international-trade/VA_Chamber_2024.pdf": "U.S. Chamber of Commerce. \"Trade Means Growth for Virginia.\"",
+"https://www.fws.gov/media/assateague-island-pony-swim": "U.S. Fish and Wildlife Service. \"Assateague Island Pony Swim.\"",
+"https://www.cvfc3.com/content/swimhistory/": "Chincoteague Volunteer Fire Company. \"Swim History.\"",
+"https://www.dhr.virginia.gov/historic-registers/081-0073/": "Virginia Dept. of Historic Resources. \"Cyrus McCormick Farm and Workshop.\"",
+"https://www.invent.org/inductees/cyrus-mccormick": "National Inventors Hall of Fame. \"Cyrus McCormick.\"",
+"https://www.fws.gov/refuge/great-dismal-swamp": "U.S. Fish and Wildlife Service. \"Great Dismal Swamp National Wildlife Refuge.\"",
+"https://dwr.virginia.gov/vbwt/sites/great-dismal-swamp-national-wildlife-refuge/": "Virginia Dept. of Wildlife Resources. \"Great Dismal Swamp National Wildlife Refuge.\"",
+"https://www.nps.gov/shen/learn/nature/shenandoah_salamander.htm": "National Park Service. \"Shenandoah Salamander.\"",
+"https://nationalzoo.si.edu/animals/shenandoah-salamander": "Smithsonian's National Zoo and Conservation Biology Institute. \"Shenandoah salamander.\"",
+"https://www.dof.virginia.gov/flower-power/": "Virginia Dept. of Forestry. \"Flower Power.\"",
+"https://research.fs.usda.gov/silvics/flowering-dogwood": "USDA Forest Service. \"Flowering Dogwood, Silvics of North America.\"",
+"https://wsdot.wa.gov/about/data/gray-notebook/gnbhome/economicvitality/freight/default.htm": "Washington State Dept. of Transportation. \"Gray Notebook: Freight.\"",
+"https://www.uschamber.com/assets/static/maps/international-trade/WA_Chamber_2024.pdf": "U.S. Chamber of Commerce. \"Trade Means Growth for Washington.\"",
+"https://www.nps.gov/olym/learn/historyculture/index.htm": "National Park Service. \"Olympic National Park: History and Culture.\"",
+"https://makahmuseum.com/": "Makah Cultural & Research Center. \"Makah Museum.\"",
+"https://www.nps.gov/mapr/index.htm": "National Park Service. \"Manhattan Project National Historical Park.\"",
+"https://www.hanford.gov/page.cfm/BReactor": "Hanford Site (U.S. Dept. of Energy). \"B Reactor.\"",
+"https://www.nps.gov/mora/index.htm": "National Park Service. \"Mount Rainier National Park.\"",
+"https://www.usgs.gov/volcanoes/mount-rainier": "U.S. Geological Survey. \"Mount Rainier.\"",
+"https://wdfw.wa.gov/species-habitats/species/brachylagus-idahoensis": "Washington Dept. of Fish and Wildlife. \"Pygmy rabbit (Brachylagus idahoensis).\"",
+"https://www.fws.gov/species/pygmy-rabbit-brachylagus-idahoensis": "U.S. Fish and Wildlife Service. \"Pygmy rabbit.\"",
+"https://www.nps.gov/olym/learn/nature/roosevelt-elk.htm": "National Park Service. \"Roosevelt Elk, Olympic National Park.\"",
+"https://wdfw.wa.gov/species-habitats/species/cervus-elaphus": "Washington Dept. of Fish and Wildlife. \"Elk (Cervus elaphus).\"",
+"https://nationalzoo.si.edu/animals/black-footed-ferret": "Smithsonian's National Zoo and Conservation Biology Institute. \"Black-footed ferret.\""
 };
 const NPSURL = {jame:"https://www.nps.gov/jame/"};
 
@@ -1045,7 +1496,7 @@ S.filter(s=>!s.terr).forEach(s=>SRC.push({k:"b:"+s.name,t:`Encyclopaedia Britann
 const seenN=new Set();
 S.forEach(s=>s.facts.forEach(f=>{if(f[1].startsWith("n:")){const c=f[1].slice(2);if(!seenN.has(c)){seenN.add(c);SRC.push({k:f[1],t:`National Park Service. "${NPS[c]}."`,u:NPSURL[c]||`https://www.nps.gov/${c}/`})}}}));
 const NUM_SEEN=new Set();
-S.forEach(s=>s.facts.forEach(f=>{if(f[1].startsWith("http")&&!NUM_SEEN.has(f[1])){NUM_SEEN.add(f[1]);SRC.push({k:f[1],t:FSRC[f[1]]||f[1],u:f[1]})}}));
+S.forEach(s=>s.facts.forEach(f=>{for(const u of [f[1],f[3]]){if(u&&u.startsWith("http")&&!NUM_SEEN.has(u)){NUM_SEEN.add(u);SRC.push({k:u,t:FSRC[u]||u,u:u})}}}));
 // ---- U.S. territories (shown only when the Include Territories switch is on) ----
 const TSRC = {"Puerto Rico": {"cia": "https://web.archive.org/web/2025/https://www.cia.gov/the-world-factbook/countries/puerto-rico/", "w": [["Puerto Rico", "https://en.wikipedia.org/wiki/Puerto_Rico"], ["Cerro de Punta", "https://en.wikipedia.org/wiki/Cerro_de_Punta"], ["La Fortaleza and San Juan National Historic Site in Puerto Rico", "https://en.wikipedia.org/wiki/La_Fortaleza_and_San_Juan_National_Historic_Site_in_Puerto_Rico"]]}, "U.S. Virgin Islands": {"cia": "https://web.archive.org/web/2025/https://www.cia.gov/the-world-factbook/countries/virgin-islands/", "w": [["United States Virgin Islands", "https://en.wikipedia.org/wiki/United_States_Virgin_Islands"]]}, "Guam": {"cia": "https://web.archive.org/web/2025/https://www.cia.gov/the-world-factbook/countries/guam/", "w": [["Guam", "https://en.wikipedia.org/wiki/Guam"], ["Mount Lamlam", "https://en.wikipedia.org/wiki/Mount_Lamlam"]]}, "Northern Mariana Islands": {"cia": "https://web.archive.org/web/2025/https://www.cia.gov/the-world-factbook/countries/northern-mariana-islands/", "w": [["Northern Mariana Islands", "https://en.wikipedia.org/wiki/Northern_Mariana_Islands"], ["Agrihan", "https://en.wikipedia.org/wiki/Agrihan"]]}, "American Samoa": {"cia": "https://web.archive.org/web/2025/https://www.cia.gov/the-world-factbook/countries/american-samoa/", "w": [["Pago Pago Harbor", "https://en.wikipedia.org/wiki/Pago_Pago_Harbor"], ["American Samoa", "https://en.wikipedia.org/wiki/American_Samoa"], ["Lata Mountain", "https://en.wikipedia.org/wiki/Lata_Mountain"]]}};
 SRC.push({k:"bigcity",t:"Largest city on each card: U.S. Census Bureau, \"City and Town Population Totals: 2020-2025\" (Vintage 2025 estimates; the 2020 Census counts give the same largest city in every state), checked against Wikipedia, \"List of largest cities of U.S. states and territories by population.\" For the territories, the largest town or village named in that list.",u:"https://www.census.gov/data/tables/time-series/demo/popest/2020s-total-cities-and-towns.html",w:[["List of largest cities of U.S. states and territories by population","https://en.wikipedia.org/wiki/List_of_largest_cities_of_U.S._states_and_territories_by_population"]]});
@@ -1060,7 +1511,7 @@ const NUM={};SRC.forEach((s,i)=>NUM[s.k]=i+1);
 const FREE_PER_STATE = 2;   // the first facts listed for each state are always free to read
 const hashId=t=>{let h=5381;for(const c of t)h=((h<<5)+h+c.charCodeAt(0))>>>0;return h.toString(36)};
 const FACTS=[];
-RAW.forEach(r=>r[10].forEach((f,i)=>FACTS.push({id:r[1]+"-"+hashId(f[0]),st:r[0],ab:r[1],reg:r[9],text:f[0],src:f[1],cat:f[2]||"",free:i<FREE_PER_STATE})));
+RAW.forEach(r=>r[10].forEach((f,i)=>FACTS.push({id:r[1]+"-"+hashId(f[0]),st:r[0],ab:r[1],reg:r[9],text:f[0],src:f[1],cat:f[2]||"",src2:f[3]||"",free:i<FREE_PER_STATE})));
 const FACT_BY_ID=Object.fromEntries(FACTS.map(f=>[f.id,f]));
 const LIB_KEY="fsc-library-v1";
 function libLoad(){let d={};try{d=JSON.parse(localStorage.getItem(LIB_KEY))||{}}catch(e){}
@@ -1073,7 +1524,7 @@ const TERR_KEY="fsc-terr";
 function terrOn(){try{return localStorage.getItem(TERR_KEY)==="1"}catch(e){return false}}
 // Territory facts count only when the student has the Include Territories switch on (or has already unlocked one).
 function terrShown(L){return terrOn()||L.got.some(id=>FACT_BY_ID[id]&&FACT_BY_ID[id].reg==="Territories")}
-const NEED_FIRST=3,NEED_LAST=50;
+const NEED_FIRST=10,NEED_LAST=50;
 function unlockNeed(L){const total=FACTS.filter(f=>!f.free&&(f.reg!=="Territories"||terrOn())).length,k=Math.min(L.got.length,Math.max(total-1,0));
  return Math.min(NEED_LAST,Math.max(NEED_FIRST,Math.round(NEED_FIRST*Math.pow(NEED_LAST/NEED_FIRST,total>1?k/(total-1):0))))}
 const esc=t=>String(t).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));

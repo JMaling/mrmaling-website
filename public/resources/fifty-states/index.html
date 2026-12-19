@@ -3,13 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Find each U.S. state on the map, spell it right, and unlock sourced facts as you play.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <title>Fifty States Challenge &mdash; Mr. Maling's Website</title>
 <link rel="preload" href="/assets/fonts/atkinson-hyperlegible-400-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/atkinson-hyperlegible-700-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/css/fonts.css?v=20261216-2">
 <link rel="stylesheet" href="/assets/css/tokens.css?v=20261216-6">
-<link rel="stylesheet" href="/assets/css/site.css?v=20261218-1">
+<link rel="stylesheet" href="/assets/css/site.css?v=20261219-3">
 <style>
 :root{color-scheme:light;
 --bg:#EAF3FF;
@@ -372,6 +374,8 @@ body>.wrap,body>main{width:100%}
  .game-top .wrap:first-child{flex-direction:column;align-items:stretch;gap:14px}
  .game-top .board{width:100%;grid-template-columns:repeat(3,1fr)}
 }
+/* Body text: avoid leaving a single word alone on the last line */
+p,li,dd,figcaption,small,blockquote,.lead,.note,.prompt,.tries,.fb,.more{text-wrap:pretty}
 </style>
 </head>
 <body>
@@ -379,8 +383,8 @@ body>.wrap,body>main{width:100%}
 <header class="site-header">
  <div class="wrap">
   <a class="brand disp" href="/"><span class="mk">Mr. Maling's Website</span></a>
-  <nav class="site-nav" aria-label="Main"><a href="/#games" aria-current="page">Games</a><a href="/#reference">Reference</a></nav>
-  <form class="site-search" role="search" action="/search/" method="get"><label class="visually-hidden" for="q">Search posters and topics</label><input id="q" name="q" type="search" placeholder="Search posters and topics" autocomplete="off"><button type="submit">Search</button></form>
+  <nav class="site-nav" aria-label="Main"><a href="/#games" aria-current="page">Games</a><a href="/#reference">Reference</a><a href="/#assignments">Assignments</a></nav>
+  <form class="site-search" role="search" aria-label="Site search" action="/search/" method="get"><label class="visually-hidden" for="q">Search posters and topics</label><input id="q" name="q" type="search" placeholder="Search posters and topics" autocomplete="off"><button type="submit">Search</button></form>
  </div>
 </div>
 <div class="game-top">
@@ -405,7 +409,7 @@ body>.wrap,body>main{width:100%}
   </div>
 </header>
 
-<div class="wrap opts" id="opts">
+<div class="wrap opts" id="opts" role="region" aria-label="Game options">
   <label>Region
     <select id="region">
       <option value="all" id="regAll">All 50 States</option>
@@ -447,7 +451,7 @@ body>.wrap,body>main{width:100%}
 </main>
 
 
-<section id="srcLink">
+<section id="srcLink" aria-label="Sources">
   <div class="wrap">
     <div class="srctext"><h2>Where do these facts come from?</h2>
     <p>Every fact in this game comes from a listed source. Open the full list to see them.</p></div>
@@ -622,7 +626,7 @@ function showUnlock(){
  const d=document.createElement("div");d.className="unlock";d.setAttribute("role","dialog");d.setAttribute("aria-modal","true");d.setAttribute("aria-labelledby","ulT");
  d.innerHTML=`<div class="ucard"><div class="rays"></div><h2 id="ulT">New Fact: ${esc(s.name)}</h2>
  <span class="ureg" style="background:var(--${{Northeast:"ne",Midwest:"mw",South:"so",West:"we",Territories:"te"}[s.reg]})">${s.reg}</span>
- <p class="utext">${esc(f.text)}${fn(f.src,s)}</p><p class="uwhy">${esc(why)} It's now in your Fact Library (${LIB.got.length} found).</p>
+ <p class="utext">${esc(f.text)}${fn(f.src,s)}${f.src2?"<sup>,</sup>"+fn(f.src2,s):""}</p><p class="uwhy">${esc(why)} It's now in your Fact Library (${LIB.got.length} found).</p>
  <div class="row"><button class="btn" type="button" data-close>Keep Playing</button><a class="btn alt" href="library.html#${f.id}">See My Library</a></div></div>`;
  document.body.appendChild(d);confetti();
  const close=()=>{d.remove();document.removeEventListener("keydown",key);if(lastFocus&&lastFocus.isConnected)lastFocus.focus({preventScroll:true});setTimeout(showUnlock,250)};
@@ -638,8 +642,9 @@ function openFacts(s){return FACTS.filter(f=>f.st===s.name&&isOpen(f,LIB))}
 function factList(s,n){const f=shuffle(openFacts(s)).slice(0,n);return `<ul class="facts">${f.map(x=>`<li>${esc(x.text)}</li>`).join("")}</ul>`}
 function lockedNote(s){const k=FACTS.filter(f=>f.st===s.name&&!isOpen(f,LIB)).length;
  return k?`<p class="locked-note"><svg class="lockico" viewBox="0 0 16 18" width="16" height="18" aria-hidden="true" focusable="false"><path d="M4.5 8V5.5a3.5 3.5 0 0 1 7 0V8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><rect x="1.5" y="8" width="13" height="9" rx="2.5" fill="currentColor"/><circle cx="8" cy="12.3" r="1.4" fill="#fff"/></svg>${k} more ${k===1?"fact":"facts"} about ${esc(s.name)} still locked. Keep playing to unlock them.</p>`:`<p class="locked-note">You have unlocked every ${esc(s.name)} fact!</p>`}
+function nameAb(n,ab){n=esc(n);const k=n.lastIndexOf(" ");return (k<0?"":n.slice(0,k+1))+`<span style="white-space:nowrap">${k<0?n:n.slice(k+1)}<small>${ab}</small></span>`}
 function cardTop(s,full){
- return `<h3>${esc(s.name)}<small>${s.ab}</small></h3>
+ return `<h3>${nameAb(s.name,s.ab)}</h3>
  <div class="chips">
   <div class="chip"><small>Capital</small><b>${esc(s.cap)}</b></div>
   <div class="chip"><small>Largest City</small><b>${esc(s.big||"")}</b></div>
@@ -679,7 +684,10 @@ function ask(){
  }
 }
 
-const norm=t=>t.toLowerCase().replace(/[^a-z ]/g,"").replace(/\s+/g," ").trim();
+// Spelling check ignores capitals, accents, periods, hyphens, and treats St/St./Saint and &/and as the same.
+const norm=t=>t.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/&/g," and ").replace(/[-\u2013\u2014]/g," ").replace(/[^a-z ]/g,"").replace(/\bst\b/g,"saint").replace(/\s+/g," ").trim();
+const ALT_NAMES={"District of Columbia":["Washington DC"],"U.S. Virgin Islands":["Virgin Islands"],"Northern Mariana Islands":["Northern Marianas"]};
+const spellOK=(v,n)=>[n,...(ALT_NAMES[n]||[])].some(x=>norm(x)===norm(v));
 function tiles(guess){
  // Wordle-style: green = right letter, right spot; yellow = in the name, wrong spot; grey = not in the name. Only the latest guess is shown.
  const g=norm(guess),A=[norm(cur.name)];
@@ -703,7 +711,7 @@ function tiles(guess){
 function checkSpell(e){
  e.preventDefault();if(answered)return;
  const v=$("ans").value;if(!v.trim())return;
- if(norm(v)===norm(cur.name)){
+ if(spellOK(v,cur.name)){
   const pts=Math.max(10-tries*3,2);score+=pts;win();
   correct(`Yes! ${cur.name} is spelled right. +${pts}`);
  }else{
@@ -757,7 +765,7 @@ function after(){
 // Step 2: a second card with the state's facts, then on to the next question.
 function showFacts(){
  const last=idx+1>=queue.length;
- panel.innerHTML=`<div class="factbar"><h3>${esc(cur.name)}<small>${cur.ab}</small></h3><button class="btn" id="next" type="button">${last?"See Results":cur.terr?"Next Territory":"Next State"} &rarr;</button></div><div class="fact">${cardFacts(cur,false)}</div>`;
+ panel.innerHTML=`<div class="factbar"><h3>${nameAb(cur.name,cur.ab)}</h3><button class="btn" id="next" type="button">${last?"See Results":"Next"} &rarr;</button></div><div class="fact">${cardFacts(cur,false)}</div>`;
  $("next").addEventListener("click",()=>{idx++;ask()});$("next").focus({preventScroll:true});
 }
 function clickState(n){
@@ -830,5 +838,12 @@ $("limitT").addEventListener("change",()=>{LIMIT_ON=$("limitT").checked;try{loca
 pbStart();board();meter();newRound();
 }
 </script>
+<script>
+// Open on the game's title bar, with the site header just above it (scroll up to see it).
+(function(){var h=document.querySelector('.game-top');if(!h||location.hash)return;var at=-1;
+function go(){var y=Math.round(h.getBoundingClientRect().top+scrollY);if(at<0||scrollY===at){scrollTo(0,y);at=Math.round(scrollY)}}
+go();addEventListener('load',go);})();
+</script>
+<script src="/assets/js/no-orphans.js" defer></script>
 </body>
 </html>
