@@ -11,11 +11,73 @@ maps = json.load(open(os.path.join(HERE, 'maps.json')))
 _ep = os.path.join(HERE, 'econ.json')
 econ = json.load(open(_ep)) if os.path.exists(_ep) else {}
 
+# ---- Capitals shown on the cards ----
+# The Factbook lists some capitals with long parentheticals. The box shows one short name, in the local spelling (the Factbook's own alternate
+# name where it gives one). A footnote (the Factbook's wording) is added only when a place has two or more capitals, or its capital is disputed.
+# Differences between English and local spellings, or between regional spellings, get no footnote.
+CAPFIX = {
+ 'al': 'Tiranë', 'az': 'Bakı', 'cy': 'Lefkosia', 'la': 'Viangchan', 'ly': 'Tarabulus', 'mx': 'Ciudad de México', 'rs': 'Beograd',
+ 'tm': 'Aşgabat', 'uz': 'Toshkent', 'vn': 'Hà Nội', 'md': 'Chișinău', 'ua': 'Kyiv', 'mm': 'Nay Pyi Taw', 'fj': 'Suva', 'vu': 'Port-Vila',
+ 'wf': 'Mata-Utu', 'pf': 'Papeete', 'ky': 'George Town', 'tc': 'Cockburn Town', 'gu': 'Hagåtña', 'sm': 'San Marino',
+ 'bj': ('Porto-Novo, Cotonou', 'Porto-Novo (constitutional capital); Cotonou (seat of government)'),
+ 'bo': ('La Paz, Sucre', 'La Paz (administrative capital); Sucre (constitutional [legislative and judicial] capital)'),
+ 'bi': ('Gitega, Bujumbura', 'Gitega (political capital); Bujumbura (commercial capital)'),
+ 'ci': ("Yamoussoukro, Abidjan", 'Yamoussoukro (legislative capital); Abidjan (administrative and economic capital)'),
+ 'sz': ('Mbabane, Lobamba', 'Mbabane (administrative capital); Lobamba (royal and legislative capital)'),
+ 'za': ('Pretoria, Cape Town, Bloemfontein', 'Pretoria (administrative capital); Cape Town (legislative capital); Bloemfontein (judicial capital)'),
+ 'lk': ('Sri Jayewardenepura Kotte, Colombo', 'Sri Jayewardenepura Kotte (legislative capital); Colombo (commercial capital)'),
+ 'nl': ('Amsterdam', 'The Hague is the seat of government.'),
+ 'nr': ('Yaren', 'Nauru has no official capital; government offices are in the Yaren District.'),
+ 'il': ('Jerusalem', "The US recognized Jerusalem as Israel's capital in 2017, without taking a position on the specific boundaries of Israeli sovereignty."),
+}
+# ---- Accent marks on city names ----
+# The Factbook writes capitals without accent marks (Sao Tome, Reykjavik, Lome). GeoNames lists the same cities with their proper marks,
+# so a city is shown with GeoNames' spelling when the plain-letter versions match. Anything else keeps the spelling it already has.
+import unicodedata as _ud, re as _r2
+GN = json.load(open(os.path.join(HERE, 'inputs', 'econ_extract.json'))).get('gn', {})
+_plain = lambda t: _r2.sub(r"[^a-z ]", "", _ud.normalize('NFD', t or '').encode('ascii', 'ignore').decode().lower().replace('-', ' ').replace("'", '')).strip()
+_marks = lambda t: sum(1 for ch in (t or '') if ord(ch) > 127 and not _ud.category(ch).startswith('P'))
+def accent(name, code):
+    if not name: return name
+    out = []
+    for part in name.split(', '):
+        best = part
+        for g in GN.get(code, []):
+            if _plain(g[0]) == _plain(part) or _plain(g[1]) == _plain(part):
+                if _marks(g[0]) > _marks(best): best = g[0]
+        out.append(best.replace('\u2019', "'").replace('\u2018', "'"))
+    return ', '.join(out)
+def _same_city(cap, big):
+    # The same city can be spelled slightly differently in two sources: show the spelling with the most accent marks in both boxes.
+    if big and cap and _plain(big) == _plain(cap): return cap if _marks(cap) >= _marks(big) else big
+    return big
+def capital_for(r):
+    c = r['capital']
+    if r['code'] in CAPFIX:
+        v = CAPFIX[r['code']]; v = (v, None) if isinstance(v, str) else v
+        return accent(v[0], r['code']), v[1]
+    if c and any(ch in c for ch in '(;'): print('capital needs a CAPFIX entry:', r['code'], c)
+    return accent(c, r['code']), None
+
+def big_city(r):
+    """Biggest city, spelled the same way as the capital when it is the same city (Baku / Bakı, Sao Tome / São Tomé)."""
+    cap = capital_for(r)[0]; big = accent(econ.get(r['code'], {}).get('big'), r['code'])
+    big = {'Dar Es Salaam': 'Dar es Salaam'}.get(big, big)
+    orig = _r2.split(r'\s*[;(]', r['capital'] or '', 1)[0].strip()    # the capital as the Factbook first wrote it
+    if big and cap and ',' not in cap and _plain(big) == _plain(orig): return cap
+    return _same_city(cap, big)
+
+# Other names students commonly type, added on top of the alternate names in facts.json. (St/St./Saint, & and "and", and N/S are handled in game.js.)
+EXTRA_ALTS = {
+ 'cg': ['Republic of Congo', 'Congo Republic'], 'cd': ['Democratic Republic of Congo'],
+ 'kn': ['Saint Kitts', 'Saint Christopher and Nevis'], 'vc': ['Saint Vincent'], 'ag': ['Antigua'], 'ba': ['Bosnia'],
+ 'tt': ['Trinidad'], 'nl': ['Holland'], 'us': ['US'], 'st': ['Sao Tome Principe'], 'tl': ['Timor Leste'], 'ci': ['Cote d Ivoire'],
+}
 C = []
 for r in facts:
-    C.append(dict(code=r['code'], name=r['name'], alts=r['alts'], cont=r['continent'], sub=r['sub'], cap=r['capital'],
+    C.append(dict(code=r['code'], name=r['name'], alts=r['alts']+[x for x in EXTRA_ALTS.get(r['code'],[]) if x not in r['alts']], cont=r['continent'], sub=r['sub'], cap=capital_for(r)[0], capF=capital_for(r)[1],
                   pop=r['pop'], py=r['popYear'], km=r['areaKm'], gov=r['gov'], govF=r['govFull'], ind=r['ind'], indF=r['indFull'], cur=r['currency'], terr=r['territoryOf'], kind=r.get('kind'), govX=r.get('govX') or None,
-                  big=econ.get(r['code'], {}).get('big'), gdp=econ.get(r['code'], {}).get('gdp'), gy=econ.get(r['code'], {}).get('gy')))
+                  big=big_city(r), gdp=econ.get(r['code'], {}).get('gdp'), gy=econ.get(r['code'], {}).get('gy')))
 LIBJS = r'''// ---------- Fact library (shared with library.html) ----------
 // Progress lives only in this browser's localStorage. Nothing about the student is stored or sent anywhere.
 const FREE_PER_PLACE=1;   // the first fact listed for each country is always free to read
@@ -30,7 +92,7 @@ function libSave(L){try{localStorage.setItem(LIB_KEY,JSON.stringify(L))}catch(e)
 function isOpen(f,L){return f.free||L.got.includes(f.id)}
 // How many right answers earn the next fact. It starts easy and grows exponentially as the library fills up,
 // reaching 50 for the very last fact.
-const NEED_FIRST=3,NEED_LAST=50;
+const NEED_FIRST=10,NEED_LAST=50;
 function unlockNeed(L){const total=FACTS.filter(f=>!f.free).length,k=Math.min(L.got.length,Math.max(total-1,0));
  return Math.min(NEED_LAST,Math.max(NEED_FIRST,Math.round(NEED_FIRST*Math.pow(NEED_LAST/NEED_FIRST,total>1?k/(total-1):0))))}
 '''

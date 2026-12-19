@@ -102,6 +102,9 @@ a:hover > .mk, a:focus-visible > .mk { background-image: linear-gradient(var(--c
 @keyframes rise { from { opacity: 0; transform: translateY(18px); } }
 @keyframes swipe { from { background-size: 8% 92%, 4% 52%; } }
 
+.game-title { font-size: clamp(28px, 3vw, 36px); margin-bottom: 6px; }
+.games-next { margin-top: 18px; }
+
 /* ---- Class assignments strip (home) ---- */
 .assign { margin-top: 40px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; padding: 16px 22px; background: var(--sheet); border: var(--bw) solid var(--ink); border-radius: var(--radius); box-shadow: var(--shelf); }
 .assign h2 { font-size: 22px; }
@@ -167,3 +170,6 @@ a:hover > .mk, a:focus-visible > .mk { background-image: linear-gradient(var(--c
 body::before { content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none; background: var(--shapes) center top / 100% auto repeat-y; }
 @media (max-width: 760px) { body::before { background-size: 160% auto; background-position: 40% 0; opacity: .8; } }
 @media print { body::before { display: none; } }
+
+/* Body text: avoid leaving a single word alone on the last line */
+p,li,dd,figcaption,small,blockquote,.lead,.note,.prompt,.tries,.fb,.more{text-wrap:pretty}

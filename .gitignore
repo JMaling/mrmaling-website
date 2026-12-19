@@ -21,3 +21,7 @@ supabase/snippets/
 
 # Editor/OS cruft
 .DS_Store
+
+# Impeccable design-review screenshots and hook cache (local only)
+.impeccable/review/
+.impeccable/hook.cache.json

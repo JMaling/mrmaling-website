@@ -92,12 +92,12 @@ def patch_data(t):
       'SRC.push({k:"tdel",t:"U.S. House of Representatives. \\"Congressional Delegates and Resident Commissioner\\" (each territory elects one non-voting member).",u:"https://www.house.gov/representatives"});\n'
       'S.filter(s=>s.terr).forEach(s=>SRC.push({k:"t:"+s.name,t:`CIA World Factbook, "${s.name}," and these Wikipedia articles used for the ${s.name} facts:`,u:TSRC[s.name].cia,w:TSRC[s.name].w}));\n')
     t = rep(t, 'const NUM={};SRC.forEach', tsrc + 'const NUM={};SRC.forEach', 'tsrc')
-    t = rep(t, 'const NEED_FIRST=3,NEED_LAST=50;',
+    t = rep(t, 'const NEED_FIRST=10,NEED_LAST=50;',
       'const TERR_KEY="fsc-terr";\n'
       'function terrOn(){try{return localStorage.getItem(TERR_KEY)==="1"}catch(e){return false}}\n'
       '// Territory facts count only when the student has the Include Territories switch on (or has already unlocked one).\n'
       'function terrShown(L){return terrOn()||L.got.some(id=>FACT_BY_ID[id]&&FACT_BY_ID[id].reg==="Territories")}\n'
-      'const NEED_FIRST=3,NEED_LAST=50;', 'terr helpers')
+      'const NEED_FIRST=10,NEED_LAST=50;', 'terr helpers')
     t = rep(t, 'const total=FACTS.filter(f=>!f.free).length,k=', 'const total=FACTS.filter(f=>!f.free&&(f.reg!=="Territories"||terrOn())).length,k=', 'need total')
     return t, srcs
 

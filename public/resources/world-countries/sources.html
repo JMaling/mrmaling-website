@@ -3,13 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="The sources behind every fact in the World Countries Challenge.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <title>Sources: World Countries Challenge &mdash; Mr. Maling's Website</title>
 <link rel="preload" href="/assets/fonts/atkinson-hyperlegible-400-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/atkinson-hyperlegible-700-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/css/fonts.css?v=20261216-2">
 <link rel="stylesheet" href="/assets/css/tokens.css?v=20261216-6">
-<link rel="stylesheet" href="/assets/css/site.css?v=20261218-1">
+<link rel="stylesheet" href="/assets/css/site.css?v=20261219-3">
 <style>
 :root{color-scheme:light;
 --bg:#EAF3FF;
@@ -107,7 +109,7 @@ form.spell input{flex:1 1 220px;min-height:56px;font-size:26px;border-radius:14p
 form.spell input:focus{border-color:var(--band)}
 .tiles{display:flex;flex-wrap:wrap;gap:5px;margin:8px 0}
 .tiles span{display:inline-grid;place-items:center;width:36px;height:44px;border-radius:8px;font-weight:700;font-size:22px;background:var(--line);text-transform:uppercase}
-.tiles span.q{background:#6b6f76;opacity:.45}.tiles span.x{opacity:.4}.tiles span.y{background:var(--good);color:#fff;text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:3px}.tiles span.m{background:#f2c230;color:#1b1b1b;text-decoration:underline dotted;text-decoration-thickness:3px;text-underline-offset:3px}.tiles span.n{background:#6b6f76;color:#fff}.tiles span.sp{background:transparent;width:14px}
+.tiles span.q{background:#fff;border:2px solid #6b6f76}.tiles span.x{opacity:.4}.tiles span.y{background:var(--good);color:#fff;text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:3px}.tiles span.m{background:#f2c230;color:#1b1b1b;text-decoration:underline dotted;text-decoration-thickness:3px;text-underline-offset:3px}.tiles span.n{background:#6b6f76;color:#fff}.tiles span.sp{background:transparent;width:14px}
 .row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:8px}
 
 .fact h3{font-size:34px;margin-top:6px}
@@ -406,8 +408,6 @@ svg#map.panning,svg#map.panning .cn{cursor:grabbing}
 .zctl button{width:40px;height:40px;border-radius:10px;border:2px solid var(--ink);background:var(--card);color:var(--ink);font:800 22px/1 "Atkinson Hyperlegible",sans-serif;cursor:pointer;display:grid;place-items:center;padding:0}
 .zctl button:hover:not(:disabled){background:var(--band);color:#fff}
 .zctl button:disabled{opacity:.4;cursor:default}
-.zhint{position:absolute;left:16px;bottom:14px;font:700 13px "Atkinson Hyperlegible",sans-serif;color:var(--ink);background:#fffc;padding:3px 9px;border-radius:999px;pointer-events:none;transition:opacity .4s}
-.mapbox.zoomed .zhint{opacity:0}
 .cn path{vector-effect:non-scaling-stroke}
 .ctx{vector-effect:non-scaling-stroke}
 .cn .hit{r:calc(10px / var(--z,1))}
@@ -437,6 +437,18 @@ body.globe-on input,body.globe-on textarea,body.globe-on select{-webkit-user-sel
 /* The globe fills the page, so the card has room to grow down the side instead of being squeezed under the map */
 @media (min-width:901px){body.globe-on .panel{max-height:calc(100vh - 252px)}}
 
+/* The key stays pinned just above the bottom of the screen (and rests above the sources bar at the end of the page), so it never slides over the map */
+.legend-bar{position:sticky;bottom:0;z-index:6;pointer-events:none;margin-top:-4px}
+.legend-bar .wrap{display:flex}
+.legend-bar .legend{pointer-events:auto;display:inline-flex!important;flex-wrap:wrap;background:#ffffffeb;border:2px solid var(--ink);border-radius:12px;padding:6px 14px!important;margin:0 0 8px;text-shadow:none!important}
+.legend-bar .wrap{justify-content:space-between;align-items:flex-end;gap:0 12px}
+.legend-bar @media(max-width:900px){.legend-bar }
+.setlink{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 12px;font:700 16px "Atkinson Hyperlegible",sans-serif;color:var(--ink);text-decoration:none;background:#fff;border:2px solid var(--ink);border-radius:10px}
+.setlink:hover{background:var(--line)}.setlink:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+
+/* Body text: avoid leaving a single word alone on the last line */
+p,li,dd,figcaption,small,blockquote,.lead,.note,.prompt,.tries,.fb,.more{text-wrap:pretty}
+
 header .back{display:inline-block;margin-top:14px;color:#fff;font-weight:700;font-size:20px}
 #sources{padding:34px 22px 50px;max-width:1000px;margin-inline:auto}#sources ol{padding-left:1.4em;columns:1;display:block}#sources h2{margin-top:30px}#sources li{margin:0 0 14px;line-height:1.45}
 </style>
@@ -446,8 +458,8 @@ header .back{display:inline-block;margin-top:14px;color:#fff;font-weight:700;fon
 <header class="site-header">
  <div class="wrap">
   <a class="brand disp" href="/"><span class="mk">Mr. Maling's Website</span></a>
-  <nav class="site-nav" aria-label="Main"><a href="/#games" aria-current="page">Games</a><a href="/#reference">Reference</a></nav>
-  <form class="site-search" role="search" action="/search/" method="get"><label class="visually-hidden" for="q">Search posters and topics</label><input id="q" name="q" type="search" placeholder="Search posters and topics" autocomplete="off"><button type="submit">Search</button></form>
+  <nav class="site-nav" aria-label="Main"><a href="/#games" aria-current="page">Games</a><a href="/#reference">Reference</a><a href="/#assignments">Assignments</a></nav>
+  <form class="site-search" role="search" aria-label="Site search" action="/search/" method="get"><label class="visually-hidden" for="q">Search posters and topics</label><input id="q" name="q" type="search" placeholder="Search posters and topics" autocomplete="off"><button type="submit">Search</button></form>
  </div>
 </div>
 <div class="game-top">
@@ -471,5 +483,6 @@ header .back{display:inline-block;margin-top:14px;color:#fff;font-weight:700;fon
 const groups=[...new Set(SRC.map(s=>s.g))];
 document.getElementById("srcList").innerHTML=groups.map(g=>`<h2>${esc(g)}</h2><ol>${SRC.filter(s=>s.g===g).map(s=>`<li>${esc(s.t)}${s.l?": "+s.l.map(x=>`<a href="${x.u}" target="_blank" rel="noopener">${esc(x.n)}</a>`).join("; "):""}${s.u?` <a href="${s.u}" target="_blank" rel="noopener">${esc(s.u)}</a>`:""}</li>`).join("")}</ol>`).join("");
 </script>
+<script src="/assets/js/no-orphans.js" defer></script>
 </body>
 </html>

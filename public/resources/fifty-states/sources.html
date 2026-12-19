@@ -3,13 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="The numbered sources behind every fact in the Fifty States Challenge.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <title>Sources: Fifty States Challenge &mdash; Mr. Maling's Website</title>
 <link rel="preload" href="/assets/fonts/atkinson-hyperlegible-400-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/atkinson-hyperlegible-700-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/css/fonts.css?v=20261216-2">
 <link rel="stylesheet" href="/assets/css/tokens.css?v=20261216-6">
-<link rel="stylesheet" href="/assets/css/site.css?v=20261218-1">
+<link rel="stylesheet" href="/assets/css/site.css?v=20261219-3">
 <style>
 :root{color-scheme:light;
 --bg:#EAF3FF;
@@ -237,6 +239,8 @@ a.libbtn b{background:#14213d;color:var(--sun);border-radius:99px;padding:0 9px;
 .home{display:inline-block;padding-block:3px;color:#fff;font-weight:700;font-size:19px;margin-bottom:8px;text-decoration:underline;text-underline-offset:3px}@media (min-width:901px) and (max-height:900px){.home{font-size:17px;margin-bottom:2px}}
 body>main{flex:1 0 auto}
 body>.wrap,body>main{width:100%}
+/* Body text: avoid leaving a single word alone on the last line */
+p,li,dd,figcaption,small,blockquote,.lead,.note,.prompt,.tries,.fb,.more{text-wrap:pretty}
 </style>
 </head>
 <body>
@@ -244,8 +248,8 @@ body>.wrap,body>main{width:100%}
 <header class="site-header">
  <div class="wrap">
   <a class="brand disp" href="/"><span class="mk">Mr. Maling's Website</span></a>
-  <nav class="site-nav" aria-label="Main"><a href="/#games" aria-current="page">Games</a><a href="/#reference">Reference</a></nav>
-  <form class="site-search" role="search" action="/search/" method="get"><label class="visually-hidden" for="q">Search posters and topics</label><input id="q" name="q" type="search" placeholder="Search posters and topics" autocomplete="off"><button type="submit">Search</button></form>
+  <nav class="site-nav" aria-label="Main"><a href="/#games" aria-current="page">Games</a><a href="/#reference">Reference</a><a href="/#assignments">Assignments</a></nav>
+  <form class="site-search" role="search" aria-label="Site search" action="/search/" method="get"><label class="visually-hidden" for="q">Search posters and topics</label><input id="q" name="q" type="search" placeholder="Search posters and topics" autocomplete="off"><button type="submit">Search</button></form>
  </div>
 </div>
 <div class="game-top">
@@ -271,5 +275,6 @@ document.getElementById("srcList").innerHTML=SRC.map((s,i)=>`<li id="src-${i+1}"
 if(location.hash){const el=document.getElementById(location.hash.slice(1));if(el)el.scrollIntoView()}
 }
 </script>
+<script src="/assets/js/no-orphans.js" defer></script>
 </body>
 </html>

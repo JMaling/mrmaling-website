@@ -5,13 +5,20 @@ import os, re
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, '..', '..', 'public', 'resources', 'world-countries')
 V = '20261218-1'
+SCROLL_JS = '''<script>
+// Open on the game's title bar, with the site header just above it (scroll up to see it).
+(function(){var h=document.querySelector('.game-top');if(!h||location.hash)return;var at=-1;
+function go(){var y=Math.round(h.getBoundingClientRect().top+scrollY);if(at<0||scrollY===at){scrollTo(0,y);at=Math.round(scrollY)}}
+go();addEventListener('load',go);})();
+</script>
+'''
 css = open(os.path.join(HERE, 'style.css')).read()
 js = open(os.path.join(HERE, 'game.js')).read().replace('/*GLOBE*/', open(os.path.join(HERE, 'globe.js')).read())
 fifty = open(os.path.join(HERE, '..', '..', 'public', 'resources', 'fifty-states', 'index.html')).read()
 # Reuse the exact site header, footer band and head links from the Fifty States page so the two games match.
 head_links = re.search(r'<link rel="preload".*?(?=<style>)', fifty, re.S).group(0)
 site_header = re.search(r'<a class="skip-link".*?</div>\n(?=<div class="game-top">)', fifty, re.S).group(0)
-src_link = re.search(r'<section id="srcLink">.*?</section>', fifty, re.S).group(0)
+src_link = re.search(r'<section id="srcLink"[^>]*>.*?</section>', fifty, re.S).group(0)
 
 def top(h1, tag, extra=''):
     return f'''<div class="game-top">
@@ -27,6 +34,8 @@ index = f'''<!DOCTYPE html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Find each country on the map or globe, spell it right, and read its sourced facts.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <title>World Countries Challenge &mdash; Mr. Maling's Website</title>
 {head_links}<style>{css}</style>
 </head>
@@ -47,16 +56,17 @@ index = f'''<!DOCTYPE html>
   </div>
 </header>
 
-<div class="wrap opts" id="opts">
+<div class="wrap opts" id="opts" role="region" aria-label="Game options">
   <label>Continent
     <select id="continent">
       <option selected>World</option><option>Africa</option><option>Asia</option><option>Europe</option><option>North America</option><option>Oceania</option><option>South America</option>
     </select>
   </label>
+  <label>Round
+    <select id="roundSize" aria-label="Round size: how many places"></select>
+  </label>
   <button class="btn alt" id="newRound">New Round</button>
-  <label class="tgl"><input type="checkbox" id="terrT" role="switch"><span class="trk" aria-hidden="true"></span><span>Include<br>Territories</span></label>
-  <label class="tgl"><input type="checkbox" id="limitT" role="switch"><span class="trk" aria-hidden="true"></span><span>Limit<br>Popups</span></label>
-  <label class="tgl"><input type="checkbox" id="terrainT" role="switch" checked><span class="trk" aria-hidden="true"></span><span>Show<br>Terrain</span></label>
+  <a class="setlink" href="settings.html"><span aria-hidden="true">&#9881;</span> Settings</a>
   <div class="libbar">
     <div class="meter" id="meter" aria-live="polite"><span class="ring" id="ring"></span><span id="meterT"></span></div>
     <a class="libbtn" href="library.html">My Fact Library <b id="libN">0</b></a>
@@ -72,22 +82,21 @@ index = f'''<!DOCTYPE html>
       <svg id="map" viewBox="0 0 1000 700" role="group" aria-label="Map of the continent. Use the arrow keys to move between countries and Enter to choose one."></svg>
       <div class="zctl" role="group" aria-label="Map zoom"><button type="button" id="zin" aria-label="Zoom in" title="Zoom in (plus key)">+</button><button type="button" id="zout" aria-label="Zoom out" title="Zoom out (minus key)" disabled>&minus;</button><button type="button" id="zreset" aria-label="Show the whole map" title="Show the whole map (0 key)" disabled>&#x21F1;</button></div>
       <div id="gkb" tabindex="0" role="application" aria-label="Globe. Arrow keys turn the globe, plus and minus zoom, and Enter chooses the place under the center mark." hidden></div><span class="visually-hidden" id="gSR" aria-live="polite"></span>
-      <div class="zhint" aria-hidden="true">Drag to move &middot; scroll to zoom</div>
     </div>
-    <div class="legend" id="legend"></div>
   </div>
   <div class="side">
     <aside class="panel" id="panel" aria-live="polite"></aside>
     <figure class="zoombox" id="zoom" hidden><svg id="zsvg" viewBox="0 0 10 10" role="img" aria-label="A close-up of the country's shape"></svg></figure>
   </div>
 </main>
+<div class="legend-bar" role="region" aria-label="Map key"><div class="wrap"><div class="legend" id="legend"></div></div></div>
 
 {src_link}
 
 <script src="data.js?v={V}"></script>
 <script>
 {js}</script>
-</body>
+{SCROLL_JS}</body>
 </html>
 '''
 open(os.path.join(OUT, 'index.html'), 'w').write(index)
@@ -97,6 +106,8 @@ sources = f'''<!DOCTYPE html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="The sources behind every fact in the World Countries Challenge.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <title>Sources: World Countries Challenge &mdash; Mr. Maling's Website</title>
 {head_links}<style>{css}
 header .back{{display:inline-block;margin-top:14px;color:#fff;font-weight:700;font-size:20px}}
@@ -122,6 +133,52 @@ document.getElementById("srcList").innerHTML=groups.map(g=>`<h2>${{esc(g)}}</h2>
 </html>
 '''
 open(os.path.join(OUT, 'sources.html'), 'w').write(sources)
+
+settings = f'''<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Game settings for the World Countries Challenge: territories, pop-ups, and terrain.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<title>Settings: World Countries Challenge &mdash; Mr. Maling's Website</title>
+{head_links}<style>{css}
+header .back{{display:inline-block;margin-top:14px;color:#fff;font-weight:700;font-size:20px}}
+#settings{{padding:30px 22px 50px;max-width:760px;margin-inline:auto}}
+#settings h2{{margin:0 0 6px}}#settings p.lead{{margin:0 0 18px;color:var(--soft)}}
+.set-row{{display:flex;align-items:flex-start;gap:18px;padding:18px 0;border-top:2px dashed var(--line);font-size:20px;line-height:1.35}}
+.set-row .trk{{margin-top:4px}}.set-row b{{display:block;font-size:22px}}.set-row small{{display:block;font-size:17px;font-weight:400;color:var(--soft);margin-top:2px}}
+.set-row[hidden]{{display:none}}
+.set-done{{margin-top:22px}}
+</style>
+</head>
+<body>
+{site_header}{top('World Countries <span>Settings</span>', 'Choose how the game looks and behaves.')}  </div>
+</header>
+<main id="main" tabindex="-1"><section id="settings" class="wrap">
+  <h2>Settings</h2>
+  <p class="lead">These are saved on this device only. They take effect the next time the game opens.</p>
+  <label class="tgl set-row"><input type="checkbox" role="switch" data-key="wcc-terr" data-on="1"><span class="trk" aria-hidden="true"></span><span><b>Include territories</b><small>Adds the 33 dependent territories, like Puerto Rico and Guam, to the map and to your rounds.</small></span></label>
+  <label class="tgl set-row"><input type="checkbox" role="switch" data-key="wcc-limit" data-on="1"><span class="trk" aria-hidden="true"></span><span><b>Limit pop-ups</b><small>No message boxes or arrows over the map. The map flashes green or red instead, and unlock pop-ups wait until the round ends.</small></span></label>
+  <label class="tgl set-row" id="terrainRow"><input type="checkbox" role="switch" data-key="wcc-terrain" data-on="1" data-default="1"><span class="trk" aria-hidden="true"></span><span><b>Show terrain</b><small>Shows mountains and ocean depth on the globe and in the country close-ups.</small></span></label>
+  <a class="btn set-done" href="index.html">Back to the game</a>
+</section></main>
+<script>
+(function(){{
+ var gl=document.createElement("canvas").getContext("webgl2");
+ if(!gl)document.getElementById("terrainRow").hidden=true;   // terrain only shows where the browser supports it
+ document.querySelectorAll("input[data-key]").forEach(function(i){{
+  var v=null;try{{v=localStorage.getItem(i.dataset.key)}}catch(e){{}}
+  i.checked=v===null?i.dataset.default==="1":v==="1";
+  i.addEventListener("change",function(){{try{{localStorage.setItem(i.dataset.key,i.checked?"1":"0")}}catch(e){{}}}});
+ }});
+}})();
+</script>
+</body>
+</html>
+'''
+open(os.path.join(OUT, 'settings.html'), 'w').write(settings)
+
 print('pages written')
 
 # ---- library.html: every fact a student has unlocked (built from the Fifty States library page's look) ----
@@ -138,7 +195,7 @@ library = head_part + '''<main class="wrap" id="main" tabindex="-1" style="displ
     </div>
     <a class="btn" href="index.html">Play to unlock more</a>
   </div>
-  <form class="filters" id="filters" role="search" onsubmit="return false">
+  <form class="filters" id="filters" role="search" aria-label="Filter facts" onsubmit="return false">
     <label>Search facts<input id="q" type="search" placeholder="Try volcano, river, or a name" autocomplete="off"></label>
     <label>Country<select id="fState"><option value="">All countries</option></select></label>
     <label>Continent<select id="fReg"><option value="">All continents</option></select></label>
@@ -161,7 +218,7 @@ const places=C.filter(c=>FACTS.some(f=>f.cc===c.code)).sort((a,b)=>a.name.locale
 const conts=[...new Set(places.map(c=>c.cont))].sort();
 $("foundN").textContent=`${L.got.length} of ${lockable} facts unlocked`;
 $("foundBar").style.width=(L.got.length/lockable*100)+"%";
-$("foundT").textContent=`Plus ${free} free facts that everyone can read. Early facts take only a few right answers to unlock, and later ones take more (up to 50). Right now the next fact takes ${unlockNeed(L)} right answers. Facts are ready for ${conts.join(", ")} so far, with more continents coming.`;
+$("foundT").textContent=`Plus ${free} free facts that everyone can read. The first facts take 10 right answers to unlock, and later ones take more (up to 50). Right now the next fact takes ${unlockNeed(L)} right answers. Facts are ready for ${conts.join(", ")} so far, with more continents coming.`;
 $("fState").innerHTML+=places.map(s=>`<option value="${s.code}">${esc(s.name)}</option>`).join("");
 $("fReg").innerHTML+=conts.map(s=>`<option>${esc(s)}</option>`).join("");
 const newest=new Set(L.got.slice(-3));
@@ -199,3 +256,9 @@ if(location.hash){const el=document.getElementById(decodeURIComponent(location.h
 '''
 open(os.path.join(OUT, 'library.html'), 'w').write(library)
 print('library written')
+
+# Every page also loads the shared script that keeps one word from sitting alone on the last line of body text.
+for _n in ('index.html', 'sources.html', 'settings.html', 'library.html'):
+    _p = os.path.join(OUT, _n); _s = open(_p).read()
+    if 'no-orphans.js' not in _s:
+        _i = _s.rindex('</body>'); open(_p, 'w').write(_s[:_i] + '<script src="/assets/js/no-orphans.js" defer></script>\n' + _s[_i:])

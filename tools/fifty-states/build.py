@@ -16,7 +16,7 @@ t='\n'.join(rest)
 t=t.replace('return `<sup><a href="#src-${n}"','return `<sup><a href="sources.html#src-${n}"')
 for n in (3,5,6): t=t.replace(f'href="#src-{n}"',f'href="sources.html#src-{n}"')
 a=t.index('<section id="sources"'); b=t.index('</section>',a)+len('</section>')
-t=t[:a]+'''<section id="srcLink">
+t=t[:a]+'''<section id="srcLink" aria-label="Sources">
   <div class="wrap">
     <h2>Where do these facts come from?</h2>
     <p>Every fact in this game has a numbered footnote. Click any number, or open the full list of sources.</p>
@@ -114,7 +114,7 @@ a.btn{display:inline-block;text-decoration:none}
     </div>
     <a class="btn" href="index.html">Play to unlock more</a>
   </div>
-  <form class="filters" id="filters" role="search" onsubmit="return false">
+  <form class="filters" id="filters" role="search" aria-label="Filter facts" onsubmit="return false">
     <label>Search facts<input id="q" type="search" placeholder="Try volcano, river, or a name" autocomplete="off"></label>
     <label>State<select id="fState"><option value="">All states</option></select></label>
     <label>Region<select id="fReg"><option value="">All regions</option><option>Northeast</option><option>Midwest</option><option>South</option><option>West</option></select></label>
@@ -136,7 +136,7 @@ const L=libLoad();
 const lockable=FACTS.filter(f=>!f.free).length,free=FACTS.length-lockable;
 $("foundN").textContent=`${L.got.length} of ${lockable} facts unlocked`;
 $("foundBar").style.width=(L.got.length/lockable*100)+"%";
-$("foundT").textContent=`Plus ${free} free facts that everyone can read. Early facts take only a few right answers to unlock, and later ones take more (up to 50). Right now the next fact takes ${unlockNeed(L)} right answers.`;
+$("foundT").textContent=`Plus ${free} free facts that everyone can read. The first facts take 10 right answers to unlock, and later ones take more (up to 50). Right now the next fact takes ${unlockNeed(L)} right answers.`;
 $("fState").innerHTML+=S.map(s=>`<option>${esc(s.name)}</option>`).join("");
 const newest=new Set(L.got.slice(-3));
 function render(){
@@ -183,6 +183,8 @@ def site(h,title):
     h=h.replace('<header>\n  <div class="wrap">\n    <div>\n','<header>\n  <div class="wrap">\n    <div>\n      <a class="home" href="/">&larr; Mr. Maling\'s Website</a>\n',1)
     h=h.replace('</style>','.home{display:inline-block;color:#fff;font-weight:700;font-size:19px;margin-bottom:8px;text-decoration:underline;text-underline-offset:3px}@media (min-width:901px) and (max-height:900px){.home{font-size:17px;margin-bottom:2px}}\n</style>',1)
     h=re.sub(r'<link rel="preconnect" href="https://fonts.googleapis.com">\n<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n<link href="https://fonts.googleapis.com[^"]*" rel="stylesheet">','<link rel="stylesheet" href="/assets/css/fonts.css?v='+V+'">',h)
+    d={'Fifty States Challenge':'Find each U.S. state on the map, spell it right, and unlock sourced facts as you play.','Sources: Fifty States Challenge':'The numbered sources behind every fact in the Fifty States Challenge.','My Fact Library: Fifty States Challenge':'Every fact you have unlocked in the Fifty States Challenge, saved on this device only.'}[title]
+    h=h.replace('<meta name="viewport" content="width=device-width, initial-scale=1">\n','<meta name="viewport" content="width=device-width, initial-scale=1">\n<meta name="description" content="'+d+'">\n<link rel="icon" href="/favicon.svg" type="image/svg+xml">\n',1)
     assert 'class="home"' in h and 'googleapis' not in h
     return h
 write(os.path.join(HERE,'..','..','public','resources','fifty-states'),{'index.html':site(t,'Fifty States Challenge'),'data.js':datajs,'sources.html':site(src,'Sources: Fifty States Challenge'),'library.html':site(lib,'My Fact Library: Fifty States Challenge')})

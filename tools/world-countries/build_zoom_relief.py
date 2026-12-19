@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""Builds the shaded-relief pictures for the World Countries close-up box: public/resources/world-countries/zr/<map>/<code>.webp.
-Each picture covers the bounding box of that country's close-up outline ('z' in maps.json) on that map, so the page can
+"""Builds the shaded-relief pictures for the World Countries close-up box: public/resources/world-countries/zr/<code>.webp.
+Each picture covers the bounding box of that country's close-up outline ('z' in maps.json; its own projection is in zoomproj.json under 'countries'), so the page can
 lay it over the shape with "multiply". Run build_maps.py first (it writes maps.json and zoomproj.json).
 Relief: Natural Earth SR_50M (public domain). Usage: python3 build_zoom_relief.py <SR_50M.tif>
 """
@@ -38,8 +38,8 @@ def inverse_for(z):
     return inv
 
 def job(a):
-    cont, code, d = a
-    inv = inverse_for(ZP[cont])
+    code, d = a
+    inv = inverse_for(ZP['countries'][code])
     pts = [p for r in rings_of(d) for p in r]
     if not pts: return 0
     xs = [p[0] for p in pts]; ys = [p[1] for p in pts]
@@ -47,11 +47,12 @@ def job(a):
     if max(abs(lo[3][0] - lo[0][0]), abs(lo[3][1] - lo[0][1]), abs(lo[1][1] - lo[0][1]), abs(lo[2][0] - lo[0][0])) < MIN_DEG: return 0
     res = bake(relief, d, inv, maxpx=560)
     if not res: return 0
-    out = os.path.join(DST, cont.lower().replace(' ', '-')); os.makedirs(out, exist_ok=True)
-    f = os.path.join(out, code + '.webp'); res[0].save(f, 'WEBP', quality=70, method=6)
+    os.makedirs(DST, exist_ok=True)
+    f = os.path.join(DST, code + '.webp'); res[0].save(f, 'WEBP', quality=70, method=6)
     return os.path.getsize(f)
 
 if __name__ == '__main__':
-    jobs = [(c, k, v['z']) for c, m in MAPS.items() for k, v in m['countries'].items() if v.get('z')]
+    # One close-up per country (every map uses the same outline), so one picture each.
+    jobs = sorted({k: v['z'] for m in MAPS.values() for k, v in m['countries'].items() if v.get('z')}.items())
     with Pool(8) as p: sizes = p.map(job, jobs, chunksize=4)
     print(sum(1 for s in sizes if s), 'of', len(jobs), 'pictures,', sum(sizes) // 1024, 'KB')
