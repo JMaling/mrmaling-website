@@ -10,6 +10,8 @@ maps = json.load(open(os.path.join(HERE, 'maps.json')))
 # Biggest city and GDP (current U.S. dollars), from build_econ.py. Missing or unsupported values are left out (the card says "Not listed").
 _ep = os.path.join(HERE, 'econ.json')
 econ = json.load(open(_ep)) if os.path.exists(_ep) else {}
+_pp = os.path.join(HERE, 'pcppp.json')   # GDP per capita, PPP, from build_pcppp.py
+pcppp = json.load(open(_pp)) if os.path.exists(_pp) else {}
 
 # ---- Capitals shown on the cards ----
 # The Factbook lists some capitals with long parentheticals. The box shows one short name, in the local spelling (the Factbook's own alternate
@@ -77,7 +79,7 @@ C = []
 for r in facts:
     C.append(dict(code=r['code'], name=r['name'], alts=r['alts']+[x for x in EXTRA_ALTS.get(r['code'],[]) if x not in r['alts']], cont=r['continent'], sub=r['sub'], cap=capital_for(r)[0], capF=capital_for(r)[1],
                   pop=r['pop'], py=r['popYear'], km=r['areaKm'], gov=r['gov'], govF=r['govFull'], ind=r['ind'], indF=r['indFull'], cur=r['currency'], terr=r['territoryOf'], kind=r.get('kind'), govX=r.get('govX') or None,
-                  big=big_city(r), gdp=econ.get(r['code'], {}).get('gdp'), gy=econ.get(r['code'], {}).get('gy')))
+                  big=big_city(r), gdp=econ.get(r['code'], {}).get('gdp'), gy=econ.get(r['code'], {}).get('gy'), pc=pcppp.get(r['code'], {}).get('pc'), pcy=pcppp.get(r['code'], {}).get('py')))
 LIBJS = r'''// ---------- Fact library (shared with library.html) ----------
 // Progress lives only in this browser's localStorage. Nothing about the student is stored or sent anywhere.
 const FREE_PER_PLACE=1;   // the first fact listed for each country is always free to read

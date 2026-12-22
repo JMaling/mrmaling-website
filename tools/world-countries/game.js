@@ -276,7 +276,6 @@ const none='<span class="na">Not listed</span>';
 // 3 significant figures: $3.38 trillion, $24.6 billion, $443 billion
 const usd=v=>{const t=v>=1e12?[v/1e12,"trillion"]:v>=1e9?[v/1e9,"billion"]:[v/1e6,"million"],n=t[0];return "$"+(n>=100?Math.round(n):n>=10?n.toFixed(1):n.toFixed(2))+" "+t[1]};
 function cardTop(s){
- const area=s.km?`${sqmi(s.km)} sq mi`:null;
  // Government and Independence show a short version (three lines at most); the full Factbook entry is a footnote.
  const notes=[];
  const fnote=(full,label)=>{if(!full)return "";const n=notes.length+1;
@@ -296,9 +295,9 @@ function cardTop(s){
   <div class="chip"><small>Capital${capMark}</small><b class="lim">${s.cap?esc(s.cap):none}</b></div>
   <div class="chip"><small>Biggest City</small><b class="lim">${s.big?esc(s.big):none}</b></div>
   <div class="chip"><small>Population${s.py?` (${s.py})`:""}</small><b>${s.pop?fmt(s.pop):none}</b></div>
-  <div class="chip"><small>Area</small><b>${area?esc(area):none}</b></div>
   <div class="chip"><small>Currency</small><b class="lim">${s.cur?esc(s.cur):none}</b></div>
   <div class="chip"><small>GDP${s.gy?` (${s.gy})`:""}</small><b>${s.gdp?usd(s.gdp):none}</b></div>
+  <div class="chip"><small>GDP per Capita, PPP${s.pcy?` (${s.pcy})`:""}</small><b>${s.pc?"$"+fmt(s.pc):none}</b></div>
   ${s.kind?"":`<div class="chip"><small>Government${govMark}</small><b class="lim">${s.gov?esc(s.gov):none}</b></div>`}
   ${last}
  </div>${notes.join("")}
@@ -354,9 +353,9 @@ function checkSpell(e){
   const pts=Math.max(10-tries*3,2);score+=pts;win();
   correct(`Yes! ${cur.name} is spelled right. +${pts}`);
  }else{
-  tries++;tiles(v);
+  tries++;tiles(v);$("ans").value="";$("ans").focus({preventScroll:true});
   if(tries>=3)reveal(`The correct spelling is ${cur.name}.`);
-  else if(LIMIT_ON)flash("bad");else toast("Not quite","no",1500);   // over the globe, like the right-answer pop-up; never in the card
+  else if(LIMIT_ON)flash("bad");else toast("Try Again!","no",1500);   // over the globe, like the right-answer pop-up; never in the card
  }
 }
 let ptrT;
