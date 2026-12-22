@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Find each U.S. state on the map, spell it right, and unlock sourced facts as you play.">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml">
 <title>Fifty States Challenge &mdash; Mr. Maling's Website</title>
 <link rel="preload" href="/assets/fonts/atkinson-hyperlegible-400-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/atkinson-hyperlegible-700-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -460,6 +460,7 @@ p,li,dd,figcaption,small,blockquote,.lead,.note,.prompt,.tries,.fb,.more{text-wr
 </section>
 
 <script src="data.js?v=20261218-1"></script>
+<script src="bea.js?v=20261220-1"></script>
 <script src="zoom.js?v=20261217-1"></script>
 <script>
 {
@@ -643,12 +644,14 @@ function factList(s,n){const f=shuffle(openFacts(s)).slice(0,n);return `<ul clas
 function lockedNote(s){const k=FACTS.filter(f=>f.st===s.name&&!isOpen(f,LIB)).length;
  return k?`<p class="locked-note"><svg class="lockico" viewBox="0 0 16 18" width="16" height="18" aria-hidden="true" focusable="false"><path d="M4.5 8V5.5a3.5 3.5 0 0 1 7 0V8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><rect x="1.5" y="8" width="13" height="9" rx="2.5" fill="currentColor"/><circle cx="8" cy="12.3" r="1.4" fill="#fff"/></svg>${k} more ${k===1?"fact":"facts"} about ${esc(s.name)} still locked. Keep playing to unlock them.</p>`:`<p class="locked-note">You have unlocked every ${esc(s.name)} fact!</p>`}
 function nameAb(n,ab){n=esc(n);const k=n.lastIndexOf(" ");return (k<0?"":n.slice(0,k+1))+`<span style="white-space:nowrap">${k<0?n:n.slice(k+1)}<small>${ab}</small></span>`}
+const usdB=v=>{const t=v>=1e12?[v/1e12,"trillion"]:v>=1e9?[v/1e9,"billion"]:[v/1e6,"million"],n=t[0];return "$"+(n>=100?Math.round(n):n>=10?n.toFixed(1):n.toFixed(2))+" "+t[1]};
 function cardTop(s,full){
  return `<h3>${nameAb(s.name,s.ab)}</h3>
  <div class="chips">
   <div class="chip"><small>Capital</small><b>${esc(s.cap)}</b></div>
   <div class="chip"><small>Largest City</small><b>${esc(s.big||"")}</b></div>
   <div class="chip"><small>Population (${s.popY||2025})</small><b>${fmt(s.pop)}</b></div>
+  ${typeof BEA!=="undefined"&&BEA[s.name]?`<div class="chip"><small>GDP (${BEA[s.name].year})</small><b>${usdB(BEA[s.name].gdp)}</b></div><div class="chip"><small>GDP per Capita (${BEA[s.name].year})</small><b>$${fmt(BEA[s.name].pc)}</b></div>`:""}
   ${full?`<div class="chip"><small>Area</small><b>${typeof AREA!=="undefined"?fmt(AREA[s.name])+" sq mi":""}</b></div>`:""}
   ${full?`<div class="chip"><small>Representatives</small><b>${typeof REPS!=="undefined"?REPS[s.name]+(s.terr?" (non-voting)":""):""}</b></div>`:""}
   ${s.nick?`<div class="chip"><small>Nickname</small><b>${esc(s.nick)}</b></div>`:""}
