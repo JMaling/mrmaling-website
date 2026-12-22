@@ -227,12 +227,12 @@ function pickFact(){
  const from=near.length&&Math.random()<.7?near:locked;
  return from[Math.floor(Math.random()*from.length)];
 }
-function grant(why){const f=pickFact();if(!f)return;LIB.got.push(f.id);pending.push({f,why})}
+function grant(why,bonus){const f=pickFact();if(!f)return;LIB.got.push(f.id);pending.push({f,why,bonus})}
 function progress(ok){
  if(ok&&cur){
   LIB.seen=[cur.code,...LIB.seen.filter(n=>n!==cur.code)].slice(0,12);
   const N=unlockNeed(LIB);if(++LIB.toward>=N){LIB.toward=0;grant(`You got ${N} answers right.`)}
-  if(mode==="spell"&&++LIB.spellRun>=SPELL_RUN){LIB.spellRun=0;grant(`Bonus! You spelled ${SPELL_RUN} countries right in a row.`)}
+  if(mode==="spell"&&++LIB.spellRun>=SPELL_RUN){LIB.spellRun=0;grant("",{big:"Bonus!",sub:`${SPELL_RUN} spelled right in a row`})}
   const m=$("meter");m.classList.remove("bump");void m.offsetWidth;m.classList.add("bump");
  }else if(mode==="spell")LIB.spellRun=0;
  libSave(LIB);meter();
@@ -240,13 +240,13 @@ function progress(ok){
 let lastFocus=null;
 function showUnlock(){
  if(document.querySelector(".unlock")||!pending.length)return;
- const {f,why}=pending.shift(),s=C.find(x=>x.code===f.cc);
+ const {f,why,bonus}=pending.shift(),s=C.find(x=>x.code===f.cc);
  lastFocus=document.activeElement;
  const d=document.createElement("div");d.className="unlock";d.setAttribute("role","dialog");d.setAttribute("aria-modal","true");d.setAttribute("aria-labelledby","ulT");
- d.innerHTML=`<div class="ucard"><div class="rays"></div><h2 id="ulT">New Fact: ${esc(s.name)}</h2>
+ d.innerHTML=`<div class="uwrap"><div class="ucard"><div class="rays"></div><h2 id="ulT">New Fact: ${esc(s.name)}</h2>
  <span class="ureg" style="background:var(--band)">${esc(s.cont)}</span>
- <p class="utext">${esc(f.text)}</p><p class="uwhy">${esc(why)} It's now in your Fact Library (${LIB.got.length} found).</p>
- <div class="row"><button class="btn" type="button" data-close>Keep Playing</button><a class="btn alt" href="library.html#${f.id}">See My Library</a></div></div>`;
+ <p class="utext">${esc(f.text)}</p><p class="uwhy">${why?esc(why)+" ":""}It's now in your Fact Library (${LIB.got.length} found).</p>
+ <div class="row"><button class="btn" type="button" data-close>Keep Playing</button><a class="btn alt" href="library.html#${f.id}">See My Library</a></div></div>${bonus?`<div class="bonusnote" role="note">${esc(bonus.big)}<small>${esc(bonus.sub)}</small></div>`:""}</div>`;
  document.body.appendChild(d);confetti();
  const close=()=>{d.remove();document.removeEventListener("keydown",key);if(lastFocus&&lastFocus.isConnected)lastFocus.focus({preventScroll:true});setTimeout(showUnlock,250)};
  const key=e=>{if(e.key==="Escape")close();if(e.key==="Tab"){const b=[...d.querySelectorAll("button,a")];const i=b.indexOf(document.activeElement);if(e.shiftKey&&i<=0){e.preventDefault();b[b.length-1].focus()}else if(!e.shiftKey&&i===b.length-1){e.preventDefault();b[0].focus()}}};
@@ -297,7 +297,7 @@ function cardTop(s){
   <div class="chip"><small>Population${s.py?` (${s.py})`:""}</small><b>${s.pop?fmt(s.pop):none}</b></div>
   <div class="chip"><small>Currency</small><b class="lim">${s.cur?esc(s.cur):none}</b></div>
   <div class="chip"><small>GDP${s.gy?` (${s.gy})`:""}</small><b>${s.gdp?usd(s.gdp):none}</b></div>
-  <div class="chip"><small>GDP per Capita, PPP${s.pcy?` (${s.pcy})`:""}</small><b>${s.pc?"$"+fmt(s.pc):none}</b></div>
+  <div class="chip"><small>GDP / Capita, PPP${s.pcy?` (${s.pcy})`:""}</small><b>${s.pc?"$"+fmt(s.pc):none}</b></div>
   ${s.kind?"":`<div class="chip"><small>Government${govMark}</small><b class="lim">${s.gov?esc(s.gov):none}</b></div>`}
   ${last}
  </div>${notes.join("")}

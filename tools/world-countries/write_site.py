@@ -21,17 +21,23 @@ CAPFIX = {
  'al': 'Tiranë', 'az': 'Bakı', 'cy': 'Lefkosia', 'la': 'Viangchan', 'ly': 'Tarabulus', 'mx': 'Ciudad de México', 'rs': 'Beograd',
  'tm': 'Aşgabat', 'uz': 'Toshkent', 'vn': 'Hà Nội', 'md': 'Chișinău', 'ua': 'Kyiv', 'mm': 'Nay Pyi Taw', 'fj': 'Suva', 'vu': 'Port-Vila',
  'wf': 'Mata-Utu', 'pf': 'Papeete', 'ky': 'George Town', 'tc': 'Cockburn Town', 'gu': 'Hagåtña', 'sm': 'San Marino',
- 'bj': ('Porto-Novo, Cotonou', 'Porto-Novo (constitutional capital); Cotonou (seat of government)'),
- 'bo': ('La Paz, Sucre', 'La Paz (administrative capital); Sucre (constitutional [legislative and judicial] capital)'),
- 'bi': ('Gitega, Bujumbura', 'Gitega (political capital); Bujumbura (commercial capital)'),
- 'ci': ("Yamoussoukro, Abidjan", 'Yamoussoukro (legislative capital); Abidjan (administrative and economic capital)'),
- 'sz': ('Mbabane, Lobamba', 'Mbabane (administrative capital); Lobamba (royal and legislative capital)'),
- 'za': ('Pretoria, Cape Town, Bloemfontein', 'Pretoria (administrative capital); Cape Town (legislative capital); Bloemfontein (judicial capital)'),
- 'lk': ('Sri Jayewardenepura Kotte, Colombo', 'Sri Jayewardenepura Kotte (legislative capital); Colombo (commercial capital)'),
- 'nl': ('Amsterdam', 'The Hague is the seat of government.'),
- 'nr': ('Yaren', 'Nauru has no official capital; government offices are in the Yaren District.'),
- 'il': ('Jerusalem', "The US recognized Jerusalem as Israel's capital in 2017, without taking a position on the specific boundaries of Israeli sovereignty."),
+ # Footnotes for dual or disputed capitals are written in plain English for students.
+ 'bj': ('Porto-Novo, Cotonou', 'Benin has two capitals. Porto-Novo is the official capital, but the president and most of the government work in Cotonou.'),
+ 'bo': ('La Paz, Sucre', 'Bolivia has two capitals. Sucre is the official capital and home to the highest court. La Paz is where the president and Congress work.'),
+ 'bi': ('Gitega, Bujumbura', 'Burundi has two capitals. Gitega became the official capital in 2019. Bujumbura, the biggest city, is still the business center.'),
+ 'ci': ("Yamoussoukro, Abidjan", "Côte d'Ivoire has two capitals. Yamoussoukro is the official capital, but Abidjan, the biggest city, is the center of government offices and business."),
+ 'sz': ('Mbabane, Lobamba', 'Eswatini has two capitals. Mbabane is where the government offices are. Lobamba is the home of the king and the parliament.'),
+ 'za': ('Pretoria, Cape Town, Bloemfontein', 'South Africa has three capitals, one for each part of the government. Pretoria is where the president and government work, Cape Town is where the parliament meets, and Bloemfontein is home to the top appeals court.'),
+ 'lk': ('Sri Jayewardenepura Kotte, Colombo', 'Sri Lanka has two capitals. Sri Jayewardenepura Kotte is the official capital and home of the parliament. Colombo, the biggest city, is the business center.'),
+ 'nl': ('Amsterdam', 'Amsterdam is the capital, but the national government works in The Hague.'),
+ 'nr': ('Yaren', 'Nauru has no official capital. The government offices are in the Yaren district.'),
+ 'il': ('Jerusalem', 'Israel names Jerusalem as its capital, and the United States recognized it in 2017. Palestinians also claim the city, and many countries keep their embassies in Tel Aviv until its status is settled.'),
+ 'ps': ('Jerusalem, Ramallah', 'Palestine names Jerusalem as its capital, but Israel controls the city. Palestinian government offices work in Ramallah, in the West Bank. Israel also claims Jerusalem as its capital, so its future is still disputed.'),
 }
+# Biggest cities the automatic sources cannot settle, and population figures chosen by hand (each backed by two sources).
+BIGFIX = {'ps': 'Gaza City'}
+# Palestine: UN World Population Prospects 2024 (5,589,623 for 2025) and the Palestinian Central Bureau of Statistics (about 5.6 million for 2025).
+POPFIX = {'ps': (5589623, 2025)}
 # ---- Accent marks on city names ----
 # The Factbook writes capitals without accent marks (Sao Tome, Reykjavik, Lome). GeoNames lists the same cities with their proper marks,
 # so a city is shown with GeoNames' spelling when the plain-letter versions match. Anything else keeps the spelling it already has.
@@ -63,7 +69,7 @@ def capital_for(r):
 
 def big_city(r):
     """Biggest city, spelled the same way as the capital when it is the same city (Baku / Bakı, Sao Tome / São Tomé)."""
-    cap = capital_for(r)[0]; big = accent(econ.get(r['code'], {}).get('big'), r['code'])
+    cap = capital_for(r)[0]; big = BIGFIX.get(r['code']) or accent(econ.get(r['code'], {}).get('big'), r['code'])
     big = {'Dar Es Salaam': 'Dar es Salaam'}.get(big, big)
     orig = _r2.split(r'\s*[;(]', r['capital'] or '', 1)[0].strip()    # the capital as the Factbook first wrote it
     if big and cap and ',' not in cap and _plain(big) == _plain(orig): return cap
@@ -78,7 +84,7 @@ EXTRA_ALTS = {
 C = []
 for r in facts:
     C.append(dict(code=r['code'], name=r['name'], alts=r['alts']+[x for x in EXTRA_ALTS.get(r['code'],[]) if x not in r['alts']], cont=r['continent'], sub=r['sub'], cap=capital_for(r)[0], capF=capital_for(r)[1],
-                  pop=r['pop'], py=r['popYear'], km=r['areaKm'], gov=r['gov'], govF=r['govFull'], ind=r['ind'], indF=r['indFull'], cur=r['currency'], terr=r['territoryOf'], kind=r.get('kind'), govX=r.get('govX') or None,
+                  pop=POPFIX.get(r['code'], (r['pop'], r['popYear']))[0], py=POPFIX.get(r['code'], (r['pop'], r['popYear']))[1], km=r['areaKm'], gov=r['gov'], govF=r['govFull'], ind=r['ind'], indF=r['indFull'], cur=r['currency'], terr=r['territoryOf'], kind=r.get('kind'), govX=r.get('govX') or None,
                   big=big_city(r), gdp=econ.get(r['code'], {}).get('gdp'), gy=econ.get(r['code'], {}).get('gy'), pc=pcppp.get(r['code'], {}).get('pc'), pcy=pcppp.get(r['code'], {}).get('py')))
 LIBJS = r'''// ---------- Fact library (shared with library.html) ----------
 // Progress lives only in this browser's localStorage. Nothing about the student is stored or sent anywhere.

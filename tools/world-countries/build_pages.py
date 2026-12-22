@@ -119,7 +119,7 @@ header .back{{display:inline-block;margin-top:14px;color:#fff;font-weight:700;fo
 </header>
 <main id="main" tabindex="-1"><section id="sources" class="wrap">
   <h2>How the facts were collected</h2>
-  <p>The numbers and names on a country card come from the sources below. Populations are the most recent estimates the CIA World Factbook gives for each country, and the year is shown next to each number. GDP per capita (PPP) is shown in current international dollars, and a figure appears only when two of three sources agree: the World Bank, the IMF, and the CIA World Factbook. Where a source has no entry for a country, the card says &ldquo;Not listed&rdquo;.</p>
+  <p>The numbers and names on a country card come from the sources below. Populations are the most recent estimates the CIA World Factbook gives for each country (Palestine uses the United Nations 2025 estimate, which agrees with the Palestinian Central Bureau of Statistics), and the year is shown next to each number. GDP per capita (PPP) is shown in current international dollars, and a figure appears only when two of three sources agree: the World Bank, the IMF, and the CIA World Factbook. Where a source has no entry for a country, the card says &ldquo;Not listed&rdquo;.</p>
   <p>The game covers the 193 member states of the United Nations, the two observer states (Vatican City and Palestine), and 33 dependent territories, each shown under its own name. It does not take a position on any border or dispute. On a country card, Government and Independence show a short version, and a numbered footnote gives more detail.</p>
   <div id="srcList"></div>
   <p><a class="btn" href="index.html">Back to the game</a></p>

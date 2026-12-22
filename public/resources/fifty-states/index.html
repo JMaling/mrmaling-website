@@ -162,6 +162,14 @@ a.libbtn b{background:#14213d;color:var(--sun);border-radius:99px;padding:0 9px;
 .utext{font-size:23px;margin:14px 0 8px;text-align:left;background:#fff3cf;border-radius:14px;padding:14px 16px;border:2px solid var(--ink)}
 .uwhy{font-size:18px;color:var(--soft);margin:6px 0 14px}
 .ucard .row{justify-content:center}
+.uwrap{position:relative;width:min(560px,100%)}
+.uwrap .ucard{width:100%}
+.bonusnote{position:absolute;z-index:2;right:-64px;top:-60px;max-width:190px;background:#ffe45c;color:#1b2440;padding:14px 16px 12px;font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:22px;line-height:1.15;text-align:center;border-radius:4px 4px 14px 4px;box-shadow:0 6px 0 #b88a12,0 14px 22px #0006;transform:rotate(7deg);animation:notepop .6s .7s cubic-bezier(.2,1.5,.4,1) both}
+.bonusnote small{display:block;font-family:"Atkinson Hyperlegible",sans-serif;font-weight:700;font-size:17px;margin-top:4px}
+.bonusnote::before{content:"";position:absolute;left:50%;top:-12px;width:56px;height:20px;margin-left:-28px;background:#ffffffb0;border:1px solid #0002;transform:rotate(-4deg)}
+@keyframes notepop{from{transform:rotate(-20deg) scale(.2);opacity:0}}
+@media(max-width:620px){.bonusnote{right:-4px;top:-64px;font-size:19px;max-width:160px}}
+@media(prefers-reduced-motion:reduce){.bonusnote{animation:none}}
 @keyframes fadein{from{opacity:0}}
 @keyframes flipin{from{transform:perspective(900px) rotateY(80deg) scale(.6);opacity:0}}
 @keyframes spin{to{transform:rotate(360deg)}}
@@ -609,12 +617,12 @@ function pickFact(){
  const from=near.length&&Math.random()<.7?near:locked;
  return from[Math.floor(Math.random()*from.length)];
 }
-function grant(why){const f=pickFact();if(!f)return;LIB.got.push(f.id);pending.push({f,why})}
+function grant(why,bonus){const f=pickFact();if(!f)return;LIB.got.push(f.id);pending.push({f,why,bonus})}
 function progress(ok){
  if(ok&&cur){
   LIB.seen=[cur.name,...LIB.seen.filter(n=>n!==cur.name)].slice(0,12);
   const N=unlockNeed(LIB);if(++LIB.toward>=N){LIB.toward=0;grant(`You got ${N} answers right.`)}
-  if(mode==="spell"&&++LIB.spellRun>=SPELL_RUN){LIB.spellRun=0;grant(`Bonus! You spelled ${SPELL_RUN} states right in a row.`)}
+  if(mode==="spell"&&++LIB.spellRun>=SPELL_RUN){LIB.spellRun=0;grant("",{big:"Bonus!",sub:`${SPELL_RUN} spelled right in a row`})}
   const m=$("meter");m.classList.remove("bump");void m.offsetWidth;m.classList.add("bump");
  }else if(mode==="spell")LIB.spellRun=0;
  libSave(LIB);meter();
@@ -622,13 +630,13 @@ function progress(ok){
 let lastFocus=null;
 function showUnlock(){
  if(document.querySelector(".unlock")||!pending.length)return;
- const {f,why}=pending.shift(),s=byName[f.st];
+ const {f,why,bonus}=pending.shift(),s=byName[f.st];
  lastFocus=document.activeElement;
  const d=document.createElement("div");d.className="unlock";d.setAttribute("role","dialog");d.setAttribute("aria-modal","true");d.setAttribute("aria-labelledby","ulT");
- d.innerHTML=`<div class="ucard"><div class="rays"></div><h2 id="ulT">New Fact: ${esc(s.name)}</h2>
+ d.innerHTML=`<div class="uwrap"><div class="ucard"><div class="rays"></div><h2 id="ulT">New Fact: ${esc(s.name)}</h2>
  <span class="ureg" style="background:var(--${{Northeast:"ne",Midwest:"mw",South:"so",West:"we",Territories:"te"}[s.reg]})">${s.reg}</span>
- <p class="utext">${esc(f.text)}${fn(f.src,s)}${f.src2?"<sup>,</sup>"+fn(f.src2,s):""}</p><p class="uwhy">${esc(why)} It's now in your Fact Library (${LIB.got.length} found).</p>
- <div class="row"><button class="btn" type="button" data-close>Keep Playing</button><a class="btn alt" href="library.html#${f.id}">See My Library</a></div></div>`;
+ <p class="utext">${esc(f.text)}${fn(f.src,s)}${f.src2?"<sup>,</sup>"+fn(f.src2,s):""}</p><p class="uwhy">${why?esc(why)+" ":""}It's now in your Fact Library (${LIB.got.length} found).</p>
+ <div class="row"><button class="btn" type="button" data-close>Keep Playing</button><a class="btn alt" href="library.html#${f.id}">See My Library</a></div></div>${bonus?`<div class="bonusnote" role="note">${esc(bonus.big)}<small>${esc(bonus.sub)}</small></div>`:""}</div>`;
  document.body.appendChild(d);confetti();
  const close=()=>{d.remove();document.removeEventListener("keydown",key);if(lastFocus&&lastFocus.isConnected)lastFocus.focus({preventScroll:true});setTimeout(showUnlock,250)};
  const key=e=>{if(e.key==="Escape")close();if(e.key==="Tab"){const b=[...d.querySelectorAll("button,a")];const i=b.indexOf(document.activeElement);if(e.shiftKey&&i<=0){e.preventDefault();b[b.length-1].focus()}else if(!e.shiftKey&&i===b.length-1){e.preventDefault();b[0].focus()}}};
