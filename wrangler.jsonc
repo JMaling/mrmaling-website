@@ -3,5 +3,7 @@
   "compatibility_date": "2026-09-20",
   "assets": {
     "directory": "./public"
-  }
+  },
+  // Lets Cloudflare build a preview of each pull request.
+  "previews": {}
 }
