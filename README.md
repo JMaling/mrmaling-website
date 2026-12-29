@@ -34,13 +34,18 @@ copy `public/assets/js/supabase-config.example.js` to
   - `resources/fifty-states/` - the Fifty States Challenge game, its fact
     library, and its sources page (shared data in `data.js`).
   - `resources/live-tree-or-die/` - the Live Tree or Die assignment resources.
-  - `assets/css/tokens.css` - colors, type, shape, motion. Change the look here.
+  - `brand.json` - shared fonts and colors for the site and classroom materials
+    (public at `/brand.json`). Change shared values here first.
+  - `assets/css/tokens.css` - colors, type, shape, motion. Its brand block is
+    copied from `brand.json` by `node scripts/sync-brand.js`.
   - `assets/css/site.css` - header, buttons, binder cards, shelf pages, print.
   - `assets/css/resources.css` - the Live Tree page only.
   - `assets/css/fonts.css` and `assets/fonts/` - self-hosted fonts.
 - `_headers` — Cloudflare cache-control rules.
 - `wrangler.jsonc` — tells Cloudflare's Workers/Wrangler deploy which
   directory (`public/`) to serve as static assets.
+- `scripts/sync-brand.js` — copies brand.json's web fonts and colors into
+  tokens.css (`--check` reports drift).
 - `scripts/build-supabase-config.js` — generates the browser Supabase config
   from environment variables at Cloudflare build time.
 - `supabase/` — Supabase CLI project config, for when this site needs a backend.

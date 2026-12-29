@@ -20,6 +20,8 @@
 # stylesheet, and returning visits stay fast.
 /assets/css/*
   Cache-Control: no-cache
+/brand.json
+  Cache-Control: no-cache
 /assets/js/*
   Cache-Control: no-cache
 /resources/*

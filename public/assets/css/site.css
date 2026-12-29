@@ -133,7 +133,7 @@ a:hover > .mk, a:focus-visible > .mk { background-image: linear-gradient(var(--c
 .more { margin-top: 56px; }
 .more h2 { font-size: 24px; margin-bottom: 16px; }
 .shelf-links { display: flex; flex-wrap: wrap; gap: 12px; }
-.shelf-links a { display: inline-flex; align-items: center; gap: 8px; min-height: 48px; padding: 0 16px 0 10px; background: var(--plate); border: var(--bw) solid var(--ink); border-radius: 6px; font-weight: 800; text-decoration: none; box-shadow: 2px 3px 0 rgba(27,36,64,.4); transition: transform var(--t) var(--ease); }
+.shelf-links a { display: inline-flex; align-items: center; gap: 8px; min-height: 48px; padding: 0 16px 0 10px; background: var(--plate); border: var(--bw) solid var(--ink); border-radius: 6px; font-weight: 800; text-decoration: none; box-shadow: 2px 3px 0 rgba(28,27,26,.4); transition: transform var(--t) var(--ease); }
 .shelf-links a .badge { background: var(--c); }
 .shelf-links a:hover { transform: translateY(-3px); text-decoration: underline; text-underline-offset: 3px; }
 
