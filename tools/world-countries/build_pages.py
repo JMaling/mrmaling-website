@@ -15,8 +15,9 @@ go();addEventListener('load',go);})();
 css = open(os.path.join(HERE, 'style.css')).read()
 js = open(os.path.join(HERE, 'game.js')).read().replace('/*GLOBE*/', open(os.path.join(HERE, 'globe.js')).read())
 fifty = open(os.path.join(HERE, '..', '..', 'public', 'resources', 'fifty-states', 'index.html')).read()
-# Reuse the exact site header, footer band and head links from the Fifty States page so the two games match.
+# Reuse the exact site header, footer band, favicon and head links from the Fifty States page so the two games match.
 head_links = re.search(r'<link rel="preload".*?(?=<style>)', fifty, re.S).group(0)
+icon = re.search(r'<link rel="icon"[^>]*>', fifty).group(0)
 site_header = re.search(r'<a class="skip-link".*?</div>\n(?=<div class="game-top">)', fifty, re.S).group(0)
 src_link = re.search(r'<section id="srcLink"[^>]*>.*?</section>', fifty, re.S).group(0)
 
@@ -35,7 +36,7 @@ index = f'''<!DOCTYPE html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Find each country on the map or globe, spell it right, and read its sourced facts.">
-<link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml">
+{icon}
 <title>World Countries Challenge &mdash; Mr. Maling's Website</title>
 {head_links}<style>{css}</style>
 </head>
@@ -107,7 +108,7 @@ sources = f'''<!DOCTYPE html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="The sources behind every fact in the World Countries Challenge.">
-<link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml">
+{icon}
 <title>Sources: World Countries Challenge &mdash; Mr. Maling's Website</title>
 {head_links}<style>{css}
 header .back{{display:inline-block;margin-top:14px;color:#fff;font-weight:700;font-size:20px}}
@@ -140,7 +141,7 @@ settings = f'''<!DOCTYPE html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Game settings for the World Countries Challenge: territories, pop-ups, and terrain.">
-<link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml">
+{icon}
 <title>Settings: World Countries Challenge &mdash; Mr. Maling's Website</title>
 {head_links}<style>{css}
 header .back{{display:inline-block;margin-top:14px;color:#fff;font-weight:700;font-size:20px}}
