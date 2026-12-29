@@ -1,0 +1,76 @@
+{
+  "name": "Mr. Maling Shared Design Core",
+  "version": "0.1-draft",
+  "updated": "2026-12-27",
+  "about": "Shared by mrmaling.com (web) and the Slides, Handouts, and Anchor Charts design systems (classroom). Change shared values here first. Text sizes, spacing, and components stay in each system. Where web and classroom hold the same value, the systems agree.",
+  "fonts": {
+    "body": {
+      "web": "Atkinson Hyperlegible",
+      "classroom": "Atkinson Hyperlegible",
+      "note": "Anchor Charts still uses Lexend and needs updating."
+    },
+    "heading": {
+      "web": "Bricolage Grotesque",
+      "classroom": "Shantell Sans"
+    }
+  },
+  "strands": {
+    "note": "The same five categories and hues on the site and the anchor charts. Web fill sits behind ink text; web deep is for lines and text. Classroom base is for bands, titles, and borders.",
+    "sentences": {
+      "label": "Sentences",
+      "hue": "blue",
+      "web": { "fill": "#7DB6FF", "deep": "#1D5FC4" },
+      "classroom": { "base": "#1155CC", "deep": "#0B3D91", "tint": "#E8EFFB" }
+    },
+    "punctuation": {
+      "label": "Punctuation",
+      "hue": "red",
+      "web": { "fill": "#FF8F88", "deep": "#C4281F" },
+      "classroom": { "base": "#CC0100", "deep": "#8F0000", "tint": "#FDECEB" }
+    },
+    "partsOfSpeech": {
+      "label": "Parts of Speech",
+      "hue": "green",
+      "web": { "fill": "#86D673", "deep": "#1B7A36" },
+      "classroom": { "base": "#38761D", "deep": "#24510F", "tint": "#EBF4E6" }
+    },
+    "usageAndCapitals": {
+      "label": "Usage & Capitals",
+      "hue": "purple",
+      "web": { "fill": "#C09CFF", "deep": "#6B3FC0" },
+      "classroom": { "base": "#8611CC", "deep": "#5D0B91", "tint": "#F4E8FB" }
+    },
+    "writing": {
+      "label": "Writing",
+      "hue": "orange",
+      "web": { "fill": "#FFB04D", "deep": "#A85200" },
+      "classroom": { "base": "#B34700", "deep": "#7A3000", "tint": "#FDF0E6" }
+    }
+  },
+  "grades": {
+    "note": "Classroom materials only. The site has no grade colors. These reuse strand hues, so a grade is always named in words.",
+    "grade6": { "label": "6th Grade", "hue": "red", "base": "#CC0100", "deep": "#8F0000", "tint": "#FDECEB" },
+    "grade7": { "label": "7th Grade", "hue": "blue", "base": "#1155CC", "deep": "#0B3D91", "tint": "#E8EFFB" },
+    "grade8": { "label": "8th Grade", "hue": "green", "base": "#38761D", "deep": "#24510F", "tint": "#EBF4E6" },
+    "allGrades": { "label": "All Classes", "hue": "purple", "base": "#8611CC", "deep": "#5D0B91", "tint": "#F4E8FB" }
+  },
+  "text": {
+    "ink": { "web": "#1B2440", "classroom": "#1C1B1A" },
+    "inkSoft": { "web": "#3B4566", "classroom": "#5C5853" }
+  },
+  "highlighter": {
+    "color": { "web": "#FFE45C", "classroom": "#FFE14D" },
+    "corners": { "web": "rounded marker stroke", "classroom": "square" },
+    "note": "Text on the highlighter is always ink, never white. Handouts do not define a highlighter color."
+  },
+  "rules": [
+    "Color never carries meaning alone. Name the strand or grade in words too.",
+    "On the site, the five strand hues mark reference categories only.",
+    "Text on a web strand fill is ink. Text on a classroom strand or grade base is white."
+  ],
+  "openDecisions": [
+    { "id": "heading-font", "paths": ["fonts.heading"], "question": "Use one heading font everywhere, or keep one for the web and one for the classroom?" },
+    { "id": "ink", "paths": ["text.ink", "text.inkSoft"], "question": "Match the text colors, or keep navy on the web and warm black in the classroom?" },
+    { "id": "highlighter", "paths": ["highlighter.color", "highlighter.corners"], "question": "Use one yellow and one corner style everywhere?" }
+  ]
+}
