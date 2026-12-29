@@ -22,10 +22,10 @@ const s = brand.strands;
 // Fallback stacks are web-only and not part of brand.json.
 const block = `${START}
   --ink: ${brand.text.ink.web};          /* text and all outlines (15:1 on paper) */
-  --ink-soft: ${brand.text.inkSoft.web};     /* secondary text (8:1 on paper) */
+  --ink-soft: ${brand.text.inkSoft.web};     /* secondary text on paper or white (6.3:1 on paper) */
 
   /* Strand colors.
-     --m-* is the marker fill (ink text on it is 6.9:1 or better).
+     --m-* is the marker fill (ink text on it is 7.7:1 or better).
      --d-* is the deep sibling for lines and text on paper (>=4.5:1). */
   --m-blue: ${s.sentences.web.fill};   --d-blue: ${s.sentences.web.deep};
   --m-red: ${s.punctuation.web.fill};    --d-red: ${s.punctuation.web.deep};
