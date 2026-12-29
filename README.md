@@ -28,7 +28,7 @@ copy `public/assets/js/supabase-config.example.js` to
   - `index.html` - home: Games panel, five category binder cards.
   - `reference/<category>/index.html` - one page per category (Sentences,
     Punctuation, Parts of Speech, Usage & Capitals, Writing) with a slot per
-    topic. Replace a slot's "Poster coming soon" block when a poster exists.
+    topic. To fill a slot, follow [`docs/ADDING-POSTERS.md`](docs/ADDING-POSTERS.md).
   - `search/index.html` + `assets/js/site-index.js` - site search. Add a line
     to `site-index.js` for every new poster or page so search finds it.
   - `resources/fifty-states/` - the Fifty States Challenge game, its fact
