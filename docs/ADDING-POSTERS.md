@@ -13,7 +13,7 @@ published, even on a branch.
 
    ```bash
    pdftoppm -r 150 -png -singlefile poster.pdf /tmp/poster
-   convert /tmp/poster.png -resize 1200x -quality 85 poster.webp
+   convert /tmp/poster.png -resize 2400x -quality 85 poster.webp
    convert /tmp/poster.png -resize 400x -quality 80 thumb.webp
    ```
 
@@ -21,7 +21,8 @@ published, even on a branch.
    that folder. Replace every `TOPIC`, `SHELF NAME`, `SHELF`, `SLOT` and
    `COLOR` (sentences blue, punctuation red, parts-of-speech green,
    usage-and-capitals purple, writing orange). Replace `POSTER WORDS` with the
-   poster's own words, so screen readers and struggling readers get them too.
+   poster's own words. They sit in the picture's `alt` text, so screen readers
+   read them but they do not show on the page. Write any `"` as `&quot;`.
    If the poster is not 24 × 36 in, set the image's `width` and `height` to the
    real size of `poster.webp`.
 4. **Fill the slot** in `public/reference/SHELF/index.html`. Keep the
