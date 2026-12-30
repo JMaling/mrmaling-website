@@ -25,6 +25,7 @@ python3 build_facts.py && python3 build_maps.py && python3 write_site.py && pyth
 ```
 
 Edit `game.js` or `style.css` (not the built HTML), then run `build_pages.py`.
+The site header, favicon and library page styles come from the built Fifty States pages, so rebuild that game first if they changed.
 
 ## Adding more facts later
 

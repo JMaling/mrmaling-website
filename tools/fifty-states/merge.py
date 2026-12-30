@@ -1,5 +1,6 @@
 # Merge verified facts from ../facts/out/*.json into template.html.
-# States without a research file keep their old facts.
+# States without a research file keep their old facts. Facts with a second source link (a fourth entry) were added
+# straight to template.html and are not in facts/out, so they are kept, after the facts from facts/out.
 import json, glob, re, os, subprocess
 HERE=os.path.dirname(os.path.abspath(__file__))
 P=os.path.join(HERE,'template.html'); t=open(P).read()
@@ -16,28 +17,25 @@ FSRC={}
 for r in raw:
     fs=new.get(r[0])
     if not fs: continue
-    r[10]=[[x['text'].strip(),x['url'],x.get('category','')] for x in fs]
+    r[10]=[[x['text'].strip(),x['url'],x.get('category','')] for x in fs]+[f for f in r[10] if len(f)>3]
     for x in fs:
         ct=clean(x["title"]); t2=f'{x["publisher"]}. "{ct}{"" if ct[-1:] in "?!." else "."}"'
         if x.get('data_from'): t2+=f' Data from the {x["data_from"]}.' if not x['data_from'].startswith('the ') else f' Data from {x["data_from"]}.'
         FSRC.setdefault(x['url'],t2)
+J=lambda x: json.dumps(x,ensure_ascii=False)
 lines=['const RAW = [']
 for i,r in enumerate(raw):
-    head=json.dumps(r[:10],ensure_ascii=False)[:-1]
-    lines.append(head+',[')
-    lines.append(',\n'.join(' '+json.dumps(f,ensure_ascii=False) for f in r[10]))
-    lines.append(']]'+(',' if i<len(raw)-1 else ''))
+    end=','.join(['']+[' '+J(x) for x in r[11:]])+']'+(',' if i<len(raw)-1 else '')
+    if r[0] not in new: lines.append(J(r[:10])[:-1]+', '+J(r[10])+end); continue   # territories stay on one line
+    lines.append(J(r[:10])[:-1]+',[')
+    lines.append(',\n'.join(' '+J(f) for f in r[10]))
+    lines.append(']'+end)
 lines.append('];')
 block='\n'.join(lines)
 t=t[:a]+block+t[b:]
-# source titles for research URLs
-fs='const FSRC = '+json.dumps(FSRC,ensure_ascii=False,indent=0)+';'
-if 'const FSRC = ' in t:
-    i=t.index('const FSRC = '); j=t.index('};',i)+2; t=t[:i]+fs+t[j:]
-else:
-    t=t.replace('const NPSURL =',fs+'\nconst NPSURL =',1)
-hook='S.forEach(s=>s.facts.forEach(f=>{if(f[1].startsWith("http")&&!NUM_SEEN.has(f[1])){NUM_SEEN.add(f[1]);SRC.push({k:f[1],t:FSRC[f[1]]||f[1],u:f[1]})}}));'
-if hook not in t:
-    t=t.replace('const NUM={};','const NUM_SEEN=new Set();\n'+hook+'\nconst NUM={};',1)
+# source titles: update the ones from facts/out, keep the rest
+i=t.index('const FSRC = ')+len('const FSRC = '); j=t.index('\n}',i)+2
+old=json.loads(t[i:j]); old.update(FSRC)
+t=t[:i]+json.dumps(old,ensure_ascii=False,indent=0)+t[j:]
 open(P,'w').write(t)
 print('states updated:',len([r for r in raw if r[0] in new]),'sources:',len(FSRC))
