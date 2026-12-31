@@ -307,11 +307,12 @@ function card(s,full){return `<div class="fact">${cardTop(s)}${full?cardFacts(s,
 function head(title){return `<h2>${title}</h2><div class="prog"><i style="width:${idx/queue.length*100}%"></i></div><div class="tries">Question ${Math.min(idx+1,queue.length)} of ${queue.length}</div>`}
 function makeClue(s){
  const opts=[];
- if(s.cap)opts.push(`Its capital is <b>${esc(s.cap)}</b>.`,`Its capital is <b>${esc(s.cap)}</b>.`);
  if(s.pop)opts.push(`About <b>${s.pop>=1e6?(s.pop/1e6).toFixed(1)+" million":fmt(s.pop)}</b> people live there.`);
  if(s.km)opts.push(`Its area is about <b>${sqmi(s.km)} sq mi</b>.`);
  if(s.ind&&/\d{3,4}/.test(s.ind))opts.push(`Independence: <b>${esc(s.ind)}</b>.`);
  const re=new RegExp([s.name,...(s.alts||[])].map(x=>x.replace(/[.*+?^${}()|[\]\\]/g,"\\$&").replace(/ /g,"\\s")).join("|"),"gi");
+ // Skip the capital when it is the same as the name (Monaco, Singapore): the clue would be all blank.
+ if(s.cap&&/\p{L}/u.test(s.cap.replace(re,"")))opts.push(`Its capital is <b>${esc(s.cap)}</b>.`,`Its capital is <b>${esc(s.cap)}</b>.`);
  return opts[Math.floor(Math.random()*opts.length)].replace(re,"_____");
 }
 function ask(){

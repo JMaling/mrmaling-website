@@ -25,7 +25,7 @@ const face=(c,p)=>c.f?`<div class="fcard k-${CATS[(c.f.cat||"").toLowerCase()]||
 const count=p=>`<span class="n">${p.i+1} of ${p.cards.length}</span>`;
 function pile(p){const n=p.cards.length;return `<section class="pile" data-p="${esc(p.id)}" data-more="${Math.min(2,n-1)}" aria-label="${esc(p.name)}"><div class="deck">${face(p.cards[p.i],p)}</div><div class="turn"${n<2?" hidden":""}><button type="button" data-d="-1" aria-label="Previous card, ${esc(p.name)}">${ARR(-1)}</button>${count(p)}<button type="button" data-d="1" aria-label="Next card, ${esc(p.name)}">${ARR(1)}</button></div></section>`}
 function render(){
- const q=$("q").value.trim().toLowerCase(),rg=$("fReg").value,hit=f=>f.text.toLowerCase().includes(q)||(f.cat||"").toLowerCase().includes(q);
+ const q=$("fq").value.trim().toLowerCase(),rg=$("fReg").value,hit=f=>f.text.toLowerCase().includes(q)||(f.cat||"").toLowerCase().includes(q);
  piles=new Map();let out="",found=0,locked=0;const stack=[];
  regs.filter(r=>!rg||r===rg).forEach(r=>{let row="";
   places.filter(p=>p.reg===r).forEach(p=>{const b=by.get(p.key),name=!q||p.name.toLowerCase().includes(q),os=name?b.open:b.open.filter(hit),lock=name?b.locked:0;
@@ -45,7 +45,7 @@ function turn(el,d){const p=piles.get(el.dataset.p),n=p.cards.length;if(n<2)retu
 $("list").addEventListener("click",e=>{const el=e.target.closest(".pile");if(!el)return;const b=e.target.closest("[data-d]");if(b)turn(el,+b.dataset.d);else if(e.target.closest(".deck")&&!String(getSelection()))turn(el,1)});
 $("list").addEventListener("keydown",e=>{const el=e.target.closest(".pile"),d={ArrowRight:1,ArrowLeft:-1}[e.key];if(el&&d){e.preventDefault();turn(el,d)}});
 $("mode").addEventListener("click",()=>{all=!all;render()});
-$("q").addEventListener("input",()=>{at.clear();render()});$("fReg").addEventListener("input",()=>{at.delete("*");render()});
+$("fq").addEventListener("input",()=>{at.clear();render()});$("fReg").addEventListener("input",()=>{at.delete("*");render()});
 $("reset").addEventListener("click",()=>{if(confirm("Erase every fact you have unlocked on this device? This can't be undone.")){try{localStorage.removeItem(LIB_KEY)}catch(e){}location.reload()}});
 const want=decodeURIComponent(location.hash.slice(1)),wf=open.find(f=>f.id===want);
 if(wf)at.set(CFG.key(wf),by.get(CFG.key(wf)).open.indexOf(wf));

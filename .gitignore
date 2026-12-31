@@ -28,3 +28,6 @@ supabase/snippets/
 
 # Built teacher site
 teachers-dist/
+
+# Python build cache
+__pycache__/
