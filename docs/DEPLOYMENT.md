@@ -102,7 +102,8 @@ etc.). When that day comes:
 
 ## 5. Teacher site (not set up yet)
 
-Do not start until Jack gives the go-ahead to store data in Supabase.
+Jack approved storing teacher accounts and the Word Bank in Supabase (Dec 2026).
+Do not store student information there.
 
 1. **Supabase project.** Create one, link the CLI, and run `supabase db push`.
 2. **Google sign-in.** Create an OAuth client in Google Cloud with the callback
@@ -123,6 +124,10 @@ Do not start until Jack gives the go-ahead to store data in Supabase.
 7. **First admin.** Sign in once, then run in the SQL editor:
    `update public.teachers set status = 'approved', is_admin = true, approved_at = now() where email = '...';`
    After that, approve everyone else on the Teachers tab.
+8. **Old Word Bank.** Export its three collections, run
+   `node scripts/word-bank-to-sql.js words.txt weeklySets.txt challenges.txt > import.sql`
+   and run the result once in the SQL editor. It adds everything to the admin's
+   account, or nothing. Do not commit the export or the SQL file.
 
 Check before inviting anyone: a personal Gmail account is refused, and a second
 school account sees only the waiting page.
