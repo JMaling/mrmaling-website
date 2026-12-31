@@ -7,7 +7,7 @@
 import re, os
 HERE=os.path.dirname(os.path.abspath(__file__))
 OUT=os.path.join(HERE,'..','..','public','resources','fifty-states')
-DATA_V='20261218-1'   # change this whenever data.js changes, so browsers fetch the new copy
+DATA_V='20261231-2'   # change this whenever data.js changes, so browsers fetch the new copy
 DATA_JS=f'<script src="data.js?v={DATA_V}"></script>'
 def read(n): return open(os.path.join(HERE,n),encoding='utf-8').read()
 def swap(t,old,new):

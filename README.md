@@ -28,6 +28,8 @@ The student site does not use Supabase. If it ever does, copy `public/assets/js/
   - `reference/<category>/index.html` - one page per category (Sentences,
     Punctuation, Parts of Speech, Usage & Capitals, Writing) with a slot per
     topic. To fill a slot, follow [`docs/ADDING-POSTERS.md`](docs/ADDING-POSTERS.md).
+  - `404.html` - shown for any address that doesn't exist (`not_found_handling`
+    in `wrangler.jsonc`).
   - `search/index.html` + `assets/js/site-index.js` - site search. Add a line
     to `site-index.js` for every new poster or page so search finds it.
   - `resources/fifty-states/` - the Fifty States Challenge game, its fact

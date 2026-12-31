@@ -11,7 +11,7 @@
 <link rel="preload" href="/assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/css/fonts.css?v=20261216-2">
 <link rel="stylesheet" href="/assets/css/tokens.css?v=20261231-1">
-<link rel="stylesheet" href="/assets/css/site.css?v=20261231-1">
+<link rel="stylesheet" href="/assets/css/site.css?v=20261231-2">
 <style>
 :root{color-scheme:light;
 --bg:#EAF3FF;
@@ -450,7 +450,8 @@ body.globe-on input,body.globe-on textarea,body.globe-on select{-webkit-user-sel
 .legend-bar .wrap{display:flex}
 .legend-bar .legend{pointer-events:auto;display:inline-flex!important;flex-wrap:wrap;background:#ffffffeb;border:2px solid var(--ink);border-radius:12px;padding:6px 14px!important;margin:0 0 8px;text-shadow:none!important}
 .legend-bar .wrap{justify-content:space-between;align-items:flex-end;gap:0 12px}
-.legend-bar @media(max-width:900px){.legend-bar }
+/* On small screens the card sits below the map, so a pinned key would cover the question */
+@media(max-width:900px){.legend-bar{position:static}}
 .setlink{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 12px;font:700 16px "Atkinson Hyperlegible",sans-serif;color:var(--ink);text-decoration:none;background:#fff;border:2px solid var(--ink);border-radius:10px}
 .setlink:hover{background:var(--line)}.setlink:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
 
@@ -845,11 +846,12 @@ function card(s,full){return `<div class="fact">${cardTop(s)}${full?cardFacts(s,
 function head(title){return `<h2>${title}</h2><div class="prog"><i style="width:${idx/queue.length*100}%"></i></div><div class="tries">Question ${Math.min(idx+1,queue.length)} of ${queue.length}</div>`}
 function makeClue(s){
  const opts=[];
- if(s.cap)opts.push(`Its capital is <b>${esc(s.cap)}</b>.`,`Its capital is <b>${esc(s.cap)}</b>.`);
  if(s.pop)opts.push(`About <b>${s.pop>=1e6?(s.pop/1e6).toFixed(1)+" million":fmt(s.pop)}</b> people live there.`);
  if(s.km)opts.push(`Its area is about <b>${sqmi(s.km)} sq mi</b>.`);
  if(s.ind&&/\d{3,4}/.test(s.ind))opts.push(`Independence: <b>${esc(s.ind)}</b>.`);
  const re=new RegExp([s.name,...(s.alts||[])].map(x=>x.replace(/[.*+?^${}()|[\]\\]/g,"\\$&").replace(/ /g,"\\s")).join("|"),"gi");
+ // Skip the capital when it is the same as the name (Monaco, Singapore): the clue would be all blank.
+ if(s.cap&&/\p{L}/u.test(s.cap.replace(re,"")))opts.push(`Its capital is <b>${esc(s.cap)}</b>.`,`Its capital is <b>${esc(s.cap)}</b>.`);
  return opts[Math.floor(Math.random()*opts.length)].replace(re,"_____");
 }
 function ask(){
@@ -1057,7 +1059,7 @@ function gFill(n){const c=EL[n]&&EL[n].classList;if(!c)return"#d9d4c8";
 function gFit(){const mb=mapbox,lg=$("legend");if(!GL.on||!mb||!lg)return;
  if(innerWidth<=900){mb.style.height="";return}
  // The page opens scrolled past the site header, so size the globe for that view; the key is pinned to the bottom of the screen.
- const sh=document.querySelector(".site-header"),lead=sh?sh.offsetHeight:0,bar=lg.closest(".legend-bar")||lg;
+ const sh=document.querySelector(".hd"),lead=sh?sh.offsetHeight:0,bar=lg.closest(".legend-bar")||lg;
  const top=mb.getBoundingClientRect().top+scrollY-lead;
  mb.style.height=Math.max(320,Math.round(innerHeight-top-bar.offsetHeight-8))+"px";GL.dirty=true}
 addEventListener("resize",()=>gFit());if(document.fonts&&document.fonts.ready)document.fonts.ready.then(()=>gFit());
@@ -1214,7 +1216,7 @@ function gHit(px,py){
  return null}
 // ---- mouse, touch, keyboard ----
 const gPtr=new Map();let gDrag=null,gPinch=null,gSup=false;
-const gBg=el=>!el.closest(".panel,.opts,.zctl,.site-header,.game-top,footer,#srcLink,.legend,.unlock,.toast,#gkb,button,a,select,input,label,aside,.zoombox,.side");
+const gBg=el=>!el.closest(".panel,.opts,.zctl,.hd,.game-top,footer,#srcLink,.legend,.unlock,.toast,#gkb,button,a,select,input,label,aside,.zoombox,.side");
 document.addEventListener("pointerdown",e=>{if(!GL.on||!gBg(e.target)||(e.pointerType==="mouse"&&e.button!==0))return;
  if(e.pointerType==="mouse")e.preventDefault();   // no text selection while grabbing the globe
  gPtr.set(e.pointerId,[e.clientX,e.clientY]);GL.tgt=null;GL.vel=null;

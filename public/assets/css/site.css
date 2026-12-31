@@ -51,6 +51,7 @@ html{overflow-x:clip}
 .find.open input{outline:0!important;box-shadow:none!important;background:none!important}
 @keyframes findopen{from{clip-path:inset(0 0 0 85%)}to{clip-path:inset(0)}}
 @media(max-width:700px){.hd .wrap{gap:0 12px;padding-block:8px 6px}.navrow{flex-basis:100%}.nav2{margin-inline:-10px 0;width:auto}.nav2 a{padding:0 7px}.nav2{gap:0}.nav2 a::after{left:5px;right:5px}.navrow{gap:0}}
+@media(max-width:360px){.navrow{flex:1 1 100%}.nav2 a{padding:0 4px;font-size:16px}.nav2 a::after{left:2px;right:2px}.find:not(.open){width:44px}.find:not(.open) button{width:44px}}
 @media(prefers-reduced-motion:reduce){.find.open{animation:none}}
 .brand { font-size: 26px; text-decoration: none; white-space: nowrap; padding-block: 8px; }
 .brand .mk { --c: var(--m-yellow); padding-inline: .5em .55em; margin-inline: -.5em -.1em; }

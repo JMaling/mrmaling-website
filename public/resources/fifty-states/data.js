@@ -1475,7 +1475,6 @@ const SRC = [
  {k:"pop",t:"U.S. Census Bureau. \"2020 Census Apportionment Results\" (number of U.S. House seats by state), April 2021. City rankings from the Bureau's 2020 Census city and town counts.",u:"https://www.census.gov/data/tables/2020/dec/2020-apportionment-data.html"},
  {k:"area",t:"U.S. Census Bureau. \"State Area Measurements and Internal Point Coordinates\" (total area in square miles, land and water, 2010 Census).",u:"https://www.census.gov/geographies/reference-files/2010/geo/state-area.html"},
  {k:"popest",t:"U.S. Census Bureau. \"Annual Estimates of the Resident Population for the United States, Regions, States, District of Columbia, and Puerto Rico: April 1, 2020 to July 1, 2025\" (state population shown on each state card).",u:"https://www.census.gov/data/tables/time-series/demo/popest/2020s-state-total.html"},
- {k:"area",t:"U.S. Census Bureau. \"State Area Measurements and Internal Point Coordinates.\"",u:"https://www.census.gov/geographies/reference-files/2010/geo/state-area.html"},
  {k:"reg",t:"U.S. Census Bureau. \"Census Regions and Divisions of the United States\" (map).",u:"https://www2.census.gov/geo/pdfs/maps-data/maps/reference/us_regdiv.pdf"},
  {k:"elev",t:"U.S. Geological Survey. \"Elevations and Distances in the United States.\"",u:"https://pubs.usgs.gov/gip/Elevations-Distances/elvadist.html"},
  {k:"map",t:"Bostock, Mike. \"us-atlas\" (TopoJSON state boundaries, Albers USA projection), version 3.",u:"https://github.com/topojson/us-atlas"},

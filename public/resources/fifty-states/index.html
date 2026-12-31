@@ -11,7 +11,7 @@
 <link rel="preload" href="/assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/css/fonts.css?v=20261216-2">
 <link rel="stylesheet" href="/assets/css/tokens.css?v=20261231-1">
-<link rel="stylesheet" href="/assets/css/site.css?v=20261231-1">
+<link rel="stylesheet" href="/assets/css/site.css?v=20261231-2">
 <style>
 :root{color-scheme:light;
 --bg:#EAF3FF;
@@ -469,7 +469,7 @@ p,li,dd,figcaption,small,blockquote,.lead,.note,.prompt,.tries,.fb,.more{text-wr
   </div>
 </section>
 
-<script src="data.js?v=20261218-1"></script>
+<script src="data.js?v=20261231-2"></script>
 <script src="bea.js?v=20261220-1"></script>
 <script src="zoom.js?v=20261217-1"></script>
 <script>
@@ -762,6 +762,7 @@ function correct(msg){
  toast(msg);after();
 }
 function reveal(msg,point){
+ const f=$("fb");if(f)f.textContent="";   // drop "1 try left" so it does not carry over to the fact card
  answered=true;board();missed.push(cur);progress(false);
  S.forEach(t=>cls(t.name,"last",false));cls(cur.name,"target",false);cls(cur.name,"miss",true);cls(cur.name,"last",true);label(cur.name,"\u2717");
  if(point){clearTimeout(toastT);$("toast").classList.remove("show");pointAt(cur.name,"It's here!",msg)}else toast(msg,"no",2800);after();
