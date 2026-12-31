@@ -74,6 +74,7 @@ input[type=checkbox], input[type=radio] { width: 20px; height: 20px; accent-colo
 .answer:has(:checked) input[type=text] { border-color: var(--d-green); border-width: 3px; }
 .prompt { font-size: 19px; } .choices { padding-left: 24px; }
 .toast { position: fixed; left: 50%; bottom: 20px; transform: translateX(-50%); max-width: min(520px, calc(100vw - 32px)); background: var(--ink); color: #fff; padding: 12px 20px; border-radius: 10px; font-weight: 700; z-index: 20; } .toast.bad { background: var(--d-red); }
+dialog { max-width: min(440px, calc(100vw - 32px)); background: var(--sheet); color: var(--ink); border: var(--bw) solid var(--ink); border-radius: var(--radius); padding: 24px; } dialog::backdrop { background: rgb(0 0 0 / .45); }
 .print { display: none; }
 @media (max-width: 720px) { .word, .inline { grid-template-columns: minmax(0, 1fr); } .setlist li { flex-direction: column; } }
 @media print { body { background: #fff; } body > :not(.print) { display: none !important; } .print { display: block; } .print li { margin: 0 0 10px 24px; break-inside: avoid; } }

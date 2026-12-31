@@ -1,4 +1,4 @@
-import { el, button, select, field, attempt, download, toast } from './ui.js';
+import { el, button, select, field, attempt, download, toast, ask } from './ui.js';
 import { gradesIn } from './wordbank.js';
 import * as v from './vocab.js';
 
@@ -39,7 +39,7 @@ export function weekly(body, ctx) {
       el('div', { class: 'panel stack' },
         el('p', {}, `By this week, ${fresh.length} words have not been in a set, and ${pool.length - fresh.length} other words can come back as review. A set has 10 words: 7 or 8 new, and the rest review.`),
         canEdit && el('div', { class: 'acts' }, button(set ? 'Pull a new set' : 'Pull 10 words', async (e) => {
-          if (set && !confirm('Replace this week’s set and its questions?')) return;
+          if (set && !await ask('Replace this week’s set and its questions?', 'Replace')) return;
           const words = v.buildSet(opts());
           e.target.disabled = true;
           save({ grade: g, week_of: week, unit: unit.value, words, questions: v.questionsFor(words) }, 'Weekly set saved.');
@@ -104,7 +104,7 @@ export function weekly(body, ctx) {
       el('div', { class: 'acts' }, button('Download Kahoot file (.xlsx)', async (e) => {
         const { blank, long } = v.questionProblems(set.questions);
         if (blank) return toast(`${blank} question(s) need a question, two answers and a correct answer.`, true);
-        if (long && !confirm(`${long} question(s) are longer than Kahoot allows and may be cut off. Download anyway?`)) return;
+        if (long && !await ask(`${long} question(s) are longer than Kahoot allows and may be cut off. Download anyway?`, 'Download')) return;
         e.target.disabled = true;
         try {
           await loadXlsx();

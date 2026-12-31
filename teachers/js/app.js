@@ -1,5 +1,5 @@
 import { config } from './config.js';
-import { el, button, select, field, toast, attempt } from './ui.js';
+import { el, button, select, field, toast, attempt, ask } from './ui.js';
 import { wordBank } from './wordbank.js';
 import { ordinal } from './vocab.js';
 
@@ -68,7 +68,7 @@ function classes(main) {
   data.courses.sort((a, b) => a.grade - b.grade).forEach((c) => list.append(el('li', {},
     el('b', {}, ordinal(c.grade)), el('span', { class: 'grow' }, c.name),
     mine() && button('Remove', async (e) => {
-      if (!confirm(`Remove ${c.name}? Its words and weekly sets stay saved.`)) return;
+      if (!await ask(`Remove ${c.name}? Its words and weekly sets stay saved.`, 'Remove')) return;
       if (await attempt(e.target, () => store.deleteCourse(c.grade), 'Class removed.')) { data.courses = data.courses.filter((x) => x !== c); render(); }
     }, 'small'))));
   main.append(el('section', { class: 'panel' }, el('h1', {}, 'Classes'),
@@ -92,7 +92,7 @@ function courseForm() {
 function teachers(main) {
   const LABEL = { pending: 'Waiting for approval', approved: 'Approved', removed: 'No access' };
   const change = (p, status, done) => async (e) => {
-    if (status === 'removed' && !confirm(`Remove access for ${p.display_name}? Their data stays saved.`)) return;
+    if (status === 'removed' && !await ask(`Remove access for ${p.display_name}? Their data stays saved.`, 'Remove access')) return;
     if (await attempt(e.target, () => store.setStatus(p.id, status), done)) { p.status = status; account(); render(); }
   };
   const order = ['pending', 'approved', 'removed'];

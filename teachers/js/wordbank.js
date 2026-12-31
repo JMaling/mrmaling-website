@@ -1,4 +1,4 @@
-import { el, button, select, field, attempt } from './ui.js';
+import { el, button, select, field, attempt, ask } from './ui.js';
 import { slugOf, defOf, weekOf, planningWeek, shortDate, ordinal } from './vocab.js';
 import { weekly } from './weekly.js';
 import { challenges } from './challenges.js';
@@ -60,7 +60,7 @@ function words(body, ctx) {
         canEdit && el('div', { class: 'acts' },
           button('Edit', () => { editing = w.slug; list(); rows.querySelector('textarea').focus(); }, 'small', { 'aria-label': 'Edit ' + w.word }),
           button('Delete', async (e) => {
-            if (!confirm(`Delete “${w.word}”?`)) return;
+            if (!await ask(`Delete “${w.word}”?`, 'Delete')) return;
             if (await attempt(e.target, () => store.deleteWord(w.slug), 'Word deleted.')) { data.words = data.words.filter((x) => x !== w); list(); }
           }, 'small', { 'aria-label': 'Delete ' + w.word }))));
   }

@@ -49,3 +49,13 @@ export function download(name, data, type) {
   document.body.append(a); a.click(); a.remove();
   setTimeout(() => URL.revokeObjectURL(a.href), 10000);
 }
+
+/** Asks before something that is hard to undo. Resolves true or false. */
+export function ask(text, yes) {
+  return new Promise((done) => {
+    const d = el('dialog', { 'aria-label': text, onclose: () => { d.remove(); done(d.returnValue === 'yes'); } },
+      el('form', { method: 'dialog', class: 'stack' }, el('p', {}, text),
+        el('div', { class: 'acts' }, el('button', { class: 'btn primary', value: 'yes' }, yes), el('button', { class: 'btn', value: 'no', autofocus: true }, 'Cancel'))));
+    document.body.append(d); d.showModal();
+  });
+}
