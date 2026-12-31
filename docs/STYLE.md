@@ -24,10 +24,12 @@ draft. The live pages do not follow all of them yet.
 
 ## Home
 
-- Each main section sits on its own band of color, edge to edge, with a drawn
-  line between bands. Games keeps the page color, References uses
-  `--band-references`, and Class Assignments uses `--band-assignments`.
-- The section title is the largest text in its band.
+- The highlighter line from the header (five colors over an ink line) divides
+  the main sections. Each one puts the five colors in a different order.
+- References sits on a flat, strong color, `--band-references`, edge to edge.
+- Games and Class Assignments show the page's colored circles. The pattern runs
+  on behind References, so it picks up again below as if it never stopped.
+- The section title is the largest text in its section.
 - A topic list is one column on white, under its shelf of books.
 
 ## Hover
