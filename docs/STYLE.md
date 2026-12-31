@@ -4,8 +4,9 @@ How mrmaling.com should look. Fonts and colors come from
 [`public/brand.json`](../public/brand.json); everything else is in
 [`tokens.css`](../public/assets/css/tokens.css). This page says how to use them.
 
-**Status:** these are the rules for the hand-drawn redesign, which is still a
-draft. The live pages do not follow all of them yet.
+The hand-drawn outlines, lines, books, map and globe are drawn by
+`node tools/hand/build.js` into `public/assets/hand/`. `site.css` holds the
+header, `hand.css` the site pages, and `games.css` both map games.
 
 ## Boxes
 

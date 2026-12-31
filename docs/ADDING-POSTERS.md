@@ -30,8 +30,12 @@ published, even on a branch.
    `thumb.webp`):
 
    ```html
-   <a class="slot-link" href="/reference/writing/cer-claim/"><div class="thumb"><img src="/reference/writing/cer-claim/thumb.webp" width="400" height="600" alt=""></div><h2><span class="mk">CER: Claim</span></h2><p>Open poster</p></a>
+   <div class="stand"><a href="/reference/writing/cer-claim/" tabindex="-1" aria-hidden="true"><img src="/reference/writing/cer-claim/thumb.webp" width="400" height="600" alt=""></a></div><div class="shelf"></div><h2><a href="/reference/writing/cer-claim/"><span class="mk">CER: Claim</span></a></h2><p><a href="/reference/writing/cer-claim/">Open Poster</a></p>
    ```
+
+   On Home (`public/index.html`), point the topic's link in the Writing list at
+   `/reference/writing/cer-claim/`, then run `node tools/hand/build.js` so its
+   book opens the poster too.
 
 5. **Update search** in `public/assets/js/site-index.js`. The topic already has
    an entry. Point its `u` at the new page, and add `k` with other words a
@@ -40,8 +44,9 @@ published, even on a branch.
    ```js
    {
     "t": "CER: Claim",
-    "w": "Reference › Writing",
+    "w": "References › Writing",
     "u": "/reference/writing/cer-claim/",
+    "c": "orange",
     "k": "poster"
    },
    ```
