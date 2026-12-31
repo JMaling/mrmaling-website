@@ -24,7 +24,7 @@ The student site does not use Supabase. If it ever does, copy `public/assets/js/
 ## Structure
 
 - `public/` - everything actually served, deployed as-is by Wrangler.
-  - `index.html` - home: Games panel, five category binder cards.
+  - `index.html` - home: the games, five shelves of books, class assignments.
   - `reference/<category>/index.html` - one page per category (Sentences,
     Punctuation, Parts of Speech, Usage & Capitals, Writing) with a slot per
     topic. To fill a slot, follow [`docs/ADDING-POSTERS.md`](docs/ADDING-POSTERS.md).
@@ -38,8 +38,13 @@ The student site does not use Supabase. If it ever does, copy `public/assets/js/
   - `assets/css/tokens.css` - colors, type, shape, motion. Its brand block is
     copied from `brand.json` by `node scripts/sync-brand.js`. How to use them:
     [`docs/STYLE.md`](docs/STYLE.md).
-  - `assets/css/site.css` - header, buttons, binder cards, shelf pages, print.
-  - `assets/css/resources.css` - the Live Tree page only.
+  - `assets/css/site.css` - base styles, header, footer, print.
+  - `assets/css/hand.css` - the hand-drawn look for the site pages.
+  - `assets/css/games.css` - the same look for both map games.
+  - `assets/hand/` - the drawn outlines and pictures. Made by
+    `node tools/hand/build.js`, which also redraws the books in the pages.
+  - `assets/js/header.js` - the search icon on small screens.
+  - `assets/js/fact-library.js` - the piles of cards in both fact libraries.
   - `assets/css/fonts.css` and `assets/fonts/` - self-hosted fonts.
 - `_headers` — Cloudflare cache-control rules.
 - `wrangler.jsonc` — tells Cloudflare's Workers/Wrangler deploy which

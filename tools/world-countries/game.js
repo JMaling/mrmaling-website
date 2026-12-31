@@ -297,7 +297,7 @@ function cardTop(s){
   <div class="chip"><small>Population${s.py?` (${s.py})`:""}</small><b>${s.pop?fmt(s.pop):none}</b></div>
   <div class="chip"><small>Currency</small><b class="lim">${s.cur?esc(s.cur):none}</b></div>
   <div class="chip"><small>GDP${s.gy?` (${s.gy})`:""}</small><b>${s.gdp?usd(s.gdp):none}</b></div>
-  <div class="chip"><small>GDP / Capita, PPP${s.pcy?` (${s.pcy})`:""}</small><b>${s.pc?"$"+fmt(s.pc):none}</b></div>
+  <div class="chip"><small>GDP / Capita (PPP)</small><b>${s.pc?"$"+fmt(s.pc)+(s.pcy?` <span class="yr">(${s.pcy})</span>`:""):none}</b></div>
   ${s.kind?"":`<div class="chip"><small>Government${govMark}</small><b class="lim">${s.gov?esc(s.gov):none}</b></div>`}
   ${last}
  </div>${notes.join("")}
@@ -377,7 +377,7 @@ function pointAt(name,label,sr){if(LIMIT_ON){flash("bad");if(GL.on)gPoint(name,l
  const gap=3/sc,ty=up?yBot+gap:yTop-gap;
  const tp=[px*m.a+ty*m.c+m.e-br.left,px*m.b+ty*m.d+m.f-br.top];
  p.classList.remove("show","up");if(up)p.classList.add("up");
- p.innerHTML=`<span class="bub">${esc(label)}<span class="visually-hidden"> ${esc(sr)}</span></span><svg width="38" height="30" viewBox="0 0 38 30" aria-hidden="true"><path d="M4 3 L19 27 L34 3 Z" fill="#be123c" stroke="#1B2440" stroke-width="3" stroke-linejoin="round"/></svg>`;
+ p.innerHTML=`<span class="bub">${esc(label)}<span class="visually-hidden"> ${esc(sr)}</span></span><svg width="38" height="30" viewBox="0 0 38 30" aria-hidden="true"><path fill="#be123c" d="M4.5 2L19 26.5L33.5 2Z"/><path fill="#1C1B1A" d="M2.6 2.8Q5.6 7.8 7.1 10.3Q8.7 12.7 10.2 15.2Q11.7 17.6 13.3 20.1Q14.8 22.6 16.2 25.1L17.5 27.6A1.5 1.5 0 0 0 19.8 26.4L19.8 26.4Q16.8 21.4 15.3 18.9Q13.9 16.4 12.5 13.8Q11.1 11.3 9.7 8.7Q8.3 6.2 6.9 3.7L5.4 1.2A1.5 1.5 0 0 0 2.6 2.8Z"/><path fill="#1C1B1A" d="M31.9 1.2Q29 6.2 27.6 8.7Q26.3 11.2 24.8 13.7Q23.3 16.1 21.9 18.6Q20.4 21.1 19 23.6L17.5 26.2A1.5 1.5 0 0 0 20.5 27.8L20.5 27.8Q23.4 22.9 24.9 20.4Q26.4 17.9 27.7 15.3Q29.1 12.8 30.5 10.3Q31.9 7.8 33.3 5.3L34.8 2.8A1.5 1.5 0 0 0 31.9 1.2Z"/></svg>`;
  p.style.left=tp[0]+"px";p.style.top=tp[1]+"px";p.style.setProperty("--bx",(Math.max(80,Math.min(br.width-80,tp[0]))-tp[0])+"px");
  p.style.setProperty("--td","2800ms");void p.offsetWidth;p.classList.add("show");
  clearTimeout(ptrT);ptrT=setTimeout(()=>p.classList.remove("show"),2800);

@@ -35,7 +35,7 @@ Used during class periods on school-managed Chromebooks, one-screen layouts matt
 
 ## Brand Commitments
 
-Site name "Mr. Maling's Website". The current look (blue band, cream page, coral and yellow accents, Atkinson Hyperlegible body, Lilita One headings) is NOT binding and may change, including its colors. The site must stay colorful.
+Site name "Mr. Maling's Website". The look is hand-drawn: uneven ink outlines, books on shelves, highlighter strokes, and few boxes. Its rules are in docs/STYLE.md. The site must stay colorful.
 
 ## Evidence on Hand
 
