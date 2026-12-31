@@ -1,7 +1,7 @@
 {
   "name": "Mr. Maling Shared Design Core",
-  "version": "0.2-draft",
-  "updated": "2026-12-28",
+  "version": "0.3-draft",
+  "updated": "2026-12-31",
   "about": "Shared by mrmaling.com (web) and the Slides, Handouts, and Anchor Charts design systems (classroom). Change shared values here first. Text sizes, spacing, and components stay in each system. Where web and classroom hold the same value, the systems agree.",
   "fonts": {
     "body": {
@@ -16,35 +16,35 @@
     }
   },
   "strands": {
-    "note": "The same five categories and hues on the site and the anchor charts. Web fill sits behind ink text; web deep is for lines and text. Classroom base is for bands, titles, and borders.",
+    "note": "The same five categories and hues on the site and the anchor charts. Web fill sits behind ink text; web deep is for lines and text. Web tint is the pale fill of a fact card. Classroom base is for bands, titles, and borders.",
     "sentences": {
       "label": "Sentences",
       "hue": "blue",
-      "web": { "fill": "#7DB6FF", "deep": "#1D5FC4" },
+      "web": { "fill": "#7DB6FF", "deep": "#1D5FC4", "tint": "#D6E7FF" },
       "classroom": { "base": "#1155CC", "deep": "#0B3D91", "tint": "#E8EFFB" }
     },
     "punctuation": {
       "label": "Punctuation",
       "hue": "red",
-      "web": { "fill": "#FF8F88", "deep": "#C4281F" },
+      "web": { "fill": "#FF8F88", "deep": "#C4281F", "tint": "#FFDCD8" },
       "classroom": { "base": "#CC0100", "deep": "#8F0000", "tint": "#FDECEB" }
     },
     "partsOfSpeech": {
       "label": "Parts of Speech",
       "hue": "green",
-      "web": { "fill": "#86D673", "deep": "#1B7A36" },
+      "web": { "fill": "#86D673", "deep": "#1B7A36", "tint": "#D9F2D1" },
       "classroom": { "base": "#38761D", "deep": "#24510F", "tint": "#EBF4E6" }
     },
     "usageAndCapitals": {
       "label": "Usage & Capitals",
       "hue": "purple",
-      "web": { "fill": "#C09CFF", "deep": "#6B3FC0" },
+      "web": { "fill": "#C09CFF", "deep": "#6B3FC0", "tint": "#E9DEFF" },
       "classroom": { "base": "#8611CC", "deep": "#5D0B91", "tint": "#F4E8FB" }
     },
     "writing": {
       "label": "Writing",
       "hue": "orange",
-      "web": { "fill": "#FFB04D", "deep": "#A85200" },
+      "web": { "fill": "#FFB04D", "deep": "#A85200", "tint": "#FFE6C6" },
       "classroom": { "base": "#B34700", "deep": "#7A3000", "tint": "#FDF0E6" }
     }
   },
@@ -61,13 +61,14 @@
   },
   "highlighter": {
     "color": { "web": "#FFE45C", "classroom": "#FFE45C" },
+    "tint": { "web": "#FFF4B8" },
     "corners": { "web": "rounded marker stroke", "classroom": "rounded marker stroke" },
     "stroke": "Draw it like a real highlighter: uneven rounded ends (never a plain rectangle or pill), overshooting the text a little on both sides, with a second, slightly shorter and fainter stroke overlapping the first.",
     "note": "Text on the highlighter is always ink, never white. Handouts and classroom templates that still use #FFE14D or square highlights need updating."
   },
   "rules": [
     "Color never carries meaning alone. Name the strand or grade in words too.",
-    "On the site, the five strand hues mark reference categories only.",
+    "On the site, the five strand hues mark reference categories. The header strip and the games also use them, and there a fact card always names its category in words.",
     "Text on a web strand fill is ink. Text on a classroom strand or grade base is white."
   ],
   "openDecisions": [],
