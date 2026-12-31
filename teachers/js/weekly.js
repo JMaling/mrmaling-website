@@ -37,7 +37,7 @@ export function weekly(body, ctx) {
     const history = data.sets.filter((s) => s.grade === g).sort((a, b) => b.week_of.localeCompare(a.week_of));
     area.replaceChildren(
       el('div', { class: 'panel stack' },
-        el('p', {}, `By this week, ${fresh.length} words have not been in a set, and ${pool.length - fresh.length} other words can come back as review. A set has 10 words: 7 or 8 new, and the rest review.`),
+        el('p', {}, `By this week, ${fresh.length} words have not been in a set, and ${pool.length - fresh.length} others can come back as review. A set has 10 words, and 7 or 8 of them are new.`),
         canEdit && el('div', { class: 'acts' }, button(set ? 'Pull a new set' : 'Pull 10 words', async (e) => {
           if (set && !await ask('Replace this week’s set and its questions?', 'Replace')) return;
           const words = v.buildSet(opts());
@@ -103,8 +103,8 @@ export function weekly(body, ctx) {
       el('p', { class: 'muted' }, 'The marked answer is correct. ' + (canEdit ? 'Changes save when you leave a field. ' : '') + 'In Kahoot, choose Add question, then Import spreadsheet.'),
       el('div', { class: 'acts' }, button('Download Kahoot file (.xlsx)', async (e) => {
         const { blank, long } = v.questionProblems(set.questions);
-        if (blank) return toast(`${blank} question(s) need a question, two answers and a correct answer.`, true);
-        if (long && !await ask(`${long} question(s) are longer than Kahoot allows and may be cut off. Download anyway?`, 'Download')) return;
+        if (blank) return toast(`${blank === 1 ? '1 question is' : blank + ' questions are'} incomplete. Each one needs its text, two answers and a correct answer.`, true);
+        if (long && !await ask(`${long === 1 ? '1 question is' : long + ' questions are'} longer than Kahoot allows, so Kahoot may cut the text off. Download anyway?`, 'Download')) return;
         e.target.disabled = true;
         try {
           await loadXlsx();

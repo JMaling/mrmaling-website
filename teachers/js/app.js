@@ -30,8 +30,8 @@ function render() {
   }));
   const who = people.find((p) => p.id === viewing);
   $('notice').replaceChildren(
-    ...(store.sample ? [el('p', { class: 'bar sample' }, 'Sample data. The teachers and words are made up, and nothing you change is saved.')] : []),
-    ...(mine() ? [] : [el('p', { class: 'bar' }, `You are viewing ${who.display_name}. View only. `, button('Back to mine', () => view(me.id), 'small'))]));
+    ...(store.sample ? [el('p', { class: 'bar sample' }, 'These teachers and words are made up, and nothing you change is saved.')] : []),
+    ...(mine() ? [] : [el('p', { class: 'bar' }, `You are viewing ${who.display_name}. You can look at everything but not change it. `, button('Back to mine', () => view(me.id), 'small'))]));
   $('main').replaceChildren();
   TABS[t].show($('main'));
 }
@@ -59,8 +59,8 @@ async function signOut() { try { await store.signOut(); } finally { location.rel
 /* ---- tabs that live here ---- */
 function scanDesk(main) {
   main.append(el('section', { class: 'panel' }, el('h1', {}, 'Scan Desk'),
-    el('p', {}, 'The Scan Desk is not here yet. Keep using the current one.'),
-    el('p', { class: 'muted' }, 'It will move after the school agrees to student work being stored here.')));
+    el('p', {}, 'Keep using the current Scan Desk for now.'),
+    el('p', { class: 'muted' }, 'It will move here once the school agrees to storing student work on this site.')));
 }
 
 function classes(main) {
@@ -97,7 +97,7 @@ function teachers(main) {
   };
   const order = ['pending', 'approved', 'removed'];
   main.append(el('section', { class: 'panel' }, el('h1', {}, 'Teachers'),
-    el('p', { class: 'muted' }, 'Approved teachers can see everything their colleagues at the same school have here, including yours. They can change only their own.'),
+    el('p', { class: 'muted' }, 'Approved teachers can see everything their colleagues at the same school have here, including yours. Only you can change yours.'),
     el('ul', { class: 'rows' }, people.slice().sort((a, b) => order.indexOf(a.status) - order.indexOf(b.status)).map((p) => el('li', {},
       el('span', { class: 'grow' }, el('b', {}, p.display_name), el('br'), el('span', { class: 'muted' }, p.email)),
       el('span', { class: 'pill ' + p.status }, LABEL[p.status]),
@@ -112,18 +112,18 @@ async function start() {
   else store = await (await import('./store.js')).supabaseStore(config);
 
   const problem = {
-    refused: 'That account could not sign in. Only accounts from listed schools can.',
+    refused: 'That account could not sign in. Use an account from a school on our list.',
     failed: 'Sign-in did not finish. Try again.'
   }[await store.finishSignIn()];
   me = await store.me();
   if (!me) {
-    return screen('Sign in', 'Use your school Google account. New teachers are approved by hand.',
+    return screen('Sign in', 'Use your school Google account. An admin approves each new teacher.',
       problem && el('p', { class: 'error', role: 'alert' }, problem),
       button('Sign in with Google', async (e) => { e.target.disabled = true; try { await store.signIn(); } catch { e.target.disabled = false; toast('Google sign-in did not open. Try again.', true); } }, 'primary'));
   }
   if (me.status !== 'approved') {
     return screen(me.status === 'pending' ? 'Waiting for approval' : 'No access',
-      me.status === 'pending' ? `You are signed in as ${me.email}. Your account needs to be approved before you can use the site.` : `${me.email} does not have access.`,
+      me.status === 'pending' ? `You are signed in as ${me.email}. An admin needs to approve your account before you can use the site.` : `${me.email} does not have access.`,
       me.status === 'pending' && button('Check again', () => location.reload()), button('Sign out', signOut));
   }
   people = await store.teachers();

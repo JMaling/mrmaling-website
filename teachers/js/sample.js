@@ -65,7 +65,7 @@ export function sampleStore() {
   return {
     sample: true,
     me: async () => copy(teachers[0]),
-    signIn: async () => {}, signOut: async () => {},
+    finishSignIn: async () => '', signIn: async () => {}, signOut: async () => {},
     teachers: async () => copy(teachers),
     setStatus: async (id, status) => { teachers.find((t) => t.id === id).status = status; },
     load: async (id) => copy(data[id]),
