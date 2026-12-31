@@ -1,0 +1,7 @@
+{
+  // The teacher site is its own Worker, apart from the student site.
+  "name": "mrmaling-teachers",
+  "compatibility_date": "2026-09-20",
+  "assets": { "directory": "../teachers-dist" },
+  "previews": {}
+}

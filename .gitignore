@@ -25,3 +25,6 @@ supabase/snippets/
 # Impeccable design-review screenshots and hook cache (local only)
 .impeccable/review/
 .impeccable/hook.cache.json
+
+# Built teacher site
+teachers-dist/
