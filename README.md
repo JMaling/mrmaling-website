@@ -36,7 +36,8 @@ The student site does not use Supabase. If it ever does, copy `public/assets/js/
   - `brand.json` - shared fonts and colors for the site and classroom materials
     (public at `/brand.json`). Change shared values here first.
   - `assets/css/tokens.css` - colors, type, shape, motion. Its brand block is
-    copied from `brand.json` by `node scripts/sync-brand.js`.
+    copied from `brand.json` by `node scripts/sync-brand.js`. How to use them:
+    [`docs/STYLE.md`](docs/STYLE.md).
   - `assets/css/site.css` - header, buttons, binder cards, shelf pages, print.
   - `assets/css/resources.css` - the Live Tree page only.
   - `assets/css/fonts.css` and `assets/fonts/` - self-hosted fonts.

@@ -34,6 +34,11 @@ const block = `${START}
   --m-orange: ${s.writing.web.fill}; --d-orange: ${s.writing.web.deep};
   --m-yellow: ${brand.highlighter.color.web}; /* the site title's highlighter */
 
+  /* --t-* is the pale fill of a fact card (ink text on it is 13:1 or better). */
+  --t-blue: ${s.sentences.web.tint};   --t-red: ${s.punctuation.web.tint};
+  --t-green: ${s.partsOfSpeech.web.tint};  --t-purple: ${s.usageAndCapitals.web.tint};
+  --t-orange: ${s.writing.web.tint}; --t-yellow: ${brand.highlighter.tint.web};
+
   --font-display: "${brand.fonts.heading.web}", "${brand.fonts.body.web}", system-ui, sans-serif;
   --font-body: "${brand.fonts.body.web}", Verdana, system-ui, sans-serif;
   ${END}`;
