@@ -111,13 +111,14 @@ async function start() {
   if (config.mode === 'sample') store = (await import('./sample.js')).sampleStore();
   else store = await (await import('./store.js')).supabaseStore(config);
 
-  const back = new URLSearchParams(location.search + '&' + location.hash.slice(1));
-  const refused = back.get('error_description');
-  if (refused) history.replaceState(null, '', location.pathname);
+  const problem = {
+    refused: 'That account could not sign in. Only accounts from listed schools can.',
+    failed: 'Sign-in did not finish. Try again.'
+  }[await store.finishSignIn()];
   me = await store.me();
   if (!me) {
     return screen('Sign in', 'Use your school Google account. New teachers are approved by hand.',
-      refused && el('p', { class: 'error', role: 'alert' }, 'That account could not sign in. Only accounts from listed schools can.'),
+      problem && el('p', { class: 'error', role: 'alert' }, problem),
       button('Sign in with Google', async (e) => { e.target.disabled = true; try { await store.signIn(); } catch { e.target.disabled = false; toast('Google sign-in did not open. Try again.', true); } }, 'primary'));
   }
   if (me.status !== 'approved') {

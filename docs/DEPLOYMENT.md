@@ -100,15 +100,17 @@ etc.). When that day comes:
    `public/assets/js/supabase-config.js` (gitignored) and fill in the same
    two values, or run `supabase start` for a fully local stack.
 
-## 5. Teacher site (not set up yet)
+## 5. Teacher site
 
 Jack approved storing teacher accounts and the Word Bank in Supabase (Dec 2026).
 Do not store student information there.
 
 1. **Supabase project.** Create one, link the CLI, and run `supabase db push`.
-2. **Google sign-in.** Create an OAuth client in Google Cloud with the callback
-   URL Supabase shows under Authentication -> Providers -> Google, and paste its
-   ID and secret there. Turn the Email provider off and leave new sign-ups on:
+2. **Google sign-in.** Create an OAuth client in Google Cloud with
+   `https://teachers.mrmaling.com/` as an authorized redirect URI (the final slash
+   matters), and paste its ID and secret under Authentication -> Providers -> Google
+   in Supabase. Google returns to our site, not to Supabase, so its screen names
+   mrmaling.com. Turn the Email provider off and leave new sign-ups on:
    the next step decides who gets in.
 3. **Sign-up check.** Under Authentication -> Hooks, set "Before User Created"
    to the Postgres function `public.before_teacher_created`.
@@ -116,8 +118,8 @@ Do not store student information there.
    `insert into private.schools (name, google_domain) values ('School', 'school.example');`
 5. **Cloudflare.** Create a second Worker from this repository. Build command:
    `node scripts/build-teacher-site.js`. Deploy command:
-   `npx wrangler deploy --config teachers/wrangler.jsonc`. Set `SUPABASE_URL` and
-   `SUPABASE_ANON_KEY` as build variables, and add `teachers.mrmaling.com` as its
+   `npx wrangler deploy --config teachers/wrangler.jsonc`. Set `SUPABASE_URL`,
+   `SUPABASE_ANON_KEY` and `GOOGLE_CLIENT_ID` as build variables, and add `teachers.mrmaling.com` as its
    custom domain.
 6. **Redirects.** Under Authentication -> URL Configuration, set the site URL to
    `https://teachers.mrmaling.com/`.
