@@ -38,7 +38,7 @@ function render() {
 
 function account() {
   const others = people.filter((p) => p.id !== me.id && p.status === 'approved' && (!me.school_id || p.school_id === me.school_id));
-  const pick = select([[me.id, 'My classes'], ...others.map((p) => [p.id, p.display_name])], viewing, (e) => view(e.target.value));
+  const pick = select([[me.id, 'My Classes'], ...others.map((p) => [p.id, p.display_name])], viewing, (e) => view(e.target.value));
   pick.setAttribute('aria-label', 'Whose classes to view');
   $('account').replaceChildren(el('span', { 'aria-hidden': 'true' }, 'Viewing'), pick,
     ...(store.sample ? [] : [button('Sign out', signOut, 'small')]));
