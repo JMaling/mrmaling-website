@@ -2258,7 +2258,7 @@ function checkSpell(e){
   correct(`Yes! ${cur.name} is spelled right. +${pts}`);
  }else{
   tries++;tiles(v);
-  if(tries>=3){reveal(`The correct spelling is ${cur.name}.`)}
+  if(tries>=3)reveal("");   // no message: the card that opens already shows the name
   else $("fb").className="fb no",$("fb").textContent=`Not quite. Check the colors. ${3-tries} ${3-tries===1?"try":"tries"} left.`;
  }
 }
@@ -2294,7 +2294,7 @@ function reveal(msg,point){
  const f=$("fb");if(f)f.textContent="";   // drop "1 try left" so it does not carry over to the fact card
  answered=true;board();missed.push(cur);progress(false);
  S.forEach(t=>cls(t.name,"last",false));cls(cur.name,"target",false);cls(cur.name,"miss",true);cls(cur.name,"last",true);label(cur.name,"\u2717");
- if(point){clearTimeout(toastT);$("toast").classList.remove("show");pointAt(cur.name,"It's here!",msg)}else toast(msg,"no",2800);after();
+ if(point){clearTimeout(toastT);$("toast").classList.remove("show");pointAt(cur.name,"It's here!",msg)}else if(msg)toast(msg,"no",2800);else if(LIMIT_ON)flash("bad");after();
 }
 function after(){
  peeked=null;showZoom();
