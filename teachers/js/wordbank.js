@@ -1,5 +1,5 @@
 import { el, button, select, field, attempt, ask, flipCard, COLORS } from './ui.js';
-import { slugOf, defOf, weekOf, planningWeek, longDate, ordinal } from './vocab.js';
+import { slugOf, defOf, weekOf, weekSpan, planningWeek, longDate, shortDate, ordinal } from './vocab.js';
 import { weekly } from './weekly.js';
 import { challenges } from './challenges.js';
 
@@ -35,7 +35,7 @@ const unitsFor = (units, g) => {
   const own = units.filter((u) => { const m = u.match(/\((K|\d+\w\w)\)$/); return !m || g === null || m[1] === ordinal(g); });
   return (own.length ? own : units).join('; ') || 'Not set';
 };
-export const wordBack = (data, g, units, week) => [['Class', className(data, g)], ['Unit', unitsFor(units, g)], ['Week', week ? longDate(week) : 'Not set']];
+export const wordBack = (data, g, units, week) => [['Class', className(data, g)], ['Unit', unitsFor(units, g)], ['Week', week ? longDate(weekOf(week)) : 'Not set']];
 
 function words(body, ctx) {
   const { store, data, canEdit, memory } = ctx;
@@ -44,22 +44,34 @@ function words(body, ctx) {
   const q = el('input', { type: 'search', 'aria-label': 'Search words, definitions or units', placeholder: 'Search words, definitions or units', oninput: () => list() });
   const sort = select([['az', 'A to Z'], ['new', 'Newest Taught'], ['added', 'Newest Added']], memory.get('wb-sort') || 'az', () => { memory.set('wb-sort', sort.value); list(); });
   sort.setAttribute('aria-label', 'Sort');
+  const week = el('select', { 'aria-label': 'Week taught', onchange: () => list() });
+  /** Quick choices, then every week that has words. Runs again after a save, which can add a week. */
+  function fillWeeks() {
+    const now = new Date(), kept = week.value, label = (c) => shortDate(weekSpan(c, now)[0]);
+    const weeks = [...new Set(data.words.flatMap((w) => Object.values(w.taught).map(weekOf)))].sort().reverse();
+    week.replaceChildren(new Option('All Weeks', ''), new Option(`This Week (${label('this')})`, 'this'), new Option(`Next Week (${label('next')})`, 'next'),
+      new Option('Last 2 Weeks', 'last2'), new Option('Last 4 Weeks', 'last4'), ...weeks.map((d) => new Option('Week of ' + longDate(d), d)));
+    week.value = [...week.options].some((o) => o.value === kept) ? kept : '';
+  }
   const count = el('span', { class: 'muted', role: 'status' }), rows = el('div', { class: 'groups' });
 
   const keep = (row) => { data.words = [...data.words.filter((w) => w.slug !== row.slug), row]; };
   const byWord = (a, b) => a.word.localeCompare(b.word);
 
   function list() {
-    const s = q.value.trim().toLowerCase();
+    fillWeeks();
+    const s = q.value.trim().toLowerCase(), span = week.value && weekSpan(week.value, new Date());
+    // A word can be taught to each class in a different week, so the week is checked class by class.
+    const inWeek = (w, g) => { if (!span) return true; const t = w.taught[String(g)]; return !!t && weekOf(t) >= span[0] && weekOf(t) <= span[1]; };
     const shown = data.words.filter((w) => !s || [w.word, w.mine, w.mw, w.pos, ...w.units].some((v) => v.toLowerCase().includes(s))).sort(byWord);
     if (sort.value === 'added') shown.sort((a, b) => b.added_at.localeCompare(a.added_at));
-    count.textContent = `${shown.length} of ${data.words.length} Words`;
-    const groups = [...gradesIn(data), null].map((g) => [g, shown.filter((w) => g === null ? !w.grades.length : w.grades.includes(g))])
-      .filter(([g, ws]) => ws.length || (!s && g !== null));
-    rows.replaceChildren(...(groups.length ? groups.map(([g, ws]) => group(g, ws, s)) : [el('p', { class: 'muted' }, data.words.length ? 'No words match.' : 'No words yet.')]));
+    const groups = [...gradesIn(data), null].map((g) => [g, shown.filter((w) => (g === null ? !w.grades.length : w.grades.includes(g)) && inWeek(w, g))])
+      .filter(([g, ws]) => ws.length || (!s && !span && g !== null));
+    count.textContent = `${new Set(groups.flatMap(([, ws]) => ws)).size} of ${data.words.length} Words`;
+    rows.replaceChildren(...(groups.length ? groups.map(([g, ws]) => group(g, ws, s || span)) : [el('p', { class: 'muted' }, data.words.length ? (span && !s ? 'No words were taught in that time.' : 'No words match.') : 'No words yet.')]));
   }
 
-  /** One class. Its title opens and closes it. A search opens every class with a match. */
+  /** One class. Its title opens and closes it. A search or a week opens every class with a match. */
   function group(g, ws, searching) {
     const key = String(g), cards = el('div', { class: 'spread' });
     const latest = (w) => w.taught[key] || w.added_at.slice(0, 10);
@@ -132,6 +144,6 @@ function words(body, ctx) {
       form({ slug: '', word: '', pos: '', mine: '', units: [], grades: [], taught: {} }, 'Add a Word', () => { fresh(); list(); panel.querySelector('input').focus(); }));
     fresh(); body.append(panel);
   }
-  body.append(el('div', { class: 'toolbar' }, q, sort, count), rows);
+  body.append(el('div', { class: 'toolbar' }, q, week, sort, count), rows);
   list();
 }

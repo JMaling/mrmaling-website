@@ -84,6 +84,8 @@ header, `hand.css` the site pages, and `games.css` both map games.
 
 - Pages use the full width of the screen. Only long paragraphs stop at 75
   characters a line.
+- The tabs sit in the middle of the header, between the site title and the
+  Viewing menu. They drop below the title only when the screen is too narrow.
 - Every gap, margin, and padding is one of five steps: 4, 8, 16, 24, or 40px
   (`--s1` to `--s5` in `teachers.css`).
 - Words, questions, classes, and teachers are cards with the same hand-drawn
