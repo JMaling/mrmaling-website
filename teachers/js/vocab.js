@@ -25,6 +25,11 @@ export const planningWeek = (now) => {
   if (day === 4 || day === 5) d.setDate(d.getDate() + 8 - day);
   return iso(monday(d));
 };
+/** The first and last Monday of a week filter: 'this', 'next', 'last2', 'last4' or one Monday's date. */
+export const weekSpan = (choice, now) => {
+  const at = (weeks) => { const d = monday(now); d.setDate(d.getDate() + 7 * weeks); return iso(d); };
+  return { this: [at(0), at(0)], next: [at(1), at(1)], last2: [at(-1), at(0)], last4: [at(-3), at(0)] }[choice] || [choice, choice];
+};
 export const longDate = (s) => fromIso(s).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' });
 export const shortDate = (s) => fromIso(s).toLocaleDateString('en-US', { month: 'short', day: 'numeric' });
 

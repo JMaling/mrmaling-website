@@ -25,12 +25,13 @@ main, .stack { display: flex; flex-direction: column; gap: var(--s3); }
 .top::before { content: ""; position: absolute; inset: auto 0 -1px; height: 18px; background: url(../hand/strip.svg) center / 100% 100% no-repeat; }
 .top::after { content: ""; position: absolute; inset: auto 0 -5px; height: 10px; z-index: 1; border: 0 solid; border-width: 0 10px; border-image: url(../hand/rule.svg) 0 10 fill / 0 10px stretch; }
 body::before { content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none; background: url(../hand/ground.svg) center top / max(100%, 1100px) auto repeat-y; }
-.top > .wrap:first-child { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--s2) var(--s4); padding-block: var(--s3) var(--s2); }
+/* Title, tabs and menu share one row, with the tabs in the middle. They drop below the title when the screen is too narrow. */
+.top > .wrap { display: grid; grid-template-columns: minmax(max-content, 1fr) auto minmax(max-content, 1fr); align-items: center; gap: var(--s2) var(--s4); padding-block: var(--s3) var(--s2); }
 .brand { font-size: 25px; }
 .brand span { background: var(--m-yellow); padding: .05em .4em; margin-left: -.4em; border-radius: .9em .3em 1em .4em / .5em .9em .4em .8em; }
-.account { display: flex; align-items: center; gap: var(--s2); }
-.account select { font-weight: 700; max-width: 240px; }
-.tabs, .subtabs { display: flex; flex-wrap: wrap; } .subtabs { margin-left: calc(-1 * var(--s3)); } .tabs { padding-left: calc(var(--s5) - var(--s3)); }
+.account { display: flex; align-items: center; justify-content: flex-end; gap: var(--s2); } .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.account select { font-weight: 700; max-width: 200px; }
+.tabs, .subtabs { display: flex; flex-wrap: wrap; } .subtabs { margin-left: calc(-1 * var(--s3)); } .tabs { margin-inline: calc(-1 * var(--s3)); }
 /* Tabs turn bold. The hidden bold copy holds the width, so nothing shifts. */
 .tabs button, .subtabs button { position: relative; display: flex; align-items: center; gap: var(--s2); font: 400 18px var(--font-body); color: var(--ink); min-height: 48px; padding: 0 var(--s3); text-align: left; background: none; border: 0; cursor: pointer; }
 .tabs [data-t]::before, .subtabs [data-t]::before { content: attr(data-t); display: block; font-weight: 700; height: 0; overflow: hidden; visibility: hidden; }
@@ -115,7 +116,9 @@ input[type=checkbox], input[type=radio] { width: 20px; height: 20px; margin: 0; 
 .toast { position: fixed; left: 50%; bottom: var(--s4); transform: translateX(-50%); max-width: min(520px, calc(100vw - 32px)); background: var(--ink); color: #fff; padding: var(--s3) var(--s4); border-radius: 10px; font-weight: 700; z-index: 20; } .toast.bad { background: var(--d-red); }
 dialog { max-width: min(460px, calc(100vw - 32px)); background: none; color: var(--ink); border: solid transparent; border-width: var(--s4); border-image: url(../hand/paper-s.svg) 24 fill / 24px stretch; padding: 0; } dialog::backdrop { background: rgb(0 0 0 / .45); }
 .print { display: none; }
+@media (max-width: 1400px) { .viewing { display: none; } }
+@media (max-width: 1240px) { .top > .wrap { grid-template-columns: 1fr auto; } .tabs { grid-area: 2 / 1 / 3 / -1; } .viewing { display: inline; } }
 /* Phones use the same steps, one size down around the page. */
-@media (max-width: 720px) { :root { --s5: 24px; } .wrap { padding-inline: var(--s3); } .tabs { padding-left: var(--s1); } .tabs button, .subtabs button { padding: 0 var(--s2); font-size: 17px; } .subtabs { margin-left: calc(-1 * var(--s2)); } :is(.tabs, .subtabs) button[aria-current]::after { left: var(--s2); right: var(--s2); } .sheet { border-width: var(--s4) var(--s3); padding-inline: 0; } select { padding-right: 40px; } .inline { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 720px) { :root { --s5: 24px; } .wrap { padding-inline: var(--s3); } .top > .wrap { grid-template-columns: minmax(0, 1fr); } .tabs { grid-area: auto; order: 3; margin-inline: calc(-1 * var(--s2)); } .account { justify-content: flex-start; } .tabs button, .subtabs button { padding: 0 var(--s2); font-size: 17px; } .subtabs { margin-left: calc(-1 * var(--s2)); } :is(.tabs, .subtabs) button[aria-current]::after { left: var(--s2); right: var(--s2); } .sheet { border-width: var(--s4) var(--s3); padding-inline: 0; } select { padding-right: 40px; } .inline { grid-template-columns: minmax(0, 1fr); } }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
 @media print { body::before { display: none; } body { background: #fff; } body > :not(.print) { display: none !important; } .print { display: block; } .print li { margin: 0 0 var(--s2) var(--s4); break-inside: avoid; } }

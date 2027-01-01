@@ -26,7 +26,7 @@ function render() {
   $('tabs').replaceChildren(...Object.entries(TABS).filter(([, x]) => !x.admin || (me.is_admin && mine())).map(([k, x]) => {
     const waiting = k === 'teachers' ? people.filter((p) => p.status === 'pending').length : 0;
     return el('button', { type: 'button', 'aria-current': k === t ? 'page' : null, onclick: () => { tab = k; memory.set('tab', k); render(); } },
-      el('span', { 'data-t': x.label }, x.label), waiting ? el('span', { class: 'count' }, `${waiting} waiting`) : null);
+      el('span', { 'data-t': x.label }, x.label), waiting ? el('span', { class: 'count', title: `${waiting} waiting for approval` }, String(waiting), el('span', { class: 'sr' }, ' waiting for approval')) : null);
   }));
   const who = people.find((p) => p.id === viewing);
   $('notice').replaceChildren(
@@ -40,7 +40,7 @@ function account() {
   const others = people.filter((p) => p.id !== me.id && p.status === 'approved' && (!me.school_id || p.school_id === me.school_id));
   const pick = select([[me.id, 'My Classes'], ...others.map((p) => [p.id, p.display_name])], viewing, (e) => view(e.target.value));
   pick.setAttribute('aria-label', 'Whose classes to view');
-  $('account').replaceChildren(el('span', { 'aria-hidden': 'true' }, 'Viewing'), pick,
+  $('account').replaceChildren(el('span', { class: 'viewing', 'aria-hidden': 'true' }, 'Viewing'), pick,
     ...(store.sample ? [] : [button('Sign Out', signOut, 'small')]));
 }
 

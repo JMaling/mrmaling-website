@@ -55,3 +55,14 @@ test('spreadsheet cells cannot run as formulas', async () => {
   const v = await load();
   assert.equal(v.csv([['=1+1', 'a "b"']]), '\ufeff"\'=1+1","a ""b"""');
 });
+
+test('week filters cover whole school weeks', async () => {
+  const { weekSpan } = await load();
+  const fri = new Date(2027, 0, 1), sat = new Date(2027, 0, 2);
+  assert.deepEqual(weekSpan('this', fri), ['2026-12-28', '2026-12-28']);
+  assert.deepEqual(weekSpan('this', sat), ['2027-01-04', '2027-01-04']);
+  assert.deepEqual(weekSpan('next', fri), ['2027-01-04', '2027-01-04']);
+  assert.deepEqual(weekSpan('last2', fri), ['2026-12-21', '2026-12-28']);
+  assert.deepEqual(weekSpan('last4', fri), ['2026-12-07', '2026-12-28']);
+  assert.deepEqual(weekSpan('2026-11-16', fri), ['2026-11-16', '2026-11-16']);
+});
