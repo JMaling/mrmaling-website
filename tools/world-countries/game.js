@@ -362,7 +362,7 @@ function checkSpell(e){
   correct(`Yes! ${cur.name} is spelled right. +${pts}`);
  }else{
   tries++;tiles(v);$("ans").value="";$("ans").focus({preventScroll:true});
-  if(tries>=3)reveal(`The correct spelling is ${cur.name}.`);
+  if(tries>=3)reveal("");   // no message: the card that opens already shows the name
   else if(LIMIT_ON)flash("bad");else toast("Try Again!","no",1500);   // over the globe, like the right-answer pop-up; never in the card
  }
 }
@@ -399,7 +399,7 @@ function correct(msg){
 function reveal(msg,point){
  answered=true;board();missed.push(cur);progress(false);
  LIST.forEach(t=>cls(t.name,"last",false));cls(cur.name,"target",false);cls(cur.name,"miss",true);cls(cur.name,"last",true);label(cur.name,"\u2717");
- if(point){clearTimeout(toastT);$("toast").classList.remove("show");pointAt(cur.name,"It's here!",msg)}else toast(msg,"no",2800);after();
+ if(point){clearTimeout(toastT);$("toast").classList.remove("show");pointAt(cur.name,"It's here!",msg)}else if(msg)toast(msg,"no",2800);else{clearTimeout(toastT);$("toast").classList.remove("show");if(LIMIT_ON)flash("bad")}after();   // an empty message also clears a leftover "Try Again!"
 }
 // After an answer: the country's fact card, and a button for the next question.
 function after(){
