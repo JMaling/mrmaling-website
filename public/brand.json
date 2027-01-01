@@ -16,7 +16,7 @@
     }
   },
   "strands": {
-    "note": "The same five categories and hues on the site and the anchor charts. Web fill sits behind ink text; web deep is for lines and text. Web tint is the pale fill of a fact card. Classroom base is for bands, titles, and borders.",
+    "note": "The same six categories and hues on the site and the anchor charts. Web fill sits behind ink text; web deep is for lines and text. Web tint is the pale fill of a fact card. Classroom base is for bands, titles, and borders.",
     "sentences": {
       "label": "Sentences",
       "hue": "blue",
@@ -46,6 +46,12 @@
       "hue": "orange",
       "web": { "fill": "#FFB04D", "deep": "#A85200", "tint": "#FFE6C6" },
       "classroom": { "base": "#B34700", "deep": "#7A3000", "tint": "#FDF0E6" }
+    },
+    "wordParts": {
+      "label": "Word Parts",
+      "hue": "teal",
+      "web": { "fill": "#6FD3DB", "deep": "#0B6B75", "tint": "#D3F1F4" },
+      "classroom": { "base": "#0B6B75", "deep": "#07474E", "tint": "#E4F3F4" }
     }
   },
   "grades": {
@@ -68,7 +74,7 @@
   },
   "rules": [
     "Color never carries meaning alone. Name the strand or grade in words too.",
-    "On the site, the five strand hues mark reference categories. The header strip and the games also use them, and there a fact card always names its category in words.",
+    "On the site, the strand hues mark reference categories. The header strip and the games also use them, and there a fact card always names its category in words.",
     "Text on a web strand fill is ink. Text on a classroom strand or grade base is white."
   ],
   "openDecisions": [],
