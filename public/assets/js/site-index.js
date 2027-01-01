@@ -148,11 +148,11 @@ window.SITE_INDEX = [
   "k": "dangling modifier describing words"
  },
  {
-  "t": "Active Voice",
+  "t": "Passive Voice",
   "w": "References › Sentences",
-  "u": "/reference/sentences/active-voice/",
+  "u": "/reference/sentences/passive-voice/",
   "c": "blue",
-  "k": "passive voice"
+  "k": "active voice was were by"
  },
  {
   "t": "Punctuation",

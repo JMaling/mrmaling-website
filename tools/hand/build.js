@@ -27,6 +27,8 @@ const stripOf=(n,cols,tl)=>W(''+n+'.svg',svg(1400,20,cols.map((c,i)=>{const [a,b
 const TL=[[5.6,3,0,3],[2.6,5.4,-3,-2],[5.8,3.4,2,3],[2.4,4.8,-2,2],[5.2,2.8,-3,0]];stripOf('strip',['blue','red','green','purple','orange'],TL);stripOf('strip2',['purple','orange','blue','green','red'],[[2.6,5.2,0,-2],[5.6,3,3,2],[2.8,5.6,-2,-3],[5.4,2.6,2,3],[3,5.2,-3,0]]);stripOf('strip3',['green','purple','red','orange','blue'],[[5.2,2.6,0,3],[5.6,3.2,-2,2],[2.6,5.4,3,-2],[5.4,3,2,3],[2.8,5,-3,0]]);
 W('paper-s.svg',svg(900,300,box(5,5,888,288,14,4,'#fff',511,'',1.6)));
 W('paper.svg',svg(900,900,box(5,5,888,888,14,4,'#fff',502,'',1.6)));
+// outline only: laid over a poster's edges, so the picture runs right up to the line
+W('frame.svg',svg(900,900,box(5,5,888,888,14,4,'none',502,'',1.6)));
 W('box'+'.svg',svg(260,64,box(4,4,251,55,10,3.4,'#fff',23,'',.9)));
 W('box-main.svg',svg(260,64,pth(curve((seed(7),K.boxPts(8,8,248,52,9,.6)),true))+box(3.5,3.5,248,51,9,3,Y,41,'',.9)));
 {const card=(n,w,h,fill,sd,lw=3)=>W(''+n+'.svg',svg(w,h,pth(curve((seed(sd),K.boxPts(9,9,w-13,h-13,12,.7)),true))+box(4,4,w-13,h-13,12,lw,fill,sd+30,'',1)));

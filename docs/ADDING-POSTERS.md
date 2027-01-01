@@ -48,3 +48,12 @@ color to `PAL` in `tools/hand/build.js`, then add the shelf to `content.js`.
   Examples are general history facts.
 - Ink outlines, boxes and the highlighter are hand-drawn, like the site.
 - Text is never smaller than 80 px on the 2400 px poster (0.8 in).
+- Every poster uses the same sizes and spaces: title 240 px, text 144 px on a
+  172 px line, lines with labels 264 px, and gaps of 16, 48, 64, 80 or 176 px.
+  When words do not fit, shorten the words and leave the spacing alone.
+- No orphans. Keep an example on one line when it fits. When it needs two, break
+  it into even parts. `build.js` prints FIX when a last line is too short.
+- Say a sentence "is a complete thought". It never "has" or "contains" one.
+- Say "and FANBOYS", as in "Use a comma and FANBOYS."
+- On the site, the hand-drawn outline (`frame.svg`) sits over the poster's
+  edges, so the color bar meets the line. The outline is not part of the PDF.
