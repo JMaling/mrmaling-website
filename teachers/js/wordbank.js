@@ -1,9 +1,8 @@
 import { el, button, select, field, attempt, ask, flipCard, COLORS } from './ui.js';
 import { slugOf, defOf, weekOf, weekSpan, planningWeek, longDate, shortDate, ordinal } from './vocab.js';
 import { weekly } from './weekly.js';
-import { challenges } from './challenges.js';
 
-const SECTIONS = { words: ['Words', words], weekly: ['Weekly Vocabulary', weekly], challenges: ['Challenge Questions', challenges] };
+const SECTIONS = { words: ['Words', words], weekly: ['Weekly Vocabulary', weekly] };
 
 /** ctx: { store, data, canEdit, memory } */
 export function wordBank(main, ctx) {
