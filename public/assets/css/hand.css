@@ -1,0 +1,97 @@
+/* The hand-drawn look for the site pages: Home, shelves, posters, search and the debate page. The rules are in docs/STYLE.md; the art is drawn by tools/hand/build.js.
+   Lines are SVGs stretched by border-image, so they keep their thickness and round ends at any width. */
+.wrap{position:relative}
+.shelf{display:block;height:10px;position:relative;z-index:2}
+.shelf::before{content:"";position:absolute;inset:0;border:0 solid;border-width:0 10px;border-image:url(../hand/shelf.svg) 0 10 fill / 0 10px stretch}
+/* buttons keep a box: a box now means "press me" */
+.hbtn{display:inline-flex;align-items:center;justify-content:center;gap:10px;height:54px;padding:0 6px;line-height:1;background:none;cursor:pointer;font:800 19px var(--font-display);color:var(--ink);text-decoration:none;white-space:nowrap;transition:transform var(--t) var(--ease)}
+.hbtn.main{border-width:9px 20px 15px 15px;border-image-width:14px 18px;border-image-source:url(../hand/box-main.svg)}
+.hbtn:hover{transform:translateY(-3px)}.hbtn:active{transform:none}
+svg.arrow{width:22px;height:16px;flex:none;transition:transform var(--t) var(--ease)}
+a:hover>svg.arrow{transform:translateX(5px)}
+.hd~main p{color:var(--ink)}
+.sec-h{margin:30px 0 14px}
+/* games */
+.games2{display:grid;grid-template-columns:1.1fr 1fr;gap:28px 44px}
+.games2 section{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:22px;align-items:center}
+.games2 section+section{grid-template-columns:minmax(0,.72fr) minmax(0,1fr)}
+.games2 h3{font-size:clamp(25px,2.2vw,30px);margin-bottom:6px}
+.games2 p{margin-bottom:14px}
+.art{display:block;width:100%;height:auto}
+.pic{display:block;transition:transform 500ms cubic-bezier(.3,1.5,.5,1)}
+.games2 section:has(.hbtn:hover) .pic,.pic:hover{transform:translateY(-7px)}
+/* reference: every topic is a book on its shelf */
+.strands{display:grid;grid-template-columns:repeat(5,auto);gap:34px 16px;align-items:start;margin-top:6px}
+.books{display:block;height:auto;max-width:100%;overflow:visible;margin-left:8px;position:relative;z-index:1;margin-bottom:-6px}
+.bk{cursor:pointer}.bk .lift{transition:transform 450ms cubic-bezier(.3,1.6,.5,1)}
+.strand h3{font-size:23px;margin:10px 0 4px 10px}
+.strand h3 a,.strand li a{text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
+.strand li a{min-height:36px;padding-block:3px;font-weight:700;line-height:1.25}
+.strand{display:flex;flex-direction:column}.strand h3{align-self:flex-start}
+.strand ul{flex:1;border:solid transparent;border-width:12px 10px 12px 21px;border-image:url(../hand/list.svg) 14 fill/14px stretch}
+@media(min-width:1280px){.strand li{white-space:nowrap}.strand li a{font-size:clamp(16.5px,1.3vw,18px)}}
+.strand li .mk{background-size:0 92%,0 52%}
+.strand li a:hover .mk,.strand li a:focus-visible .mk{background-size:100% 100%,96% 58%}
+.strand li{break-inside:avoid}
+.strand:has(h3 a:hover) .bk .lift,.others>div>div:has(>a:hover) .bk .lift{transform:translateY(-7px)}
+.strand:has(li:nth-child(1) a:is(:hover,:focus-visible)) .bk:nth-child(1) .lift,.strand:has(li:nth-child(2) a:is(:hover,:focus-visible)) .bk:nth-child(2) .lift,.strand:has(li:nth-child(3) a:is(:hover,:focus-visible)) .bk:nth-child(3) .lift,.strand:has(li:nth-child(4) a:is(:hover,:focus-visible)) .bk:nth-child(4) .lift,.strand:has(li:nth-child(5) a:is(:hover,:focus-visible)) .bk:nth-child(5) .lift,.strand:has(li:nth-child(6) a:is(:hover,:focus-visible)) .bk:nth-child(6) .lift,.strand:has(li:nth-child(7) a:is(:hover,:focus-visible)) .bk:nth-child(7) .lift,.strand:has(li:nth-child(8) a:is(:hover,:focus-visible)) .bk:nth-child(8) .lift,.bk:hover .lift{transform:translateY(-14px)}
+.strand:has(.bk:nth-child(1):hover) li:nth-child(1) .mk,.strand:has(.bk:nth-child(2):hover) li:nth-child(2) .mk,.strand:has(.bk:nth-child(3):hover) li:nth-child(3) .mk,.strand:has(.bk:nth-child(4):hover) li:nth-child(4) .mk,.strand:has(.bk:nth-child(5):hover) li:nth-child(5) .mk,.strand:has(.bk:nth-child(6):hover) li:nth-child(6) .mk,.strand:has(.bk:nth-child(7):hover) li:nth-child(7) .mk,.strand:has(.bk:nth-child(8):hover) li:nth-child(8) .mk{background-size:100% 100%,96% 58%}
+/* assignments */
+.big-link{display:inline-flex;align-items:center;gap:10px;min-height:44px;font-weight:700;font-size:20px;text-underline-offset:4px;text-decoration-thickness:2px}
+/* page titles sit on the page */
+.title2{padding:10px 0 6px}
+.title2 h1{font-size:clamp(36px,4.6vw,56px)}
+.title2 h1 .mk{margin-left:0}
+.title2 p{max-width:62ch;font-size:20px;margin-top:12px}
+/* the white sheet that holds a page's resources; the title sits above it */
+.paper{border:solid transparent;border-width:30px 34px;border-image:url(../hand/paper.svg) 24 fill / 24px stretch;margin-top:22px;margin-inline:-8px}
+.paper-s{border-image-source:url(../hand/paper-s.svg)}
+.paper .spread,.paper .wall{margin-top:0}
+.acts{display:flex;flex-wrap:wrap;gap:16px 24px;align-items:center;justify-content:space-between}.acts>div{display:flex;flex-wrap:wrap;gap:12px}
+.poster-img{display:block;width:100%;height:auto;margin-top:18px;border:solid transparent;border-width:9px 12px 12px 9px;border-image:url(../hand/paper.svg) 24/24px stretch}
+.post h2 a{text-decoration:none}
+.stand img{display:block;height:228px;width:auto;max-width:100%;object-fit:contain;border:3px solid var(--ink);border-radius:4px;transition:transform 500ms cubic-bezier(.3,1.5,.5,1)}.post:hover .stand img{transform:translateY(-9px)}
+.results2{display:grid}.results2 a{position:relative;display:flex;flex-wrap:wrap;align-items:center;gap:2px 16px;min-height:58px;padding:10px 0;text-decoration:none;font-weight:700;font-size:20px}
+.results2 a .mk{margin-left:0;padding-left:0;background-size:0 92%,0 52%}.results2 a:is(:hover,:focus-visible) .mk{background-size:100% 100%,96% 58%}.results2 small{font-weight:400;font-size:17px;color:var(--ink-soft)}
+.results2 a:not(:last-child)::after{content:"";position:absolute;left:0;right:0;bottom:-4px;height:8px;border:0 solid;border-width:0 8px;border-image:url(../hand/thin.svg) 0 8 fill / 0 8px stretch}
+/* shelf pages */
+.wall{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:34px 22px;margin-top:26px}
+.stand{height:232px;display:flex;align-items:flex-end;justify-content:center;margin-bottom:-5px;position:relative;z-index:1}
+.sheet-art{height:232px;width:auto;transition:transform 500ms cubic-bezier(.3,1.5,.5,1)}.post:hover .sheet-art{transform:translateY(-9px)}
+.soon{width:176px;height:228px;display:grid;place-items:center;text-align:center;padding:30px;background:url(../hand/corners.svg) center/100% 100% no-repeat;font-weight:700;margin-bottom:6px}
+.post h2{font-size:23px;margin-top:6px;text-align:center}.post p{text-align:center;font-size:16px}
+.others{margin-top:52px}.others>h2{font-size:28px;margin-bottom:16px}
+.others>div{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:26px 22px;align-items:end}
+.others a{display:block;text-decoration:none;font:800 21px/1.3 var(--font-display)}
+.others .mk{margin-left:8px}
+/* assignment page: a drawn card for each link and each fact, in the current site's colors */
+.spread{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:0 26px;margin-top:22px}
+.sources{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;align-content:stretch}
+.sources article,:is(aside,.morefacts) article{border:solid transparent;border-width:20px 26px 24px 24px;border-image:url(../hand/card.svg) 22 fill/22px stretch;transition:transform var(--t) var(--ease)}
+.sources article:nth-child(3n+2){border-image-source:url(../hand/card2.svg)}
+:is(aside,.morefacts) article{border-width:16px 22px 20px 20px;border-image-source:url(../hand/fact.svg)}:is(aside,.morefacts) article:nth-child(odd){border-image-source:url(../hand/fact2.svg)}
+.sources article:is(:hover,:focus-within){transform:translateY(-4px)}
+.sources h2{font-size:24px;line-height:1.2}.sources h2 a{text-decoration-thickness:2px;text-underline-offset:4px}.sources h2 a:hover{background:var(--m-blue)}
+.sources .from{font-weight:700;color:#1D5FC4;color:var(--d-blue)!important;margin:4px 0 8px}
+.note{margin-top:14px;font-size:17px;border:solid transparent;border-width:10px 14px;border-image:url(../hand/note.svg) 12 fill/12px stretch}
+.note .mk{margin-left:0;padding-left:0;background:none;font-weight:700}
+aside{display:flex;flex-direction:column;gap:16px;margin-top:-54px}aside h2{font-size:28px;line-height:38px}
+aside article{flex:1 0 auto}
+:is(aside,.morefacts) h3{font-size:20px;margin-bottom:4px}:is(aside,.morefacts) p{font-size:17px;line-height:1.5}:is(aside,.morefacts) small{display:block;font-size:16px;font-style:italic;color:var(--ink-soft);margin-top:6px}
+.morefacts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px 20px;margin-top:20px}
+.post{outline-offset:6px}.post h2 .mk{background-size:0 92%,0 52%;transition:background-size 280ms}.post:target h2 .mk{background-size:100% 100%,96% 58%}
+@media(max-width:1279px){.strands{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:1180px){.morefacts{grid-template-columns:repeat(2,minmax(0,1fr))}.games2{grid-template-columns:1fr}.games2 section,.games2 section+section{grid-template-columns:minmax(0,300px) minmax(0,1fr)}.games2 section+section .art{max-width:210px;margin:auto}.strands{grid-template-columns:repeat(3,minmax(0,1fr))}.spread{grid-template-columns:minmax(0,1fr) 290px;gap:0 22px}aside article{flex:none}.sources{grid-template-columns:1fr}}
+@media(max-width:860px){.spread{grid-template-columns:1fr}aside{margin-top:26px}.others>div{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:360px){.others a{font-size:18px}}
+@media(max-width:700px){.morefacts{grid-template-columns:1fr}.strands{grid-template-columns:1fr;gap:26px}.strand li a{min-height:44px}.games2 section,.games2 section+section{grid-template-columns:1fr;gap:10px}.games2 .art{max-width:330px}.games2 section+section .art{max-width:200px;margin:0}.paper{border-width:22px 18px;margin-inline:-10px}.acts .hbtn{flex:1}.acts>div{width:100%}.wall{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 14px}.stand{height:200px}.sheet-art{height:196px}.soon{width:100%;max-width:150px;height:194px;padding:14px}.post h2{font-size:20px}}
+@media(prefers-reduced-motion:reduce){.pic,.bk .lift,.hbtn,.sheet-art{transform:none!important}}
+/* Home: the highlighter line divides the main sections, in a new color order each time. References has a flat color; the page's pattern runs on behind it */
+.band{position:relative;isolation:isolate;padding:44px 0 50px}
+.b-ref{--band:var(--band-references)}.b-ref::before{content:"";position:absolute;z-index:-2;top:0;bottom:0;left:calc(50% - 50vw);width:100vw;background:var(--band)}
+.band+.band::after{content:"";position:absolute;z-index:-1;top:-13px;left:calc(50% - 50vw);width:100vw;height:23px;background:url(../hand/rule2.svg) center bottom/100% 10px no-repeat,url(../hand/strip2.svg) center top/100% 18px no-repeat}.b-class::after{background-image:url(../hand/rule2.svg),url(../hand/strip3.svg)!important}
+.b-class{padding-bottom:60px}.b-games{padding-top:14px}
+.band .sec-h{margin:0 0 22px}.band .sec-h h2{font-size:clamp(38px,4.4vw,54px);line-height:1.05}
+.band .sec-h p{font-size:19px;margin-top:6px}
+.home+.ft{margin-top:0;background:#fff}
+@media(max-width:700px){.band{padding:34px 0 40px}.b-games{padding-top:14px}}

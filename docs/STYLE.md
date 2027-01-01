@@ -1,0 +1,82 @@
+# Site Style
+
+How mrmaling.com should look. Fonts and colors come from
+[`public/brand.json`](../public/brand.json); everything else is in
+[`tokens.css`](../public/assets/css/tokens.css). This page says how to use them.
+
+The hand-drawn outlines, lines, books, map and globe are drawn by
+`node tools/hand/build.js` into `public/assets/hand/`. `site.css` holds the
+header, `hand.css` the site pages, and `games.css` both map games.
+
+## Boxes
+
+- A box is a button, a field, a list, a fact, a source card, a pop-up, or the
+  one white sheet on an inner page. Nothing else gets a box.
+- Every box has an uneven, hand-drawn ink outline with rounded corners.
+- A page title sits above the white sheet, never inside it.
+- The space inside a fact box is even on all four sides.
+- The debate page keeps a separate box for each link and each fact.
+
+## Lines and highlights
+
+- Shelf lines are thin and flat, the same as the line under the header colors.
+- The five header colors have straight edges, and each is slightly askew.
+- A highlight's left edge lines up with the text below it, not its first letter.
+
+## Home
+
+- The highlighter line from the header (five colors over an ink line) divides
+  the main sections. Each one puts the five colors in a different order.
+- References sits on a flat, strong color, `--band-references`, edge to edge.
+- Games and Class Assignments show the page's colored circles. The pattern runs
+  on behind References, so it picks up again below as if it never stopped.
+- The section title is the largest text in its section.
+- A topic list is one column on white, under its shelf of books.
+
+## Hover
+
+- Only the thing being pointed at moves: one book, or one game's picture.
+- A tab turns bold. It is never underlined.
+
+## Games
+
+- The side panel (question, progress bar, and state or country outline) keeps an
+  outline and a white background.
+- Each fact has its own color and outline. Boxes that touch never share a color.
+- Fifty States pairs Population with Area, and GDP with GDP / Capita.
+- No extra space under the state or country name.
+
+## Fact library
+
+- One fact is one card. It shows the state or country, the fact, and the
+  category, and nothing else.
+- Each state or country has a pile. Newest facts come first, and the last card
+  says how many facts are still locked.
+- One button stacks every open fact together, and the same button splits them.
+- Search is one small field on the button's row.
+- No paragraph under the "X of X Facts Unlocked" line.
+- The category sets the card's color, and is always named on the card:
+
+| Color | Categories |
+| --- | --- |
+| `--t-blue` | Geography |
+| `--t-green` | Nature, plants, and animals |
+| `--t-orange` | History, government |
+| `--t-purple` | Culture, religions, and holidays |
+| `--t-yellow` | Economy, top exports |
+| `--t-red` | People, science, inventions |
+| `--sheet` | Facts still locked |
+
+## Small screens
+
+- Up to 860px wide, search is a magnifying glass at the end of the tabs. A tap
+  opens the field over the tabs. Escape or a tap elsewhere closes it.
+- Up to 700px wide, a game shows New Round, Options, and Library in one row.
+  Options opens the region or continent, the round size, and the toggles.
+- Buttons and links are at least 44px high.
+
+## Words
+
+- Title Case for titles, buttons, tabs, and labels. Button text is centered.
+- The section is "References," never "Reference" or "Reference Resources."
+- "GDP / Capita," with "(PPP)" only where the figures are PPP.

@@ -24,6 +24,8 @@
   Cache-Control: no-cache
 /assets/js/*
   Cache-Control: no-cache
+/assets/hand/*
+  Cache-Control: no-cache
 /resources/*
   Cache-Control: no-cache
 /reference/*

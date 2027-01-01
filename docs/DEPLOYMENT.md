@@ -17,10 +17,13 @@ a static site like this one - the difference is config lives in
 
 - [x] GitHub repo created and pushed
 - [x] Domain's nameservers pointed at Cloudflare
-- [ ] Cloudflare Worker project connected to the repo
-- [ ] mrmaling.com attached as a custom domain on the Worker project
-- [ ] Supabase project created and linked (not needed yet - nothing on the
-      site talks to a database yet)
+- [x] Cloudflare Worker project connected to the repo: pushes to `main` publish,
+      and pull requests get a preview build
+- [x] mrmaling.com attached as a custom domain on the Worker project
+- The student site does not use Supabase. The teacher site does (section 5).
+- [ ] `BEA_API_KEY` repository secret, for the weekly state GDP refresh. Without
+      it, `.github/workflows/refresh-bea.yml` fails each Monday and the figures
+      stay as they are.
 
 ## 1. GitHub
 

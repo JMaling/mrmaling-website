@@ -56,7 +56,7 @@ function gFill(n){const c=EL[n]&&EL[n].classList;if(!c)return"#d9d4c8";
 function gFit(){const mb=mapbox,lg=$("legend");if(!GL.on||!mb||!lg)return;
  if(innerWidth<=900){mb.style.height="";return}
  // The page opens scrolled past the site header, so size the globe for that view; the key is pinned to the bottom of the screen.
- const sh=document.querySelector(".site-header"),lead=sh?sh.offsetHeight:0,bar=lg.closest(".legend-bar")||lg;
+ const sh=document.querySelector(".hd"),lead=sh?sh.offsetHeight:0,bar=lg.closest(".legend-bar")||lg;
  const top=mb.getBoundingClientRect().top+scrollY-lead;
  mb.style.height=Math.max(320,Math.round(innerHeight-top-bar.offsetHeight-8))+"px";GL.dirty=true}
 addEventListener("resize",()=>gFit());if(document.fonts&&document.fonts.ready)document.fonts.ready.then(()=>gFit());
@@ -213,7 +213,7 @@ function gHit(px,py){
  return null}
 // ---- mouse, touch, keyboard ----
 const gPtr=new Map();let gDrag=null,gPinch=null,gSup=false;
-const gBg=el=>!el.closest(".panel,.opts,.zctl,.site-header,.game-top,footer,#srcLink,.legend,.unlock,.toast,#gkb,button,a,select,input,label,aside,.zoombox,.side");
+const gBg=el=>!el.closest(".panel,.opts,.zctl,.hd,.game-top,footer,#srcLink,.legend,.unlock,.toast,#gkb,button,a,select,input,label,aside,.zoombox,.side");
 document.addEventListener("pointerdown",e=>{if(!GL.on||!gBg(e.target)||(e.pointerType==="mouse"&&e.button!==0))return;
  if(e.pointerType==="mouse")e.preventDefault();   // no text selection while grabbing the globe
  gPtr.set(e.pointerId,[e.clientX,e.clientY]);GL.tgt=null;GL.vel=null;

@@ -1,6 +1,7 @@
 /* Design tokens for mrmaling.com: color, type, shape and motion. Shared
    fonts and colors come from /brand.json (see the brand block below).
-   Every page loads this first.
+   Every page loads this first. The rules for using them are in
+   docs/STYLE.md.
 
    Look: a class handout kept in a binder. Warm paper, warm black ink,
    hard ink outlines with an offset "shelf" shadow, and five highlighter
@@ -25,6 +26,11 @@
   --m-orange: #FFB04D; --d-orange: #A85200;
   --m-yellow: #FFE45C; /* the site title's highlighter */
 
+  /* --t-* is the pale fill of a fact card (ink text on it is 13:1 or better). */
+  --t-blue: #D6E7FF;   --t-red: #FFDCD8;
+  --t-green: #D9F2D1;  --t-purple: #E9DEFF;
+  --t-orange: #FFE6C6; --t-yellow: #FFF4B8;
+
   --font-display: "Bricolage Grotesque", "Atkinson Hyperlegible", system-ui, sans-serif;
   --font-body: "Atkinson Hyperlegible", Verdana, system-ui, sans-serif;
   /* brand:end */
@@ -35,6 +41,10 @@
   --rule: #C3D3EC;         /* dashed dividers, decorative only */
   --wash: #D5E6FF;        /* hover wash on paper */
   --ink-shelf: #AEB6CC;    /* shelf shadow under ink panels */
+
+  /* Flat color behind References on Home. The other sections show the page's
+     own circles. */
+  --band-references: #FFE680;
 
   /* Wood and shelf materials */
   --wood: #B5835A;         /* plank face */

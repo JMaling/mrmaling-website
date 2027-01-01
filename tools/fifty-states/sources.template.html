@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="The numbered sources behind every fact in the Fifty States Challenge.">
 __ICON__
-<title>Sources: Fifty States Challenge &mdash; Mr. Maling's Website</title>
+<title>Sources: Fifty States Challenge | Mr. Maling's Website</title>
 __HEAD_LINKS__
 <style>
 :root{color-scheme:light;
@@ -237,24 +237,25 @@ body>.wrap,body>main{width:100%}
 /* Body text: avoid leaving a single word alone on the last line */
 p,li,dd,figcaption,small,blockquote,.lead,.note,.prompt,.tries,.fb,.more{text-wrap:pretty}
 </style>
+<link rel="stylesheet" href="/assets/css/games.css?v=20261231-1">
 </head>
-<body>
+<body class="read">
 __SITE_HEADER__
 <div class="game-top">
   <div class="wrap">
     <div>
       <h1>Fifty States <span>Sources</span></h1>
       <p class="tag">Where every fact in the Fifty States Challenge comes from.</p>
-      <a class="back" href="index.html">&larr; Back to the game</a>
+      <a class="back" href="index.html">&larr; Back to the Game</a>
     </div>
   </div>
-</header>
+</div>
 <main id="main" tabindex="-1"><section id="sources" class="wrap">
-  <h2>How the footnotes work</h2>
-  <p>Each fact on a state's card has a small blue number. That number matches a source in the list below. Populations are 2020 Census counts. GDP and GDP per capita come from the U.S. Bureau of Economic Analysis (GDP by state, table SAGDP2, divided by BEA's population estimate for the same year, table SAINC1); they are refreshed every year when new figures are released. Elevations are the figures in the USGS table; some peaks have since been re-measured by a few feet.</p>
+  <h2>How the Footnotes Work</h2>
+  <p>When you unlock a fact, the pop-up shows a small number after it. That number matches a source in the list below. State populations are the Census Bureau's estimates for July 1, 2025. GDP and GDP per capita come from the U.S. Bureau of Economic Analysis (GDP by state, table SAGDP2, divided by BEA's population estimate for the same year, table SAINC1); they are refreshed every year when new figures are released. Elevations are the figures in the USGS table; some peaks have since been re-measured by a few feet.</p>
   <p>The shaded terrain on the map comes from the Natural Earth "Shaded Relief" raster (public domain, naturalearthdata.com), redrawn to fit the map. It is only decoration and can be turned off with the Show Terrain switch.</p>
   <ol id="srcList"></ol>
-  <p><a class="btn" href="index.html">Back to the game</a></p>
+  <p><a class="btn" href="index.html">Back to the Game</a></p>
 </section></main>
 __DATA_JS__
 <script>
@@ -263,6 +264,7 @@ document.getElementById("srcList").innerHTML=SRC.map((s,i)=>`<li id="src-${i+1}"
 if(location.hash){const el=document.getElementById(location.hash.slice(1));if(el)el.scrollIntoView()}
 }
 </script>
+<script src="/assets/js/header.js" defer></script>
 <script src="/assets/js/no-orphans.js" defer></script>
 </body>
 </html>

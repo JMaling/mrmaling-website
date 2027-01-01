@@ -7,7 +7,7 @@
 import re, os
 HERE=os.path.dirname(os.path.abspath(__file__))
 OUT=os.path.join(HERE,'..','..','public','resources','fifty-states')
-DATA_V='20261218-1'   # change this whenever data.js changes, so browsers fetch the new copy
+DATA_V='20261231-2'   # change this whenever data.js changes, so browsers fetch the new copy
 DATA_JS=f'<script src="data.js?v={DATA_V}"></script>'
 def read(n): return open(os.path.join(HERE,n),encoding='utf-8').read()
 def swap(t,old,new):
@@ -23,7 +23,7 @@ index=swap(index,'__PATHS__',read('paths.json'))
 shared={
  '__ICON__':re.search(r'<link rel="icon"[^>]*>',T).group(0),
  '__HEAD_LINKS__\n':re.search(r'<link rel="preload".*?(?=<style>)',T,re.S).group(0),
- '__SITE_HEADER__\n':re.search(r'<a class="skip-link".*?</div>\n(?=<div class="game-top">)',T,re.S).group(0),
+ '__SITE_HEADER__\n':re.search(r'<a class="skip-link".*?</header>\n(?=<div class="game-top">)',T,re.S).group(0),
  '__DATA_JS__':DATA_JS,
 }
 def page(n):

@@ -1,189 +1,251 @@
 /* Search index for the site search. Add an entry here when you add a poster or page.
-   t = title, w = where it lives, u = link, k = extra words to match. */
+   t = title, w = where it lives, u = link, k = extra words to match, c = shelf color. */
 window.SITE_INDEX = [
  {
   "t": "Fifty States Challenge",
   "w": "Games",
-  "u": "/resources/fifty-states/index.html"
+  "u": "/resources/fifty-states/index.html",
+  "k": "game map usa united states america capitals geography spelling"
  },
  {
   "t": "Fifty States: My Fact Library",
   "w": "Games",
-  "u": "/resources/fifty-states/library.html"
+  "u": "/resources/fifty-states/library.html",
+  "k": "game unlocked facts usa"
  },
  {
   "t": "Fifty States: Sources",
   "w": "Games",
-  "u": "/resources/fifty-states/sources.html"
+  "u": "/resources/fifty-states/sources.html",
+  "k": "game citations usa"
  },
  {
   "t": "World Countries Challenge",
   "w": "Games",
-  "u": "/resources/world-countries/index.html"
+  "u": "/resources/world-countries/index.html",
+  "k": "game map globe world geography capitals continents spelling"
+ },
+ {
+  "t": "World Countries: My Fact Library",
+  "w": "Games",
+  "u": "/resources/world-countries/library.html",
+  "k": "game unlocked facts"
+ },
+ {
+  "t": "World Countries: Settings",
+  "w": "Games",
+  "u": "/resources/world-countries/settings.html",
+  "k": "game options territories terrain pop-ups popups"
  },
  {
   "t": "World Countries: Sources",
   "w": "Games",
-  "u": "/resources/world-countries/sources.html"
+  "u": "/resources/world-countries/sources.html",
+  "k": "game citations"
  },
  {
   "t": "Live Tree or Die Debate Resources",
-  "w": "Class assignments",
-  "u": "/resources/live-tree-or-die/index.html"
+  "w": "Class Assignments",
+  "u": "/resources/live-tree-or-die/index.html",
+  "k": "research forest species nh new hampshire"
  },
  {
   "t": "Sentences",
-  "w": "Reference shelf",
+  "w": "References",
   "u": "/reference/sentences/",
-  "k": "Complete sentences, fragments, run-ons, subjects and predicates, and transitions."
+  "c": "blue",
+  "k": "Complete sentences, fragments, run-ons, subjects and predicates, and transitions. Grammar posters."
  },
  {
-  "t": "Complete sentences",
-  "w": "Reference › Sentences",
-  "u": "/reference/sentences/#complete-sentences"
+  "t": "Complete Sentences",
+  "w": "References › Sentences",
+  "u": "/reference/sentences/#complete-sentences",
+  "c": "blue",
+  "k": "subject predicate"
  },
  {
   "t": "Fragments",
-  "w": "Reference › Sentences",
-  "u": "/reference/sentences/#fragments"
+  "w": "References › Sentences",
+  "u": "/reference/sentences/#fragments",
+  "c": "blue",
+  "k": "sentence fragment incomplete"
  },
  {
-  "t": "Run-ons",
-  "w": "Reference › Sentences",
-  "u": "/reference/sentences/#run-ons"
+  "t": "Run-Ons",
+  "w": "References › Sentences",
+  "u": "/reference/sentences/#run-ons",
+  "c": "blue",
+  "k": "run on sentence comma splice"
  },
  {
-  "t": "Subjects and predicates",
-  "w": "Reference › Sentences",
-  "u": "/reference/sentences/#subjects-and-predicates"
+  "t": "Subjects and Predicates",
+  "w": "References › Sentences",
+  "u": "/reference/sentences/#subjects-and-predicates",
+  "c": "blue"
  },
  {
   "t": "Transitions",
-  "w": "Reference › Sentences",
-  "u": "/reference/sentences/#transitions"
+  "w": "References › Sentences",
+  "u": "/reference/sentences/#transitions",
+  "c": "blue",
+  "k": "transition words"
  },
  {
   "t": "Punctuation",
-  "w": "Reference shelf",
+  "w": "References",
   "u": "/reference/punctuation/",
-  "k": "Commas, apostrophes, quotation marks, and end marks."
+  "c": "red",
+  "k": "Commas, apostrophes, quotation marks, and end marks. Grammar posters."
  },
  {
   "t": "Commas",
-  "w": "Reference › Punctuation",
-  "u": "/reference/punctuation/#commas"
+  "w": "References › Punctuation",
+  "u": "/reference/punctuation/#commas",
+  "c": "red",
+  "k": "comma"
  },
  {
   "t": "Apostrophes",
-  "w": "Reference › Punctuation",
-  "u": "/reference/punctuation/#apostrophes"
+  "w": "References › Punctuation",
+  "u": "/reference/punctuation/#apostrophes",
+  "c": "red",
+  "k": "possessive contraction"
  },
  {
-  "t": "Quotation marks",
-  "w": "Reference › Punctuation",
-  "u": "/reference/punctuation/#quotation-marks"
+  "t": "Quotation Marks",
+  "w": "References › Punctuation",
+  "u": "/reference/punctuation/#quotation-marks",
+  "c": "red",
+  "k": "quotes dialogue"
  },
  {
-  "t": "End marks",
-  "w": "Reference › Punctuation",
-  "u": "/reference/punctuation/#end-marks"
+  "t": "End Marks",
+  "w": "References › Punctuation",
+  "u": "/reference/punctuation/#end-marks",
+  "c": "red",
+  "k": "period question mark exclamation point"
  },
  {
   "t": "Parts of Speech",
-  "w": "Reference shelf",
+  "w": "References",
   "u": "/reference/parts-of-speech/",
-  "k": "Nouns, verbs, adjectives, adverbs, pronouns, conjunctions, prepositions, and interjections."
+  "c": "green",
+  "k": "Nouns, verbs, adjectives, adverbs, pronouns, conjunctions, prepositions, and interjections. Grammar posters."
  },
  {
   "t": "Nouns",
-  "w": "Reference › Parts of Speech",
-  "u": "/reference/parts-of-speech/#nouns"
+  "w": "References › Parts of Speech",
+  "u": "/reference/parts-of-speech/#nouns",
+  "c": "green"
  },
  {
   "t": "Verbs",
-  "w": "Reference › Parts of Speech",
-  "u": "/reference/parts-of-speech/#verbs"
+  "w": "References › Parts of Speech",
+  "u": "/reference/parts-of-speech/#verbs",
+  "c": "green"
  },
  {
   "t": "Adjectives",
-  "w": "Reference › Parts of Speech",
-  "u": "/reference/parts-of-speech/#adjectives"
+  "w": "References › Parts of Speech",
+  "u": "/reference/parts-of-speech/#adjectives",
+  "c": "green"
  },
  {
   "t": "Adverbs",
-  "w": "Reference › Parts of Speech",
-  "u": "/reference/parts-of-speech/#adverbs"
+  "w": "References › Parts of Speech",
+  "u": "/reference/parts-of-speech/#adverbs",
+  "c": "green"
  },
  {
   "t": "Pronouns",
-  "w": "Reference › Parts of Speech",
-  "u": "/reference/parts-of-speech/#pronouns"
+  "w": "References › Parts of Speech",
+  "u": "/reference/parts-of-speech/#pronouns",
+  "c": "green"
  },
  {
   "t": "Conjunctions",
-  "w": "Reference › Parts of Speech",
-  "u": "/reference/parts-of-speech/#conjunctions"
+  "w": "References › Parts of Speech",
+  "u": "/reference/parts-of-speech/#conjunctions",
+  "c": "green",
+  "k": "fanboys and but or"
  },
  {
   "t": "Prepositions",
-  "w": "Reference › Parts of Speech",
-  "u": "/reference/parts-of-speech/#prepositions"
+  "w": "References › Parts of Speech",
+  "u": "/reference/parts-of-speech/#prepositions",
+  "c": "green"
  },
  {
   "t": "Interjections",
-  "w": "Reference › Parts of Speech",
-  "u": "/reference/parts-of-speech/#interjections"
+  "w": "References › Parts of Speech",
+  "u": "/reference/parts-of-speech/#interjections",
+  "c": "green"
  },
  {
   "t": "Usage & Capitals",
-  "w": "Reference shelf",
+  "w": "References",
   "u": "/reference/usage-and-capitals/",
-  "k": "There, their, and they're; its and it's; capital letters; subject-verb agreement; and verb tense."
+  "c": "purple",
+  "k": "There, their, and they're; its and it's; capital letters; subject-verb agreement; and verb tense. Grammar posters."
  },
  {
-  "t": "There / their / they're",
-  "w": "Reference › Usage & Capitals",
-  "u": "/reference/usage-and-capitals/#there-their-they-re"
+  "t": "There / Their / They're",
+  "w": "References › Usage & Capitals",
+  "u": "/reference/usage-and-capitals/#there-their-they-re",
+  "c": "purple"
  },
  {
-  "t": "Its / it's",
-  "w": "Reference › Usage & Capitals",
-  "u": "/reference/usage-and-capitals/#its-it-s"
+  "t": "Its / It's",
+  "w": "References › Usage & Capitals",
+  "u": "/reference/usage-and-capitals/#its-it-s",
+  "c": "purple"
  },
  {
-  "t": "Capital letters",
-  "w": "Reference › Usage & Capitals",
-  "u": "/reference/usage-and-capitals/#capital-letters"
+  "t": "Capital Letters",
+  "w": "References › Usage & Capitals",
+  "u": "/reference/usage-and-capitals/#capital-letters",
+  "c": "purple",
+  "k": "capitalization capitalize uppercase proper nouns"
  },
  {
-  "t": "Subject-verb agreement",
-  "w": "Reference › Usage & Capitals",
-  "u": "/reference/usage-and-capitals/#subject-verb-agreement"
+  "t": "Subject-Verb Agreement",
+  "w": "References › Usage & Capitals",
+  "u": "/reference/usage-and-capitals/#subject-verb-agreement",
+  "c": "purple"
  },
  {
-  "t": "Verb tense",
-  "w": "Reference › Usage & Capitals",
-  "u": "/reference/usage-and-capitals/#verb-tense"
+  "t": "Verb Tense",
+  "w": "References › Usage & Capitals",
+  "u": "/reference/usage-and-capitals/#verb-tense",
+  "c": "purple",
+  "k": "past present future"
  },
  {
   "t": "Writing",
-  "w": "Reference shelf",
+  "w": "References",
   "u": "/reference/writing/",
-  "k": "CER: Claim, Evidence, Reasoning."
+  "c": "orange",
+  "k": "CER: Claim, Evidence, Reasoning. Grammar posters."
  },
  {
   "t": "CER: Claim",
-  "w": "Reference › Writing",
-  "u": "/reference/writing/#cer-claim"
+  "w": "References › Writing",
+  "u": "/reference/writing/#cer-claim",
+  "c": "orange",
+  "k": "paragraph writing"
  },
  {
   "t": "CER: Evidence",
-  "w": "Reference › Writing",
-  "u": "/reference/writing/#cer-evidence"
+  "w": "References › Writing",
+  "u": "/reference/writing/#cer-evidence",
+  "c": "orange",
+  "k": "paragraph writing quote"
  },
  {
   "t": "CER: Reasoning",
-  "w": "Reference › Writing",
-  "u": "/reference/writing/#cer-reasoning"
+  "w": "References › Writing",
+  "u": "/reference/writing/#cer-reasoning",
+  "c": "orange",
+  "k": "paragraph writing"
  }
 ];
