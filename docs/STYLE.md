@@ -86,14 +86,16 @@ header, `hand.css` the site pages, and `games.css` both map games.
   characters a line.
 - Every gap, margin, and padding is one of five steps: 4, 8, 16, 24, or 40px
   (`--s1` to `--s5` in `teachers.css`).
-- Words, questions, classes, and teachers are cards in a grid. Cards, buttons,
-  and fields have one clean 2px line with uneven corners. The large hand-drawn
-  outline is only for the white sheet and pop-ups.
-- Section titles and field titles sit on a highlighter stroke. Each class keeps
-  one color everywhere in the Word Bank.
+- Words, questions, classes, and teachers are cards with the same hand-drawn
+  outline and fill as the fact library's cards. Buttons and fields have one clean
+  2px line with uneven corners.
+- Section titles, field titles, and the word on a card sit on the site's rounded
+  highlight, the same shape as the one behind the site title. Each class title
+  keeps one color everywhere in the Word Bank.
 - Words are grouped by class. A class title opens and closes its words.
-- A word card shows the definition. A click turns it over to the class, unit,
-  and week.
+- A word card is as big as its definition. Cards side by side differ in color
+  and tilt up to 2 degrees. Pointing at one straightens and lifts it.
+- A click turns a word card over to the class, unit, week, and its buttons.
 - Help for a field goes inside the field, not under its title.
 
 ## Words

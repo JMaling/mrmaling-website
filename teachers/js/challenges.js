@@ -1,5 +1,5 @@
 import { el, button, select, field, attempt } from './ui.js';
-import { gradesIn } from './wordbank.js';
+import { gradesIn, colorOf } from './wordbank.js';
 import { defOf, ordinal, shortDate, slugOf } from './vocab.js';
 
 const TYPES = { imagine: 'Imagine It', fits: 'Which Word Fits? (Retired)', name: 'Name the Word (Retired)', synant: 'Synonym or Antonym (Retired)', odd: 'Odd One Out (Retired)' };
@@ -31,14 +31,14 @@ export function challenges(body, ctx) {
   function list() {
     const shown = data.challenges.filter((c) => (!status.value || c.status === status.value) && (!grade.value || c.grade === Number(grade.value)))
       .sort((a, b) => (a.grade || 0) - (b.grade || 0) || b.created_at.localeCompare(a.created_at));
-    count.textContent = `${shown.length} of ${data.challenges.length} questions`;
+    count.textContent = `${shown.length} of ${data.challenges.length} Questions`;
     rows.replaceChildren(...(editing === 'new' ? [form(null)] : []), ...shown.map((c) => editing === c.id ? form(c) : card(c)));
     if (!shown.length && editing !== 'new') rows.append(el('p', { class: 'muted' }, 'No questions here.'));
   }
 
   function card(c) {
     const a = answer(c);
-    return el('article', { class: 'card stack' },
+    return el('article', { class: 'card stack ' + colorOf(data, c.grade) },
       el('p', { class: 'muted' }, el('span', { class: 'pill ' + c.status }, STATUS[c.status]), ' ',
         [TYPES[c.type], FRAMES[c.frame], c.grade !== null && ordinal(c.grade), c.unit, c.words.length && 'Words: ' + c.words.map((id) => word(id)?.word || id).join(', '), c.last_used && 'Last used ' + shortDate(c.last_used)].filter(Boolean).join(' · ')),
       el('p', { class: 'prompt grow' }, c.prompt),

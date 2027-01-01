@@ -1,6 +1,6 @@
 import { config } from './config.js';
 import { el, button, select, field, toast, attempt, ask, page } from './ui.js';
-import { wordBank } from './wordbank.js';
+import { wordBank, colorOf } from './wordbank.js';
 import { ordinal } from './vocab.js';
 
 const $ = (id) => document.getElementById(id);
@@ -65,7 +65,7 @@ function scanDesk(main) {
 
 function classes(main) {
   const list = el('ul', { class: 'grid rows' });
-  data.courses.sort((a, b) => a.grade - b.grade).forEach((c) => list.append(el('li', { class: 'card' },
+  data.courses.sort((a, b) => a.grade - b.grade).forEach((c) => list.append(el('li', { class: 'card ' + colorOf(data, c.grade) },
     el('b', {}, ordinal(c.grade)), el('span', { class: 'grow' }, c.name),
     mine() && button('Remove', async (e) => {
       if (!await ask(`Remove ${c.name}? Its words and weekly sets stay saved.`, 'Remove')) return;

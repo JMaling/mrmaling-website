@@ -40,11 +40,11 @@ body::before { content: ""; position: absolute; inset: 0; z-index: -1; pointer-e
 .bar { position: relative; margin-top: var(--s1); background: var(--m-purple); text-align: center; padding: var(--s2) var(--s3); font-weight: 700; } .bar + .bar { margin-top: 0; }
 .bar.sample { background: var(--m-yellow); } .bar .btn { margin-left: var(--s2); }
 
-/* A highlighter stroke behind a title: straight edges, slightly askew. Its left edge lines up with the text below. */
-.hl { --c: var(--m-yellow); position: relative; isolation: isolate; display: inline-block; align-self: flex-start; padding: var(--s1) var(--s2); }
-.hl::before { content: ""; position: absolute; inset: 0; z-index: -1; background: var(--c); clip-path: polygon(0 9%, 100% 0, calc(100% - 4px) 94%, 3px 100%); }
-.c-blue { --c: var(--m-blue); --pale: var(--t-blue); } .c-green { --c: var(--m-green); --pale: var(--t-green); } .c-orange { --c: var(--m-orange); --pale: var(--t-orange); }
-.c-purple { --c: var(--m-purple); --pale: var(--t-purple); } .c-red { --c: var(--m-red); --pale: var(--t-red); } .c-yellow { --c: var(--m-yellow); --pale: var(--t-yellow); }
+/* The site's rounded highlighter (.brand, site.css). Its left edge lines up with the text below. */
+.hl { --c: var(--m-yellow); display: inline-block; align-self: flex-start; padding: .04em .5em .04em .42em; background: var(--c); border-radius: .9em .3em 1em .4em / .5em .9em .4em .8em; }
+summary .hl { align-self: center; } h2.hl, h3 .hl { padding-block: .12em; } .turn .hl { --c: inherit; }
+.c-blue { --c: var(--m-blue); --card: url(../hand/fc-blue.svg); } .c-green { --c: var(--m-green); --card: url(../hand/fc-green.svg); } .c-orange { --c: var(--m-orange); --card: url(../hand/fc-orange.svg); }
+.c-purple { --c: var(--m-purple); --card: url(../hand/fc-purple.svg); } .c-red { --c: var(--m-red); --card: url(../hand/fc-red.svg); } .c-yellow { --c: var(--m-yellow); --card: url(../hand/fc-yellow.svg); }
 :is(.cols, .inline) > :nth-child(4n+1) .hl { --c: var(--m-blue); } :is(.cols, .inline) > :nth-child(4n+2) .hl { --c: var(--m-green); } .cols > :nth-child(4n+3) .hl { --c: var(--m-orange); } .cols > :nth-child(4n) .hl { --c: var(--m-red); }
 legend .hl { --c: var(--m-purple); }
 
@@ -64,21 +64,27 @@ summary::after { content: ""; width: 10px; height: 10px; margin-inline: var(--s1
 details[open] > summary::after { transform: rotate(45deg); } details[open] > summary { margin-bottom: var(--s3); }
 details.part { display: block; } .groups { display: flex; flex-direction: column; gap: var(--s3); } .group h2 { font-size: 24px; }
 
-/* Cards fill the width of the screen. */
-.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr)); gap: var(--s3); list-style: none; }
-.grid.big, .grid.rows { grid-template-columns: repeat(auto-fill, minmax(min(100%, 420px), 1fr)); }
+/* Questions, classes and teachers: cards in even columns across the screen. */
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 420px), 1fr)); gap: var(--s3); list-style: none; }
 .grid > .wide { grid-column: 1 / -1; }
-.card, .face { background: var(--sheet); border: var(--line); border-radius: var(--round); padding: var(--s3); min-width: 0; overflow-wrap: anywhere; }
+/* Every card has the hand-drawn outline of the fact library's cards, filled with its color. */
+.card, .face { border: solid transparent; border-width: var(--s3); border-image: var(--card, url(../hand/fc-lock.svg)) 22 fill / 22px stretch; min-width: 0; overflow-wrap: break-word; }
+.card { padding: var(--s1); }
 .rows .card { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s2) var(--s3); } .grow { flex: 1 1 auto; } .rows .grow { flex-basis: 200px; }
-.turn { perspective: 1200px; min-width: 0; }
-.inner { display: grid; height: 100%; min-height: 200px; transform-style: preserve-3d; transition: transform .45s var(--ease); } .turn.over .inner { transform: rotateY(180deg); }
-.face { position: relative; grid-area: 1 / 1; display: flex; flex-direction: column; gap: var(--s2); backface-visibility: hidden; -webkit-backface-visibility: hidden; }
-.face.back { transform: rotateY(180deg); background: var(--pale); }
-.flip { position: absolute; inset: 0; background: none; border: 0; border-radius: var(--round); cursor: pointer; } .face .acts { position: relative; width: fit-content; }
-.turn:hover .face { box-shadow: 0 4px 0 var(--c); }
-dl { display: flex; flex-direction: column; gap: var(--s2); } dt { font-size: 15px; color: var(--ink-soft); } dd { font-weight: 700; }
+/* Word cards are as big as their definition and lie a little crooked. Pointing at one lifts it. */
+.spread { display: flex; flex-wrap: wrap; align-items: flex-start; gap: var(--s3); } .spread > .wide { flex: 1 1 100%; }
+.turn { --tilt: -1.2deg; position: relative; flex: 0 1 auto; min-width: 190px; max-width: 300px; perspective: 1200px; transform: rotate(var(--tilt)); transition: transform .25s var(--ease), filter .25s var(--ease); }
+.turn:nth-child(3n+2) { --tilt: 1.4deg; } .turn:nth-child(5n+3) { --tilt: -.5deg; } .turn:nth-child(7n+4) { --tilt: 2deg; } .turn:nth-child(4n+5) { --tilt: .7deg; } .turn:nth-child(11n+6) { --tilt: -2deg; }
+.turn:is(:hover, :focus-within) { z-index: 2; transform: translateY(-6px) rotate(0deg); filter: drop-shadow(0 8px 6px rgb(28 27 26 / .22)); }
+.turn.over { z-index: 3; }
+.inner { position: relative; transform-style: preserve-3d; transition: transform .45s var(--ease); } .turn.over .inner { transform: rotateY(180deg); }
+.face { position: relative; backface-visibility: hidden; -webkit-backface-visibility: hidden; text-wrap: pretty; } .face .muted { color: var(--ink); }
+/* The back can be larger than a short card's front, so it lies over the cards beside it. */
+.face.back { position: absolute; top: 0; left: 50%; display: flex; flex-direction: column; justify-content: center; gap: var(--s2); width: max(100%, 250px); min-height: 100%; transform: translateX(-50%) rotateY(180deg); }
+.flip { position: absolute; inset: calc(-1 * var(--s3)); background: none; border: 0; border-radius: var(--round); cursor: pointer; } .face .acts { position: relative; width: fit-content; }
+dl { font-size: 16px; line-height: 1.35; } dt, dd { display: inline; } dt::after { content: ":"; } dd { font-weight: 700; }
 
-/* A box is a button, a field, a card, a note or the sheet. Small boxes use one clean line with uneven corners. */
+/* A box is a button, a field, a card, a note or the sheet. Buttons and fields use one clean line with uneven corners. */
 .btn, input:not([type=checkbox], [type=radio]), select, textarea { font: inherit; color: inherit; background: var(--sheet); border: var(--line); border-radius: var(--round); min-height: 48px; }
 .btn { display: inline-flex; align-items: center; justify-content: center; font-weight: 700; line-height: 1; padding: 0 var(--s3); cursor: pointer; white-space: nowrap; transition: transform var(--t) var(--ease); }
 .btn:hover:not(:disabled) { transform: translateY(-2px); } .btn:active:not(:disabled) { transform: none; }
@@ -98,7 +104,7 @@ input[type=checkbox], input[type=radio] { width: 20px; height: 20px; margin: 0; 
 .toolbar { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s2) var(--s3); } .toolbar input[type=search] { flex: 1 1 260px; width: auto; } .toolbar select { width: auto; }
 .grades { border: 0; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: var(--s2) var(--s4); } legend { padding: 0; margin-bottom: var(--s2); } .grades > div { display: flex; align-items: center; gap: var(--s2); } .grades input[type=date] { width: auto; }
 
-.def { padding: var(--s2) var(--s3); border-radius: 8px; } .def b { display: block; font-size: 15px; color: var(--ink-soft); } .def.mine { background: var(--t-purple); }
+.def { padding: var(--s2) var(--s3); border-radius: 8px; } .def b { display: block; font-size: 15px; color: var(--ink-soft); } .def.mine { background: rgb(255 255 255 / .65); }
 .pill { display: inline-block; font-size: 14px; font-weight: 700; border-radius: 99px; padding: 0 var(--s2); border: 1px solid var(--ink); background: var(--sheet); color: var(--ink); }
 .pill.new, .pill.approved, .pill.vetted { background: var(--m-green); } .pill.pending, .pill.draft { background: var(--m-yellow); } .pill.review { background: var(--m-blue); } .pill.removed, .pill.rejected { background: var(--m-red); }
 .qhead { display: flex; justify-content: space-between; align-items: center; gap: var(--s3); } .qhead select { width: auto; }

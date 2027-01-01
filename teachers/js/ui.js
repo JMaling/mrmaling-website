@@ -25,14 +25,16 @@ export function field(label, control, hint) {
   return el('div', { class: 'field' }, el('label', { for: control.id }, el('span', { class: 'hl' }, label)), control);
 }
 
-/** A card that turns over when pressed. `back` is a list of [label, text]. */
-export function flipCard(name, color, front, back) {
+export const COLORS = ['blue', 'green', 'orange', 'purple', 'red', 'yellow'];
+/** A card that turns over when pressed. The front sets its size. `back` is a list of [label, text],
+    `acts` are buttons for the back, and `i` is the card's place, so neighbors differ in color. */
+export function flipCard(name, i, front, back, acts) {
   let over = false;
   const turn = () => { over = !over; show(); (over ? b : a).querySelector('.flip').focus({ preventScroll: true }); };
   const a = el('div', { class: 'face' }, el('button', { type: 'button', class: 'flip', 'aria-label': `Show class, unit and week for ${name}`, onclick: turn }), front);
   const b = el('div', { class: 'face back' }, el('button', { type: 'button', class: 'flip', 'aria-label': `Show definition of ${name}`, onclick: turn }),
-    el('dl', {}, back.map(([k, v]) => el('div', {}, el('dt', {}, k), el('dd', {}, v)))));
-  const card = el('article', { class: 'turn ' + color }, el('div', { class: 'inner' }, a, b));
+    el('dl', {}, back.map(([k, v]) => el('div', {}, el('dt', {}, k), ' ', el('dd', {}, v)))), acts && el('div', { class: 'acts' }, acts));
+  const card = el('article', { class: 'turn c-' + COLORS[i % COLORS.length] }, el('div', { class: 'inner' }, a, b));
   const show = () => { card.classList.toggle('over', over); a.inert = over; b.inert = !over; };
   show();
   return card;

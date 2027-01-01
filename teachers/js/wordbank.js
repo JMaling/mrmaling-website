@@ -1,4 +1,4 @@
-import { el, button, select, field, attempt, ask, flipCard } from './ui.js';
+import { el, button, select, field, attempt, ask, flipCard, COLORS } from './ui.js';
 import { slugOf, defOf, weekOf, planningWeek, longDate, ordinal } from './vocab.js';
 import { weekly } from './weekly.js';
 import { challenges } from './challenges.js';
@@ -23,7 +23,6 @@ export function wordBank(main, ctx) {
 export const gradesIn = ({ courses, words }) =>
   [...new Set([...courses.map((c) => c.grade), ...words.flatMap((w) => w.grades)])].sort((a, b) => a - b);
 
-const COLORS = ['blue', 'green', 'orange', 'purple', 'red', 'yellow'];
 /** Each class keeps one color across the Word Bank. */
 export const colorOf = (data, g) => 'c-' + (g === null ? 'yellow' : COLORS[gradesIn(data).indexOf(g) % COLORS.length]);
 export const className = (data, g) => {
@@ -54,7 +53,7 @@ function words(body, ctx) {
     const s = q.value.trim().toLowerCase();
     const shown = data.words.filter((w) => !s || [w.word, w.mine, w.mw, w.pos, ...w.units].some((v) => v.toLowerCase().includes(s))).sort(byWord);
     if (sort.value === 'added') shown.sort((a, b) => b.added_at.localeCompare(a.added_at));
-    count.textContent = `${shown.length} of ${data.words.length} words`;
+    count.textContent = `${shown.length} of ${data.words.length} Words`;
     const groups = [...gradesIn(data), null].map((g) => [g, shown.filter((w) => g === null ? !w.grades.length : w.grades.includes(g))])
       .filter(([g, ws]) => ws.length || (!s && g !== null));
     rows.replaceChildren(...(groups.length ? groups.map(([g, ws]) => group(g, ws, s)) : [el('p', { class: 'muted' }, data.words.length ? 'No words match.' : 'No words yet.')]));
@@ -62,31 +61,28 @@ function words(body, ctx) {
 
   /** One class. Its title opens and closes it. A search opens every class with a match. */
   function group(g, ws, searching) {
-    const key = String(g), cards = el('div', { class: 'grid' });
+    const key = String(g), cards = el('div', { class: 'spread' });
     const latest = (w) => w.taught[key] || w.added_at.slice(0, 10);
     if (sort.value === 'new') ws.sort((a, b) => latest(b).localeCompare(latest(a)));
-    const fill = () => { if (!cards.childElementCount) cards.append(...(ws.length ? ws.map((w) => editing === key + '/' + w.slug ? editRow(w) : card(w, g)) : [el('p', { class: 'muted' }, 'No words yet.')])); };
+    const fill = () => { if (!cards.childElementCount) cards.append(...(ws.length ? ws.map((w, i) => editing === key + '/' + w.slug ? editRow(w) : card(w, g, i)) : [el('p', { class: 'muted' }, 'No words yet.')])); };
     const d = el('details', { class: 'group', open: !!searching || open.has(key), ontoggle: () => {
       if (d.open) fill();
       if (searching) return;
       open[d.open ? 'add' : 'delete'](key); memory.set('wb-open', [...open].join(','));
-    } }, el('summary', {}, el('h2', { class: 'hl ' + colorOf(data, g) }, className(data, g)), el('span', { class: 'muted' }, ws.length === 1 ? '1 word' : `${ws.length} words`)), cards);
+    } }, el('summary', {}, el('h2', { class: 'hl ' + colorOf(data, g) }, className(data, g)), el('span', { class: 'muted' }, ws.length === 1 ? '1 Word' : `${ws.length} Words`)), cards);
     if (d.open) fill();
     return d;
   }
 
-  function card(w, g) {
-    return flipCard(w.word, colorOf(data, g), [
-      el('div', {}, el('h3', {}, w.word), w.pos && el('p', { class: 'muted' }, w.pos)),
-      el('p', { class: 'grow' }, defOf(w) || 'No definition yet.'),
-      defOf(w) && el('p', { class: 'muted' }, w.mine ? 'Teacher’s Definition' : 'Merriam-Webster Intermediate'),
-      canEdit && el('div', { class: 'acts' },
-        button('Edit', () => { editing = g + '/' + w.slug; list(); rows.querySelector('textarea').focus(); }, 'small', { 'aria-label': 'Edit ' + w.word }),
-        button('Delete', async (e) => {
-          if (!await ask(w.grades.length > 1 ? `Delete “${w.word}” from all ${w.grades.length} classes?` : `Delete “${w.word}”?`, 'Delete')) return;
-          if (await attempt(e.target, () => store.deleteWord(w.slug), 'Word deleted.')) { data.words = data.words.filter((x) => x !== w); list(); }
-        }, 'small', { 'aria-label': 'Delete ' + w.word }))
-    ], wordBack(data, g, w.units, w.taught[String(g)]));
+  function card(w, g, i) {
+    return flipCard(w.word, i, [
+      el('h3', {}, el('span', { class: 'hl' }, w.word)), w.pos && el('p', { class: 'muted' }, w.pos), el('p', {}, defOf(w) || 'No definition yet.')
+    ], wordBack(data, g, w.units, w.taught[String(g)]), canEdit && [
+      button('Edit', () => { editing = g + '/' + w.slug; list(); rows.querySelector('textarea').focus(); }, 'small', { 'aria-label': 'Edit ' + w.word }),
+      button('Delete', async (e) => {
+        if (!await ask(w.grades.length > 1 ? `Delete “${w.word}” from all ${w.grades.length} classes?` : `Delete “${w.word}”?`, 'Delete')) return;
+        if (await attempt(e.target, () => store.deleteWord(w.slug), 'Word deleted.')) { data.words = data.words.filter((x) => x !== w); list(); }
+      }, 'small', { 'aria-label': 'Delete ' + w.word })]);
   }
 
   /** Grade checkboxes, each with the week the word was taught. */

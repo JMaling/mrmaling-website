@@ -57,17 +57,17 @@ export function weekly(body, ctx) {
     const change = (words) => { save({ ...set, words, questions: v.questionsFor(words, set.questions) }); draw(); };
     const text = () => title(set) + '\n\n' + set.words.map((w, i) => `${i + 1}. ${w.word}${w.pos ? ` (${w.pos})` : ''}: ${w.def}`).join('\n');
     return el('section', { class: 'part stack' }, el('h2', { class: 'hl ' + colorOf(data, set.grade) }, title(set)),
-      el('div', { class: 'grid' }, set.words.map((w, i) => flipCard(w.word, colorOf(data, set.grade), [
-        el('div', {}, el('h3', {}, `${i + 1}. ${w.word}`), el('p', { class: 'muted' }, w.pos && w.pos + ' ', el('span', { class: 'pill ' + w.kind }, w.kind === 'review' ? 'Review' : 'New'))),
-        el('p', { class: 'grow' }, w.def),
-        canEdit && el('div', { class: 'acts' },
-          button('Swap', () => {
-            const next = v.pickOne(opts(new Set(set.words.map((x) => x.id))), w.kind);
-            if (!next) return toast('There are no other words to swap in.');
-            change(set.words.map((x, k) => k === i ? next : x));
-          }, 'small', { 'aria-label': 'Swap ' + w.word }),
-          button('Remove', () => change(set.words.filter((x) => x !== w)), 'small', { 'aria-label': 'Remove ' + w.word }))],
-      wordBack(data, set.grade, data.words.find((x) => x.slug === w.id)?.units || [], w.taught)))),
+      el('div', { class: 'spread' }, set.words.map((w, i) => flipCard(w.word, i, [
+        el('h3', {}, `${i + 1}. `, el('span', { class: 'hl' }, w.word)),
+        el('p', { class: 'muted' }, w.pos && w.pos + ' ', el('span', { class: 'pill ' + w.kind }, w.kind === 'review' ? 'Review' : 'New')),
+        el('p', {}, w.def)
+      ], wordBack(data, set.grade, data.words.find((x) => x.slug === w.id)?.units || [], w.taught), canEdit && [
+        button('Swap', () => {
+          const next = v.pickOne(opts(new Set(set.words.map((x) => x.id))), w.kind);
+          if (!next) return toast('There are no other words to swap in.');
+          change(set.words.map((x, k) => k === i ? next : x));
+        }, 'small', { 'aria-label': 'Swap ' + w.word }),
+        button('Remove', () => change(set.words.filter((x) => x !== w)), 'small', { 'aria-label': 'Remove ' + w.word })]))),
       el('div', { class: 'acts' },
         button('Copy List', async () => { try { await navigator.clipboard.writeText(text()); toast('Copied.'); } catch { toast('Copying is blocked here. Download the list instead.', true); } }),
         button('Download List (.csv)', () => download(fileName(set) + '.csv', v.csv([['#', 'Word', 'Part of Speech', 'Definition', 'Definition Source', 'New or Review', 'Week Taught'],
@@ -98,7 +98,7 @@ export function weekly(body, ctx) {
           onchange: () => { q.correct = k + 1; changed(); } });
         return el('div', { class: 'answer' }, right, input, counter(input, 75));
       });
-      return el('li', { class: 'card stack' }, el('div', { class: 'qhead' }, el('h3', {}, `${i + 1}. ${w.word}`), time), text, counter(text, 120), el('div', { class: 'answers' }, answers));
+      return el('li', { class: 'card stack ' + colorOf(data, set.grade) }, el('div', { class: 'qhead' }, el('h3', {}, `${i + 1}. ${w.word}`), time), text, counter(text, 120), el('div', { class: 'answers' }, answers));
     };
     return el('section', { class: 'part stack' }, el('h2', { class: 'hl c-purple' }, 'Kahoot Questions'),
       el('p', { class: 'muted' }, 'The marked answer is correct. ' + (canEdit ? 'Changes save when you leave a field. ' : '') + 'In Kahoot, choose Add question, then Import spreadsheet.'),
