@@ -3,7 +3,7 @@
 Mr. Maling's class website: a games area and a library of grammar reference
 posters for students in grades 6-8 (and for them to come back to later).
 Static HTML/CSS/JS, no build step. The look is a class binder: warm paper,
-navy ink, five highlighter colors (one per reference category) on staggered
+warm black ink, one highlighter color per reference category on staggered
 divider tabs. Fonts (Atkinson Hyperlegible, Bricolage Grotesque) are
 self-hosted.
 
@@ -24,14 +24,14 @@ The student site does not use Supabase. If it ever does, copy `public/assets/js/
 ## Structure
 
 - `public/` - everything actually served, deployed as-is by Wrangler.
-  - `index.html` - home: the games, five shelves of books, class assignments.
+  - `index.html` - home: the games, six shelves of books, class assignments.
   - `reference/<category>/index.html` - one page per category (Sentences,
-    Punctuation, Parts of Speech, Usage & Capitals, Writing) with a slot per
-    topic. To fill a slot, follow [`docs/ADDING-POSTERS.md`](docs/ADDING-POSTERS.md).
+    Punctuation, Parts of Speech, Usage & Capitals, Writing, Word Parts) with a
+    poster per topic. To change or add one, follow [`docs/ADDING-POSTERS.md`](docs/ADDING-POSTERS.md).
   - `404.html` - shown for any address that doesn't exist (`not_found_handling`
     in `wrangler.jsonc`).
-  - `search/index.html` + `assets/js/site-index.js` - site search. Add a line
-    to `site-index.js` for every new poster or page so search finds it.
+  - `search/index.html` + `assets/js/site-index.js` - site search. Poster
+    entries come from `tools/posters/`. Add a line for any other new page.
   - `resources/fifty-states/` - the Fifty States Challenge game, its fact
     library, and its sources page (shared data in `data.js`).
   - `resources/live-tree-or-die/` - the Live Tree or Die assignment resources.

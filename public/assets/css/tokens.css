@@ -24,12 +24,14 @@
   --m-green: #86D673;  --d-green: #1B7A36;
   --m-purple: #C09CFF; --d-purple: #6B3FC0;
   --m-orange: #FFB04D; --d-orange: #A85200;
+  --m-teal: #6FD3DB;   --d-teal: #0B6B75;
   --m-yellow: #FFE45C; /* the site title's highlighter */
 
   /* --t-* is the pale fill of a fact card (ink text on it is 13:1 or better). */
   --t-blue: #D6E7FF;   --t-red: #FFDCD8;
   --t-green: #D9F2D1;  --t-purple: #E9DEFF;
-  --t-orange: #FFE6C6; --t-yellow: #FFF4B8;
+  --t-orange: #FFE6C6; --t-teal: #D3F1F4;
+  --t-yellow: #FFF4B8;
 
   --font-display: "Bricolage Grotesque", "Atkinson Hyperlegible", system-ui, sans-serif;
   --font-body: "Atkinson Hyperlegible", Verdana, system-ui, sans-serif;
@@ -84,3 +86,4 @@
 .c-green  { --c: var(--m-green);  --cd: var(--d-green); }
 .c-purple { --c: var(--m-purple); --cd: var(--d-purple); }
 .c-orange { --c: var(--m-orange); --cd: var(--d-orange); }
+.c-teal   { --c: var(--m-teal);   --cd: var(--d-teal); }
