@@ -12,6 +12,9 @@ export function el(tag, props = {}, ...kids) {
   return e;
 }
 
+/** A page title with one white sheet under it (docs/STYLE.md). */
+export const page = (title, ...inside) => [el('h1', {}, title), el('section', { class: 'sheet' }, ...inside)];
+
 export const button = (label, onclick, cls = '', props = {}) => el('button', { type: 'button', class: 'btn ' + cls, onclick, ...props }, label);
 
 let n = 0;

@@ -9,10 +9,10 @@ const SECTIONS = { words: ['Words', words], weekly: ['Weekly Vocabulary', weekly
 export function wordBank(main, ctx) {
   let open = ctx.memory.get('wb-section');
   if (!SECTIONS[open]) open = 'words';
-  const nav = el('nav', { class: 'subtabs', 'aria-label': 'Word Bank sections' }), body = el('div', { class: 'stack' });
+  const nav = el('nav', { class: 'subtabs', 'aria-label': 'Word Bank sections' }), body = el('section', { class: 'sheet stack' });
   const show = () => {
     nav.replaceChildren(...Object.entries(SECTIONS).map(([k, [label]]) =>
-      el('button', { type: 'button', 'aria-current': k === open ? 'page' : null, onclick: () => { open = k; ctx.memory.set('wb-section', k); show(); } }, label)));
+      el('button', { type: 'button', 'aria-current': k === open ? 'page' : null, onclick: () => { open = k; ctx.memory.set('wb-section', k); show(); } }, el('span', { 'data-t': label }, label))));
     body.replaceChildren();
     SECTIONS[open][1](body, ctx);
   };
@@ -27,9 +27,9 @@ function words(body, ctx) {
   const { store, data, canEdit, memory } = ctx;
   let editing = null;
   const q = el('input', { type: 'search', 'aria-label': 'Search words, definitions or units', placeholder: 'Search words, definitions or units', oninput: () => list() });
-  const grade = select([['', 'All grades'], ...gradesIn(data).map((g) => [g, ordinal(g)])], '', () => list());
+  const grade = select([['', 'All Grades'], ...gradesIn(data).map((g) => [g, ordinal(g)])], '', () => list());
   grade.setAttribute('aria-label', 'Grade');
-  const sort = select([['az', 'A to Z'], ['new', 'Newest taught'], ['added', 'Newest added']], memory.get('wb-sort') || 'az', () => { memory.set('wb-sort', sort.value); list(); });
+  const sort = select([['az', 'A to Z'], ['new', 'Newest Taught'], ['added', 'Newest Added']], memory.get('wb-sort') || 'az', () => { memory.set('wb-sort', sort.value); list(); });
   sort.setAttribute('aria-label', 'Sort');
   const count = el('span', { class: 'muted', role: 'status' }), rows = el('div', { class: 'words' });
 
@@ -54,7 +54,7 @@ function words(body, ctx) {
       el('div', {}, el('h2', {}, w.word), el('p', { class: 'muted' }, [w.pos, w.units.join('; ')].filter(Boolean).join(' · ')),
         dates.length ? el('p', { class: 'muted' }, dates.join(', ')) : null),
       el('div', {},
-        w.mine && el('p', { class: 'def mine' }, el('b', {}, 'Teacher’s definition'), w.mine),
+        w.mine && el('p', { class: 'def mine' }, el('b', {}, 'Teacher’s Definition'), w.mine),
         w.mw && el('p', { class: 'def' + (w.mine ? ' unused' : '') }, el('b', {}, 'Merriam-Webster Intermediate' + (w.mw_sense ? ' · ' + w.mw_sense : '')), w.mw),
         !defOf(w) && el('p', { class: 'muted' }, 'No definition yet.'),
         canEdit && el('div', { class: 'acts' },
@@ -72,7 +72,7 @@ function words(body, ctx) {
       g, on: el('input', { type: 'checkbox', checked: w.grades.includes(g) }),
       when: el('input', { type: 'date', value: w.taught[g] || (w.grades.includes(g) ? '' : week), 'aria-label': `Week taught, ${ordinal(g)} grade` })
     }));
-    const node = el('fieldset', { class: 'grades' }, el('legend', {}, 'Grades and week taught'),
+    const node = el('fieldset', { class: 'grades' }, el('legend', {}, 'Grades and Week Taught'),
       items.length ? items.map((i) => el('div', {}, el('label', {}, i.on, ' ' + ordinal(i.g)), i.when)) : el('p', { class: 'muted' }, 'Add a class in the Classes tab to choose grades.'));
     return { node, read: () => {
       const on = items.filter((i) => i.on.checked);
@@ -97,18 +97,18 @@ function words(body, ctx) {
         units: [...new Set(units.value.split(';').map((s) => s.trim()).filter(Boolean))], ...gp.read() };
       await attempt(e.submitter, async () => { keep(await store.saveWord(next)); onDone(); }, isNew ? 'Word added.' : 'Word saved.');
     } },
-    el('div', { class: 'cols' }, isNew && field('Word', word), field('Part of speech', pos), field('Units', units, 'Separate units with a semicolon.')),
-    field('Your definition', mineBox, 'Used instead of Merriam-Webster wherever this word appears.'),
+    el('div', { class: 'cols' }, isNew && field('Word', word), field('Part of Speech', pos), field('Units', units, 'Separate units with a semicolon.')),
+    field('Your Definition', mineBox, 'Used instead of Merriam-Webster wherever this word appears.'),
     gp.node, error,
-    el('div', { class: 'acts' }, el('button', { class: 'btn primary' }, isNew ? 'Add word' : 'Save'), onCancel && button('Cancel', onCancel)));
+    el('div', { class: 'acts' }, el('button', { class: 'btn primary' }, isNew ? 'Add Word' : 'Save'), onCancel && button('Cancel', onCancel)));
   }
   const editRow = (w) => el('article', { class: 'word editing' }, el('h2', {}, w.word),
     form(w, 'Edit ' + w.word, () => { editing = null; list(); }, () => { editing = null; list(); }));
 
   if (canEdit) {
-    const panel = el('details', { class: 'panel' });
-    const fresh = () => panel.replaceChildren(el('summary', {}, 'Add a word'),
-      form({ slug: '', word: '', pos: '', mine: '', units: [], grades: [], taught: {} }, 'Add a word', () => { fresh(); list(); panel.querySelector('input').focus(); }));
+    const panel = el('details', { class: 'part' });
+    const fresh = () => panel.replaceChildren(el('summary', {}, 'Add a Word'),
+      form({ slug: '', word: '', pos: '', mine: '', units: [], grades: [], taught: {} }, 'Add a Word', () => { fresh(); list(); panel.querySelector('input').focus(); }));
     fresh(); body.append(panel);
   }
   body.append(el('div', { class: 'toolbar' }, q, grade, sort, count), rows);

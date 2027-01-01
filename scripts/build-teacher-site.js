@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 // Builds the teacher site from teachers/ into teachers-dist/ (gitignored).
-// Fonts and colors are copied from public/, so the two sites can't drift.
+// Fonts, colors and hand-drawn art are copied from public/, so the two sites
+// can't drift.
 //
 //   node scripts/build-teacher-site.js --sample   made-up data, connects to nothing
 //   node scripts/build-teacher-site.js            needs SUPABASE_URL, SUPABASE_ANON_KEY and GOOGLE_CLIENT_ID
@@ -35,6 +36,9 @@ fs.rmSync(out, { recursive: true, force: true });
 fs.mkdirSync(out);
 for (const item of ["index.html", "css", "js", "vendor"]) fs.cpSync(path.join(src, item), path.join(out, item), { recursive: true });
 fs.cpSync(path.join(root, "public", "assets", "fonts"), path.join(out, "fonts"), { recursive: true });
+fs.mkdirSync(path.join(out, "hand"));
+for (const art of fs.readFileSync(path.join(src, "css", "teachers.css"), "utf8").matchAll(/url\(\.\.\/hand\/([\w-]+\.svg)\)/g))
+  fs.copyFileSync(path.join(root, "public", "assets", "hand", art[1]), path.join(out, "hand", art[1]));
 fs.copyFileSync(path.join(css, "tokens.css"), path.join(out, "css", "tokens.css"));
 fs.writeFileSync(path.join(out, "css", "fonts.css"),
   fs.readFileSync(path.join(css, "fonts.css"), "utf8").replaceAll('url("/assets/fonts/', 'url("../fonts/'));
