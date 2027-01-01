@@ -134,7 +134,11 @@ function toMap(cx,cy){const r=svg.getBoundingClientRect();return[VB.x+(cx-r.left
 function showMe(n){const p=POLE[n];if(!p||!M)return;const mx=VB.w*.08,my=VB.h*.08;
  if(p[0]<VB.x+mx||p[0]>VB.x+VB.w-mx||p[1]<VB.y+my||p[1]>VB.y+VB.h-my)setVB(p[0]-VB.w/2,p[1]-VB.h/2,VB.w)}
 const ptrs=new Map();let drag=null,pinch=null;
-svg.addEventListener("wheel",e=>{e.preventDefault();const[px,py]=toMap(e.clientX,e.clientY);zoomAt(Math.exp(-e.deltaY*(e.deltaMode?.05:.0015)),px,py)},{passive:false});
+// One scroll keeps doing what it started as: a page scroll does not turn into a zoom when the map slides under the mouse.
+let whT=0,whOn=false;
+function wheelOn(e,on){if(e.timeStamp-whT>200)whOn=on;whT=e.timeStamp;return whOn}
+document.addEventListener("wheel",e=>{if(!GL.on)wheelOn(e,svg.contains(e.target))},{passive:true,capture:true});
+svg.addEventListener("wheel",e=>{if(!whOn)return;e.preventDefault();const[px,py]=toMap(e.clientX,e.clientY);zoomAt(Math.exp(-e.deltaY*(e.deltaMode?.05:.0015)),px,py)},{passive:false});
 svg.addEventListener("pointerdown",e=>{
  if(e.pointerType==="mouse"&&e.button!==0)return;
  ptrs.set(e.pointerId,[e.clientX,e.clientY]);

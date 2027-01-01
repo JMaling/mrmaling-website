@@ -5,11 +5,11 @@ import os, re
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, '..', '..', 'public', 'resources', 'world-countries')
 V = '20270101-1'
-SCROLL_JS = '''<script>
-// Open on the game's title bar, with the site header just above it (scroll up to see it).
-(function(){var h=document.querySelector('.game-top');if(!h||location.hash)return;var at=-1;
-function go(){var y=Math.round(h.getBoundingClientRect().top+scrollY);if(at<0||scrollY===at){scrollTo(0,y);at=Math.round(scrollY)}}
-go();addEventListener('load',go);})();
+HEADER_JS = '''<script>
+// The site header stays at the top while the page scrolls. Its height goes in --hdh, so the map and the card can be sized to fit under it.
+(function(){var h=document.querySelector('.hd');if(!h)return;
+function set(){document.documentElement.style.setProperty('--hdh',(getComputedStyle(h).position==='sticky'?h.offsetHeight:0)+'px')}
+set();addEventListener('resize',set);addEventListener('load',set)})();
 </script>
 '''
 OPT_JS = """<script>
@@ -106,7 +106,7 @@ index = f'''<!DOCTYPE html>
 <script src="data.js?v={V}"></script>
 <script>
 {js}</script>
-{SCROLL_JS}{OPT_JS}</body>
+{HEADER_JS}{OPT_JS}</body>
 </html>
 '''
 open(os.path.join(OUT, 'index.html'), 'w').write(index)

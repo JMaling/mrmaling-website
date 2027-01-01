@@ -43,6 +43,8 @@ header, `hand.css` the site pages, and `games.css` both map games.
 
 ## Games
 
+- The site header stays at the top of the screen while a game is played, except on
+  screens under 500px tall. Scrolling zooms the globe only when the mouse is on it.
 - The side panel (question, progress bar, and state or country outline) keeps an
   outline and a white background.
 - Each fact has its own color and outline. Boxes that touch never share a color.
