@@ -64,8 +64,8 @@ function scanDesk(main) {
 }
 
 function classes(main) {
-  const list = el('ul', { class: 'rows' });
-  data.courses.sort((a, b) => a.grade - b.grade).forEach((c) => list.append(el('li', {},
+  const list = el('ul', { class: 'grid rows' });
+  data.courses.sort((a, b) => a.grade - b.grade).forEach((c) => list.append(el('li', { class: 'card' },
     el('b', {}, ordinal(c.grade)), el('span', { class: 'grow' }, c.name),
     mine() && button('Remove', async (e) => {
       if (!await ask(`Remove ${c.name}? Its words and weekly sets stay saved.`, 'Remove')) return;
@@ -85,8 +85,7 @@ function courseForm() {
     if (await attempt(e.submitter, () => store.saveCourse(row), 'Class saved.')) {
       data.courses = [...data.courses.filter((c) => c.grade !== row.grade), row]; render();
     }
-  } }, field('Grade', grade), field('Class Name', name), el('button', { class: 'btn primary' }, 'Save Class'),
-  el('p', { class: 'hint' }, 'One class per grade. Saving a grade again renames it.'));
+  } }, field('Grade', grade), field('Class Name', name, 'Saving a grade again renames it'), el('button', { class: 'btn primary' }, 'Save Class'));
 }
 
 function teachers(main) {
@@ -98,7 +97,7 @@ function teachers(main) {
   const order = ['pending', 'approved', 'removed'];
   main.append(...page('Teachers',
     el('p', { class: 'muted' }, 'Approved teachers can see everything their colleagues at the same school have here, including yours. Only you can change yours.'),
-    el('ul', { class: 'rows' }, people.slice().sort((a, b) => order.indexOf(a.status) - order.indexOf(b.status)).map((p) => el('li', {},
+    el('ul', { class: 'grid rows' }, people.slice().sort((a, b) => order.indexOf(a.status) - order.indexOf(b.status)).map((p) => el('li', { class: 'card' },
       el('span', { class: 'grow' }, el('b', {}, p.display_name), el('br'), el('span', { class: 'muted' }, p.email)),
       el('span', { class: 'pill ' + p.status }, LABEL[p.status]),
       p.id === me.id ? el('span', { class: 'muted' }, 'You') : [

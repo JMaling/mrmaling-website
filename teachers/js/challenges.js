@@ -13,7 +13,7 @@ export function challenges(body, ctx) {
   const status = select([['', 'All'], ...Object.entries(STATUS)], canEdit ? 'draft' : '', () => list());
   const grade = select([['', 'All Grades'], ...gradesIn(data).map((g) => [g, ordinal(g)])], '', () => list());
   status.setAttribute('aria-label', 'Status'); grade.setAttribute('aria-label', 'Grade');
-  const count = el('span', { class: 'muted', role: 'status' }), rows = el('div', { class: 'stack' });
+  const count = el('span', { class: 'muted', role: 'status' }), rows = el('div', { class: 'grid big' });
 
   /** What the answer slide says. The two retired word types quote the word's live definition. */
   function answer(c) {
@@ -38,10 +38,10 @@ export function challenges(body, ctx) {
 
   function card(c) {
     const a = answer(c);
-    return el('article', { class: 'part stack' },
+    return el('article', { class: 'card stack' },
       el('p', { class: 'muted' }, el('span', { class: 'pill ' + c.status }, STATUS[c.status]), ' ',
         [TYPES[c.type], FRAMES[c.frame], c.grade !== null && ordinal(c.grade), c.unit, c.words.length && 'Words: ' + c.words.map((id) => word(id)?.word || id).join(', '), c.last_used && 'Last used ' + shortDate(c.last_used)].filter(Boolean).join(' · ')),
-      el('p', { class: 'prompt' }, c.prompt),
+      el('p', { class: 'prompt grow' }, c.prompt),
       c.choices.length ? el('ul', { class: 'choices' }, c.choices.map((x) => el('li', {}, x))) : null,
       a ? el('p', { class: 'def mine' }, el('b', {}, 'Answer Slide'), a) : el('p', { class: 'error' }, 'This needs an answer before it can be approved.'),
       c.note && el('p', { class: 'muted' }, 'Note: ' + c.note),
@@ -62,7 +62,7 @@ export function challenges(body, ctx) {
     const gr = select([['', 'No Grade'], ...gradesIn(data).map((g) => [g, ordinal(g)])], x.grade ?? '');
     const unit = el('input', { type: 'text', value: x.unit });
     const used = el('input', { type: 'text', value: x.words.map((id) => word(id)?.word || id).join('; ') });
-    return el('form', { class: 'part stack', onsubmit: (e) => {
+    return el('form', { class: 'card stack wide', onsubmit: (e) => {
       e.preventDefault();
       const patch = { prompt: prompt.value.trim(), unit: unit.value.trim(), grade: gr.value === '' ? null : Number(gr.value), words: used.value.split(';').map(slugOf).filter(Boolean) };
       if (im) Object.assign(patch, { frame: frame.value, model: model.value.trim(), include: include.value.trim() });
@@ -72,8 +72,8 @@ export function challenges(body, ctx) {
       if (!answer(next)) patch.status = 'draft';
       save(e.submitter, c || { id: crypto.randomUUID(), type: 'imagine', status: 'draft' , choices: [], answer: '', explanation: '', note: '', last_used: null }, patch, 'Question saved.');
     } }, el('h2', {}, c ? 'Edit Question' : 'New Question'), field('Question', prompt),
-    el('div', { class: 'cols' }, im && field('Kind', frame), field('Grade', gr), field('Unit', unit), field('Words Used', used, 'Separate words with a semicolon.')),
-    im ? [field('One Strong Answer', model), field('Strong Answers Include', include)] : [field('Choices', choices, 'Separate choices with a semicolon.'), field('Answer Slide Explanation', explanation)],
+    el('div', { class: 'cols' }, im && field('Kind', frame), field('Grade', gr), field('Unit', unit), field('Words Used', used, 'Separate words with a semicolon')),
+    im ? [field('One Strong Answer', model), field('Strong Answers Include', include)] : [field('Choices', choices, 'Separate choices with a semicolon'), field('Answer Slide Explanation', explanation)],
     el('div', { class: 'acts' }, el('button', { class: 'btn primary' }, 'Save'), button('Cancel', () => { editing = null; list(); })));
   }
 

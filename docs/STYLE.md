@@ -80,6 +80,22 @@ header, `hand.css` the site pages, and `games.css` both map games.
   Options opens the region or continent, the round size, and the toggles.
 - Buttons and links are at least 44px high.
 
+## Teacher site
+
+- Pages use the full width of the screen. Only long paragraphs stop at 75
+  characters a line.
+- Every gap, margin, and padding is one of five steps: 4, 8, 16, 24, or 40px
+  (`--s1` to `--s5` in `teachers.css`).
+- Words, questions, classes, and teachers are cards in a grid. Cards, buttons,
+  and fields have one clean 2px line with uneven corners. The large hand-drawn
+  outline is only for the white sheet and pop-ups.
+- Section titles and field titles sit on a highlighter stroke. Each class keeps
+  one color everywhere in the Word Bank.
+- Words are grouped by class. A class title opens and closes its words.
+- A word card shows the definition. A click turns it over to the class, unit,
+  and week.
+- Help for a field goes inside the field, not under its title.
+
 ## Words
 
 - Title Case for titles, buttons, tabs, and labels. Button text is centered.
