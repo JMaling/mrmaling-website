@@ -29,7 +29,7 @@ published, even on a branch.
 3. Look at `poster.webp`, then raise the `site-index.js?v=` number in
    `public/search/index.html`.
 4. Check it: `cd public && python3 -m http.server 8000`. Open the shelf, the
-   poster, Download PDF and Print (one page), and search for the topic.
+   poster, Download PDF and Print (it prints `poster.pdf`), and search for the topic.
 5. Open a pull request. Merging to `main` publishes to mrmaling.com.
 
 To remove a poster, delete its topic from `content.js` and its folder under
