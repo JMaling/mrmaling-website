@@ -66,6 +66,7 @@ details.part { display: block; } .groups { display: flex; flex-direction: column
 
 /* Questions, classes and teachers: cards in even columns across the screen. */
 .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 420px), 1fr)); gap: var(--s3); list-style: none; }
+.grid.one { grid-template-columns: minmax(0, 1fr); gap: var(--s2); }
 .grid > .wide { grid-column: 1 / -1; }
 /* Every card has the hand-drawn outline of the fact library's cards, filled with its color. */
 .card, .face { border: solid transparent; border-width: var(--s3); border-image: var(--card, url(../hand/fc-lock.svg)) 22 fill / 22px stretch; min-width: 0; overflow-wrap: break-word; }
@@ -73,8 +74,8 @@ details.part { display: block; } .groups { display: flex; flex-direction: column
 .rows .card { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s2) var(--s3); } .grow { flex: 1 1 auto; } .rows .grow { flex-basis: 200px; }
 /* Word cards are as big as their definition and lie a little crooked. Pointing at one lifts it. */
 .spread { display: flex; flex-wrap: wrap; align-items: flex-start; gap: var(--s3); } .spread > .wide { flex: 1 1 100%; }
-.turn { --tilt: -1.2deg; position: relative; flex: 0 1 auto; min-width: 190px; max-width: 300px; perspective: 1200px; transform: rotate(var(--tilt)); transition: transform .25s var(--ease), filter .25s var(--ease); }
-.turn:nth-child(3n+2) { --tilt: 1.4deg; } .turn:nth-child(5n+3) { --tilt: -.5deg; } .turn:nth-child(7n+4) { --tilt: 2deg; } .turn:nth-child(4n+5) { --tilt: .7deg; } .turn:nth-child(11n+6) { --tilt: -2deg; }
+.turn { --tilt: -.7deg; position: relative; flex: 0 1 auto; min-width: 190px; max-width: 300px; perspective: 1200px; transform: rotate(var(--tilt)); transition: transform .25s var(--ease), filter .25s var(--ease); }
+.turn:nth-child(3n+2) { --tilt: .8deg; } .turn:nth-child(5n+3) { --tilt: -.3deg; } .turn:nth-child(7n+4) { --tilt: 1.1deg; } .turn:nth-child(4n+5) { --tilt: .4deg; } .turn:nth-child(11n+6) { --tilt: -1.1deg; }
 .turn:is(:hover, :focus-within) { z-index: 2; transform: translateY(-6px) rotate(0deg); filter: drop-shadow(0 8px 6px rgb(28 27 26 / .22)); }
 .turn.over { z-index: 3; }
 .inner { position: relative; transform-style: preserve-3d; transition: transform .45s var(--ease); } .turn.over .inner { transform: rotateY(180deg); }

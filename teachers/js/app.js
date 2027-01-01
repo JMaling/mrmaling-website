@@ -97,7 +97,7 @@ function teachers(main) {
   const order = ['pending', 'approved', 'removed'];
   main.append(...page('Teachers',
     el('p', { class: 'muted' }, 'Approved teachers can see everything their colleagues at the same school have here, including yours. Only you can change yours.'),
-    el('ul', { class: 'grid rows' }, people.slice().sort((a, b) => order.indexOf(a.status) - order.indexOf(b.status)).map((p) => el('li', { class: 'card' },
+    el('ul', { class: 'grid rows one' }, people.slice().sort((a, b) => order.indexOf(a.status) - order.indexOf(b.status)).map((p) => el('li', { class: 'card' },
       el('span', { class: 'grow' }, el('b', {}, p.display_name), el('br'), el('span', { class: 'muted' }, p.email)),
       el('span', { class: 'pill ' + p.status }, LABEL[p.status]),
       p.id === me.id ? el('span', { class: 'muted' }, 'You') : [

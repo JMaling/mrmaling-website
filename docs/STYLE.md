@@ -89,12 +89,13 @@ header, `hand.css` the site pages, and `games.css` both map games.
 - Words, questions, classes, and teachers are cards with the same hand-drawn
   outline and fill as the fact library's cards. Buttons and fields have one clean
   2px line with uneven corners.
+- Teachers are a one-column list, with anyone waiting for approval at the top.
 - Section titles, field titles, and the word on a card sit on the site's rounded
   highlight, the same shape as the one behind the site title. Each class title
   keeps one color everywhere in the Word Bank.
 - Words are grouped by class. A class title opens and closes its words.
 - A word card is as big as its definition. Cards side by side differ in color
-  and tilt up to 2 degrees. Pointing at one straightens and lifts it.
+  and tilt about 1 degree at most. Pointing at one straightens and lifts it.
 - A click turns a word card over to the class, unit, week, and its buttons.
 - Help for a field goes inside the field, not under its title.
 
