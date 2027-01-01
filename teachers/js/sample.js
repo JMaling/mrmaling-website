@@ -33,10 +33,6 @@ const words = (list, grade) => list.map((w) => ({
   slug: w.word.replace(/ /g, '-'), word: w.word, pos: w.pos, mine: w.mine, mw: '', mw_sense: '',
   units: [w.unit], grades: [grade], taught: { [grade]: week(w.back) }, added_at: week(w.back) + 'T12:00:00Z'
 }));
-const challenge = (id, status, prompt, model, include, w) => ({
-  id, type: 'imagine', frame: 'life', grade: 7, unit: 'Trade', words: w, prompt, choices: [], answer: '', explanation: '',
-  model, include, note: '', status, last_used: null, created_at: week(1) + 'T12:00:00Z'
-});
 
 export function sampleStore() {
   const T = (id, display_name, status, is_admin = false) => ({ id, display_name, email: id + '@school.example', status, is_admin });
@@ -44,16 +40,13 @@ export function sampleStore() {
   const data = {
     you: {
       courses: [{ grade: 6, name: 'Ancient Civilizations' }, { grade: 7, name: 'Early U.S. History' }],
-      words: [...words(SEVEN, 7), ...words(SIX, 6)], sets: [],
-      challenges: [
-        challenge('c1', 'draft', 'Your class starts a snack shop. What would you import, and why?', 'I would import oranges because they do not grow near our school.', 'Strong answers name something that comes from far away and give a reason.', ['import']),
-        challenge('c2', 'vetted', 'Describe a time when a group you know might boycott something.', 'Students might boycott a game if its rules became unfair.', 'Strong answers name what people stop buying or using and what they want to change.', ['boycott'])]
+      words: [...words(SEVEN, 7), ...words(SIX, 6)], sets: []
     },
     'sample-a': {
       courses: [{ grade: 5, name: 'New Hampshire History' }],
-      words: words([W('mill', 'noun', 'a building where machines make cloth, flour or paper', 'Mill Towns', 1), W('canal', 'noun', 'a waterway that people dig for boats or water power', 'Mill Towns', 0)], 5), sets: [], challenges: []
+      words: words([W('mill', 'noun', 'a building where machines make cloth, flour or paper', 'Mill Towns', 1), W('canal', 'noun', 'a waterway that people dig for boats or water power', 'Mill Towns', 0)], 5), sets: []
     },
-    'sample-b': { courses: [], words: [], sets: [], challenges: [] }
+    'sample-b': { courses: [], words: [], sets: [] }
   };
   const mine = data.you, copy = (x) => structuredClone(x);
   const put = (list, row, same) => {
@@ -72,7 +65,6 @@ export function sampleStore() {
     saveWord: async (w) => put(mine.words, { added_at: new Date().toISOString(), ...w }, (x) => x.slug === w.slug),
     deleteWord: async (slug) => drop('words', (w) => w.slug !== slug),
     saveSet: async (s) => put(mine.sets, s, (x) => x.grade === s.grade && x.week_of === s.week_of),
-    saveChallenge: async (c) => put(mine.challenges, { created_at: new Date().toISOString(), ...c }, (x) => x.id === c.id),
     saveCourse: async (c) => put(mine.courses, c, (x) => x.grade === c.grade),
     deleteCourse: async (grade) => drop('courses', (c) => c.grade !== grade)
   };

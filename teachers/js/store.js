@@ -62,15 +62,14 @@ export async function supabaseStore({ url, key, googleClientId }) {
     async teachers() { return unwrap(await sb.from('teachers').select('*').order('display_name')); },
     async setStatus(teacher, status) { unwrap(await sb.rpc('set_teacher_status', { teacher, new_status: status })); },
     async load(teacher) {
-      const [courses, words, sets, challenges] = await Promise.all([
+      const [courses, words, sets] = await Promise.all([
         all('courses', teacher, ['grade']), all('words', teacher, ['slug']),
-        all('weekly_sets', teacher, ['grade', 'week_of']), all('challenges', teacher, ['id'])]);
-      return { courses, words, sets, challenges };
+        all('weekly_sets', teacher, ['grade', 'week_of'])]);
+      return { courses, words, sets };
     },
     saveWord: (w) => save('words', w, 'teacher_id,slug'),
     deleteWord: (slug) => remove('words', { slug }),
     saveSet: (s) => save('weekly_sets', s, 'teacher_id,grade,week_of'),
-    saveChallenge: (c) => save('challenges', c, 'teacher_id,id'),
     saveCourse: (c) => save('courses', c, 'teacher_id,grade'),
     deleteCourse: (grade) => remove('courses', { grade })
   };

@@ -106,13 +106,11 @@ input[type=checkbox], input[type=radio] { width: 20px; height: 20px; margin: 0; 
 .toolbar { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s2) var(--s3); } .toolbar input[type=search] { flex: 1 1 260px; width: auto; } .toolbar select { width: auto; }
 .grades { border: 0; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: var(--s2) var(--s4); } legend { padding: 0; margin-bottom: var(--s2); } .grades > div { display: flex; align-items: center; gap: var(--s2); } .grades input[type=date] { width: auto; }
 
-.def { padding: var(--s2) var(--s3); border-radius: 8px; } .def b { display: block; font-size: 15px; color: var(--ink-soft); } .def.mine { background: rgb(255 255 255 / .65); }
 .pill { display: inline-block; font-size: 14px; font-weight: 700; border-radius: 99px; padding: 0 var(--s2); border: 1px solid var(--ink); background: var(--sheet); color: var(--ink); }
-.pill.new, .pill.approved, .pill.vetted { background: var(--m-green); } .pill.pending, .pill.draft { background: var(--m-yellow); } .pill.review { background: var(--m-blue); } .pill.removed, .pill.rejected { background: var(--m-red); }
+.pill.new, .pill.approved { background: var(--m-green); } .pill.pending { background: var(--m-yellow); } .pill.review { background: var(--m-blue); } .pill.removed { background: var(--m-red); }
 .qhead { display: flex; justify-content: space-between; align-items: center; gap: var(--s3); } .qhead select { width: auto; }
 .answers { display: grid; gap: var(--s2); } .answer .hint { white-space: nowrap; } .answer { display: flex; align-items: center; gap: var(--s2); }
 .answer:has(:checked) input[type=text] { font-weight: 700; }
-.prompt { font-size: 19px; } .choices { padding-left: var(--s4); }
 .toast { position: fixed; left: 50%; bottom: var(--s4); transform: translateX(-50%); max-width: min(520px, calc(100vw - 32px)); background: var(--ink); color: #fff; padding: var(--s3) var(--s4); border-radius: 10px; font-weight: 700; z-index: 20; } .toast.bad { background: var(--d-red); }
 dialog { max-width: min(460px, calc(100vw - 32px)); background: none; color: var(--ink); border: solid transparent; border-width: var(--s4); border-image: url(../hand/paper-s.svg) 24 fill / 24px stretch; padding: 0; } dialog::backdrop { background: rgb(0 0 0 / .45); }
 .print { display: none; }
