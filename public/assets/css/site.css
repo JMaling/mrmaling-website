@@ -105,7 +105,9 @@ a:hover > .mk, a:focus-visible > .mk { background-image: linear-gradient(var(--c
 @media print {
   .poster-page { page: poster; padding: 0; }
   .poster-page .title2 { display: none !important; }
-  .poster-img { width: auto; max-width: 100%; max-height: 9.9in; margin: 0 auto !important; border: 0 !important; border-image: none !important; }
+  .poster-frame { margin: 0 !important; padding: 0 !important; }
+  .poster-frame::after { display: none !important; }
+  .poster-img { border-radius: 0 !important; width: auto; max-width: 100%; max-height: 9.9in; margin: 0 auto !important; border: 0 !important; border-image: none !important; }
 }
 
 /* Irregular decorative shapes behind the page. Purely visual. */
