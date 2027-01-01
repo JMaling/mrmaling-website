@@ -6,7 +6,7 @@
 //
 // For each topic it writes poster.pdf, poster.webp and thumb.webp to
 // public/reference/SHELF/SLOT/, and stops if text runs past the bottom margin
-// or off the side. Needs Playwright with Chromium, Poppler and ImageMagick.
+// or off the side, or if a last line is left nearly empty. Needs Playwright with Chromium, Poppler and ImageMagick.
 // Then run node tools/posters/pages.js for the pages, shelves and search.
 const fs = require('fs'), path = require('path'), { execFileSync } = require('child_process');
 const { chromium } = require('playwright');
@@ -48,26 +48,27 @@ function html(shelf, t) {
   const c = brand.strands[shelf.strand].classroom;
   return `<!doctype html><html lang="en"><meta charset="utf-8"><title>${esc(t.title).replace(/~/g, ' ')}</title><style>${FONTS}
 @page{size:24in 36in;margin:0}*{box-sizing:border-box;margin:0}
-body{width:2400px;height:3600px;position:relative;overflow:hidden;background:#fffdf8;color:${INK};font:400 144px/1.15 A;padding:208px 128px 128px;display:flex;flex-direction:column;gap:${t.table ? 64 : 160}px;-webkit-print-color-adjust:exact}
-b,th{font-weight:700}svg{position:absolute;left:0;top:0;width:2400px;height:3600px}header,main{position:relative;z-index:1;display:flex;flex-direction:column}header{gap:48px}main{gap:${t.table ? 64 : 128}px}
-.eye,h2{font:600 96px/1.15 B;letter-spacing:10px;text-transform:uppercase;color:${c.deep}}h1{font:800 ${t.table ? 240 : 300}px/1.05 B;letter-spacing:-4px;color:${c.base};text-wrap:balance}
-h2{display:flex;align-items:center;gap:32px}s{width:88px;height:88px;flex:none}
-.card{padding:80px;display:flex;flex-direction:column;gap:48px}.tag{margin-bottom:8px}
-/* four tighter fits, tried in order until the poster ends above the margin */
-.t1{gap:128px!important}.t1 main{gap:64px}.t1 .card{padding:64px 80px}.t1 .lines,.t1 .lines.tg,.t1 .steps,.t1 .stack{gap:40px}
-.t2{gap:96px!important;padding-top:176px}.t2 h1{font-size:240px}.t2 main{gap:48px}.t2 header{gap:32px}.t2 .card{padding:48px 80px;gap:32px}.t2 .lines,.t2 .lines.tg,.t2 .steps,.t2 .stack{gap:28px}.t2 th,.t2 td{padding:16px 0}
-.t3 h1{font-size:216px}.t3 main{gap:32px}.t3 .card{padding:40px 72px;gap:24px}.t3 .steps,.t3 .lines,.t3 .lines.tg{gap:20px}
-.t4{font-size:128px}.t4 .step{gap:48px}
-.lines{display:flex;flex-direction:column;gap:48px}.lines.tg{gap:64px}.lines.tg p{line-height:1.25}
-.t{display:inline-flex;flex-direction:column;align-items:center;vertical-align:top;line-height:1.25;text-align:center}.hl{position:relative;z-index:1}
-.tag{font:600 80px/1 B;color:${c.deep};margin-top:16px;white-space:nowrap}.t .tag{width:0;display:flex;justify-content:center}.nb{white-space:nowrap}p{text-wrap:pretty}
-.c{width:.62em;margin:0 .1em 0 .04em}.c.hi{margin-left:.17em}.cir{font-weight:700;white-space:nowrap}
-.steps{display:flex;flex-direction:column;gap:64px}.step{display:flex;gap:64px;align-items:flex-start}.step>div{flex:1;display:flex;flex-direction:column;gap:16px;min-height:160px;justify-content:center}
-i{flex:none;width:160px;height:160px;font:800 120px/160px B;text-align:center;color:${c.deep}}i.on{color:#fff}
-.stack{display:flex;flex-direction:column;gap:64px}.stack .tag{display:block}.stack p{line-height:1.25}
-.chips{display:flex;flex-wrap:wrap;gap:48px}.chips span{font:400 128px/1 A;padding:28px 64px 36px}
-table{width:100%;border-collapse:collapse;font-size:128px;line-height:1.1}th{text-align:left}th,td{padding:26px 0;vertical-align:top}.n3 th{width:31.2%}.n3 td{width:34.4%}.n2 th{width:33%}
-.src{font-size:88px;color:${brand.text.inkSoft.classroom}}
+/* One system for every poster. Space comes from five steps: 16, 48, 64, 80, 176.
+   Reading text is 144px on a 172px line. A line that carries labels is 264px
+   (172 + 92 for the label), and every line of that sentence gets the same. */
+:root{--line:172px;--label:92px}
+body{width:2400px;height:3600px;position:relative;overflow:hidden;background:#fffdf8;color:${INK};font:400 144px/var(--line) A;padding:176px 128px 128px;display:flex;flex-direction:column;gap:80px;-webkit-print-color-adjust:exact}
+b,th{font-weight:700}svg{position:absolute;left:0;top:0;width:2400px;height:3600px}header,main{position:relative;z-index:1;display:flex;flex-direction:column}header{gap:48px}main{gap:64px}
+p{text-wrap:balance}.nb{white-space:nowrap}
+.eye,h2{font:600 96px/112px B;letter-spacing:10px;text-transform:uppercase;color:${c.deep}}h1{font:800 240px/252px B;letter-spacing:-4px;color:${c.base};text-wrap:balance}
+h2{display:flex;align-items:center;gap:48px}s{width:88px;height:88px;flex:none}
+.card{padding:64px 80px;display:flex;flex-direction:column;gap:48px}
+.lines,.steps,.stack{display:flex;flex-direction:column;gap:48px}
+.tg p{line-height:calc(var(--line) + var(--label));margin-top:calc(var(--label) / -2);padding-bottom:calc(var(--label) / 2)}
+.t{display:inline-block;position:relative;line-height:var(--line);vertical-align:baseline;white-space:nowrap}.hl{position:relative;z-index:1}
+.tag{display:block;font:600 80px/80px B;color:${c.deep};white-space:nowrap}.t .tag{position:absolute;left:50%;top:calc(50% + 86px);width:0;display:flex;justify-content:center}
+.stack .tag{height:var(--label);padding-top:4px}
+.c{width:.62em;margin:0 .1em 0 .04em;text-align:center}.c.hi{margin-left:.17em}.cir{font-weight:700;white-space:nowrap}
+.step{display:flex;gap:64px;align-items:flex-start}.step>div{flex:1}
+i{flex:none;width:160px;height:160px;margin:6px 0;font:800 120px/160px B;text-align:center;color:${c.deep}}i.on{color:#fff}
+.chips{display:flex;flex-wrap:wrap;gap:48px}.chips span{font:400 128px/128px A;padding:16px 64px 28px}
+table{width:100%;border-collapse:collapse;font-size:128px;line-height:140px}th{text-align:left}th,td{padding:20px 0;vertical-align:top}.n3 th{width:31.2%}.n3 td{width:34.4%}.n2 th{width:33%}
+.src{font-size:88px;line-height:112px;color:${brand.text.inkSoft.classroom}}
 </style><body><svg id="under"></svg><header><p class="eye">${esc(shelf.label)}</p><h1>${esc(t.title).replace(/~/g, '&nbsp;')}</h1>${t.def ? `<p>${md(t.def)}</p>` : ''}</header><main>${t.blocks.map(block).join('')}</main><svg id="over"></svg></body></html>`;
 }
 
@@ -105,6 +106,17 @@ function measure() {
   const R = e => { const r = e.getBoundingClientRect(); return { x: r.x, y: r.y, w: r.width, h: r.height }; }, $ = q => [...document.querySelectorAll(q)];
   const T = e => { const g = document.createRange(); g.selectNodeContents(e); const r = g.getBoundingClientRect(); return { x: r.x, y: r.y, w: r.width, h: r.height }; };
   const lines = e => { const out = []; const w = document.createTreeWalker(e, NodeFilter.SHOW_TEXT); let n; while (n = w.nextNode()) { const g = document.createRange(); g.selectNodeContents(n); for (const r of g.getClientRects()) { const l = out.find(a => Math.abs(a.y - r.y) < 20); if (l) { const x2 = Math.max(l.x + l.w, r.right); l.x = Math.min(l.x, r.x); l.w = x2 - l.x; } else if (r.width > 2) out.push({ x: r.x, y: r.y, w: r.width, h: r.height }); } } return out; };
+  // a marked word keeps its letters and punctuation with it: a line never starts with a comma
+  $('p,td').forEach(e => {
+    let run = [];
+    const flush = () => { if (run.length > 1 && run.some(n => n.nodeType === 1 && n.matches('.t'))) { const s = document.createElement('span'); s.className = 'nb'; run[0].before(s); s.append(...run); } run = []; };
+    [...e.childNodes].forEach(n => {
+      if (n.nodeType !== 3) return run.push(n);
+      const bits = n.data.split(/([ \n]+)/).filter(Boolean).map(t => document.createTextNode(t)); n.replaceWith(...bits);
+      bits.forEach(b => /^[ \n]/.test(b.data) ? flush() : run.push(b));
+    });
+    flush(); e.normalize();
+  });
   // a tag may be wider than its word: keep it inside the card
   $('.t .tag').forEach(e => { e.style.transform = ''; const r = T(e), c = e.closest('.card').getBoundingClientRect(), dx = Math.max(0, c.x + 72 - r.x) - Math.max(0, r.x + r.w - c.right + 72); if (dx) e.style.transform = `translateX(${dx}px)`; });
   const letter = s => /[A-Za-z0-9’-]/.test(s || '');
@@ -114,8 +126,11 @@ function measure() {
   const cir = $('.cir').map(e => { const r = lines(e)[0], t = e.textContent, hi = /[?!]/.test(t), dots = t.length > 1; return { x: r.x + r.w / 2, y: r.y + r.h / 2 + (hi ? 4 : t === ';' ? 20 : t === ',' ? 46 : 36), rx: dots ? 92 : hi ? 58 : t === ';' ? 50 : 46, ry: hi ? 82 : t === ';' ? 66 : 46 }; });
   const over = $('h1,h2,p,.tag,td,th,.chips span').filter(e => { const r = e.matches('.t .tag') ? (q => ({ right: q.x + q.w }))(T(e)) : e.getBoundingClientRect(), p = (e.closest('.card') || document.body).getBoundingClientRect(), m = e.closest('.card') ? 50 : 120; return r.right > p.right - m + 2 || !e.matches('.tag') && !e.querySelector('.tag') && e.scrollWidth > e.clientWidth + 4 && e.clientWidth; }).map(e => e.textContent);
   const tags = $('.tag').map(T), hit = []; tags.forEach((a, i) => tags.slice(i + 1).forEach(b => { if (Math.abs(a.y - b.y) < 60 && a.x < b.x + b.w + 20 && b.x < a.x + a.w + 20) hit.push(1); }));
+  // a last line under a third of the one above it, or an example that runs on when it could be one line
+  const orphan = $('p,h1,td').filter(e => { const l = lines(e).filter(r => r.h > 100 || e.closest('table')).sort((a, b) => a.y - b.y); return l.length > 1 && l[l.length - 1].w < l[l.length - 2].w / 3; }).map(e => e.textContent);
+  const wraps = $('.card .lines p').filter(e => lines(e).filter(r => r.h > 100).length > 1).map(e => e.textContent);
   const last = Math.max(...$('main>*').map(e => e.getBoundingClientRect().bottom));
-  return { cards: $('.card').map(e => ({ ...R(e), tint: e.classList.contains('tint') })), chips: $('.chips span').map(R), rounds: $('i').map(e => ({ ...R(e), on: e.className === 'on' })), rules: $('tr').map(R), hl, und, cir, marks: $('s').map(e => ({ ...R(e), x1: /not/i.test(e.parentNode.textContent) })), over, hit: hit.length, last };
+  return { cards: $('.card').map(e => ({ ...R(e), tint: e.classList.contains('tint') })), chips: $('.chips span').map(R), rounds: $('i').map(e => ({ ...R(e), on: e.className === 'on' })), rules: $('tr').map(R), hl, und, cir, marks: $('s').map(e => ({ ...R(e), x1: /not/i.test(e.parentNode.textContent) })), over, hit: hit.length, last, orphan, wraps };
 }
 
 (async () => {
@@ -124,15 +139,11 @@ function measure() {
   for (const shelf of require('./content.js')) for (const t of shelf.topics) {
     if (want.length && !want.includes(t.id)) continue;
     await pg.setContent(html(shelf, t)); await pg.evaluate(() => document.fonts.ready);
-    let m = await pg.evaluate(measure);
-    let fit = 0;
-    while (m.last > 3472 && fit < 4) { fit++; await pg.evaluate(f => document.body.classList.add('t' + f), fit); m = await pg.evaluate(measure); }
-    // share spare room between the cards
-    if (fit && m.last < 3440) { await pg.evaluate(([l, t]) => { const M = document.querySelector('main'), n = M.children.length, g = parseFloat(getComputedStyle(M).rowGap), a = Math.min((3440 - l) / n, 128 - g); M.style.gap = g + a + 'px'; if (!t) document.body.style.setProperty('gap', parseFloat(getComputedStyle(document.body).rowGap) + Math.min(a, 64) + 'px', 'important'); }, [m.last, t.table]); m = await pg.evaluate(measure); }
+    const m = await pg.evaluate(measure);
     const [u, o] = art(m, brand.strands[shelf.strand].classroom, t.id);
     await pg.evaluate(([u, o]) => { document.querySelector('#under').innerHTML = u; document.querySelector('#over').innerHTML = o; }, [u, o]);
-    const err = [m.last > 3472 && 'ends at ' + Math.round(m.last), m.over.length && 'too wide: ' + m.over.join(' / '), m.hit && m.hit + ' tags touch'].filter(Boolean);
-    if (err.length) { bad++; console.error('FIX', t.id, err.join('; ')); } else console.log('ok ', t.id, Math.round(m.last), fit ? 'fit ' + fit : '');
+    const err = [m.last > 3472 && 'ends at ' + Math.round(m.last), m.over.length && 'too wide: ' + m.over.join(' / '), m.orphan.length && 'orphan: ' + m.orphan.join(' / '), m.hit && m.hit + ' tags touch'].filter(Boolean);
+    if (err.length) { bad++; console.error('FIX', t.id, err.join('; ')); } else console.log('ok ', t.id, Math.round(m.last), m.wraps.length ? '2 lines: ' + m.wraps.join(' / ') : '');
     const dir = path.join(PUB, 'reference', shelf.slug, t.id); fs.mkdirSync(dir, { recursive: true });
     await pg.pdf({ path: dir + '/poster.pdf', width: '24in', height: '36in', scale: .96, printBackground: true, pageRanges: '1', tagged: true });
     execFileSync('pdftoppm', ['-r', '100', '-png', '-singlefile', dir + '/poster.pdf', '/tmp/poster-' + process.pid]);
