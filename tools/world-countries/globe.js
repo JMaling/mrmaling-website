@@ -55,9 +55,8 @@ function gFill(n){const c=EL[n]&&EL[n].classList;if(!c)return"#d9d4c8";
 // The key sits at the bottom of the window: the map area takes whatever room is left between the controls and the key.
 function gFit(){const mb=mapbox,lg=$("legend");if(!GL.on||!mb||!lg)return;
  if(innerWidth<=900){mb.style.height="";return}
- // The page opens scrolled past the site header, so size the globe for that view; the key is pinned to the bottom of the screen.
- const sh=document.querySelector(".hd"),lead=sh?sh.offsetHeight:0,bar=lg.closest(".legend-bar")||lg;
- const top=mb.getBoundingClientRect().top+scrollY-lead;
+ // Sized for the top of the page, with the site header showing; the key is pinned to the bottom of the screen.
+ const bar=lg.closest(".legend-bar")||lg,top=mb.getBoundingClientRect().top+scrollY;
  mb.style.height=Math.max(320,Math.round(innerHeight-top-bar.offsetHeight-8))+"px";GL.dirty=true}
 addEventListener("resize",()=>gFit());if(document.fonts&&document.fonts.ready)document.fonts.ready.then(()=>gFit());
 function gCenter(){const b=mapbox.getBoundingClientRect();GL.cx=b.left+b.width/2;GL.cy=b.top+b.height/2;GL.R0=Math.max(60,Math.min(b.width,b.height)/2-4)}
@@ -214,7 +213,10 @@ function gHit(px,py){
 // ---- mouse, touch, keyboard ----
 const gPtr=new Map();let gDrag=null,gPinch=null,gSup=false;
 const gBg=el=>!el.closest(".panel,.opts,.zctl,.hd,.game-top,footer,#srcLink,.legend,.unlock,.toast,#gkb,button,a,select,input,label,aside,.zoombox,.side");
+// Is this spot on the ball itself, and not on the empty page around it?
+const gOn=e=>gBg(e.target)&&!!gInv(e.clientX,e.clientY);
 document.addEventListener("pointerdown",e=>{if(!GL.on||!gBg(e.target)||(e.pointerType==="mouse"&&e.button!==0))return;
+ if(e.pointerType!=="mouse"&&!gPtr.size&&!gOn(e))return;   // a finger that lands beside the globe scrolls the page
  if(e.pointerType==="mouse")e.preventDefault();   // no text selection while grabbing the globe
  gPtr.set(e.pointerId,[e.clientX,e.clientY]);GL.tgt=null;GL.vel=null;
  if(gPtr.size===1)gDrag={x:e.clientX,y:e.clientY,l:GL.lon,p:GL.lat,on:false,id:e.pointerId,s:[]};
@@ -236,7 +238,9 @@ const gEnd=e=>{if(!gPtr.has(e.pointerId))return;gPtr.delete(e.pointerId);
  if(gPtr.size<2&&gPinch){gPinch=null;setTimeout(()=>gSup=false,60)}
  if(!gPtr.size)gDrag=null;document.body.classList.remove("gpan")};
 document.addEventListener("pointerup",gEnd);document.addEventListener("pointercancel",gEnd);
-document.addEventListener("wheel",e=>{if(!GL.on||!gBg(e.target))return;e.preventDefault();gZoom(Math.exp(-e.deltaY*(e.deltaMode?.05:.0015)))},{passive:false});
+// A finger that lands on the globe moves the globe, and the page stays still.
+document.addEventListener("touchmove",e=>{if(GL.on&&gPtr.size&&e.cancelable)e.preventDefault()},{passive:false});
+document.addEventListener("wheel",e=>{if(!GL.on||!wheelOn(e,gOn(e)))return;e.preventDefault();gZoom(Math.exp(-e.deltaY*(e.deltaMode?.05:.0015)))},{passive:false});
 const gkb=$("gkb");
 gkb.addEventListener("focus",()=>{GL.kb=true;GL.dirty=true;gSay()});gkb.addEventListener("blur",()=>{GL.kb=false;GL.dirty=true});
 function gSay(){const n=gHit(GL.cx,GL.cy);$("gSR").textContent=n?n:"Open sea, or land that is not part of this round."}
