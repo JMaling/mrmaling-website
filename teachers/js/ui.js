@@ -18,12 +18,26 @@ export const page = (title, ...inside) => [el('h1', {}, title), el('section', { 
 export const button = (label, onclick, cls = '', props = {}) => el('button', { type: 'button', class: 'btn ' + cls, onclick, ...props }, label);
 
 let n = 0;
-/** A labeled field. `control` is an input, select or textarea. */
+/** A labeled field. `control` is an input, select or textarea. A hint shows inside it while it is empty. */
 export function field(label, control, hint) {
   control.id ||= 'f' + ++n;
-  const note = hint && el('span', { class: 'hint', id: control.id + '-h' }, hint);
-  if (note) control.setAttribute('aria-describedby', note.id);
-  return el('div', { class: 'field' }, el('label', { for: control.id }, label), note, control);
+  if (hint) { control.placeholder = hint; control.setAttribute('aria-description', hint); }
+  return el('div', { class: 'field' }, el('label', { for: control.id }, el('span', { class: 'hl' }, label)), control);
+}
+
+export const COLORS = ['blue', 'green', 'orange', 'purple', 'red', 'yellow'];
+/** A card that turns over when pressed. The front sets its size. `back` is a list of [label, text],
+    `acts` are buttons for the back, and `i` is the card's place, so neighbors differ in color. */
+export function flipCard(name, i, front, back, acts) {
+  let over = false;
+  const turn = () => { over = !over; show(); (over ? b : a).querySelector('.flip').focus({ preventScroll: true }); };
+  const a = el('div', { class: 'face' }, el('button', { type: 'button', class: 'flip', 'aria-label': `Show class, unit and week for ${name}`, onclick: turn }), front);
+  const b = el('div', { class: 'face back' }, el('button', { type: 'button', class: 'flip', 'aria-label': `Show definition of ${name}`, onclick: turn }),
+    el('dl', {}, back.map(([k, v]) => el('div', {}, el('dt', {}, k), ' ', el('dd', {}, v)))), acts && el('div', { class: 'acts' }, acts));
+  const card = el('article', { class: 'turn c-' + COLORS[i % COLORS.length] }, el('div', { class: 'inner' }, a, b));
+  const show = () => { card.classList.toggle('over', over); a.inert = over; b.inert = !over; };
+  show();
+  return card;
 }
 export const select = (options, value, onchange) => {
   const s = el('select', { onchange });
