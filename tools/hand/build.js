@@ -8,13 +8,14 @@
 //    map and globe on Home, and the icons.
 // 2. Redraws the shelves of books inside <!-- books:SHELF --> ... <!-- /books -->
 //    on Home and on the grammar shelf pages. Books come from the topic list on
-//    Home, and `marks` below holds the letter on each spine.
+//    Home, and tools/posters/content.js holds the letter on each spine. A
+//    shelf with more than nine books gets a second row.
 const fs = require("fs"), path = require("path"), K = require("./kit.js");
 const {INK,seed,rnd,noise,curve,brush,pth,straight,line,box,svg,blob,f}=K;
 const R=path.join(__dirname,'..','..')+'/',PUB=R+'public/',OUT=PUB+'assets/hand/';
 fs.mkdirSync(OUT,{recursive:true});
 const W=(n,s)=>fs.writeFileSync(OUT+n,s),rd=n=>fs.readFileSync(PUB+n,'utf8');
-const Y='#FFE45C',PAL={blue:'#7DB6FF',red:'#FF8F88',green:'#86D673',purple:'#C09CFF',orange:'#FFB04D',yellow:Y};
+const Y='#FFE45C',PAL={blue:'#7DB6FF',red:'#FF8F88',green:'#86D673',purple:'#C09CFF',orange:'#FFB04D',teal:'#6FD3DB',yellow:Y};
 // ---- frames and lines: stretched by CSS border-image, so they fit any width ----
 seed(90);W('shelf.svg',svg(300,10,line(4,5,296,5,3.6,.55)));W('list.svg',svg(280,250,box(4,4,271,241,10,2.8,'#fff',88,'',.9)));
 seed(31);W('rule.svg',svg(1000,10,line(5,5,995,5,3.8,1)));W('rule2.svg',fs.readFileSync(OUT+'rule.svg','utf8').replace('<svg ','<svg preserveAspectRatio="none" '));
@@ -45,10 +46,10 @@ const lab=(t,x,y,s)=>`<text x="${x}" y="${y}" text-anchor="middle" font-family="
 function book(x,y,w,h,fill,t,sdn){const b=(k,lw)=>line(x-1,y+k,x+w+1,y+k,lw,.7);
  return box(x+1.1,y+1.2,w-2.2,h-2.4,4.2,2.6,fill,sdn,`<path fill="${INK}" fill-opacity=".17" d="M${x-2} ${y+h-12}h${w+6}v14h-${w+6}z"/><path fill="#fff" fill-opacity=".6" d="M${x+4.7} ${y+5}h2.2v${h-21}h-2.2z"/><path fill="#fff" d="M${x-2} ${y+19}h${w+6}v25h-${w+6}z"/>`+(seed(sdn+5),b(19,1.5)+b(44,1.5)+b(11.5,1.4)+b(h-17.5,1.4)+b(h-13,1.4)),.6)+(t?lab(t,x+w/2+.6,y+37.5,17):'')}
 const SZ=[[28,77],[26,71],[27,74],[28,73],[27,79],[26,72],[28,77],[27,70]];
-// The letter on each spine, in the order the topics are listed on Home.
-const marks={sentences:'CFRST',punctuation:[',','’','“','?'],'parts-of-speech':'NVAAPCPI','usage-and-capitals':['T','I','C','S','V'],writing:'CER'};
-const COLOR={sentences:'blue',punctuation:'red','parts-of-speech':'green','usage-and-capitals':'purple',writing:'orange'};
-function books(slug,c,T){const m=[...marks[slug]];let x=4,o='';m.forEach((t,i)=>{const [w,h]=SZ[(i*3+slug.length)%8];o+=`<a class="bk" href="${T[i].href}" tabindex="-1"><title>${T[i].name}</title><rect x="${x-.7}" y="${86-h}" width="${w+1.4}" height="${h}" fill="#fff" fill-opacity="0"/><g class="lift">${book(x,86-h,w,h,`var(--c,${PAL[c]})`,t,100+slug.length*50+i*13)}</g></a>`;x+=w+1.5});return svg(Math.ceil(x+4),87,o,' class="books" aria-hidden="true"').replace(/ width="\d+" height="\d+"/,` style="width:${x+4}px"`)}
+// Shelves, their colors and the letter on each spine come from tools/posters/content.js.
+const SHELVES=require('../posters/content.js');
+const marks=Object.fromEntries(SHELVES.map(s=>[s.slug,s.topics.map(t=>t.letter)])),COLOR=Object.fromEntries(SHELVES.map(s=>[s.slug,s.color]));
+function books(slug,c,T){const m=marks[slug],per=m.length>9?Math.ceil(m.length/2):m.length,two=per<m.length;let x=4,o='',W=0,Y0=0;m.forEach((t,i)=>{if(i===per){x=4;Y0=97}const [w,h]=SZ[(i*3+slug.length)%8];o+=`<a class="bk" href="${T[i].href}" tabindex="-1"><title>${T[i].name}</title><rect x="${x-.7}" y="${Y0+86-h}" width="${w+1.4}" height="${h}" fill="#fff" fill-opacity="0"/><g class="lift">${book(x,Y0+86-h,w,h,`var(--c,${PAL[c]})`,t,100+slug.length*50+i*13)}</g></a>`;x+=w+1.5;W=Math.max(W,x)});if(two){seed(91);o+=line(0,88.5,W+4,88.5,3.6,.55)}return svg(Math.ceil(W+4),two?184:87,o,' class="books" aria-hidden="true"').replace(/ width="\d+" height="\d+"/,` style="width:${W+4}px"`)}
 // ---- the map and globe on Home ----
 const reg=(()=>{const s=rd('resources/fifty-states/data.js'),o={};for(const m of s.matchAll(/^\["([^"]+)", "[A-Z]{2}",.*?"(Northeast|Midwest|South|West)",\[/gm))o[m[1]]=m[2];return o})();
 const RC={Northeast:'#ff9f7a',Midwest:'#ffd65c',South:'#8fdc9b',West:'#9fd3ff'};
@@ -72,6 +73,6 @@ W('lens.svg',lens());W('arrow.svg',arrow());
 const home=rd('index.html'),esc=t=>t.replace(/\s+/g,' ').trim();
 const topics=slug=>[...home.matchAll(new RegExp('<li><a href="/reference/'+slug+'/(?:([\\w-]+)/|#([\\w-]+))"><span class="mk">([^<]+)<','g'))].map(m=>({id:m[2]||m[1],href:m[1]?`/reference/${slug}/${m[1]}/`:`/reference/${slug}/#${m[2]}`,name:esc(m[3])}));
 for(const p of ['index.html',...Object.keys(COLOR).map(s=>'reference/'+s+'/index.html')]){
- const a=rd(p),b=a.replace(/<!-- books:([\w-]+) -->[\s\S]*?<!-- \/books -->/g,(_,slug)=>{const T=topics(slug);if(T.length!==marks[slug].length)throw new Error(slug+': '+T.length+' topics on Home but '+marks[slug].length+' letters in marks');return `<!-- books:${slug} -->${books(slug,COLOR[slug],T)}<!-- /books -->`});
+ const a=rd(p),b=a.replace(/<!-- books:([\w-]+) -->[\s\S]*?<!-- \/books -->/g,(_,slug)=>{const T=topics(slug);if(T.length!==marks[slug].length)throw new Error(slug+': '+T.length+' topics on Home but '+marks[slug].length+' letters in tools/posters/content.js');return `<!-- books:${slug} -->${books(slug,COLOR[slug],T)}<!-- /books -->`});
  if(a!==b)fs.writeFileSync(PUB+p,b)}
 console.log('hand: drawn');
