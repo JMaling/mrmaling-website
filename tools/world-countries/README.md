@@ -13,7 +13,7 @@ except the short display names and accepted spellings in `build_facts.py`.
 | `build_globe.py` | Writes the globe outlines (`public/resources/world-countries/globe/coarse.js` and `fine.js`); `globe.js` is the globe renderer, inlined into the page by `build_pages.py`. It draws the map on a hidden 2D canvas (only pieces on screen), then WebGL 2 adds terrain, ocean depth, and the ball shading; without WebGL 2 the plain 2D globe is shown |
 | `build_relief.py` | Shrinks two public-domain Natural Earth rasters into `globe/relief.jpg` and `globe/depth.jpg` (terrain and ocean depth). The download steps are at the top of the file |
 | `build_econ.py` | Writes `econ.json`: each place's GDP (current U.S. dollars, World Bank checked against the IMF or Factbook) and its biggest city (Factbook and GeoNames, with Wikipedia as tie-breaker). Runs offline from `inputs/econ_extract.json`; `--refresh` downloads again. `write_site.py` merges it into `data.js` |
-| `write_site.py` | Writes `data.js` and `maps/*.js` into `public/resources/world-countries/` |
+| `write_site.py` | Writes `data.js` and `maps/*.js` into `public/resources/world-countries/`. The close-up shapes go in `maps/closeups.js`, which the game loads after the map |
 | `style.css`, `game.js` | The game's styles and code |
 | `build_pages.py` | Builds `index.html` and `sources.html` from the two files above |
 

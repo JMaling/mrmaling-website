@@ -12,7 +12,7 @@ def slug(s, ap='-'):
     s = s.replace("'", ap)
     s = re.sub(r'[^a-z0-9 -]', '', s)
     return re.sub(r'\s+', '-', s.strip())
-EXTRA = {'ci': ['cote-d-ivoire', 'cote-divoire', 'ivory-coast'], 'tr': ['turkiye', 'turkey'], 'va': ['holy-see-vatican-city', 'holy-see'],
+EXTRA = {'ci': ['cote-d-ivoire', 'cote-divoire', 'ivory-coast'], 'tr': ['turkey-turkiye', 'turkiye', 'turkey'], 'va': ['holy-see-vatican-city', 'holy-see'],
          'ps': ['gaza-strip', 'west-bank'], 'vi': ['virgin-islands', 'united-states-virgin-islands'], 'mo': ['macau', 'macao'],
          'sh': ['saint-helena-ascension-and-tristan-da-cunha'], 'cd': ['congo-democratic-republic-of-the'], 'cg': ['congo-republic-of-the'],
          'fm': ['micronesia-federated-states-of'], 'bs': ['bahamas-the'], 'gm': ['gambia-the'], 'mm': ['burma'], 'kr': ['korea-south'], 'kp': ['korea-north']}

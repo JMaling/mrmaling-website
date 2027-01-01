@@ -19,7 +19,7 @@ function inC(n,x,y){const d=DOTC[n];if(d){const dx=x-d[0],dy=y-d[1];return dx*dx
 
 function loadMap(c){return new Promise((ok,bad)=>{
  if(window.MAPS&&MAPS[c])return ok(MAPS[c]);
- const s=document.createElement("script");s.src="maps/"+slug(c)+".js?v=20261218-1";s.onload=()=>ok(MAPS[c]);s.onerror=bad;document.head.appendChild(s)})}
+ const s=document.createElement("script");s.src="maps/"+slug(c)+".js?v=20270101-1";s.onload=()=>ok(MAPS[c]);s.onerror=bad;document.head.appendChild(s)})}
 
 function buildMap(c){
  cont=c;M=MAPS[c];
@@ -82,14 +82,17 @@ function held(){
  if(mode==="spell"&&cur&&!answered)return cur;
  return null}
 function peek(n){peeked=n;showZoom()}
+// The close-up shapes load after the map, so the map appears sooner. If they can't load, the close-up uses the map's own shape.
+let closeups="";
+function loadCloseups(){if(closeups)return;closeups="loading";const s=document.createElement("script"),end=()=>{closeups="done";showZoom()};s.src="maps/closeups.js?v=20270101-1";s.onload=s.onerror=end;document.head.appendChild(s)}
 function showZoom(){
  const z=$("zoom");if(!z)return;
  const asking=mode!=="explore"&&cur&&!answered&&!done;   // close-ups only while a question is being answered, never on a fact card
  const nm=asking?(peeked||(held()||{}).name):null;
- if(!nm||!PATH[nm]){z.hidden=true;return}
+ if(!nm||!PATH[nm]||closeups!=="done"){z.hidden=true;return}
  z.hidden=false;   // it has to be visible to measure the shape
  const g=EL[nm],zs=$("zsvg");
- zs.innerHTML=`<g class="${g.getAttribute("class").replace(/\btiny\b/,"")}"><path d="${M.countries[LISTCODE[nm]].z||PATH[nm].getAttribute("d")}"/></g>`;
+ zs.innerHTML=`<g class="${g.getAttribute("class").replace(/\btiny\b/,"")}"><path d="${(window.CLOSEUPS||{})[LISTCODE[nm]]||PATH[nm].getAttribute("d")}"/></g>`;
  const b=zs.querySelector("path").getBBox(),w=Math.max(b.width,0.5),h=Math.max(b.height,0.5),box=3.1;   // box: width:height of the preview
  if(GL.terr){const im=document.createElementNS(NS,"image");im.setAttribute("href","zr/"+LISTCODE[nm]+".webp?v=20261219-1");im.setAttribute("x",b.x);im.setAttribute("y",b.y);im.setAttribute("width",b.width);im.setAttribute("height",b.height);im.setAttribute("preserveAspectRatio","none");im.setAttribute("class","zterr");im.addEventListener("error",()=>im.remove());zs.appendChild(im)}   // shaded relief, lined up with the outline (built by build_zoom_relief.py)
  const vw=Math.max(w*1.35,h*1.35*box),vh=vw/box,cx=b.x+b.width/2,cy=b.y+b.height/2;
@@ -204,7 +207,7 @@ function newRound(){
 async function setCont(c){
  ready=false;panel.innerHTML=`<h2>Loading the map&hellip;</h2>`;
  try{await loadMap(c)}catch(e){panel.innerHTML=`<h2>Could not load the map</h2><p class="prompt">Check your connection and choose the continent again.</p>`;return}
- buildMap(c);ready=true;newRound();
+ buildMap(c);ready=true;newRound();loadCloseups();
 }
 function win(){board();progress(true)}
 // ---------- Unlocks ----------

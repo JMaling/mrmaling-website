@@ -488,7 +488,7 @@ header .back{display:inline-block;margin-top:14px;color:#fff;font-weight:700;fon
   <div id="srcList"></div>
   <p><a class="btn" href="index.html">Back to the Game</a></p>
 </section></main>
-<script src="data.js?v=20261218-1"></script>
+<script src="data.js?v=20270101-1"></script>
 <script>
 const groups=[...new Set(SRC.map(s=>s.g))];
 document.getElementById("srcList").innerHTML=groups.map(g=>`<h2>${esc(g.replace(/(^|[ (])(?!and |of |the |in |to |a )([a-z])/g,(_,a,b)=>a+b.toUpperCase()))}</h2><ol>${SRC.filter(s=>s.g===g).map(s=>`<li>${esc(s.t)}${s.l?": "+s.l.map(x=>`<a href="${x.u}" target="_blank" rel="noopener">${esc(x.n)}</a>`).join("; "):""}${s.u?` <a href="${s.u}" target="_blank" rel="noopener">${esc(s.u)}</a>`:""}</li>`).join("")}</ol>`).join("");

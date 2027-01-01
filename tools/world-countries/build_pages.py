@@ -4,7 +4,7 @@ public/resources/world-countries/ from style.css, game.js and the page shells be
 import os, re
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, '..', '..', 'public', 'resources', 'world-countries')
-V = '20261218-1'
+V = '20270101-1'
 SCROLL_JS = '''<script>
 // Open on the game's title bar, with the site header just above it (scroll up to see it).
 (function(){var h=document.querySelector('.game-top');if(!h||location.hash)return;var at=-1;

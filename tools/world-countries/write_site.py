@@ -172,6 +172,16 @@ with open(os.path.join(OUT, 'data.js'), 'w') as f:
     f.write('const FD = ' + json.dumps([[x['code'], x['text'], x['cat']] for x in FF], ensure_ascii=False, separators=(',', ':')) + ';\n')
     f.write(LIBJS)
     f.write('const esc=s=>String(s).replace(/[&<>"\']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;","\\"":"&quot;","\'":"&#39;"}[c]));\n')
+# The close-up shapes are the same on every map, so they go in one file of their own that loads after the map.
+CLOSE = {}
+for v in maps.values():
+    for k, x in v['countries'].items():
+        z = x.pop('z', None)
+        if z:
+            assert CLOSE.get(k, z) == z, k
+            CLOSE[k] = z
+with open(os.path.join(OUT, 'maps', 'closeups.js'), 'w') as f:
+    f.write('window.CLOSEUPS=' + json.dumps(CLOSE, separators=(',', ':')) + ';\n')
 for cont, v in maps.items():
     slug = cont.lower().replace(' ', '-')
     with open(os.path.join(OUT, 'maps', slug + '.js'), 'w') as f:
