@@ -32,10 +32,13 @@ header, `hand.css` the site pages, and `games.css` both map games.
   on behind References, so it picks up again below as if it never stopped.
 - The section title is the largest text in its section.
 - A topic list is one column on white, under its shelf of books.
+- Shelf headers side by side sit on the same level, even when one shelf has two
+  rows of books.
 
 ## Hover
 
 - Only the thing being pointed at moves: one book, or one game's picture.
+  Pointing at a shelf's header does not lift its books.
 - A tab turns bold. It is never underlined.
 
 ## Games
