@@ -439,7 +439,7 @@ function finish(){
  ${missed.length?`<p><b>Study these:</b> click one to see its fact card.</p><ul class="misslist">${missed.map(s=>`<li><button data-s="${esc(s.name)}">${esc(s.name)}</button></li>`).join("")}</ul><div id="mc"></div>`:`<p class="prompt">A perfect round. Amazing work!</p>`}
  <div class="row"><button class="btn" id="again">Play Again</button></div>`;
  panel.querySelectorAll("[data-s]").forEach(b=>b.addEventListener("click",()=>{$("mc").innerHTML=card(byName[b.dataset.s],true)}));
- $("again").addEventListener("click",newRound);
+ $("again").addEventListener("click",newRound);$("again").focus({preventScroll:true});
  if(pending.length)setTimeout(showUnlock,900);else if(right/total>=.7)confetti();
 }
 // Explore has two pages, like the other games: the standard facts first, then the country's facts.

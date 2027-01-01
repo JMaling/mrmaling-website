@@ -535,7 +535,7 @@ p,li,dd,figcaption,small,blockquote,.lead,.note,.prompt,.tries,.fb,.more{text-wr
   </div>
 </section>
 
-<script src="data.js?v=20270101-3"></script>
+<script src="data.js?v=20270101-4"></script>
 <script>
 {
 // ---------- Map ----------
@@ -978,7 +978,7 @@ function finish(){
  ${missed.length?`<p><b>Study these:</b> click one to see its fact card.</p><ul class="misslist">${missed.map(s=>`<li><button data-s="${esc(s.name)}">${esc(s.name)}</button></li>`).join("")}</ul><div id="mc"></div>`:`<p class="prompt">A perfect round. Amazing work!</p>`}
  <div class="row"><button class="btn" id="again">Play Again</button></div>`;
  panel.querySelectorAll("[data-s]").forEach(b=>b.addEventListener("click",()=>{$("mc").innerHTML=card(byName[b.dataset.s],true)}));
- $("again").addEventListener("click",newRound);
+ $("again").addEventListener("click",newRound);$("again").focus({preventScroll:true});
  if(pending.length)setTimeout(showUnlock,900);else if(right/total>=.7)confetti();
 }
 // Explore has two pages, like the other games: the standard facts first, then the country's facts.
@@ -1307,6 +1307,9 @@ pbStart();board();meter();setCont($("continent").value);
 (function(){var h=document.querySelector('.hd');if(!h)return;
 function set(){document.documentElement.style.setProperty('--hdh',(getComputedStyle(h).position==='sticky'?h.offsetHeight:0)+'px')}
 set();addEventListener('resize',set);addEventListener('load',set)})();
+// The game selects the next button itself, so Return presses it. That button shows an outline only while someone is moving around with Tab.
+addEventListener('keydown',function(e){if(e.key==='Tab')document.documentElement.classList.add('tabbing')},true);
+addEventListener('pointerdown',function(){document.documentElement.classList.remove('tabbing')},true);
 </script>
 <script>
 // Phones: the round settings are folded away until Options is pressed.

@@ -57,6 +57,8 @@ header, `hand.css` the site pages, and `games.css` both map games.
 - Fifty States facts show their source numbers. World Countries facts have none
   recorded.
 - An odd box at the end of a card fills its row.
+- Return presses a card's or pop-up's main button. That button has no outline around
+  it unless the student is moving around with Tab, who needs to see where they are.
 
 ## Fact library
 

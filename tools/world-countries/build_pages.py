@@ -4,12 +4,15 @@ public/resources/world-countries/ from style.css, game.js and the page shells be
 import os, re
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, '..', '..', 'public', 'resources', 'world-countries')
-V = '20270101-3'
+V = '20270101-4'
 HEADER_JS = '''<script>
 // The site header stays at the top while the page scrolls. Its height goes in --hdh, so the map and the card can be sized to fit under it.
 (function(){var h=document.querySelector('.hd');if(!h)return;
 function set(){document.documentElement.style.setProperty('--hdh',(getComputedStyle(h).position==='sticky'?h.offsetHeight:0)+'px')}
 set();addEventListener('resize',set);addEventListener('load',set)})();
+// The game selects the next button itself, so Return presses it. That button shows an outline only while someone is moving around with Tab.
+addEventListener('keydown',function(e){if(e.key==='Tab')document.documentElement.classList.add('tabbing')},true);
+addEventListener('pointerdown',function(){document.documentElement.classList.remove('tabbing')},true);
 </script>
 '''
 OPT_JS = """<script>
