@@ -1,5 +1,5 @@
 import { config } from './config.js';
-import { el, button, select, field, toast, attempt, ask } from './ui.js';
+import { el, button, select, field, toast, attempt, ask, page } from './ui.js';
 import { wordBank } from './wordbank.js';
 import { ordinal } from './vocab.js';
 
@@ -17,7 +17,7 @@ const TABS = {
 };
 
 function screen(title, text, ...more) {
-  $('main').replaceChildren(el('section', { class: 'panel lone' }, el('h1', {}, title), el('p', {}, text), ...more));
+  $('main').replaceChildren(el('div', { class: 'lone' }, ...page(title, el('p', {}, text), ...more)));
 }
 
 function render() {
@@ -26,12 +26,12 @@ function render() {
   $('tabs').replaceChildren(...Object.entries(TABS).filter(([, x]) => !x.admin || (me.is_admin && mine())).map(([k, x]) => {
     const waiting = k === 'teachers' ? people.filter((p) => p.status === 'pending').length : 0;
     return el('button', { type: 'button', 'aria-current': k === t ? 'page' : null, onclick: () => { tab = k; memory.set('tab', k); render(); } },
-      x.label, waiting ? el('span', { class: 'count' }, `${waiting} waiting`) : null);
+      el('span', { 'data-t': x.label }, x.label), waiting ? el('span', { class: 'count' }, `${waiting} waiting`) : null);
   }));
   const who = people.find((p) => p.id === viewing);
   $('notice').replaceChildren(
-    ...(store.sample ? [el('p', { class: 'bar sample' }, 'Sample data. The teachers and words are made up, and nothing you change is saved.')] : []),
-    ...(mine() ? [] : [el('p', { class: 'bar' }, `You are viewing ${who.display_name}. View only. `, button('Back to mine', () => view(me.id), 'small'))]));
+    ...(store.sample ? [el('p', { class: 'bar sample' }, 'These teachers and words are made up, and nothing you change is saved.')] : []),
+    ...(mine() ? [] : [el('p', { class: 'bar' }, `You are viewing ${who.display_name}. You can look at everything but not change it. `, button('Back to Mine', () => view(me.id), 'small'))]));
   $('main').replaceChildren();
   TABS[t].show($('main'));
 }
@@ -41,7 +41,7 @@ function account() {
   const pick = select([[me.id, 'My Classes'], ...others.map((p) => [p.id, p.display_name])], viewing, (e) => view(e.target.value));
   pick.setAttribute('aria-label', 'Whose classes to view');
   $('account').replaceChildren(el('span', { 'aria-hidden': 'true' }, 'Viewing'), pick,
-    ...(store.sample ? [] : [button('Sign out', signOut, 'small')]));
+    ...(store.sample ? [] : [button('Sign Out', signOut, 'small')]));
 }
 
 async function view(id) {
@@ -58,9 +58,9 @@ async function signOut() { try { await store.signOut(); } finally { location.rel
 
 /* ---- tabs that live here ---- */
 function scanDesk(main) {
-  main.append(el('section', { class: 'panel' }, el('h1', {}, 'Scan Desk'),
-    el('p', {}, 'The Scan Desk is not here yet. Keep using the current one.'),
-    el('p', { class: 'muted' }, 'It will move after the school agrees to student work being stored here.')));
+  main.append(...page('Scan Desk',
+    el('p', {}, 'Keep using the current Scan Desk for now.'),
+    el('p', { class: 'muted' }, 'It will move here once the school agrees to storing student work on this site.')));
 }
 
 function classes(main) {
@@ -71,12 +71,12 @@ function classes(main) {
       if (!await ask(`Remove ${c.name}? Its words and weekly sets stay saved.`, 'Remove')) return;
       if (await attempt(e.target, () => store.deleteCourse(c.grade), 'Class removed.')) { data.courses = data.courses.filter((x) => x !== c); render(); }
     }, 'small'))));
-  main.append(el('section', { class: 'panel' }, el('h1', {}, 'Classes'),
+  main.append(...page('Classes',
     data.courses.length ? list : el('p', { class: 'muted' }, 'No classes yet.'),
     mine() && courseForm()));
 }
 function courseForm() {
-  const grade = select(Array.from({ length: 13 }, (_, g) => [g, g ? ordinal(g) + ' grade' : 'Kindergarten']), 6);
+  const grade = select(Array.from({ length: 13 }, (_, g) => [g, g ? ordinal(g) + ' Grade' : 'Kindergarten']), 6);
   const name = el('input', { type: 'text', required: true, maxlength: 80 });
   return el('form', { class: 'inline', onsubmit: async (e) => {
     e.preventDefault();
@@ -85,25 +85,25 @@ function courseForm() {
     if (await attempt(e.submitter, () => store.saveCourse(row), 'Class saved.')) {
       data.courses = [...data.courses.filter((c) => c.grade !== row.grade), row]; render();
     }
-  } }, field('Grade', grade), field('Class name', name), el('button', { class: 'btn primary' }, 'Save class'),
+  } }, field('Grade', grade), field('Class Name', name), el('button', { class: 'btn primary' }, 'Save Class'),
   el('p', { class: 'hint' }, 'One class per grade. Saving a grade again renames it.'));
 }
 
 function teachers(main) {
-  const LABEL = { pending: 'Waiting for approval', approved: 'Approved', removed: 'No access' };
+  const LABEL = { pending: 'Waiting for Approval', approved: 'Approved', removed: 'No Access' };
   const change = (p, status, done) => async (e) => {
-    if (status === 'removed' && !await ask(`Remove access for ${p.display_name}? Their data stays saved.`, 'Remove access')) return;
+    if (status === 'removed' && !await ask(`Remove access for ${p.display_name}? Their data stays saved.`, 'Remove Access')) return;
     if (await attempt(e.target, () => store.setStatus(p.id, status), done)) { p.status = status; account(); render(); }
   };
   const order = ['pending', 'approved', 'removed'];
-  main.append(el('section', { class: 'panel' }, el('h1', {}, 'Teachers'),
-    el('p', { class: 'muted' }, 'Approved teachers can see everything their colleagues at the same school have here, including yours. They can change only their own.'),
+  main.append(...page('Teachers',
+    el('p', { class: 'muted' }, 'Approved teachers can see everything their colleagues at the same school have here, including yours. Only you can change yours.'),
     el('ul', { class: 'rows' }, people.slice().sort((a, b) => order.indexOf(a.status) - order.indexOf(b.status)).map((p) => el('li', {},
       el('span', { class: 'grow' }, el('b', {}, p.display_name), el('br'), el('span', { class: 'muted' }, p.email)),
       el('span', { class: 'pill ' + p.status }, LABEL[p.status]),
       p.id === me.id ? el('span', { class: 'muted' }, 'You') : [
         p.status !== 'approved' && button('Approve', change(p, 'approved', 'Approved.'), 'small primary'),
-        p.status !== 'removed' && button(p.status === 'pending' ? 'Decline' : 'Remove access', change(p, 'removed', 'Access removed.'), 'small')])))));
+        p.status !== 'removed' && button(p.status === 'pending' ? 'Decline' : 'Remove Access', change(p, 'removed', 'Access removed.'), 'small')])))));
 }
 
 /* ---- start ---- */
@@ -111,22 +111,23 @@ async function start() {
   if (config.mode === 'sample') store = (await import('./sample.js')).sampleStore();
   else store = await (await import('./store.js')).supabaseStore(config);
 
-  const back = new URLSearchParams(location.search + '&' + location.hash.slice(1));
-  const refused = back.get('error_description');
-  if (refused) history.replaceState(null, '', location.pathname);
+  const problem = {
+    refused: 'That account could not sign in. Use an account from a school on our list.',
+    failed: 'Sign-in did not finish. Try again.'
+  }[await store.finishSignIn()];
   me = await store.me();
   if (!me) {
-    return screen('Sign in', 'Use your school Google account. New teachers are approved by hand.',
-      refused && el('p', { class: 'error', role: 'alert' }, 'That account could not sign in. Only accounts from listed schools can.'),
-      button('Sign in with Google', async (e) => { e.target.disabled = true; try { await store.signIn(); } catch { e.target.disabled = false; toast('Google sign-in did not open. Try again.', true); } }, 'primary'));
+    return screen('Sign In', 'Use your school Google account. An admin approves each new teacher.',
+      problem && el('p', { class: 'error', role: 'alert' }, problem),
+      button('Sign In with Google', async (e) => { e.target.disabled = true; try { await store.signIn(); } catch { e.target.disabled = false; toast('Google sign-in did not open. Try again.', true); } }, 'primary'));
   }
   if (me.status !== 'approved') {
-    return screen(me.status === 'pending' ? 'Waiting for approval' : 'No access',
-      me.status === 'pending' ? `You are signed in as ${me.email}. Your account needs to be approved before you can use the site.` : `${me.email} does not have access.`,
-      me.status === 'pending' && button('Check again', () => location.reload()), button('Sign out', signOut));
+    return screen(me.status === 'pending' ? 'Waiting for Approval' : 'No Access',
+      me.status === 'pending' ? `You are signed in as ${me.email}. An admin needs to approve your account before you can use the site.` : `${me.email} does not have access.`,
+      me.status === 'pending' && button('Check Again', () => location.reload()), button('Sign Out', signOut));
   }
   people = await store.teachers();
   tab = memory.get('tab');
   await view(me.id);
 }
-start().catch((e) => { console.error(e); screen('The page did not load', 'Check your connection, then reload.', button('Reload', () => location.reload())); });
+start().catch((e) => { console.error(e); screen('The Page Did Not Load', 'Check your connection, then reload.', button('Reload', () => location.reload())); });

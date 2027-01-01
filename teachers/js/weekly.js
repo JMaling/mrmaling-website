@@ -6,7 +6,7 @@ export function weekly(body, ctx) {
   const { store, data, canEdit, memory } = ctx;
   const grades = gradesIn(data);
   if (!grades.length) { body.append(el('p', { class: 'muted' }, canEdit ? 'Add a class in the Classes tab first.' : 'No classes yet.')); return; }
-  const courseName = (g) => { const c = data.courses.find((x) => x.grade === g); return `${v.ordinal(g)}${c ? ' · ' + c.name : ' grade'}`; };
+  const courseName = (g) => { const c = data.courses.find((x) => x.grade === g); return `${v.ordinal(g)}${c ? ' · ' + c.name : ' Grade'}`; };
   const saved = Number(memory.get('wb-grade'));
   const grade = select(grades.map((g) => [g, courseName(g)]), grades.includes(saved) ? saved : grades[0], () => { memory.set('wb-grade', grade.value); fillUnits(); draw(); });
   const date = el('input', { type: 'date', value: v.planningWeek(new Date()), onchange: () => { if (date.value) { date.value = v.weekOf(date.value); draw(); } } });
@@ -16,7 +16,7 @@ export function weekly(body, ctx) {
 
   const fillUnits = () => {
     const units = [...new Set(data.words.filter((w) => w.grades.includes(Number(grade.value))).flatMap((w) => w.units))].sort();
-    unit.replaceChildren(new Option('All units', ''), ...units.map((u) => new Option(u, u)));
+    unit.replaceChildren(new Option('All Units', ''), ...units.map((u) => new Option(u, u)));
   };
   const opts = (exclude) => ({ words: data.words, sets: data.sets, grade: Number(grade.value), week, unit: unit.value, exclude });
   const current = () => data.sets.find((s) => s.grade === Number(grade.value) && s.week_of === week);
@@ -36,16 +36,16 @@ export function weekly(body, ctx) {
     const { pool, fresh } = v.candidates(opts());
     const history = data.sets.filter((s) => s.grade === g).sort((a, b) => b.week_of.localeCompare(a.week_of));
     area.replaceChildren(
-      el('div', { class: 'panel stack' },
-        el('p', {}, `By this week, ${fresh.length} words have not been in a set, and ${pool.length - fresh.length} other words can come back as review. A set has 10 words: 7 or 8 new, and the rest review.`),
-        canEdit && el('div', { class: 'acts' }, button(set ? 'Pull a new set' : 'Pull 10 words', async (e) => {
+      el('div', { class: 'part stack' },
+        el('p', {}, `By this week, ${fresh.length} words have not been in a set, and ${pool.length - fresh.length} others can come back as review. A set has 10 words, and 7 or 8 of them are new.`),
+        canEdit && el('div', { class: 'acts' }, button(set ? 'Pull a New Set' : 'Pull 10 Words', async (e) => {
           if (set && !await ask('Replace this week’s set and its questions?', 'Replace')) return;
           const words = v.buildSet(opts());
           e.target.disabled = true;
           save({ grade: g, week_of: week, unit: unit.value, words, questions: v.questionsFor(words) }, 'Weekly set saved.');
           draw();
         }, 'primary', { disabled: !pool.length })),
-        history.length ? el('div', { class: 'acts' }, el('span', { class: 'muted' }, 'Saved sets:'), history.map((s) =>
+        history.length ? el('div', { class: 'acts' }, el('span', { class: 'muted' }, 'Saved Sets:'), history.map((s) =>
           button(v.shortDate(s.week_of), () => { date.value = s.week_of; draw(); }, 'small', { 'aria-current': s === set ? 'true' : null }))) : null),
       ...(set ? [wordList(set), questions(set)] : [el('p', { class: 'muted' }, 'No set for this week yet.')]));
   }
@@ -56,7 +56,7 @@ export function weekly(body, ctx) {
   function wordList(set) {
     const change = (words) => { save({ ...set, words, questions: v.questionsFor(words, set.questions) }); draw(); };
     const text = () => title(set) + '\n\n' + set.words.map((w, i) => `${i + 1}. ${w.word}${w.pos ? ` (${w.pos})` : ''}: ${w.def}`).join('\n');
-    return el('section', { class: 'panel stack' }, el('h2', {}, title(set)),
+    return el('section', { class: 'part stack' }, el('h2', {}, title(set)),
       el('ol', { class: 'setlist' }, set.words.map((w, i) => el('li', {},
         el('div', {}, el('b', {}, w.word), w.pos && el('span', { class: 'muted' }, ' ' + w.pos), ' ',
           el('span', { class: 'pill ' + w.kind }, w.kind === 'review' ? 'Review' : 'New'), el('br'), w.def),
@@ -68,10 +68,10 @@ export function weekly(body, ctx) {
           }, 'small', { 'aria-label': 'Swap ' + w.word }),
           button('Remove', () => change(set.words.filter((x) => x !== w)), 'small', { 'aria-label': 'Remove ' + w.word }))))),
       el('div', { class: 'acts' },
-        button('Copy list', async () => { try { await navigator.clipboard.writeText(text()); toast('Copied.'); } catch { toast('Copying is blocked here. Download the list instead.', true); } }),
-        button('Download list (.csv)', () => download(fileName(set) + '.csv', v.csv([['#', 'Word', 'Part of Speech', 'Definition', 'Definition Source', 'New or Review', 'Week Taught'],
+        button('Copy List', async () => { try { await navigator.clipboard.writeText(text()); toast('Copied.'); } catch { toast('Copying is blocked here. Download the list instead.', true); } }),
+        button('Download List (.csv)', () => download(fileName(set) + '.csv', v.csv([['#', 'Word', 'Part of Speech', 'Definition', 'Definition Source', 'New or Review', 'Week Taught'],
           ...set.words.map((w, i) => [i + 1, w.word, w.pos, w.def, w.defSource, w.kind === 'review' ? 'Review' : 'New', w.taught])]), 'text/csv')),
-        button('Print list', () => {
+        button('Print List', () => {
           document.getElementById('print').replaceChildren(el('h1', {}, 'Vocabulary'), el('p', {}, title(set)),
             el('ol', {}, set.words.map((w) => el('li', {}, el('b', {}, w.word), `${w.pos ? ` (${w.pos})` : ''}: ${w.def}`))));
           window.print();
@@ -99,12 +99,12 @@ export function weekly(body, ctx) {
       });
       return el('li', { class: 'question' }, el('div', { class: 'qhead' }, el('h3', {}, `${i + 1}. ${w.word}`), time), text, counter(text, 120), el('div', { class: 'answers' }, answers));
     };
-    return el('section', { class: 'panel stack' }, el('h2', {}, 'Kahoot questions'),
+    return el('section', { class: 'part stack' }, el('h2', {}, 'Kahoot Questions'),
       el('p', { class: 'muted' }, 'The marked answer is correct. ' + (canEdit ? 'Changes save when you leave a field. ' : '') + 'In Kahoot, choose Add question, then Import spreadsheet.'),
-      el('div', { class: 'acts' }, button('Download Kahoot file (.xlsx)', async (e) => {
+      el('div', { class: 'acts' }, button('Download Kahoot File (.xlsx)', async (e) => {
         const { blank, long } = v.questionProblems(set.questions);
-        if (blank) return toast(`${blank} question(s) need a question, two answers and a correct answer.`, true);
-        if (long && !await ask(`${long} question(s) are longer than Kahoot allows and may be cut off. Download anyway?`, 'Download')) return;
+        if (blank) return toast(`${blank === 1 ? '1 question is' : blank + ' questions are'} incomplete. Each one needs its text, two answers and a correct answer.`, true);
+        if (long && !await ask(`${long === 1 ? '1 question is' : long + ' questions are'} longer than Kahoot allows, so Kahoot may cut the text off. Download anyway?`, 'Download')) return;
         e.target.disabled = true;
         try {
           await loadXlsx();
@@ -118,7 +118,7 @@ export function weekly(body, ctx) {
       el('ol', { class: 'questions' }, set.questions.map(card)));
   }
 
-  body.append(el('div', { class: 'cols' }, field('Class', grade), field('Week of', date), field('Unit', unit)), area);
+  body.append(el('div', { class: 'cols' }, field('Class', grade), field('Week Of', date), field('Unit', unit)), area);
   fillUnits(); draw();
 }
 

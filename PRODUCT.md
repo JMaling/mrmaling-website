@@ -29,7 +29,7 @@ Used during class periods on school-managed Chromebooks, one-screen layouts matt
 - Home page splits into Resources and Games.
 - Resources: Live Tree or Die debate resources (tree guides, catalogs, encyclopedias). Games: Fifty States Challenge (map game, library of unlockable facts, sources page).
 - No student accounts and no collection of student data on the student site, which does not use Supabase; keep it that way unless the teacher decides otherwise.
-- The teacher site (`teachers/`) is separate and has sign-in. It is built to use Supabase, but no data goes into Supabase until the teacher gives the go-ahead (teacher decision, Dec 2026). Student work (the Scan Desk) also waits for the school's agreement.
+- The teacher site (`teachers/`) is separate and has sign-in. It uses Supabase for teacher accounts and the Word Bank (teacher decision, Dec 2026). No student information goes into it: student work (the Scan Desk) waits for the school's agreement.
 - Student-facing text may be drafted by Claude in plain language, but every factual claim must be backed by two or more reputable sources, credited on the page's Sources section (teacher decision, Dec 2026). Never invent facts; earlier leveled readings of real sources stay as they are. Site chrome and short definitions are written as before.
 - Existing stack: plain static HTML/CSS/JS, no build step (README). A build step is acceptable if it helps, but pages must stay fast and responsive on low-end school Chromebooks.
 

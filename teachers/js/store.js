@@ -3,6 +3,8 @@
 // hiding buttons in the page is only a courtesy.
 // sample.js has the same functions, with made-up data in memory.
 
+import { openGoogle, takeGoogleReply } from './google.js';
+
 function loadScript(src) {
   return new Promise((ok, no) => {
     const s = document.createElement('script');
@@ -13,9 +15,9 @@ function loadScript(src) {
 
 const unwrap = ({ data, error }) => { if (error) throw error; return data; };
 
-export async function supabaseStore({ url, key }) {
+export async function supabaseStore({ url, key, googleClientId }) {
   await loadScript('vendor/supabase-2.121.0.js');
-  const sb = window.supabase.createClient(url, key, { auth: { flowType: 'pkce' } });
+  const sb = window.supabase.createClient(url, key, { auth: { detectSessionInUrl: false } });
   let myId = null;
 
   // Supabase returns at most 1,000 rows at a time.
@@ -35,6 +37,17 @@ export async function supabaseStore({ url, key }) {
 
   return {
     sample: false,
+    /** Finishes a sign-in when Google has just sent the teacher back.
+        Returns '' or why it failed: 'cancelled', 'refused' or 'failed'. */
+    async finishSignIn() {
+      const reply = takeGoogleReply();
+      if (!reply) return '';
+      if (reply.error) return reply.error === 'access_denied' ? 'cancelled' : 'failed';
+      const { error } = await sb.auth.signInWithIdToken({ provider: 'google', token: reply.token, nonce: reply.nonce });
+      if (!error) return '';
+      console.error(error);
+      return error.status === 403 ? 'refused' : 'failed';
+    },
     /** The signed-in teacher's row, or null when signed out. */
     async me() {
       const { session } = unwrap(await sb.auth.getSession());
@@ -43,7 +56,7 @@ export async function supabaseStore({ url, key }) {
       return unwrap(await sb.from('teachers').select('*').eq('id', myId).maybeSingle());
     },
     async signIn() {
-      unwrap(await sb.auth.signInWithOAuth({ provider: 'google', options: { redirectTo: location.origin + location.pathname, queryParams: { prompt: 'select_account' } } }));
+      await openGoogle(googleClientId);
     },
     async signOut() { unwrap(await sb.auth.signOut({ scope: 'local' })); },
     async teachers() { return unwrap(await sb.from('teachers').select('*').order('display_name')); },
