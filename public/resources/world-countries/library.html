@@ -272,7 +272,7 @@ body>.wrap,body>main{width:100%}
 /* Body text: avoid leaving a single word alone on the last line */
 p,li,dd,figcaption,small,blockquote,.lead,.note,.prompt,.tries,.fb,.more{text-wrap:pretty}
 </style>
-<link rel="stylesheet" href="/assets/css/games.css?v=20270101-1">
+<link rel="stylesheet" href="/assets/css/games.css?v=20270101-2">
 </head>
 <body class="read">
 <a class="skip-link" href="#main">Skip to content</a>
@@ -312,7 +312,7 @@ p,li,dd,figcaption,small,blockquote,.lead,.note,.prompt,.tries,.fb,.more{text-wr
     <button class="btn ghost" id="reset" type="button">Start My Library Over</button>
   </div>
 </main>
-<script src="data.js?v=20270101-2"></script>
+<script src="data.js?v=20270101-3"></script>
 <script>
 // How this game's facts sort into piles. The library itself is /assets/js/fact-library.js.
 const LIB_CFG={key:f=>f.cc,places:L=>C.filter(c=>FACTS.some(f=>f.cc===c.code)).sort((a,b)=>a.name.localeCompare(b.name)).map(c=>({key:c.code,name:c.name,reg:c.cont})),

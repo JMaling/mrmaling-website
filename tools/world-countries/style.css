@@ -146,7 +146,7 @@ a.libbtn b{background:#14213d;color:var(--sun);border-radius:99px;padding:0 9px;
 .ucard>*{position:relative}
 .ukick{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:24px;color:var(--coral-text);margin:0;letter-spacing:.02em}
 .ucard h2{font-size:clamp(36px,6vw,50px);color:var(--band);margin:2px 0 6px}
-.ureg{display:inline-block;border-radius:99px;padding:2px 12px;font-size:16px;font-weight:700;color:#14213d}
+.ureg{display:inline-block;border-radius:99px;padding:2px 12px;font-size:16px;font-weight:700;color:#fff}
 .utext{font-size:23px;margin:14px 0 8px;text-align:left;background:#fff3cf;border-radius:14px;padding:14px 16px;border:2px solid var(--ink)}
 .uwhy{font-size:18px;color:var(--soft);margin:6px 0 14px}
 .ucard .row{justify-content:center}

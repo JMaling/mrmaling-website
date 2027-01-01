@@ -50,6 +50,13 @@ header, `hand.css` the site pages, and `games.css` both map games.
 - Each fact has its own color and outline. Boxes that touch never share a color.
 - Fifty States pairs Population with Area, and GDP with GDP / Capita.
 - No extra space under the state or country name.
+- The two games' cards, pop-ups, and Spell It help are identical except for content.
+  World Countries is the reference: change it first, then match Fifty States.
+- Spell It shows one empty box per letter and fills in only the letters guessed in
+  the right spot.
+- Fifty States facts show their source numbers. World Countries facts have none
+  recorded.
+- An odd box at the end of a card fills its row.
 
 ## Fact library
 
