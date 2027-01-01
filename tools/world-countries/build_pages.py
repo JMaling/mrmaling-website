@@ -4,7 +4,7 @@ public/resources/world-countries/ from style.css, game.js and the page shells be
 import os, re
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, '..', '..', 'public', 'resources', 'world-countries')
-V = '20270101-1'
+V = '20270101-2'
 HEADER_JS = '''<script>
 // The site header stays at the top while the page scrolls. Its height goes in --hdh, so the map and the card can be sized to fit under it.
 (function(){var h=document.querySelector('.hd');if(!h)return;
@@ -138,7 +138,7 @@ header .back{{display:inline-block;margin-top:14px;color:#fff;font-weight:700;fo
 <script src="data.js?v={V}"></script>
 <script>
 const groups=[...new Set(SRC.map(s=>s.g))];
-document.getElementById("srcList").innerHTML=groups.map(g=>`<h2>${{esc(g.replace(/(^|[ (])(?!and |of |the |in |to |a )([a-z])/g,(_,a,b)=>a+b.toUpperCase()))}}</h2><ol>${{SRC.filter(s=>s.g===g).map(s=>`<li>${{esc(s.t)}}${{s.l?": "+s.l.map(x=>`<a href="${{x.u}}" target="_blank" rel="noopener">${{esc(x.n)}}</a>`).join("; "):""}}${{s.u?` <a href="${{s.u}}" target="_blank" rel="noopener">${{esc(s.u)}}</a>`:""}}</li>`).join("")}}</ol>`).join("");
+document.getElementById("srcList").innerHTML=groups.map(g=>`<h2>${{esc(g.replace(/(^|[ (])(?!and |of |the |in |to |a )([a-z])/g,(_,a,b)=>a+b.toUpperCase()))}}</h2><ol>${{SRC.filter(s=>s.g===g).map(s=>`<li>${{esc(s.t)}}${{s.l?": "+s.l.map(x=>x.u?`<a href="${{x.u}}" target="_blank" rel="noopener">${{esc(x.n)}}</a>`:esc(x.n)).join("; "):""}}${{s.u?` <a href="${{s.u}}" target="_blank" rel="noopener">${{esc(s.u)}}</a>`:""}}</li>`).join("")}}</ol>`).join("");
 </script>
 </body>
 </html>

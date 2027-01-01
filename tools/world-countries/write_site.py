@@ -138,8 +138,10 @@ names = {r['code']: r['name'] for r in facts}
 SL = json.load(open(os.path.join(HERE, 'fb_slugs.json')))
 _pp = os.path.join(HERE, 'fb_slugs.partial.json')
 if os.path.exists(_pp): SL.update({k: v for k, v in json.load(open(_pp)).items() if v})   # results of the saved-copy check so far
+NO_COPY = {'bd', 'mv'}   # the link check found no saved copy of these two pages, so they are named without a link
 def saved(src, code):
     if 'cia.gov/the-world-factbook/countries/' not in src['u']: return src
+    if code in NO_COPY: return {'n': src['n'] + ' (no longer online)', 'u': ''}
     slug = SL.get(code) or src['u'].rstrip('/').split('/')[-1]
     return {'n': src['n'].replace('CIA World Factbook:', 'CIA World Factbook (saved copy):'),
             'u': 'https://web.archive.org/web/2025/https://www.cia.gov/the-world-factbook/countries/%s/' % slug}
@@ -160,7 +162,8 @@ for code in dict.fromkeys(x['code'] for x in FF):
         if x['code'] == code:
             for s in x['sources']:
                 s = saved(s, code)
-                if s['u'] not in seen: seen.add(s['u']); pages.append(s)
+                k = s['u'] or s['n']
+                if k not in seen: seen.add(k); pages.append(s)
     if code in NG: pages.append({'n': 'National Geographic Kids: ' + names[code], 'u': 'https://kids.nationalgeographic.com/geography/countries/article/' + NG[code]})
     pages.append(brit(code))
     SRC.append({'g': 'Facts (the facts students unlock)', 't': names[code], 'u': '', 'l': pages})
