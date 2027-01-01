@@ -1,0 +1,17 @@
+# Checks the outside links on the student site, including every source in the map games.
+# Runs only when someone starts it: Actions > Check links > Run workflow. The report is on the run's page. It changes nothing.
+name: Check links
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check every link
+        run: |
+          set -o pipefail
+          python3 -I tools/common/check_links.py | tee -a "$GITHUB_STEP_SUMMARY"

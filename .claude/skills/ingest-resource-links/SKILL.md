@@ -1,9 +1,19 @@
 ---
 name: ingest-resource-links
-description: Review resource links on this site's student resource-library pages (public/resources/*/...) for a recurring mistake — a link's own description tells students to use only part of the target page (a specific reading, section, or map) while the href points at the whole page, so students land on the wrong scope and risk hitting content the assignment wants them to avoid. Use this whenever adding new resource links to a resource-library page, when asked to "ingest" or "add" new material/links/sources to the site, or when auditing an existing page for this problem. Also trigger on phrases like "review the resource links," "check these links," or "does this page have the Reading-1 problem."
+description: Review resource links on this site's student assignment resource pages (public/resources/<topic>/index.html, such as live-tree-or-die) for a recurring mistake — a link's own description tells students to use only part of the target page (a specific reading, section, or map) while the href points at the whole page, so students land on the wrong scope and risk hitting content the assignment wants them to avoid. Use this whenever adding new resource links to an assignment page, when asked to "ingest" or "add" new material/links/sources to the site, or when auditing an existing page for this problem. Also trigger on phrases like "review the resource links," "check these links," or "does this page have the Reading-1 problem."
 ---
 
 # Reviewing resource links for partial-page mismatches
+
+The page this covers today is `public/resources/live-tree-or-die/index.html`
+(Class Assignments). The map games under `public/resources/` are built from
+`tools/` and have their own source lists, so leave their pages alone.
+
+On an assignment page, each link is an `<article>` in the sources list: an
+`<h2>` holding the link, `<p class="from">` for the publisher, `<p class="desc">`
+for the description, and sometimes `<p class="note">`. Copy an existing one when
+adding a link, and check the publisher's name and the description against the
+real page.
 
 ## The mistake this catches
 
@@ -22,11 +32,10 @@ pointing at a whole page while the description says "only" part of it applies.
 
 ## Step 1 — Find the flagged links
 
-Run this from the page's directory (or across the whole `public/resources/`
-tree to audit everything at once):
+Run this from the repository root:
 
 ```bash
-grep -noiE '<p>[^<]*(only|section on|sections on|stop before|skip the|the section)[^<]*</p>' *.html
+grep -noiE '<p class="(desc|note)">.*(only|section on|sections on|stop before|skip the|the section).*</p>' public/resources/live-tree-or-die/index.html
 ```
 
 Also check for the same `href` reused across two or more different topic
@@ -35,7 +44,7 @@ itself a strong signal the source is a multi-topic hub page, even if the
 wording above doesn't happen to match:
 
 ```bash
-grep -oE 'href="https[^"]*"' <page>.html | sort | uniq -c | sort -rn | awk '$1>1'
+grep -oE 'href="https[^"]*"' public/resources/<topic>/index.html | sort | uniq -c | sort -rn | awk '$1>1'
 ```
 
 Not every hit is a real problem. A link used once, for one card, with general
@@ -84,90 +93,49 @@ shorter than the original and lean toward paraphrase.
 **The flagged part is a standalone image** (a map, photo, diagram with its
 own stable URL): just change the resource's `href` straight to that image
 URL. Keep `target="_blank" rel="noopener noreferrer"` since it's still an
-external asset. No new page needed. Example from this site's Plains page —
-the "Prehistoric Trade Map" resource now links directly to
-`https://www.nps.gov/articles/images/Northern-Plains-Trading-System.png`
-instead of the multi-reading lesson-plan page it used to point at.
+external asset. No new page needed.
 
 **The flagged part is a segment of text** (a numbered reading, a subsection
 under a heading, an FAQ answer): pull that text out into a new page on this
 site under a `sources/` folder next to the page that cites it, e.g.
-`public/resources/<topic>/sources/<slug>.html`, and point the resource link
+`public/resources/<topic>/sources/<slug>/index.html`, and point the resource link
 at that instead.
 
 ## Step 4 — Build the excerpt page
 
-Copy the pattern from the two real examples already in this repo — read them
-before writing a new one:
+No excerpt page exists on the site right now, so start from the assignment page
+that will link to it. Copy `public/resources/live-tree-or-die/index.html`: keep
+its `<head>` (fonts, `tokens.css`, `site.css` and the other stylesheets, with the
+same `?v=` versions), its header, its footer, and its scripts. Then replace what
+is inside `<main>`:
 
-- `public/resources/native-cultures/sources/plains-reading-1.html` (a full
-  numbered reading, several subsections)
-- `public/resources/native-cultures/sources/channel-islands-settlement.html`
-  (a excerpt that stops partway through a page, before unrelated later
-  content)
+- The `<h1>` is the reading's own title, not the title of the page it came from.
+- Under it, one line says what is included. For a partial excerpt it also says
+  what was left out and why, such as "This is Reading 1 only. The source page
+  also has Reading 2, which covers later history." This line replaces the
+  "only" or "skip" instruction on the card.
+- Then the text, with an `<h2>` for each subsection it has.
+- At the end, the source: publisher, page title, which part this is, and a link
+  to the full page with `target="_blank" rel="noopener noreferrer"`.
+- A link back to the assignment page.
 
-Every excerpt page follows this shape:
+Read `docs/STYLE.md` before adding any styling, and use the colors and fonts in
+`tokens.css`. Write the line under the title with the humanizer skill.
 
-```html
-<!doctype html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{Specific reading/section title} &mdash; {site collection name}</title>
-<link rel="stylesheet" href="/assets/css/shared.css?v={current version - check a sibling page}">
-<link rel="stylesheet" href="/assets/css/resources.css?v={current version}">
-</head>
-<body class="corkboard-frame">
-<a class="skip-link" href="#main-content">Skip to content</a>
-<a id="app-title" href="/">Mr. Maling's Website</a>
-
-<main id="main-content">
-<div class="resource-page">
-  <a class="back-link" href="../{region-page}.html">&larr; {Region name}</a>
-  <div class="eyebrow">Source Excerpt</div>
-  <h1>{Specific reading/section title}</h1>
-  <p class="page-subtitle">{One line: what's included, and — if it's a partial excerpt — what's deliberately left out and why, e.g. "This excerpt is Reading 1 only - the source page also includes Reading 2 (post-contact history), which is not included here."}</p>
-
-  <div class="source-text">
-    <h2>{Subsection heading, if the reading has them}</h2>
-    <p>{Paragraph...}</p>
-  </div>
-
-  <div class="source-citation">Source: {Publisher/org}, &ldquo;{original page title}&rdquo;{which sub-part this is, if relevant}. {If partial: note where the excerpt stops and why.} Read the full page at <a href="{original URL}" target="_blank" rel="noopener noreferrer">{domain}</a>.</div>
-</div>
-</main>
-
-</body>
-</html>
-```
-
-Notes on filling this in:
-- `.source-text h2` / `.source-text p` are already styled in
-  `assets/css/resources.css` — plain headings and paragraphs, no extra
-  markup needed.
-- The `<h1>` is the *reading's own title*, not the hub page's title — a
-  student on this page should immediately see they're looking at exactly the
-  assigned part.
-- The `.page-subtitle` doing the "what's excluded and why" explanation is the
-  single most important line on the page — it's what replaces the "only" /
-  "skip" instruction that used to live in the resource card's description.
-- Check the CSS version query strings (`?v=YYYYMMDD-N`) on a sibling page in
-  the same directory and match them. If you changed `resources.css` itself
-  while doing this, bump its version on every page that loads it (grep the
-  whole `public/` tree for `resources.css?v=` to find them all).
+Add the page to `public/assets/js/site-index.js` if students should find it in
+search. If you change a shared stylesheet or script, raise its `?v=` on every
+page that loads it.
 
 ## Step 5 — Update the citing resource card
 
 On the page(s) that linked to the original hub URL, change the `href` to the
-new local page (relative path, drop `target="_blank"` — it's an internal
+new local page (drop `target="_blank"` — it's an internal
 link now) or the direct image URL (external, keep `target="_blank"`). Rewrite
 the link label and description so they no longer need "only" / "skip" /
 "stop before" language — the link itself now points at exactly the right
 scope, so the instruction that used to compensate for a bad link isn't
 needed anymore. If several cards on the same page cited the same hub URL
-for different reasons (e.g. three different GRAPES cards each wanting a
-different angle on the same numbered reading), it's fine for all of them to
+for different reasons, it's fine for all of them to
 point at the same one excerpt page — don't fragment a single cohesive
 reading into several near-duplicate pages just to give each card its own
 target.
@@ -175,14 +143,19 @@ target.
 ## Step 6 — Verify locally before calling it done
 
 ```bash
-cd "<project>/public" && python3 -m http.server 8000
+cd public && python3 -m http.server 8000
 ```
 
-Load the changed region page and click through to each new/changed link.
-Confirm: the new page renders with the corkboard/paper styling (same as
-every other page on the site), the citation footer is present and links back
-to the original, and the region page's resource card shows the cleaned-up
+Load the changed assignment page and click through to each new/changed link.
+Confirm: the new page has the same header and look as the rest of the site, the
+source at the end links to the original, and the card shows the cleaned-up
 label/description. Stop the server when done.
+
+## Dead links
+
+To find links that no longer work anywhere on the site, run
+`python3 tools/common/check_links.py`, or start the "Check links" workflow on
+GitHub. Open the ones it calls "unsure" by hand.
 
 ## Scope — don't over-apply this
 
