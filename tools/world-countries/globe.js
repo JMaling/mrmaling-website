@@ -51,7 +51,7 @@ function gRing(ctx,ring){
  ctx.moveTo(gBuf[0],gBuf[1]);for(let i=2;i<n;i+=2)ctx.lineTo(gBuf[i],gBuf[i+1]);ctx.closePath();return true}
 function gFill(n){const c=EL[n]&&EL[n].classList;if(!c)return"#d9d4c8";
  if(c.contains("wrong"))return"#334155";if(c.contains("target")||c.contains("sel"))return"#8b2cf5";
- if(c.contains("miss"))return c.contains("last")?"#ffc93c":"#e11d48";if(c.contains("got"))return GL.good;return GL.base[n]||"#9bd"}
+ if(c.contains("miss"))return c.contains("last")?"#ffc93c":"#e11d48";if(c.contains("got"))return GL.good;if(mode==="choose")return"#fff";return GL.base[n]||"#9bd"}
 // The key sits at the bottom of the window: the map area takes whatever room is left between the controls and the key.
 function gFit(){const mb=mapbox,lg=$("legend");if(!GL.on||!mb||!lg)return;
  if(innerWidth<=900){mb.style.height="";return}
@@ -135,7 +135,7 @@ function gOverlay(oc,hi,R,zz,W,H){
  for(const s of LIST){const code=LISTCODE[s.name],e=GL.data.c[code];if(!e)continue;const p=gProj(e.a[0],e.a[1]);if(p[2]<.04)continue;
   if(p[0]<-40||p[0]>W+40||p[1]<-40||p[1]>H+40)continue;
   if(gDot(code)){const c=EL[s.name].classList,hot=c.contains("target")||c.contains("sel")||GL.hover===s.name;
-   oc.beginPath();oc.arc(p[0],p[1],hot?8:6,0,6.2832);oc.fillStyle=gFill(s.name);oc.fill();oc.strokeStyle=hot||c.contains("last")?GL.ink:"#fff";oc.lineWidth=hot?2.4:1.6;oc.stroke()}
+   oc.beginPath();oc.arc(p[0],p[1],hot?8:6,0,6.2832);oc.fillStyle=gFill(s.name);oc.fill();oc.strokeStyle=hot||c.contains("last")||mode==="choose"?GL.ink:"#fff";oc.lineWidth=hot?2.4:1.6;oc.stroke()}
   const m=GL.marks[s.name];if(m&&!gDot(code)&&R>110&&p[2]>.3){oc.font='800 '+Math.round(Math.min(30,16+zz*2))+'px "Atkinson Hyperlegible",sans-serif';oc.textAlign="center";oc.textBaseline="middle";oc.lineWidth=3;oc.strokeStyle="#0008";oc.fillStyle="#fff";oc.strokeText(m,p[0],p[1]);oc.fillText(m,p[0],p[1])}}
  if(GL.kb){oc.strokeStyle=GL.ink;oc.lineWidth=3;oc.beginPath();oc.arc(GL.cx,GL.cy,14,0,6.2832);oc.moveTo(GL.cx-22,GL.cy);oc.lineTo(GL.cx-8,GL.cy);oc.moveTo(GL.cx+8,GL.cy);oc.lineTo(GL.cx+22,GL.cy);oc.moveTo(GL.cx,GL.cy-22);oc.lineTo(GL.cx,GL.cy-8);oc.moveTo(GL.cx,GL.cy+8);oc.lineTo(GL.cx,GL.cy+22);oc.stroke()}
  oc.restore();
@@ -159,7 +159,7 @@ function gDraw(){
  for(const code in GL.data.c){
   const s=GL.byCode[code],n=s&&s.name,on=!!(n&&inList.has(n));
   ctx.beginPath();if(!gPath(ctx,code))continue;
-  ctx.fillStyle=on?gFill(n):"#d9d4c8";ctx.fill();if(on||!(GS.ok&&gMoving())){ctx.strokeStyle=on?"#ffffffe6":"#ffffffb0";ctx.lineWidth=on?1.1:.8;ctx.stroke()}
+  ctx.fillStyle=on?gFill(n):"#d9d4c8";ctx.fill();if(on||!(GS.ok&&gMoving())){ctx.strokeStyle=!on?"#ffffffb0":mode==="choose"?GL.ink:"#ffffffe6";ctx.lineWidth=on?1.1:.8;ctx.stroke()}
   if(on){const c=EL[n].classList;if(c.contains("target")||c.contains("sel")||c.contains("wrong")||c.contains("last")||GL.hover===n)hi.push([code,n])}
  }
  if(!GS.ok){ // no WebGL 2: the ball shape is a soft gradient, light from the upper left

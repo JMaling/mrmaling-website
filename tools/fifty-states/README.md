@@ -27,7 +27,7 @@ If you edit the state data, also change `DATA_V` in `build.py` so browsers fetch
 Never edit the built pages by hand, because the next rebuild would undo it. That includes shared ink colors
 and the favicon: change them in the source here and in `../world-countries/style.css`, then rebuild both games.
 
-The hand-drawn look comes from `public/assets/css/games.css`, and the library's cards from `public/assets/js/fact-library.js`. Both games load them, and no build makes them.
+The hand-drawn look comes from `public/assets/css/games.css`, and the library's cards from `public/assets/js/fact-library.js`. `public/assets/js/game-fit.js` sizes the map and the card to the window. Both games load them, and no build makes them.
 
 World Countries copies its site header, favicon and library styles from these built pages, so rebuild this game first.
 
