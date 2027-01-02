@@ -168,3 +168,26 @@ html:not(.tabbing) :is(.panel,.unlock) .btn:focus-visible{outline:none;box-shado
 @media (min-width:861px) and (max-height:900px){.play .hd{padding-bottom:12px}.play .hd .wrap{min-height:0;padding-block:2px}.play .hd .brand{padding-block:4px}}
 @media (max-height:500px){.play .hd{position:relative}}
 @media print{.play .hd{position:static}}
+
+/* The map and the card fill the screen's width. /assets/js/game-fit.js sets --mapw (the map's width), --ui (the card's text scale)
+   and --gw (the width of both together), so that the tallest answer card still ends above the bottom of the screen. */
+.play .wrap{max-width:var(--gw,100%)}
+@media(min-width:1180px){.play .game-top{padding-inline:max(18px,calc((100% - var(--gw,100%))/2 + 18px))}}
+@media(min-width:901px){
+.play main.wrap{grid-template-columns:var(--mapw,1.35fr) minmax(0,1fr);gap:22px}
+.play .side>*{zoom:var(--ui,1)}
+.play svg#map{max-height:none}
+.play .zoombox svg{height:105px}   /* so the question and the close-up fit on one screen */
+}
+
+/* Choose + Spell: a blank map. Places get a color only after they are answered. */
+.choosing .mapbox :is(.st,.cn):not(.got,.miss,.wrong,.target,.sel){fill:#fff}
+.choosing .mapbox .cn{stroke:var(--ink)}
+.choosing .legend span:not(:has(.lastkey)){display:none}
+.choosing .opts label:has(:is(#continent,#roundSize,#region)){display:none!important}
+.panel .row .btn.ghost{border-image-source:url(../hand/box.svg);border-width:9px 12px!important}
+.choosing .zoombox .st{fill:#8b2cf5}
+@media(max-width:600px){
+.play .game-top nav.modes,.play .game-top .board{grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1.5fr)}
+.play .game-top nav.modes button{font-size:clamp(14px,4.1vw,18px)}.play .stat small{font-size:clamp(11.5px,3.5vw,15px)}
+}

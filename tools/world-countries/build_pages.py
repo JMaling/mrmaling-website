@@ -14,6 +14,7 @@ set();addEventListener('resize',set);addEventListener('load',set)})();
 addEventListener('keydown',function(e){if(e.key==='Tab')document.documentElement.classList.add('tabbing')},true);
 addEventListener('pointerdown',function(){document.documentElement.classList.remove('tabbing')},true);
 </script>
+<script src="/assets/js/game-fit.js?v=20270102-3"></script>
 '''
 OPT_JS = """<script>
 // Phones: the round settings are folded away until Options is pressed.
@@ -55,13 +56,14 @@ index = f'''<!DOCTYPE html>
 {site_header}{top('World Countries <span>Challenge</span>', 'Find and spell every country, one continent at a time or the whole world at once.')}    <div class="board" aria-live="polite">
       <div class="stat"><b id="sScore">0</b><small>Score</small></div>
 <div class="stat"><b id="sRounds">0</b><small>Rounds</small></div>
-      <button type="button" class="stat pbbtn" id="pbBox"><span class="pbstack" aria-hidden="true"><span class="pbi on" data-m="find"><b>0</b><small>Best: Find It</small></span><span class="pbi" data-m="spell"><b>0</b><small>Best: Spell It</small></span><span class="pbi" data-m="clue"><b>0</b><small>Best: Clue Hunt</small></span></span><span class="visually-hidden" id="pbSR"></span></button>
+      <button type="button" class="stat pbbtn" id="pbBox"><span class="pbstack" aria-hidden="true"><span class="pbi on" data-m="find"><b>0</b><small>Best: Find It</small></span><span class="pbi" data-m="spell"><b>0</b><small>Best: Spell It</small></span><span class="pbi" data-m="choose"><b>0</b><small>Best: Choose + Spell</small></span><span class="pbi" data-m="clue"><b>0</b><small>Best: Clue Hunt</small></span></span><span class="visually-hidden" id="pbSR"></span></button>
     </div>
   </div>
   <div class="wrap">
     <nav class="modes" aria-label="Game modes">
       <button data-mode="find" aria-pressed="true" data-t="Find It">Find It</button>
       <button data-mode="spell" aria-pressed="false" data-t="Spell It">Spell It</button>
+      <button data-mode="choose" aria-pressed="false" data-t="Choose + Spell">Choose + Spell</button>
       <button data-mode="clue" aria-pressed="false" data-t="Clue Hunt">Clue Hunt</button>
       <button data-mode="explore" aria-pressed="false" data-t="Explore">Explore</button>
     </nav>

@@ -45,6 +45,11 @@ header, `hand.css` the site pages, and `games.css` both map games.
 
 - The site header stays at the top of the screen while a game is played, except on
   screens under 500px tall. Scrolling zooms the globe only when the mouse is on it.
+- The map and the card together fill the screen's width. The card's text grows with the
+  screen until the tallest answer card would be cut off at the bottom, and never shrinks
+  below its normal size. `public/assets/js/game-fit.js` does this for both games.
+- Choose + Spell starts with a white map. A state or country gets a color only once it
+  is answered. It always covers every state or country, with no region or round size.
 - The side panel (question, progress bar, and state or country outline) keeps an
   outline and a white background.
 - Each fact has its own color and outline. Boxes that touch never share a color.

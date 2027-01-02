@@ -458,7 +458,7 @@ body.globe-on input,body.globe-on textarea,body.globe-on select{-webkit-user-sel
 /* Body text: avoid leaving a single word alone on the last line */
 p,li,dd,figcaption,small,blockquote,.lead,.note,.prompt,.tries,.fb,.more{text-wrap:pretty}
 </style>
-<link rel="stylesheet" href="/assets/css/games.css?v=20270101-2">
+<link rel="stylesheet" href="/assets/css/games.css?v=20270102-3">
 </head>
 <body class="play">
 <a class="skip-link" href="#main">Skip to content</a>
@@ -478,13 +478,14 @@ p,li,dd,figcaption,small,blockquote,.lead,.note,.prompt,.tries,.fb,.more{text-wr
     <div class="board" aria-live="polite">
       <div class="stat"><b id="sScore">0</b><small>Score</small></div>
 <div class="stat"><b id="sRounds">0</b><small>Rounds</small></div>
-      <button type="button" class="stat pbbtn" id="pbBox"><span class="pbstack" aria-hidden="true"><span class="pbi on" data-m="find"><b>0</b><small>Best: Find It</small></span><span class="pbi" data-m="spell"><b>0</b><small>Best: Spell It</small></span><span class="pbi" data-m="clue"><b>0</b><small>Best: Clue Hunt</small></span></span><span class="visually-hidden" id="pbSR"></span></button>
+      <button type="button" class="stat pbbtn" id="pbBox"><span class="pbstack" aria-hidden="true"><span class="pbi on" data-m="find"><b>0</b><small>Best: Find It</small></span><span class="pbi" data-m="spell"><b>0</b><small>Best: Spell It</small></span><span class="pbi" data-m="choose"><b>0</b><small>Best: Choose + Spell</small></span><span class="pbi" data-m="clue"><b>0</b><small>Best: Clue Hunt</small></span></span><span class="visually-hidden" id="pbSR"></span></button>
     </div>
   </div>
   <div class="wrap">
     <nav class="modes" aria-label="Game modes">
       <button data-mode="find" aria-pressed="true" data-t="Find It">Find It</button>
       <button data-mode="spell" aria-pressed="false" data-t="Spell It">Spell It</button>
+      <button data-mode="choose" aria-pressed="false" data-t="Choose + Spell">Choose + Spell</button>
       <button data-mode="clue" aria-pressed="false" data-t="Clue Hunt">Clue Hunt</button>
       <button data-mode="explore" aria-pressed="false" data-t="Explore">Explore</button>
     </nav>
@@ -618,7 +619,7 @@ function pole(n){
 let peeked=null;
 function held(){
  if(mode==="explore")return LIST.find(s=>EL[s.name]&&EL[s.name].classList.contains("sel"));
- if(mode==="spell"&&cur&&!answered)return cur;
+ if(spelling()&&cur&&!answered)return cur;
  return null}
 function peek(n){peeked=n;showZoom()}
 // The close-up shapes load after the map, so the map appears sooner. If they can't load, the close-up uses the map's own shape.
@@ -627,7 +628,7 @@ function loadCloseups(){if(closeups)return;closeups="loading";const s=document.c
 function showZoom(){
  const z=$("zoom");if(!z)return;
  const asking=mode!=="explore"&&cur&&!answered&&!done;   // close-ups only while a question is being answered, never on a fact card
- const nm=asking?(peeked||(held()||{}).name):null;
+ const nm=asking?(mode!=="choose"&&peeked||(held()||{}).name):null;
  if(!nm||!PATH[nm]||closeups!=="done"){z.hidden=true;return}
  z.hidden=false;   // it has to be visible to measure the shape
  const g=EL[nm],zs=$("zsvg");
@@ -713,9 +714,11 @@ svg.addEventListener("keydown",e=>{
 // ---------- Game state ----------
 const panel=$("panel");
 let mode="find",queue=[],cur=null,idx=0,tries=0,score=0,done=false,missed=[],answered=false,clue="";
+// Choose + Spell: the places finished so far, and the tries and letters of a place the student left before finishing it.
+let spelled=new Set(),left={};
 // Header boxes: Score, Rounds Finished, and Best Round (rotates through the best score for each mode). Nothing here goes down after a miss.
-const PB_KEY="wcc-bestround",RF_KEY="wcc-rounds",MODES={find:"Find It",spell:"Spell It",clue:"Clue Hunt"},PBM=["find","spell","clue"];
-let PB={find:0,spell:0,clue:0},rounds=0,pbShow="find",pbT;
+const PB_KEY="wcc-bestround",RF_KEY="wcc-rounds",MODES={find:"Find It",spell:"Spell It",choose:"Choose + Spell",clue:"Clue Hunt"},PBM=["find","spell","choose","clue"];
+let PB={find:0,spell:0,choose:0,clue:0},rounds=0,pbShow="find",pbT;
 try{Object.assign(PB,JSON.parse(localStorage.getItem(PB_KEY))||{});rounds=+localStorage.getItem(RF_KEY)||0}catch(e){}
 function board(){$("sScore").textContent=score;$("sRounds").textContent=rounds;
  document.querySelectorAll(".pbi").forEach(e=>{e.querySelector("b").textContent=PB[e.dataset.m]});
@@ -741,17 +744,18 @@ function roundOpts(){
 $("roundSize").addEventListener("change",()=>{RS=$("roundSize").value;try{localStorage.setItem(RS_KEY,RS)}catch(e){}newRound()});
 function newRound(){
  if(!ready)return;
- resetMap();done=false;missed=[];idx=0;score=0;board();
+ resetMap();document.body.classList.toggle("choosing",mode==="choose");done=false;missed=[];spelled=new Set();left={};idx=0;score=0;board();
  roundOpts();
- queue=shuffle(LIST.slice()).slice(0,$("roundSize").value==="all"?LIST.length:+$("roundSize").value);
+ queue=shuffle(LIST.slice()).slice(0,mode==="choose"||$("roundSize").value==="all"?LIST.length:+$("roundSize").value);
  if(mode==="explore"){explore(null);return}
  ask();
 }
 async function setCont(c){
- ready=false;panel.innerHTML=`<h2>Loading the map&hellip;</h2>`;
- try{await loadMap(c)}catch(e){panel.innerHTML=`<h2>Could not load the map</h2><p class="prompt">Check your connection and choose the continent again.</p>`;return}
+ ready=false;done=true;panel.innerHTML=`<h2>Loading the map&hellip;</h2>`;
+ try{await loadMap(c);if(c!==$("continent").value)return}catch(e){panel.innerHTML=`<h2>Could not load the map</h2><p class="prompt">Check your connection and choose the continent again.</p>`;return}
  buildMap(c);ready=true;newRound();loadCloseups();
 }
+const spelling=()=>mode==="spell"||mode==="choose";
 function win(){board();progress(true)}
 // ---------- Unlocks ----------
 // Milestones: a growing number of right answers (any mode; see unlockNeed in data.js), 10 spelled right in a row, and a perfect round of 10 or more.
@@ -778,9 +782,9 @@ function progress(ok){
  if(ok&&cur){
   LIB.seen=[cur.code,...LIB.seen.filter(n=>n!==cur.code)].slice(0,12);
   const N=unlockNeed(LIB);if(++LIB.toward>=N){LIB.toward=0;grant(`You got ${N} answers right.`)}
-  if(mode==="spell"&&++LIB.spellRun>=SPELL_RUN){LIB.spellRun=0;grant("",{big:"Bonus!",sub:`${SPELL_RUN} spelled right in a row`})}
+  if(spelling()&&++LIB.spellRun>=SPELL_RUN){LIB.spellRun=0;grant("",{big:"Bonus!",sub:`${SPELL_RUN} spelled right in a row`})}
   const m=$("meter");m.classList.remove("bump");void m.offsetWidth;m.classList.add("bump");
- }else if(mode==="spell")LIB.spellRun=0;
+ }else if(spelling())LIB.spellRun=0;
  libSave(LIB);meter();
 }
 let lastFocus=null;
@@ -810,12 +814,12 @@ function confetti(){
 // Each time a card opens it shows a random handful of the country's unlocked facts.
 const hasFacts=s=>FACTS.some(f=>f.cc===s.code);
 function openFacts(s){return FACTS.filter(f=>f.cc===s.code&&isOpen(f,LIB))}
-function factList(s,n){const f=shuffle(openFacts(s)).slice(0,n);return `<ul class="facts">${f.map(x=>`<li>${esc(x.text)}</li>`).join("")}</ul>`}
+function factList(s,n,these){const f=these||shuffle(openFacts(s)).slice(0,n);return `<ul class="facts">${f.map(x=>`<li>${esc(x.text)}</li>`).join("")}</ul>`}
 function lockedNote(s){const k=FACTS.filter(f=>f.cc===s.code&&!isOpen(f,LIB)).length;
  return k?`<p class="locked-note"><svg class="lockico" viewBox="0 0 16 18" width="16" height="18" aria-hidden="true" focusable="false"><path d="M4.5 8V5.5a3.5 3.5 0 0 1 7 0V8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><rect x="1.5" y="8" width="13" height="9" rx="2.5" fill="currentColor"/><circle cx="8" cy="12.3" r="1.4" fill="#fff"/></svg>${k} more ${k===1?"fact":"facts"} about ${esc(s.name)} still locked. Keep playing to unlock them.</p>`:`<p class="locked-note">You have unlocked every ${esc(s.name)} fact!</p>`}
-function cardFacts(s,full){
+function cardFacts(s,full,these){
  if(!hasFacts(s))return `<p class="locked-note">Facts about ${esc(s.name)} are coming soon.</p>`;
- return `<strong>Facts</strong>${factList(s,full?3:2)}${lockedNote(s)}${full&&openFacts(s).length>3?`<button class="btn ghost more-facts" type="button" data-c="${esc(s.code)}">Show Different Facts</button>`:""}`
+ return `<strong>Facts</strong>${factList(s,full?3:2,these)}${lockedNote(s)}${full&&openFacts(s).length>3?`<button class="btn ghost more-facts" type="button" data-c="${esc(s.code)}">Show Different Facts</button>`:""}`
 }
 const sqmi=km=>{const v=km*0.386102;return v<10?v.toFixed(1):Math.round(v).toLocaleString("en-US")};
 const none='<span class="na">Not listed</span>';
@@ -850,7 +854,7 @@ function cardTop(s){
  <div class="more">Source: CIA World Factbook, World Bank, IMF, GeoNames, UN, and ISO &middot; <a href="sources.html">All sources</a></div>`
 }
 function card(s,full){return `<div class="fact">${cardTop(s)}${full?cardFacts(s,true):""}</div>`}
-function head(title){return `<h2>${title}</h2><div class="prog"><i style="width:${idx/queue.length*100}%"></i></div><div class="tries">Question ${Math.min(idx+1,queue.length)} of ${queue.length}</div>`}
+function head(title){return `<h2>${title}</h2><div class="prog"><i style="width:${idx/queue.length*100}%"></i></div><div class="tries">${mode==="choose"?`${idx} of ${queue.length} done`:`Question ${Math.min(idx+1,queue.length)} of ${queue.length}`}</div>`}
 function makeClue(s){
  const opts=[];
  if(s.pop)opts.push(`About <b>${s.pop>=1e6?(s.pop/1e6).toFixed(1)+" million":fmt(s.pop)}</b> people live there.`);
@@ -873,12 +877,34 @@ function ask(){
  }else if(mode==="spell"){
   cls(cur.name,"target",true);
   try{gNudge(cur.name)}catch(e){}
-  panel.innerHTML=head("Spell It")+`<p class="prompt">Type the name of the country marked in purple.</p>  <form class="spell" id="spellF" autocomplete="off"><label for="ans" class="tries" style="flex-basis:100%">Country name</label><input id="ans" spellcheck="false" autocapitalize="words" autocorrect="off"><button class="btn">Check</button></form>
-  <div class="tiles" id="tiles"></div><div class="fb" id="fb"></div><div id="after"></div>`;
-  $("spellF").addEventListener("submit",checkSpell);
-  setTimeout(()=>$("ans")&&$("ans").focus({preventScroll:true}),30);
+  askSpell();
+ }else if(mode==="choose"){
+  cur=null;showZoom();
+  panel.innerHTML=head(MODES.choose)+`<p class="prompt">Choose any country on the map, then spell its name.</p>${idx?`<div class="row"><button class="btn ghost" id="stop" type="button">See Results</button></div>`:""}`;
+  if(idx)$("stop").addEventListener("click",finish);
  }
 }
+// The card for typing a name: Spell It picks the place, and in Choose + Spell the student does.
+function askSpell(){
+ panel.innerHTML=head(MODES[mode])+`<p class="prompt">Type the name of the country marked in purple.</p>  <form class="spell" id="spellF" autocomplete="off"><label for="ans" class="tries" style="flex-basis:100%">Country name</label><input id="ans" spellcheck="false" autocapitalize="words" autocorrect="off"><button class="btn">Check</button></form>
+ <div class="tiles" id="tiles"></div><div class="fb" id="fb"></div><div id="after"></div>`;
+ $("spellF").addEventListener("submit",checkSpell);
+ setTimeout(()=>$("ans")&&$("ans").focus({preventScroll:true}),30);
+}
+// Choose + Spell: any place, in any order. A place left partway keeps its tries and its letters. One that is finished opens its card again.
+function pick(n){
+ if(done)return;
+ if(cur&&!answered){if(n===cur.name){$("ans").focus({preventScroll:true});return}cls(cur.name,"target",false)}
+ cur=byName[n];idx=spelled.size;peeked=null;
+ if(spelled.has(n)){answered=true;after()}
+ else{
+  ({tries,known}=left[n]||{tries:0,known:[]});answered=false;cls(n,"target",true);askSpell();showZoom();
+  if(tries)tiles("")}
+ toView(panel)}
+// Small screens stack the map and the card, so bring the one that is needed next into view.
+function toView(el){if(innerWidth<=900)el.scrollIntoView({block:"start",behavior:reduceM.matches?"auto":"smooth"})}
+const lastOne=()=>mode==="choose"?spelled.size>=queue.length:idx+1>=queue.length;
+function nextQ(){if(mode==="choose"){idx=spelled.size;ask();if(!done)toView(document.querySelector(".mapbox"))}else{idx++;ask()}}
 // Spelling check ignores capitals, accents, hyphens, apostrophes, and a leading "the", and treats St/St./Saint, &/and, and N/S/North/South as the same.
 const norm=t=>t.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/&/g," and ").replace(/[-\u2013\u2014]/g," ").replace(/[^a-z ]/g,"").replace(/\bst\b/g,"saint").replace(/\bn\b/g,"north").replace(/\bs\b/g,"south").replace(/^the /,"").replace(/\s+/g," ").trim();
 let known=[];   // Spell It: the letters guessed in exactly the right spot so far (index = position in the name)
@@ -900,7 +926,7 @@ function checkSpell(e){
   const pts=Math.max(10-tries*3,2);score+=pts;win();
   correct(`Yes! ${cur.name} is spelled right. +${pts}`);
  }else{
-  tries++;tiles(v);$("ans").value="";$("ans").focus({preventScroll:true});
+  tries++;tiles(v);if(mode==="choose")left[cur.name]={tries,known};$("ans").value="";$("ans").focus({preventScroll:true});
   if(tries>=3)reveal("");   // no message: the card that opens already shows the name
   else if(LIMIT_ON)flash("bad");else toast("Try Again!","no",1500);   // over the globe, like the right-answer pop-up; never in the card
  }
@@ -932,33 +958,37 @@ function pointAt(name,label,sr){if(LIMIT_ON){flash("bad");if(GL.on)gPoint(name,l
 let toastT;
 function toast(msg,kind,ms){if(LIMIT_ON){flash(kind==="no"?"bad":"good");const f=$("fb");if(f){f.className="fb "+(kind==="no"?"no":"ok");f.textContent=msg}return}ms=ms||1900;const t=$("toast");t.classList.remove("show","no");if(kind)t.classList.add(kind);t.style.setProperty("--td",ms+"ms");t.textContent=msg;void t.offsetWidth;t.classList.add("show");clearTimeout(toastT);toastT=setTimeout(()=>t.classList.remove("show"),ms)}
 function correct(msg){
- answered=true;cls(cur.name,"target",false);cls(cur.name,"got",true);label(cur.name,"\u2713");
+ answered=true;spelled.add(cur.name);cls(cur.name,"target",false);cls(cur.name,"got",true);label(cur.name,"\u2713");
  toast(msg);after();
 }
 function reveal(msg,point){
- answered=true;board();missed.push(cur);progress(false);
+ answered=true;spelled.add(cur.name);board();missed.push(cur);progress(false);
  LIST.forEach(t=>cls(t.name,"last",false));cls(cur.name,"target",false);cls(cur.name,"miss",true);cls(cur.name,"last",true);label(cur.name,"\u2717");
  if(point){clearTimeout(toastT);$("toast").classList.remove("show");pointAt(cur.name,"It's here!",msg)}else if(msg)toast(msg,"no",2800);else{clearTimeout(toastT);$("toast").classList.remove("show");if(LIMIT_ON)flash("bad")}after();   // an empty message also clears a leftover "Try Again!"
 }
+// The name moves up next to the button.
+function answerCard(s,btn,fb){const ct=cardTop(s),hm=ct.match(/^<h3>[\s\S]*?<\/h3>/),nm=hm?hm[0]:`<h3>${esc(s.name)}</h3>`;
+ return `<div class="factbar">${nm}${btn}</div>${fb}<div class="fact">${hm?ct.slice(hm[0].length):ct}</div>`}
+function factsCard(s,btn,these){return `<div class="factbar"><h3>${esc(s.name)}</h3>${btn}</div><div class="fact">${cardFacts(s,false,these)}</div>`}
 // After an answer: the country's fact card, and a button for the next question.
 function after(){
- const fb=$("fb"),last=idx+1>=queue.length;
+ const fb=$("fb"),last=lastOne();
  peeked=null;showZoom();
  const facts=hasFacts(cur);
- const ct=cardTop(cur),hm=ct.match(/^<h3>[\s\S]*?<\/h3>/),nm=hm?hm[0]:`<h3>${esc(cur.name)}</h3>`,rest=hm?ct.slice(hm[0].length):ct;   // the name moves up next to the button
- panel.innerHTML=`<div class="factbar">${nm}${facts?`<button class="btn" id="seeFacts" type="button">Facts &rarr;</button>`:`<button class="btn" id="next" type="button">${last?"See Results":"Next"} &rarr;</button>`}</div>`+fb.outerHTML+`<div class="fact">${rest}</div>`;
+ panel.innerHTML=answerCard(cur,facts?`<button class="btn" id="seeFacts" type="button">Facts &rarr;</button>`:`<button class="btn" id="next" type="button">${last?"See Results":"Next"} &rarr;</button>`,fb?fb.outerHTML:"");
  if(facts){$("seeFacts").addEventListener("click",showFacts);$("seeFacts").focus({preventScroll:true})}
- else{$("next").addEventListener("click",()=>{idx++;ask()});$("next").focus({preventScroll:true})}
+ else{$("next").addEventListener("click",nextQ);$("next").focus({preventScroll:true})}
  if(pending.length&&!LIMIT_ON)setTimeout(showUnlock,700);
 }
 // Step 2: a second card with the country's facts, then on to the next question.
 function showFacts(){
- const last=idx+1>=queue.length;
- panel.innerHTML=`<div class="factbar"><h3>${esc(cur.name)}</h3><button class="btn" id="next" type="button">${last?"See Results":"Next"} &rarr;</button></div><div class="fact">${cardFacts(cur,false)}</div>`;
- $("next").addEventListener("click",()=>{idx++;ask()});$("next").focus({preventScroll:true});
+ const last=lastOne();
+ panel.innerHTML=factsCard(cur,`<button class="btn" id="next" type="button">${last?"See Results":"Next"} &rarr;</button>`);
+ $("next").addEventListener("click",nextQ);$("next").focus({preventScroll:true});
 }
 function clickC(n){
  if(mode==="explore"){explore(n);return}
+ if(mode==="choose"){pick(n);return}
  if(mode==="spell"||!cur||answered||done)return;
  if(n===cur.name){const pts=[10,6,3][tries];score+=pts;win();correct(`Correct! That's ${n}. +${pts}`)}
  else{
@@ -971,11 +1001,11 @@ function finish(){
  done=true;cur=null;
  let newPB=false;rounds++;if(MODES[mode]){newPB=PB[mode]>0&&score>PB[mode];if(score>PB[mode])PB[mode]=score;pbGo(mode)}
  try{localStorage.setItem(PB_KEY,JSON.stringify(PB));localStorage.setItem(RF_KEY,rounds)}catch(e){}board();showZoom();
- const total=queue.length,right=total-missed.length;
- if(!missed.length&&total>=10){grant(`Bonus! A perfect round of ${total}.`);libSave(LIB);meter()}
- panel.innerHTML=`<h2>Round Complete!</h2><div class="prog"><i style="width:100%"></i></div>
+ const total=queue.length,all=mode!=="choose"||spelled.size>=total,right=(all?total:spelled.size)-missed.length;   // Choose + Spell can stop early
+ if(all&&!missed.length&&total>=10){grant(`Bonus! A perfect round of ${total}.`);libSave(LIB);meter()}
+ panel.innerHTML=`<h2>${all?"Round Complete!":"Your Results"}</h2><div class="prog"><i style="width:${all?100:spelled.size/total*100}%"></i></div>
  <span class="big">${right} of ${total}</span><p class="prompt">You scored <b>${score}</b> points.${newPB?" That is your best round in this mode!":""}</p>
- ${missed.length?`<p><b>Study these:</b> click one to see its fact card.</p><ul class="misslist">${missed.map(s=>`<li><button data-s="${esc(s.name)}">${esc(s.name)}</button></li>`).join("")}</ul><div id="mc"></div>`:`<p class="prompt">A perfect round. Amazing work!</p>`}
+ ${missed.length?`<p><b>Study these:</b> click one to see its fact card.</p><ul class="misslist">${missed.map(s=>`<li><button data-s="${esc(s.name)}">${esc(s.name)}</button></li>`).join("")}</ul><div id="mc"></div>`:`<p class="prompt">${all?"A perfect round. Amazing work!":"You spelled every country you chose."}</p>`}
  <div class="row"><button class="btn" id="again">Play Again</button></div>`;
  panel.querySelectorAll("[data-s]").forEach(b=>b.addEventListener("click",()=>{$("mc").innerHTML=card(byName[b.dataset.s],true)}));
  $("again").addEventListener("click",newRound);$("again").focus({preventScroll:true});
@@ -997,10 +1027,15 @@ function explore(n,page){
  showZoom();
 }
 panel.addEventListener("click",e=>{const b=e.target.closest(".more-facts");if(!b)return;const s=C.find(x=>x.code===b.dataset.c);b.closest(".fact").querySelector(".facts").outerHTML=factList(s,3)});
+let backTo="";
 document.querySelectorAll("nav.modes button").forEach(b=>b.addEventListener("click",()=>{
- mode=b.dataset.mode;pbSet(mode);document.querySelectorAll("nav.modes button").forEach(x=>x.setAttribute("aria-pressed",x===b));
- $("newRound").textContent=mode==="explore"?"Reset Map":"New Round";
- newRound();
+ const was=mode;mode=b.dataset.mode;pbSet(mode);document.body.classList.toggle("choosing",mode==="choose");document.querySelectorAll("nav.modes button").forEach(x=>x.setAttribute("aria-pressed",x===b));
+ $("newRound").textContent=mode==="explore"?"Reset Map":mode==="choose"?"Start Over":"New Round";
+ // Choose + Spell is always the whole world. The continent the student was on comes back afterward.
+ const sel=$("continent"),go=c=>{sel.value=c;setCont(c)};
+ if(mode==="choose"&&was!=="choose"&&sel.value!=="World"){backTo=sel.value;go("World")}
+ else if(mode!=="choose"&&backTo){const c=backTo;backTo="";go(c)}
+ else newRound();
 }));
 $("newRound").addEventListener("click",newRound);
 $("continent").addEventListener("change",()=>setCont($("continent").value));
@@ -1061,7 +1096,7 @@ function gRing(ctx,ring){
  ctx.moveTo(gBuf[0],gBuf[1]);for(let i=2;i<n;i+=2)ctx.lineTo(gBuf[i],gBuf[i+1]);ctx.closePath();return true}
 function gFill(n){const c=EL[n]&&EL[n].classList;if(!c)return"#d9d4c8";
  if(c.contains("wrong"))return"#334155";if(c.contains("target")||c.contains("sel"))return"#8b2cf5";
- if(c.contains("miss"))return c.contains("last")?"#ffc93c":"#e11d48";if(c.contains("got"))return GL.good;return GL.base[n]||"#9bd"}
+ if(c.contains("miss"))return c.contains("last")?"#ffc93c":"#e11d48";if(c.contains("got"))return GL.good;if(mode==="choose")return"#fff";return GL.base[n]||"#9bd"}
 // The key sits at the bottom of the window: the map area takes whatever room is left between the controls and the key.
 function gFit(){const mb=mapbox,lg=$("legend");if(!GL.on||!mb||!lg)return;
  if(innerWidth<=900){mb.style.height="";return}
@@ -1145,7 +1180,7 @@ function gOverlay(oc,hi,R,zz,W,H){
  for(const s of LIST){const code=LISTCODE[s.name],e=GL.data.c[code];if(!e)continue;const p=gProj(e.a[0],e.a[1]);if(p[2]<.04)continue;
   if(p[0]<-40||p[0]>W+40||p[1]<-40||p[1]>H+40)continue;
   if(gDot(code)){const c=EL[s.name].classList,hot=c.contains("target")||c.contains("sel")||GL.hover===s.name;
-   oc.beginPath();oc.arc(p[0],p[1],hot?8:6,0,6.2832);oc.fillStyle=gFill(s.name);oc.fill();oc.strokeStyle=hot||c.contains("last")?GL.ink:"#fff";oc.lineWidth=hot?2.4:1.6;oc.stroke()}
+   oc.beginPath();oc.arc(p[0],p[1],hot?8:6,0,6.2832);oc.fillStyle=gFill(s.name);oc.fill();oc.strokeStyle=hot||c.contains("last")||mode==="choose"?GL.ink:"#fff";oc.lineWidth=hot?2.4:1.6;oc.stroke()}
   const m=GL.marks[s.name];if(m&&!gDot(code)&&R>110&&p[2]>.3){oc.font='800 '+Math.round(Math.min(30,16+zz*2))+'px "Atkinson Hyperlegible",sans-serif';oc.textAlign="center";oc.textBaseline="middle";oc.lineWidth=3;oc.strokeStyle="#0008";oc.fillStyle="#fff";oc.strokeText(m,p[0],p[1]);oc.fillText(m,p[0],p[1])}}
  if(GL.kb){oc.strokeStyle=GL.ink;oc.lineWidth=3;oc.beginPath();oc.arc(GL.cx,GL.cy,14,0,6.2832);oc.moveTo(GL.cx-22,GL.cy);oc.lineTo(GL.cx-8,GL.cy);oc.moveTo(GL.cx+8,GL.cy);oc.lineTo(GL.cx+22,GL.cy);oc.moveTo(GL.cx,GL.cy-22);oc.lineTo(GL.cx,GL.cy-8);oc.moveTo(GL.cx,GL.cy+8);oc.lineTo(GL.cx,GL.cy+22);oc.stroke()}
  oc.restore();
@@ -1169,7 +1204,7 @@ function gDraw(){
  for(const code in GL.data.c){
   const s=GL.byCode[code],n=s&&s.name,on=!!(n&&inList.has(n));
   ctx.beginPath();if(!gPath(ctx,code))continue;
-  ctx.fillStyle=on?gFill(n):"#d9d4c8";ctx.fill();if(on||!(GS.ok&&gMoving())){ctx.strokeStyle=on?"#ffffffe6":"#ffffffb0";ctx.lineWidth=on?1.1:.8;ctx.stroke()}
+  ctx.fillStyle=on?gFill(n):"#d9d4c8";ctx.fill();if(on||!(GS.ok&&gMoving())){ctx.strokeStyle=!on?"#ffffffb0":mode==="choose"?GL.ink:"#ffffffe6";ctx.lineWidth=on?1.1:.8;ctx.stroke()}
   if(on){const c=EL[n].classList;if(c.contains("target")||c.contains("sel")||c.contains("wrong")||c.contains("last")||GL.hover===n)hi.push([code,n])}
  }
  if(!GS.ok){ // no WebGL 2: the ball shape is a soft gradient, light from the upper left
@@ -1299,6 +1334,9 @@ async function setGlobe(on,save){
  if(!on&&M)fitBase()}
 setGlobe(true,false);
 
+// What /assets/js/game-fit.js needs to size the game: the map's shape, and every answer card with its longest two facts.
+window.GAME_FIT={ratio:()=>0,done(){if(GL.on)gFit();else fitBase();GL.dirty=true},
+ cards:()=>{const B='<button class="btn">See Results &rarr;</button>';return C.filter(s=>terrOn||!isTerr(s)).flatMap(s=>[answerCard(s,B,""),factsCard(s,B,FACTS.filter(f=>f.cc===s.code).sort((a,b)=>b.text.length-a.text.length).slice(0,2))])}};
 pbStart();board();meter();setCont($("continent").value);
 }
 </script>
@@ -1311,6 +1349,7 @@ set();addEventListener('resize',set);addEventListener('load',set)})();
 addEventListener('keydown',function(e){if(e.key==='Tab')document.documentElement.classList.add('tabbing')},true);
 addEventListener('pointerdown',function(){document.documentElement.classList.remove('tabbing')},true);
 </script>
+<script src="/assets/js/game-fit.js?v=20270102-3"></script>
 <script>
 // Phones: the round settings are folded away until Options is pressed.
 (function(){var o=document.getElementById('opts'),b=document.getElementById('optBtn');
