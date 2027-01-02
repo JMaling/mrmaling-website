@@ -274,12 +274,12 @@ function confetti(){
 // Each time a card opens it shows a random handful of the country's unlocked facts.
 const hasFacts=s=>FACTS.some(f=>f.cc===s.code);
 function openFacts(s){return FACTS.filter(f=>f.cc===s.code&&isOpen(f,LIB))}
-function factList(s,n,these){const f=these||shuffle(openFacts(s)).slice(0,n);return `<ul class="facts">${f.map(x=>`<li>${esc(x.text)}</li>`).join("")}</ul>`}
+function factList(s,n){const f=shuffle(openFacts(s)).slice(0,n);return `<ul class="facts">${f.map(x=>`<li>${esc(x.text)}</li>`).join("")}</ul>`}
 function lockedNote(s){const k=FACTS.filter(f=>f.cc===s.code&&!isOpen(f,LIB)).length;
  return k?`<p class="locked-note"><svg class="lockico" viewBox="0 0 16 18" width="16" height="18" aria-hidden="true" focusable="false"><path d="M4.5 8V5.5a3.5 3.5 0 0 1 7 0V8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><rect x="1.5" y="8" width="13" height="9" rx="2.5" fill="currentColor"/><circle cx="8" cy="12.3" r="1.4" fill="#fff"/></svg>${k} more ${k===1?"fact":"facts"} about ${esc(s.name)} still locked. Keep playing to unlock them.</p>`:`<p class="locked-note">You have unlocked every ${esc(s.name)} fact!</p>`}
-function cardFacts(s,full,these){
+function cardFacts(s,full){
  if(!hasFacts(s))return `<p class="locked-note">Facts about ${esc(s.name)} are coming soon.</p>`;
- return `<strong>Facts</strong>${factList(s,full?3:2,these)}${lockedNote(s)}${full&&openFacts(s).length>3?`<button class="btn ghost more-facts" type="button" data-c="${esc(s.code)}">Show Different Facts</button>`:""}`
+ return `<strong>Facts</strong>${factList(s,full?3:2)}${lockedNote(s)}${full&&openFacts(s).length>3?`<button class="btn ghost more-facts" type="button" data-c="${esc(s.code)}">Show Different Facts</button>`:""}`
 }
 const sqmi=km=>{const v=km*0.386102;return v<10?v.toFixed(1):Math.round(v).toLocaleString("en-US")};
 const none='<span class="na">Not listed</span>';
@@ -429,7 +429,7 @@ function reveal(msg,point){
 // The name moves up next to the button.
 function answerCard(s,btn,fb){const ct=cardTop(s),hm=ct.match(/^<h3>[\s\S]*?<\/h3>/),nm=hm?hm[0]:`<h3>${esc(s.name)}</h3>`;
  return `<div class="factbar">${nm}${btn}</div>${fb}<div class="fact">${hm?ct.slice(hm[0].length):ct}</div>`}
-function factsCard(s,btn,these){return `<div class="factbar"><h3>${esc(s.name)}</h3>${btn}</div><div class="fact">${cardFacts(s,false,these)}</div>`}
+function factsCard(s,btn){return `<div class="factbar"><h3>${esc(s.name)}</h3>${btn}</div><div class="fact">${cardFacts(s,false)}</div>`}
 // After an answer: the country's fact card, and a button for the next question.
 function after(){
  const fb=$("fb"),last=lastOne();
@@ -504,8 +504,7 @@ $("continent").addEventListener("change",()=>setCont($("continent").value));
 let LIMIT_ON=false;try{LIMIT_ON=localStorage.getItem("wcc-limit")==="1"}catch(e){}
 let flT;function flash(k){if(GL.on)gFlash(k);const m=document.querySelector(".mapbox");m.classList.remove("fl-good","fl-bad");m.classList.add("fl-"+k);clearTimeout(flT);flT=setTimeout(()=>m.classList.remove("fl-"+k),750)}
 /*GLOBE*/
-// What /assets/js/game-fit.js needs to size the game: the map's shape, and every answer card with its longest two facts.
-window.GAME_FIT={ratio:()=>0,done(){if(GL.on)gFit();else fitBase();GL.dirty=true},
- cards:()=>{const B='<button class="btn">See Results &rarr;</button>';return C.filter(s=>terrOn||!isTerr(s)).flatMap(s=>[answerCard(s,B,""),factsCard(s,B,FACTS.filter(f=>f.cc===s.code).sort((a,b)=>b.text.length-a.text.length).slice(0,2))])}};
+// Runs after /assets/js/game-fit.js sizes the map and the card.
+window.GAME_FIT={done(){if(GL.on)gFit();else fitBase();GL.dirty=true}};
 pbStart();board();meter();setCont($("continent").value);
 }

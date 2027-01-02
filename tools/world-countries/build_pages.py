@@ -14,7 +14,7 @@ set();addEventListener('resize',set);addEventListener('load',set)})();
 addEventListener('keydown',function(e){if(e.key==='Tab')document.documentElement.classList.add('tabbing')},true);
 addEventListener('pointerdown',function(){document.documentElement.classList.remove('tabbing')},true);
 </script>
-<script src="/assets/js/game-fit.js?v=20270102-1"></script>
+<script src="/assets/js/game-fit.js?v=20270102-2"></script>
 '''
 OPT_JS = """<script>
 // Phones: the round settings are folded away until Options is pressed.

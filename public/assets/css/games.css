@@ -169,15 +169,13 @@ html:not(.tabbing) :is(.panel,.unlock) .btn:focus-visible{outline:none;box-shado
 @media (max-height:500px){.play .hd{position:relative}}
 @media print{.play .hd{position:static}}
 
-/* The map and the card fill the screen's width. /assets/js/game-fit.js sets --mapw (the map's width), --ui (the card's text scale)
-   and --gw (the width of both together), so that the tallest answer card still ends above the bottom of the screen. */
+/* The map and the card fill the screen's width. /assets/js/game-fit.js sets --mapw and --maph (the room the map has)
+   and --gw (the width of the whole game). The card stays the same width however wide the screen is. */
 .play .wrap{max-width:var(--gw,100%)}
 @media(min-width:1180px){.play .game-top{padding-inline:max(18px,calc((100% - var(--gw,100%))/2 + 18px))}}
 @media(min-width:901px){
 .play main.wrap{grid-template-columns:var(--mapw,1.35fr) minmax(0,1fr);gap:22px}
-.play .side>*{zoom:var(--ui,1)}
-.play svg#map{max-height:none}
-.play .zoombox svg{height:105px}   /* so the question and the close-up fit on one screen */
+.play svg#map{max-height:var(--maph,none)}
 }
 
 /* Choose + Spell: a blank map. Places get a color only after they are answered. */
