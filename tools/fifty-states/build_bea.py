@@ -9,14 +9,25 @@ U.S. Bureau of Economic Analysis (BEA) Regional API.
 The API key is read from the BEA_API_KEY environment variable and is never written to any file.
 The latest year that every state has in both tables is used. GDP is annual, so this needs refreshing once a year
 (the scheduled workflow in .github/workflows/refresh-bea.yml does it)."""
-import json, os, sys, urllib.parse, urllib.request
+import json, os, sys, time, urllib.error, urllib.parse, urllib.request
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, '..', '..', 'public', 'resources', 'fifty-states', 'bea.js')
 KEY = os.environ.get('BEA_API_KEY')
 if not KEY: sys.exit('Set BEA_API_KEY first.')
+def get(url):
+    # BEA's site is sometimes briefly unavailable (HTTP 503), so wait and try again a few times before giving up.
+    for wait in (15, 60, 180, 0):
+        try: return urllib.request.urlopen(url, timeout=120).read()
+        except urllib.error.HTTPError as e:
+            if e.code != 429 and e.code < 500: sys.exit('BEA refused the request: HTTP %d' % e.code)
+            why = 'HTTP %d' % e.code
+        except OSError as e: why = type(e).__name__
+        print('BEA did not answer (%s).' % why + (' Trying again in %d seconds.' % wait if wait else ''), flush=True)
+        time.sleep(wait)
+    sys.exit('BEA is unavailable right now. The game keeps its current figures. Run this again later.')
 def table(name, line):
     q = urllib.parse.urlencode(dict(UserID=KEY, method='GetData', datasetname='Regional', TableName=name, LineCode=line, Year='LAST5', GeoFips='STATE', ResultFormat='JSON'))
-    r = json.loads(urllib.request.urlopen('https://apps.bea.gov/api/data/?' + q, timeout=120).read())['BEAAPI']
+    r = json.loads(get('https://apps.bea.gov/api/data/?' + q))['BEAAPI']
     if 'Results' not in r or 'Data' not in r['Results']: sys.exit('BEA error: %s' % str(r)[:300])
     out = {}
     for x in r['Results']['Data']:
