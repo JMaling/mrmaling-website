@@ -387,7 +387,7 @@ body>.wrap,body>main{width:100%}
 /* Body text: avoid leaving a single word alone on the last line */
 p,li,dd,figcaption,small,blockquote,.lead,.note,.prompt,.tries,.fb,.more{text-wrap:pretty}
 </style>
-<link rel="stylesheet" href="/assets/css/games.css?v=20270102-2">
+<link rel="stylesheet" href="/assets/css/games.css?v=20270102-3">
 </head>
 <body class="play">
 <a class="skip-link" href="#main">Skip to content</a>
@@ -2188,7 +2188,7 @@ function showUnlock(){
 // A fact and the numbers of its sources. The numbers stay on the line with the fact's last word.
 function factText(f,s){const x=esc(f.text),k=x.lastIndexOf(" ")+1;return `${x.slice(0,k)}<span class="nw">${x.slice(k)}${fn(f.src,s)}${f.src2?fn(f.src2,s):""}</span>`}
 function openFacts(s){return FACTS.filter(f=>f.st===s.name&&isOpen(f,LIB))}
-function factList(s,n){const f=shuffle(openFacts(s)).slice(0,n);return `<ul class="facts">${f.map(x=>`<li>${factText(x,s)}</li>`).join("")}</ul>`}
+function factList(s,n,these){const f=these||shuffle(openFacts(s)).slice(0,n);return `<ul class="facts">${f.map(x=>`<li>${factText(x,s)}</li>`).join("")}</ul>`}
 function lockedNote(s){const k=FACTS.filter(f=>f.st===s.name&&!isOpen(f,LIB)).length;
  return k?`<p class="locked-note"><svg class="lockico" viewBox="0 0 16 18" width="16" height="18" aria-hidden="true" focusable="false"><path d="M4.5 8V5.5a3.5 3.5 0 0 1 7 0V8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><rect x="1.5" y="8" width="13" height="9" rx="2.5" fill="currentColor"/><circle cx="8" cy="12.3" r="1.4" fill="#fff"/></svg>${k} more ${k===1?"fact":"facts"} about ${esc(s.name)} still locked. Keep playing to unlock them.</p>`:`<p class="locked-note">You have unlocked every ${esc(s.name)} fact!</p>`}
 function nameAb(n,ab){n=esc(n);const k=n.lastIndexOf(" ");return (k<0?"":n.slice(0,k+1))+`<span style="white-space:nowrap">${k<0?n:n.slice(k+1)}<small>${ab}</small></span>`}
@@ -2207,8 +2207,8 @@ function cardTop(s){
  </div>
  <div class="more">Read more: ${s.terr?`<a href="${TSRC[s.name].cia}" target="_blank" rel="noopener">CIA World Factbook on ${esc(s.name)}</a>`:`<a href="https://www.britannica.com/place/${s.name.replace(/ /g,"-")}" target="_blank" rel="noopener">Britannica on ${esc(s.name)}</a>`} &middot; <a href="sources.html">All sources</a></div>`
 }
-function cardFacts(s,full){
- return `<strong>Facts</strong>${factList(s,full?3:2)}${lockedNote(s)}${full&&openFacts(s).length>3?`<button class="btn ghost more-facts" type="button" data-s="${esc(s.name)}">Show Different Facts</button>`:""}`
+function cardFacts(s,full,these){
+ return `<strong>Facts</strong>${factList(s,full?3:2,these)}${lockedNote(s)}${full&&openFacts(s).length>3?`<button class="btn ghost more-facts" type="button" data-s="${esc(s.name)}">Show Different Facts</button>`:""}`
 }
 function card(s,full){return `<div class="fact">${cardTop(s)}${full?cardFacts(s,true):""}</div>`}
 function head(title){return `<h2>${title}</h2><div class="prog"><i style="width:${idx/queue.length*100}%"></i></div><div class="tries">${mode==="choose"?`${idx} of ${queue.length} done`:`Question ${Math.min(idx+1,queue.length)} of ${queue.length}`}</div>`}
@@ -2321,7 +2321,7 @@ function reveal(msg,point){
 // The name moves up next to the button.
 function answerCard(s,btn,fb){const ct=cardTop(s),hm=ct.match(/^<h3>[\s\S]*?<\/h3>/),nm=hm?hm[0]:`<h3>${esc(s.name)}</h3>`;
  return `<div class="factbar">${nm}${btn}</div>${fb}<div class="fact">${hm?ct.slice(hm[0].length):ct}</div>`}
-function factsCard(s,btn){return `<div class="factbar"><h3>${nameAb(s.name,s.ab)}</h3>${btn}</div><div class="fact">${cardFacts(s,false)}</div>`}
+function factsCard(s,btn,these){return `<div class="factbar"><h3>${nameAb(s.name,s.ab)}</h3>${btn}</div><div class="fact">${cardFacts(s,false,these)}</div>`}
 function after(){
  peeked=null;showZoom();
  const fb=$("fb");
@@ -2412,8 +2412,9 @@ let LIMIT_ON=false;try{LIMIT_ON=localStorage.getItem("fsc-limit")==="1"}catch(e)
 let flT;function flash(k){const m=document.querySelector(".mapbox");m.classList.remove("fl-good","fl-bad");m.classList.add("fl-"+k);clearTimeout(flT);flT=setTimeout(()=>m.classList.remove("fl-"+k),750)}
 $("limitT").checked=LIMIT_ON;
 $("limitT").addEventListener("change",()=>{LIMIT_ON=$("limitT").checked;try{localStorage.setItem("fsc-limit",LIMIT_ON?"1":"0")}catch(e){}});
-// Runs after /assets/js/game-fit.js sizes the map and the card.
-window.GAME_FIT={done(){}};
+// What /assets/js/game-fit.js needs to size the game: the map's shape, and every answer card with its longest two facts.
+window.GAME_FIT={ratio:()=>{const v=svg.viewBox.baseVal;return v.width/v.height},done(){},
+ cards:()=>{const B='<button class="btn">See Results &rarr;</button>';return S.filter(s=>!s.terr||TERR_ON).flatMap(s=>[answerCard(s,B,""),factsCard(s,B,FACTS.filter(f=>f.st===s.name).sort((a,b)=>b.text.length-a.text.length).slice(0,2))])}};
 pbStart();board();meter();newRound();
 }
 </script>
@@ -2426,7 +2427,7 @@ set();addEventListener('resize',set);addEventListener('load',set)})();
 addEventListener('keydown',function(e){if(e.key==='Tab')document.documentElement.classList.add('tabbing')},true);
 addEventListener('pointerdown',function(){document.documentElement.classList.remove('tabbing')},true);
 </script>
-<script src="/assets/js/game-fit.js?v=20270102-2"></script>
+<script src="/assets/js/game-fit.js?v=20270102-3"></script>
 <script>
 // Phones: the round settings are folded away until Options is pressed.
 (function(){var o=document.getElementById('opts'),b=document.getElementById('optBtn');
